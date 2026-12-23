@@ -1,8 +1,17 @@
-FROM node:22-alpine
+FROM node:22-alpine@sha256:83d923b3c7447fd998cbada9d918d67f64efc7375a104f4ce681f0e8cd496400 AS dependencies
 ARG SERVICE
 WORKDIR /app/service
 COPY ${SERVICE}/package*.json ./
 RUN npm ci --omit=dev --no-audit --no-fund
+
+# The runtime needs Node, TLS roots and the native C++ library, not npm or yarn.
+FROM alpine:3.24@sha256:f59abe656b692d901e184be3445e084786602108599d2a51d229c0f5a48c71bf
+RUN apk upgrade --no-cache && apk add --no-cache libstdc++ ca-certificates \
+    && addgroup -g 1000 node && adduser -D -u 1000 -G node node
+COPY --from=dependencies /usr/local/bin/node /usr/local/bin/node
+ARG SERVICE
+WORKDIR /app/service
+COPY --from=dependencies /app/service/node_modules ./node_modules
 COPY common/ /app/common/
 ENV NODE_PATH=/app/service/node_modules
 COPY ${SERVICE}/ ./
