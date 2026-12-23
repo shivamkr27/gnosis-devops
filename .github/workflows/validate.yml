@@ -1,0 +1,14 @@
+﻿name: Offline catalog validation
+on: workflow_dispatch
+permissions:
+  contents: read
+jobs:
+  catalog:
+    if: github.ref == 'refs/heads/main'
+    runs-on: [self-hosted, gnosis-isolated]
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - run: node gnosis/validate.cjs

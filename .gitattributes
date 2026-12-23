@@ -1,0 +1,5 @@
+﻿gnosis/questions/*.json -text
+gnosis/bank-reviewed/*.json -text
+gnosis/*.sha256.json -text
+*.sql text eol=lf
+*.sh text eol=lf
