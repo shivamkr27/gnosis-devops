@@ -1,0 +1,1002 @@
+[
+  {
+    "subject_name": "Object Oriented Design (OOAD)",
+    "order_index": 18,
+    "level_number": 3,
+    "id": "0f3e9bbb-41ae-445a-a7df-39228784bd7c",
+    "level_id": "13833fa4-70e9-426a-9b89-8cdb683b7092",
+    "question_text": "A composite contains 66 branches each holding 4 leaves, below one root. A visitor visits every node once. How many visits occur?",
+    "option_a": "332",
+    "option_b": "334",
+    "option_c": "330",
+    "option_d": "331",
+    "correct_options": [
+      "D"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 60,
+    "explanation": "Count the root, each branch and the leaves. The result is 331.",
+    "source": "original",
+    "created_at": "2026-05-27T10:22:00.543524"
+  },
+  {
+    "subject_name": "Object Oriented Design (OOAD)",
+    "order_index": 18,
+    "level_number": 3,
+    "id": "0fcee38f-84e3-41cc-a9c5-b154a8509479",
+    "level_id": "13833fa4-70e9-426a-9b89-8cdb683b7092",
+    "question_text": "An interface declares 5 methods. Each of 73 unrelated concrete implementers supplies its own implementation of every method. How many method bodies are required?",
+    "option_a": "365",
+    "option_b": "366",
+    "option_c": "368",
+    "option_d": "364",
+    "correct_options": [
+      "A"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 60,
+    "explanation": "Count one body per method per implementing class. The result is 365.",
+    "source": "original",
+    "created_at": "2026-05-27T10:22:00.569863"
+  },
+  {
+    "subject_name": "Object Oriented Design (OOAD)",
+    "order_index": 18,
+    "level_number": 3,
+    "id": "17dfa109-3125-4928-8838-46db0acc7787",
+    "level_id": "13833fa4-70e9-426a-9b89-8cdb683b7092",
+    "question_text": "An interface declares 5 methods. Each of 68 unrelated concrete implementers supplies its own implementation of every method. How many method bodies are required?",
+    "option_a": "339",
+    "option_b": "340",
+    "option_c": "341",
+    "option_d": "343",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 60,
+    "explanation": "Count one body per method per implementing class. The result is 340.",
+    "source": "original",
+    "created_at": "2026-05-27T10:22:00.551119"
+  },
+  {
+    "subject_name": "Object Oriented Design (OOAD)",
+    "order_index": 18,
+    "level_number": 3,
+    "id": "1bd3587b-bb3f-4c61-864a-f6a2087088c0",
+    "level_id": "13833fa4-70e9-426a-9b89-8cdb683b7092",
+    "question_text": "An interface declares 5 methods. Each of 48 unrelated concrete implementers supplies its own implementation of every method. How many method bodies are required?",
+    "option_a": "239",
+    "option_b": "240",
+    "option_c": "241",
+    "option_d": "243",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 60,
+    "explanation": "Count one body per method per implementing class. The result is 240.",
+    "source": "original",
+    "created_at": "2026-05-27T10:22:00.444658"
+  },
+  {
+    "subject_name": "Object Oriented Design (OOAD)",
+    "order_index": 18,
+    "level_number": 3,
+    "id": "1bfb409b-9655-46e1-ab12-2450c1805dd8",
+    "level_id": "13833fa4-70e9-426a-9b89-8cdb683b7092",
+    "question_text": "An interface declares 5 methods. Each of 38 unrelated concrete implementers supplies its own implementation of every method. How many method bodies are required?",
+    "option_a": "191",
+    "option_b": "193",
+    "option_c": "189",
+    "option_d": "190",
+    "correct_options": [
+      "D"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 60,
+    "explanation": "Count one body per method per implementing class. The result is 190.",
+    "source": "original",
+    "created_at": "2026-05-27T10:22:00.401758"
+  },
+  {
+    "subject_name": "Object Oriented Design (OOAD)",
+    "order_index": 18,
+    "level_number": 3,
+    "id": "236af67d-e8f9-46d3-9113-825afb4fdefe",
+    "level_id": "13833fa4-70e9-426a-9b89-8cdb683b7092",
+    "question_text": "A composite contains 61 branches each holding 6 leaves, below one root. A visitor visits every node once. How many visits occur?",
+    "option_a": "428",
+    "option_b": "429",
+    "option_c": "431",
+    "option_d": "427",
+    "correct_options": [
+      "A"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 60,
+    "explanation": "Count the root, each branch and the leaves. The result is 428.",
+    "source": "original",
+    "created_at": "2026-05-27T10:22:00.515659"
+  },
+  {
+    "subject_name": "Object Oriented Design (OOAD)",
+    "order_index": 18,
+    "level_number": 3,
+    "id": "286acc00-8e2c-4f7f-a407-af4d627b83a4",
+    "level_id": "13833fa4-70e9-426a-9b89-8cdb683b7092",
+    "question_text": "A composite contains 31 branches each holding 4 leaves, below one root. A visitor visits every node once. How many visits occur?",
+    "option_a": "159",
+    "option_b": "155",
+    "option_c": "156",
+    "option_d": "157",
+    "correct_options": [
+      "C"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 60,
+    "explanation": "Count the root, each branch and the leaves. The result is 156.",
+    "source": "original",
+    "created_at": "2026-05-27T10:22:00.372849"
+  },
+  {
+    "subject_name": "Object Oriented Design (OOAD)",
+    "order_index": 18,
+    "level_number": 3,
+    "id": "3c592d59-0ccd-42ee-815d-9ac83489b6b1",
+    "level_id": "13833fa4-70e9-426a-9b89-8cdb683b7092",
+    "question_text": "A decorator chain has 80 wrappers around a base object. Each wrapper forwards each call once. For 5 outer calls how many method invocations occur including the base?",
+    "option_a": "404",
+    "option_b": "405",
+    "option_c": "406",
+    "option_d": "408",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 60,
+    "explanation": "One invocation per layer plus one at the base for each request. The result is 405.",
+    "source": "original",
+    "created_at": "2026-05-27T10:22:00.597257"
+  },
+  {
+    "subject_name": "Object Oriented Design (OOAD)",
+    "order_index": 18,
+    "level_number": 3,
+    "id": "3d2f00a3-3a87-4dab-89d5-6f95d03c4a25",
+    "level_id": "13833fa4-70e9-426a-9b89-8cdb683b7092",
+    "question_text": "Each of 74 observed objects sends one update to each of 5 listeners per change. If each changes twice, how many update calls occur?",
+    "option_a": "741",
+    "option_b": "743",
+    "option_c": "739",
+    "option_d": "740",
+    "correct_options": [
+      "D"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 60,
+    "explanation": "There are two broadcasts per source, each with one call per listener. The result is 740.",
+    "source": "original",
+    "created_at": "2026-05-27T10:22:00.574109"
+  },
+  {
+    "subject_name": "Object Oriented Design (OOAD)",
+    "order_index": 18,
+    "level_number": 3,
+    "id": "413c5f99-51bb-4300-834f-23e0de946599",
+    "level_id": "13833fa4-70e9-426a-9b89-8cdb683b7092",
+    "question_text": "A decorator chain has 35 wrappers around a base object. Each wrapper forwards each call once. For 5 outer calls how many method invocations occur including the base?",
+    "option_a": "183",
+    "option_b": "179",
+    "option_c": "180",
+    "option_d": "181",
+    "correct_options": [
+      "C"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 60,
+    "explanation": "One invocation per layer plus one at the base for each request. The result is 180.",
+    "source": "original",
+    "created_at": "2026-05-27T10:22:00.389145"
+  },
+  {
+    "subject_name": "Object Oriented Design (OOAD)",
+    "order_index": 18,
+    "level_number": 3,
+    "id": "41b0c211-bf7d-4713-bfec-ac68f6f81165",
+    "level_id": "13833fa4-70e9-426a-9b89-8cdb683b7092",
+    "question_text": "A composite contains 36 branches each holding 9 leaves, below one root. A visitor visits every node once. How many visits occur?",
+    "option_a": "360",
+    "option_b": "361",
+    "option_c": "362",
+    "option_d": "364",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 60,
+    "explanation": "Count the root, each branch and the leaves. The result is 361.",
+    "source": "original",
+    "created_at": "2026-05-27T10:22:00.393419"
+  },
+  {
+    "subject_name": "Object Oriented Design (OOAD)",
+    "order_index": 18,
+    "level_number": 3,
+    "id": "477f254e-9db5-4bf9-b3e8-7230c2149d75",
+    "level_id": "13833fa4-70e9-426a-9b89-8cdb683b7092",
+    "question_text": "A UML composition gives each of 67 whole objects exactly 5 distinct private parts. How many part instances exist?",
+    "option_a": "338",
+    "option_b": "334",
+    "option_c": "335",
+    "option_d": "336",
+    "correct_options": [
+      "C"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 60,
+    "explanation": "Exclusive ownership prevents sharing. Multiply owners by parts per owner. The result is 335.",
+    "source": "original",
+    "created_at": "2026-05-27T10:22:00.547594"
+  },
+  {
+    "subject_name": "Object Oriented Design (OOAD)",
+    "order_index": 18,
+    "level_number": 3,
+    "id": "55d98c51-4a92-4cac-8310-46357ab0474c",
+    "level_id": "13833fa4-70e9-426a-9b89-8cdb683b7092",
+    "question_text": "A composite contains 51 branches each holding 3 leaves, below one root. A visitor visits every node once. How many visits occur?",
+    "option_a": "208",
+    "option_b": "204",
+    "option_c": "205",
+    "option_d": "206",
+    "correct_options": [
+      "C"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 60,
+    "explanation": "Count the root, each branch and the leaves. The result is 205.",
+    "source": "original",
+    "created_at": "2026-05-27T10:22:00.463529"
+  },
+  {
+    "subject_name": "Object Oriented Design (OOAD)",
+    "order_index": 18,
+    "level_number": 3,
+    "id": "587dde53-18f1-4447-a2c4-86b4281c8af0",
+    "level_id": "13833fa4-70e9-426a-9b89-8cdb683b7092",
+    "question_text": "A UML composition gives each of 52 whole objects exactly 5 distinct private parts. How many part instances exist?",
+    "option_a": "259",
+    "option_b": "260",
+    "option_c": "261",
+    "option_d": "263",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 60,
+    "explanation": "Exclusive ownership prevents sharing. Multiply owners by parts per owner. The result is 260.",
+    "source": "original",
+    "created_at": "2026-05-27T10:22:00.468496"
+  },
+  {
+    "subject_name": "Object Oriented Design (OOAD)",
+    "order_index": 18,
+    "level_number": 3,
+    "id": "65746ecf-e779-4931-958e-f2c9e5eacc93",
+    "level_id": "13833fa4-70e9-426a-9b89-8cdb683b7092",
+    "question_text": "An interface declares 5 methods. Each of 43 unrelated concrete implementers supplies its own implementation of every method. How many method bodies are required?",
+    "option_a": "218",
+    "option_b": "214",
+    "option_c": "215",
+    "option_d": "216",
+    "correct_options": [
+      "C"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 60,
+    "explanation": "Count one body per method per implementing class. The result is 215.",
+    "source": "original",
+    "created_at": "2026-05-27T10:22:00.423596"
+  },
+  {
+    "subject_name": "Object Oriented Design (OOAD)",
+    "order_index": 18,
+    "level_number": 3,
+    "id": "709dbb37-8b1d-40cb-86e9-082229eeca3f",
+    "level_id": "13833fa4-70e9-426a-9b89-8cdb683b7092",
+    "question_text": "A decorator chain has 55 wrappers around a base object. Each wrapper forwards each call once. For 5 outer calls how many method invocations occur including the base?",
+    "option_a": "283",
+    "option_b": "279",
+    "option_c": "280",
+    "option_d": "281",
+    "correct_options": [
+      "C"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 60,
+    "explanation": "One invocation per layer plus one at the base for each request. The result is 280.",
+    "source": "original",
+    "created_at": "2026-05-27T10:22:00.483401"
+  },
+  {
+    "subject_name": "Object Oriented Design (OOAD)",
+    "order_index": 18,
+    "level_number": 3,
+    "id": "72cd4128-8f92-4a23-a232-ccb47524e850",
+    "level_id": "13833fa4-70e9-426a-9b89-8cdb683b7092",
+    "question_text": "A composite contains 46 branches each holding 5 leaves, below one root. A visitor visits every node once. How many visits occur?",
+    "option_a": "278",
+    "option_b": "280",
+    "option_c": "276",
+    "option_d": "277",
+    "correct_options": [
+      "D"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 60,
+    "explanation": "Count the root, each branch and the leaves. The result is 277.",
+    "source": "original",
+    "created_at": "2026-05-27T10:22:00.435796"
+  },
+  {
+    "subject_name": "Object Oriented Design (OOAD)",
+    "order_index": 18,
+    "level_number": 3,
+    "id": "7ce8f737-3c5a-48e6-8d7f-cd254b090327",
+    "level_id": "13833fa4-70e9-426a-9b89-8cdb683b7092",
+    "question_text": "A decorator chain has 70 wrappers around a base object. Each wrapper forwards each call once. For 5 outer calls how many method invocations occur including the base?",
+    "option_a": "356",
+    "option_b": "358",
+    "option_c": "354",
+    "option_d": "355",
+    "correct_options": [
+      "D"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 60,
+    "explanation": "One invocation per layer plus one at the base for each request. The result is 355.",
+    "source": "original",
+    "created_at": "2026-05-27T10:22:00.558308"
+  },
+  {
+    "subject_name": "Object Oriented Design (OOAD)",
+    "order_index": 18,
+    "level_number": 3,
+    "id": "881c9fd6-2eff-4f9c-b996-b1e0e2f85447",
+    "level_id": "13833fa4-70e9-426a-9b89-8cdb683b7092",
+    "question_text": "A UML composition gives each of 32 whole objects exactly 5 distinct private parts. How many part instances exist?",
+    "option_a": "159",
+    "option_b": "160",
+    "option_c": "161",
+    "option_d": "163",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 60,
+    "explanation": "Exclusive ownership prevents sharing. Multiply owners by parts per owner. The result is 160.",
+    "source": "original",
+    "created_at": "2026-05-27T10:22:00.377087"
+  },
+  {
+    "subject_name": "Object Oriented Design (OOAD)",
+    "order_index": 18,
+    "level_number": 3,
+    "id": "8c7baddf-4003-458e-8a69-33619d7aecea",
+    "level_id": "13833fa4-70e9-426a-9b89-8cdb683b7092",
+    "question_text": "A decorator chain has 45 wrappers around a base object. Each wrapper forwards each call once. For 5 outer calls how many method invocations occur including the base?",
+    "option_a": "230",
+    "option_b": "231",
+    "option_c": "233",
+    "option_d": "229",
+    "correct_options": [
+      "A"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 60,
+    "explanation": "One invocation per layer plus one at the base for each request. The result is 230.",
+    "source": "original",
+    "created_at": "2026-05-27T10:22:00.432084"
+  },
+  {
+    "subject_name": "Object Oriented Design (OOAD)",
+    "order_index": 18,
+    "level_number": 3,
+    "id": "8fb5bcf1-b7f1-49b2-a16a-818fe8c865df",
+    "level_id": "13833fa4-70e9-426a-9b89-8cdb683b7092",
+    "question_text": "A decorator chain has 50 wrappers around a base object. Each wrapper forwards each call once. For 5 outer calls how many method invocations occur including the base?",
+    "option_a": "256",
+    "option_b": "258",
+    "option_c": "254",
+    "option_d": "255",
+    "correct_options": [
+      "D"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 60,
+    "explanation": "One invocation per layer plus one at the base for each request. The result is 255.",
+    "source": "original",
+    "created_at": "2026-05-27T10:22:00.458982"
+  },
+  {
+    "subject_name": "Object Oriented Design (OOAD)",
+    "order_index": 18,
+    "level_number": 3,
+    "id": "90bb28de-8310-47ca-99c5-08530a8e6816",
+    "level_id": "13833fa4-70e9-426a-9b89-8cdb683b7092",
+    "question_text": "Each of 79 observed objects sends one update to each of 3 listeners per change. If each changes twice, how many update calls occur?",
+    "option_a": "477",
+    "option_b": "473",
+    "option_c": "474",
+    "option_d": "475",
+    "correct_options": [
+      "C"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 60,
+    "explanation": "There are two broadcasts per source, each with one call per listener. The result is 474.",
+    "source": "original",
+    "created_at": "2026-05-27T10:22:00.592983"
+  },
+  {
+    "subject_name": "Object Oriented Design (OOAD)",
+    "order_index": 18,
+    "level_number": 3,
+    "id": "9bfa7720-1936-4ded-9605-77ed0dbcc971",
+    "level_id": "13833fa4-70e9-426a-9b89-8cdb683b7092",
+    "question_text": "A composite contains 76 branches each holding 7 leaves, below one root. A visitor visits every node once. How many visits occur?",
+    "option_a": "608",
+    "option_b": "609",
+    "option_c": "610",
+    "option_d": "612",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 60,
+    "explanation": "Count the root, each branch and the leaves. The result is 609.",
+    "source": "original",
+    "created_at": "2026-05-27T10:22:00.581362"
+  },
+  {
+    "subject_name": "Object Oriented Design (OOAD)",
+    "order_index": 18,
+    "level_number": 3,
+    "id": "9e28d787-e5ae-43ea-8176-35bc2555c227",
+    "level_id": "13833fa4-70e9-426a-9b89-8cdb683b7092",
+    "question_text": "Each of 39 observed objects sends one update to each of 5 listeners per change. If each changes twice, how many update calls occur?",
+    "option_a": "393",
+    "option_b": "389",
+    "option_c": "390",
+    "option_d": "391",
+    "correct_options": [
+      "C"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 60,
+    "explanation": "There are two broadcasts per source, each with one call per listener. The result is 390.",
+    "source": "original",
+    "created_at": "2026-05-27T10:22:00.406476"
+  },
+  {
+    "subject_name": "Object Oriented Design (OOAD)",
+    "order_index": 18,
+    "level_number": 3,
+    "id": "a4010b18-65c4-4662-af64-3cd8c2f03018",
+    "level_id": "13833fa4-70e9-426a-9b89-8cdb683b7092",
+    "question_text": "An interface declares 5 methods. Each of 63 unrelated concrete implementers supplies its own implementation of every method. How many method bodies are required?",
+    "option_a": "318",
+    "option_b": "314",
+    "option_c": "315",
+    "option_d": "316",
+    "correct_options": [
+      "C"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 60,
+    "explanation": "Count one body per method per implementing class. The result is 315.",
+    "source": "original",
+    "created_at": "2026-05-27T10:22:00.527023"
+  },
+  {
+    "subject_name": "Object Oriented Design (OOAD)",
+    "order_index": 18,
+    "level_number": 3,
+    "id": "a8044dac-3046-4c0e-8e7d-93f7ff64c499",
+    "level_id": "13833fa4-70e9-426a-9b89-8cdb683b7092",
+    "question_text": "Each of 34 observed objects sends one update to each of 7 listeners per change. If each changes twice, how many update calls occur?",
+    "option_a": "477",
+    "option_b": "479",
+    "option_c": "475",
+    "option_d": "476",
+    "correct_options": [
+      "D"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 60,
+    "explanation": "There are two broadcasts per source, each with one call per listener. The result is 476.",
+    "source": "original",
+    "created_at": "2026-05-27T10:22:00.384799"
+  },
+  {
+    "subject_name": "Object Oriented Design (OOAD)",
+    "order_index": 18,
+    "level_number": 3,
+    "id": "a813fcd1-def8-4432-acb8-b5ac481410e5",
+    "level_id": "13833fa4-70e9-426a-9b89-8cdb683b7092",
+    "question_text": "A composite contains 71 branches each holding 9 leaves, below one root. A visitor visits every node once. How many visits occur?",
+    "option_a": "714",
+    "option_b": "710",
+    "option_c": "711",
+    "option_d": "712",
+    "correct_options": [
+      "C"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 60,
+    "explanation": "Count the root, each branch and the leaves. The result is 711.",
+    "source": "original",
+    "created_at": "2026-05-27T10:22:00.562339"
+  },
+  {
+    "subject_name": "Object Oriented Design (OOAD)",
+    "order_index": 18,
+    "level_number": 3,
+    "id": "aa50ae55-9cf3-4869-9d71-67b43a53c24f",
+    "level_id": "13833fa4-70e9-426a-9b89-8cdb683b7092",
+    "question_text": "A UML composition gives each of 57 whole objects exactly 5 distinct private parts. How many part instances exist?",
+    "option_a": "285",
+    "option_b": "286",
+    "option_c": "288",
+    "option_d": "284",
+    "correct_options": [
+      "A"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 60,
+    "explanation": "Exclusive ownership prevents sharing. Multiply owners by parts per owner. The result is 285.",
+    "source": "original",
+    "created_at": "2026-05-27T10:22:00.496095"
+  },
+  {
+    "subject_name": "Object Oriented Design (OOAD)",
+    "order_index": 18,
+    "level_number": 3,
+    "id": "ac95e60e-0201-4d3e-8984-25587730768f",
+    "level_id": "13833fa4-70e9-426a-9b89-8cdb683b7092",
+    "question_text": "Each of 59 observed objects sends one update to each of 4 listeners per change. If each changes twice, how many update calls occur?",
+    "option_a": "475",
+    "option_b": "471",
+    "option_c": "472",
+    "option_d": "473",
+    "correct_options": [
+      "C"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 60,
+    "explanation": "There are two broadcasts per source, each with one call per listener. The result is 472.",
+    "source": "original",
+    "created_at": "2026-05-27T10:22:00.506428"
+  },
+  {
+    "subject_name": "Object Oriented Design (OOAD)",
+    "order_index": 18,
+    "level_number": 3,
+    "id": "aec95c8b-3926-4577-be10-b37b07db8a87",
+    "level_id": "13833fa4-70e9-426a-9b89-8cdb683b7092",
+    "question_text": "Each of 49 observed objects sends one update to each of 8 listeners per change. If each changes twice, how many update calls occur?",
+    "option_a": "784",
+    "option_b": "785",
+    "option_c": "787",
+    "option_d": "783",
+    "correct_options": [
+      "A"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 60,
+    "explanation": "There are two broadcasts per source, each with one call per listener. The result is 784.",
+    "source": "original",
+    "created_at": "2026-05-27T10:22:00.454689"
+  },
+  {
+    "subject_name": "Object Oriented Design (OOAD)",
+    "order_index": 18,
+    "level_number": 3,
+    "id": "b05f4b70-1b2f-412f-b872-cda1e96cc5ef",
+    "level_id": "13833fa4-70e9-426a-9b89-8cdb683b7092",
+    "question_text": "A UML composition gives each of 42 whole objects exactly 5 distinct private parts. How many part instances exist?",
+    "option_a": "211",
+    "option_b": "213",
+    "option_c": "209",
+    "option_d": "210",
+    "correct_options": [
+      "D"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 60,
+    "explanation": "Exclusive ownership prevents sharing. Multiply owners by parts per owner. The result is 210.",
+    "source": "original",
+    "created_at": "2026-05-27T10:22:00.419392"
+  },
+  {
+    "subject_name": "Object Oriented Design (OOAD)",
+    "order_index": 18,
+    "level_number": 3,
+    "id": "b0698112-3ed9-42ab-a2e7-7e4c5d9ebce7",
+    "level_id": "13833fa4-70e9-426a-9b89-8cdb683b7092",
+    "question_text": "A UML composition gives each of 72 whole objects exactly 5 distinct private parts. How many part instances exist?",
+    "option_a": "359",
+    "option_b": "360",
+    "option_c": "361",
+    "option_d": "363",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 60,
+    "explanation": "Exclusive ownership prevents sharing. Multiply owners by parts per owner. The result is 360.",
+    "source": "original",
+    "created_at": "2026-05-27T10:22:00.565884"
+  },
+  {
+    "subject_name": "Object Oriented Design (OOAD)",
+    "order_index": 18,
+    "level_number": 3,
+    "id": "b929cfd9-e723-44c3-b178-55b826333f57",
+    "level_id": "13833fa4-70e9-426a-9b89-8cdb683b7092",
+    "question_text": "A UML composition gives each of 77 whole objects exactly 5 distinct private parts. How many part instances exist?",
+    "option_a": "385",
+    "option_b": "386",
+    "option_c": "388",
+    "option_d": "384",
+    "correct_options": [
+      "A"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 60,
+    "explanation": "Exclusive ownership prevents sharing. Multiply owners by parts per owner. The result is 385.",
+    "source": "original",
+    "created_at": "2026-05-27T10:22:00.584729"
+  },
+  {
+    "subject_name": "Object Oriented Design (OOAD)",
+    "order_index": 18,
+    "level_number": 3,
+    "id": "ba90e550-5fa4-4abc-b657-20c3c6f88cad",
+    "level_id": "13833fa4-70e9-426a-9b89-8cdb683b7092",
+    "question_text": "An interface declares 5 methods. Each of 58 unrelated concrete implementers supplies its own implementation of every method. How many method bodies are required?",
+    "option_a": "291",
+    "option_b": "293",
+    "option_c": "289",
+    "option_d": "290",
+    "correct_options": [
+      "D"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 60,
+    "explanation": "Count one body per method per implementing class. The result is 290.",
+    "source": "original",
+    "created_at": "2026-05-27T10:22:00.501058"
+  },
+  {
+    "subject_name": "Object Oriented Design (OOAD)",
+    "order_index": 18,
+    "level_number": 3,
+    "id": "bac0be36-7c39-4c9e-834f-8488714e6476",
+    "level_id": "13833fa4-70e9-426a-9b89-8cdb683b7092",
+    "question_text": "A decorator chain has 40 wrappers around a base object. Each wrapper forwards each call once. For 5 outer calls how many method invocations occur including the base?",
+    "option_a": "204",
+    "option_b": "205",
+    "option_c": "206",
+    "option_d": "208",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 60,
+    "explanation": "One invocation per layer plus one at the base for each request. The result is 205.",
+    "source": "original",
+    "created_at": "2026-05-27T10:22:00.411123"
+  },
+  {
+    "subject_name": "Object Oriented Design (OOAD)",
+    "order_index": 18,
+    "level_number": 3,
+    "id": "bb6bc400-e002-44eb-aa4a-2b126f268a80",
+    "level_id": "13833fa4-70e9-426a-9b89-8cdb683b7092",
+    "question_text": "Each of 44 observed objects sends one update to each of 3 listeners per change. If each changes twice, how many update calls occur?",
+    "option_a": "263",
+    "option_b": "264",
+    "option_c": "265",
+    "option_d": "267",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 60,
+    "explanation": "There are two broadcasts per source, each with one call per listener. The result is 264.",
+    "source": "original",
+    "created_at": "2026-05-27T10:22:00.428051"
+  },
+  {
+    "subject_name": "Object Oriented Design (OOAD)",
+    "order_index": 18,
+    "level_number": 3,
+    "id": "bd1f47d7-f11a-485b-a490-f2e87b41acbc",
+    "level_id": "13833fa4-70e9-426a-9b89-8cdb683b7092",
+    "question_text": "A decorator chain has 75 wrappers around a base object. Each wrapper forwards each call once. For 5 outer calls how many method invocations occur including the base?",
+    "option_a": "383",
+    "option_b": "379",
+    "option_c": "380",
+    "option_d": "381",
+    "correct_options": [
+      "C"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 60,
+    "explanation": "One invocation per layer plus one at the base for each request. The result is 380.",
+    "source": "original",
+    "created_at": "2026-05-27T10:22:00.577647"
+  },
+  {
+    "subject_name": "Object Oriented Design (OOAD)",
+    "order_index": 18,
+    "level_number": 3,
+    "id": "c8b513e3-2521-4e0a-9c87-af7b6a45b30b",
+    "level_id": "13833fa4-70e9-426a-9b89-8cdb683b7092",
+    "question_text": "A composite contains 41 branches each holding 7 leaves, below one root. A visitor visits every node once. How many visits occur?",
+    "option_a": "329",
+    "option_b": "330",
+    "option_c": "332",
+    "option_d": "328",
+    "correct_options": [
+      "A"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 60,
+    "explanation": "Count the root, each branch and the leaves. The result is 329.",
+    "source": "original",
+    "created_at": "2026-05-27T10:22:00.415353"
+  },
+  {
+    "subject_name": "Object Oriented Design (OOAD)",
+    "order_index": 18,
+    "level_number": 3,
+    "id": "cc02a484-88ed-4c2b-9b90-3aed71ab574f",
+    "level_id": "13833fa4-70e9-426a-9b89-8cdb683b7092",
+    "question_text": "A UML composition gives each of 37 whole objects exactly 5 distinct private parts. How many part instances exist?",
+    "option_a": "185",
+    "option_b": "186",
+    "option_c": "188",
+    "option_d": "184",
+    "correct_options": [
+      "A"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 60,
+    "explanation": "Exclusive ownership prevents sharing. Multiply owners by parts per owner. The result is 185.",
+    "source": "original",
+    "created_at": "2026-05-27T10:22:00.397564"
+  },
+  {
+    "subject_name": "Object Oriented Design (OOAD)",
+    "order_index": 18,
+    "level_number": 3,
+    "id": "cde8bf59-36f2-47c5-a7ae-645ab8d8b8b3",
+    "level_id": "13833fa4-70e9-426a-9b89-8cdb683b7092",
+    "question_text": "An interface declares 5 methods. Each of 53 unrelated concrete implementers supplies its own implementation of every method. How many method bodies are required?",
+    "option_a": "265",
+    "option_b": "266",
+    "option_c": "268",
+    "option_d": "264",
+    "correct_options": [
+      "A"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 60,
+    "explanation": "Count one body per method per implementing class. The result is 265.",
+    "source": "original",
+    "created_at": "2026-05-27T10:22:00.473179"
+  },
+  {
+    "subject_name": "Object Oriented Design (OOAD)",
+    "order_index": 18,
+    "level_number": 3,
+    "id": "ce664aad-fd4f-46f3-94b4-ba86284739a2",
+    "level_id": "13833fa4-70e9-426a-9b89-8cdb683b7092",
+    "question_text": "A composite contains 56 branches each holding 8 leaves, below one root. A visitor visits every node once. How many visits occur?",
+    "option_a": "504",
+    "option_b": "505",
+    "option_c": "506",
+    "option_d": "508",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 60,
+    "explanation": "Count the root, each branch and the leaves. The result is 505.",
+    "source": "original",
+    "created_at": "2026-05-27T10:22:00.488276"
+  },
+  {
+    "subject_name": "Object Oriented Design (OOAD)",
+    "order_index": 18,
+    "level_number": 3,
+    "id": "ce9433ea-6c69-45f4-96a6-0d8d8e6270df",
+    "level_id": "13833fa4-70e9-426a-9b89-8cdb683b7092",
+    "question_text": "A UML composition gives each of 62 whole objects exactly 5 distinct private parts. How many part instances exist?",
+    "option_a": "311",
+    "option_b": "313",
+    "option_c": "309",
+    "option_d": "310",
+    "correct_options": [
+      "D"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 60,
+    "explanation": "Exclusive ownership prevents sharing. Multiply owners by parts per owner. The result is 310.",
+    "source": "original",
+    "created_at": "2026-05-27T10:22:00.52221"
+  },
+  {
+    "subject_name": "Object Oriented Design (OOAD)",
+    "order_index": 18,
+    "level_number": 3,
+    "id": "d024f0a2-7f96-436c-91a1-0c1825b1e0a4",
+    "level_id": "13833fa4-70e9-426a-9b89-8cdb683b7092",
+    "question_text": "Each of 54 observed objects sends one update to each of 6 listeners per change. If each changes twice, how many update calls occur?",
+    "option_a": "649",
+    "option_b": "651",
+    "option_c": "647",
+    "option_d": "648",
+    "correct_options": [
+      "D"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 60,
+    "explanation": "There are two broadcasts per source, each with one call per listener. The result is 648.",
+    "source": "original",
+    "created_at": "2026-05-27T10:22:00.477888"
+  },
+  {
+    "subject_name": "Object Oriented Design (OOAD)",
+    "order_index": 18,
+    "level_number": 3,
+    "id": "d3e50f38-3fa4-431f-a66b-c65cbf9b5165",
+    "level_id": "13833fa4-70e9-426a-9b89-8cdb683b7092",
+    "question_text": "An interface declares 5 methods. Each of 33 unrelated concrete implementers supplies its own implementation of every method. How many method bodies are required?",
+    "option_a": "165",
+    "option_b": "166",
+    "option_c": "168",
+    "option_d": "164",
+    "correct_options": [
+      "A"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 60,
+    "explanation": "Count one body per method per implementing class. The result is 165.",
+    "source": "original",
+    "created_at": "2026-05-27T10:22:00.380998"
+  },
+  {
+    "subject_name": "Object Oriented Design (OOAD)",
+    "order_index": 18,
+    "level_number": 3,
+    "id": "e06b8827-d3ea-462b-8dff-a65d0707cb1e",
+    "level_id": "13833fa4-70e9-426a-9b89-8cdb683b7092",
+    "question_text": "An interface declares 5 methods. Each of 78 unrelated concrete implementers supplies its own implementation of every method. How many method bodies are required?",
+    "option_a": "391",
+    "option_b": "393",
+    "option_c": "389",
+    "option_d": "390",
+    "correct_options": [
+      "D"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 60,
+    "explanation": "Count one body per method per implementing class. The result is 390.",
+    "source": "original",
+    "created_at": "2026-05-27T10:22:00.589179"
+  },
+  {
+    "subject_name": "Object Oriented Design (OOAD)",
+    "order_index": 18,
+    "level_number": 3,
+    "id": "ed08ead2-5c76-4c2e-90d0-1bf5f129f2f0",
+    "level_id": "13833fa4-70e9-426a-9b89-8cdb683b7092",
+    "question_text": "A UML composition gives each of 47 whole objects exactly 5 distinct private parts. How many part instances exist?",
+    "option_a": "238",
+    "option_b": "234",
+    "option_c": "235",
+    "option_d": "236",
+    "correct_options": [
+      "C"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 60,
+    "explanation": "Exclusive ownership prevents sharing. Multiply owners by parts per owner. The result is 235.",
+    "source": "original",
+    "created_at": "2026-05-27T10:22:00.439769"
+  },
+  {
+    "subject_name": "Object Oriented Design (OOAD)",
+    "order_index": 18,
+    "level_number": 3,
+    "id": "eda0f67c-9430-43cc-9c8e-e1831c233fb3",
+    "level_id": "13833fa4-70e9-426a-9b89-8cdb683b7092",
+    "question_text": "Each of 69 observed objects sends one update to each of 7 listeners per change. If each changes twice, how many update calls occur?",
+    "option_a": "966",
+    "option_b": "967",
+    "option_c": "969",
+    "option_d": "965",
+    "correct_options": [
+      "A"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 60,
+    "explanation": "There are two broadcasts per source, each with one call per listener. The result is 966.",
+    "source": "original",
+    "created_at": "2026-05-27T10:22:00.55483"
+  },
+  {
+    "subject_name": "Object Oriented Design (OOAD)",
+    "order_index": 18,
+    "level_number": 3,
+    "id": "f14426df-b553-4c37-8f5f-963e2d017876",
+    "level_id": "13833fa4-70e9-426a-9b89-8cdb683b7092",
+    "question_text": "A decorator chain has 60 wrappers around a base object. Each wrapper forwards each call once. For 5 outer calls how many method invocations occur including the base?",
+    "option_a": "304",
+    "option_b": "305",
+    "option_c": "306",
+    "option_d": "308",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 60,
+    "explanation": "One invocation per layer plus one at the base for each request. The result is 305.",
+    "source": "original",
+    "created_at": "2026-05-27T10:22:00.511351"
+  },
+  {
+    "subject_name": "Object Oriented Design (OOAD)",
+    "order_index": 18,
+    "level_number": 3,
+    "id": "f6178a9b-bcf4-4bfa-ba30-6876748c7ae8",
+    "level_id": "13833fa4-70e9-426a-9b89-8cdb683b7092",
+    "question_text": "Each of 64 observed objects sends one update to each of 9 listeners per change. If each changes twice, how many update calls occur?",
+    "option_a": "1151",
+    "option_b": "1152",
+    "option_c": "1153",
+    "option_d": "1155",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 60,
+    "explanation": "There are two broadcasts per source, each with one call per listener. The result is 1152.",
+    "source": "original",
+    "created_at": "2026-05-27T10:22:00.532591"
+  },
+  {
+    "subject_name": "Object Oriented Design (OOAD)",
+    "order_index": 18,
+    "level_number": 3,
+    "id": "f956da8a-bfa8-4d58-ae1e-75ea4887f2be",
+    "level_id": "13833fa4-70e9-426a-9b89-8cdb683b7092",
+    "question_text": "A decorator chain has 65 wrappers around a base object. Each wrapper forwards each call once. For 5 outer calls how many method invocations occur including the base?",
+    "option_a": "330",
+    "option_b": "331",
+    "option_c": "333",
+    "option_d": "329",
+    "correct_options": [
+      "A"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 60,
+    "explanation": "One invocation per layer plus one at the base for each request. The result is 330.",
+    "source": "original",
+    "created_at": "2026-05-27T10:22:00.539485"
+  }
+]

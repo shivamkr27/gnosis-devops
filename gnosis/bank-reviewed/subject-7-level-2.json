@@ -1,0 +1,1002 @@
+[
+  {
+    "subject_name": "DBMS",
+    "order_index": 7,
+    "level_number": 2,
+    "id": "0605e15e-a211-470b-ae5b-4b38e7423d3d",
+    "level_id": "3d34acb3-56aa-4ee7-a0cb-45dc02dd20c4",
+    "question_text": "What is the 'Aborted' state in a transaction?",
+    "option_a": "A transaction that was forgotten",
+    "option_b": "When a transaction has been rolled back and the database restored to its state before the transaction started",
+    "option_c": "A committed transaction",
+    "option_d": "none of the above",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 30,
+    "explanation": "Abortion happens after a failure to ensure data integrity.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:50.801266"
+  },
+  {
+    "subject_name": "DBMS",
+    "order_index": 7,
+    "level_number": 2,
+    "id": "0bd6e28b-2e1c-4896-9df6-cc6c4cafb380",
+    "level_id": "3d34acb3-56aa-4ee7-a0cb-45dc02dd20c4",
+    "question_text": "In SQL, what is the 'IN' operator used for?",
+    "option_a": "Finding the inner join",
+    "option_b": "Checking if a value matches any value in a list of specified values or results from a subquery",
+    "option_c": "Logging in as a user",
+    "option_d": "none of the above",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 25,
+    "explanation": "IN is a cleaner alternative to multiple OR conditions.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:50.793207"
+  },
+  {
+    "subject_name": "DBMS",
+    "order_index": 7,
+    "level_number": 2,
+    "id": "15f23455-fe78-4340-8b9e-4635fab468fb",
+    "level_id": "3d34acb3-56aa-4ee7-a0cb-45dc02dd20c4",
+    "question_text": "What does a 'Full Outer Join' return?",
+    "option_a": "Only matching rows",
+    "option_b": "All records from both tables, with NULLs in place of unmatched rows",
+    "option_c": "The whole database",
+    "option_d": "none of the above",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 40,
+    "explanation": "Full joins provide a complete view of data from both sides.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:50.771731"
+  },
+  {
+    "subject_name": "DBMS",
+    "order_index": 7,
+    "level_number": 2,
+    "id": "1a06fd88-1e8d-4ae8-800a-59b2f4a3b8e9",
+    "level_id": "3d34acb3-56aa-4ee7-a0cb-45dc02dd20c4",
+    "question_text": "What is the difference between UNION and UNION ALL?",
+    "option_a": "UNION ALL is faster because it does not remove duplicates",
+    "option_b": "UNION is for only two tables",
+    "option_c": "There is no difference",
+    "option_d": "UNION ALL is more secure",
+    "correct_options": [
+      "A"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 40,
+    "explanation": "UNION performs an additional step to filter out duplicates, which is more expensive.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:50.662817"
+  },
+  {
+    "subject_name": "DBMS",
+    "order_index": 7,
+    "level_number": 2,
+    "id": "2285d19f-472a-48b1-9667-198bf12a675b",
+    "level_id": "3d34acb3-56aa-4ee7-a0cb-45dc02dd20c4",
+    "question_text": "In SQL Joins, what is an 'Outer Join'?",
+    "option_a": "A join for tables in different databases",
+    "option_b": "A join that includes unmatched rows from one or both tables, filling missing values with NULL",
+    "option_c": "A faster join",
+    "option_d": "None of the above",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 45,
+    "explanation": "Outer joins (Left, Right, Full) ensure no data is lost even if there's no match.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:50.710989"
+  },
+  {
+    "subject_name": "DBMS",
+    "order_index": 7,
+    "level_number": 2,
+    "id": "28ed5b0d-5eb8-405d-b85b-2d181c17a871",
+    "level_id": "3d34acb3-56aa-4ee7-a0cb-45dc02dd20c4",
+    "question_text": "What is a 'Consistent' database state?",
+    "option_a": "A state that changes every second",
+    "option_b": "A state where all integrity constraints are satisfied",
+    "option_c": "A state where the web server is online",
+    "option_d": "None of the above",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 25,
+    "explanation": "Consistency ensures the database transitions from one valid state to another.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:50.701417"
+  },
+  {
+    "subject_name": "DBMS",
+    "order_index": 7,
+    "level_number": 2,
+    "id": "2eec46ef-2636-4c92-9612-361fb6349208",
+    "level_id": "3d34acb3-56aa-4ee7-a0cb-45dc02dd20c4",
+    "question_text": "What is 'Transitive Dependency'?",
+    "option_a": "Dependency on a primary key",
+    "option_b": "When a non-prime attribute depends on another non-prime attribute (X -> Y and Y -> Z where Z is non-prime)",
+    "option_c": "Dependency on a foreign key",
+    "option_d": "None of the above",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 40,
+    "explanation": "Transitive dependencies must be removed to achieve 3NF.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:50.684388"
+  },
+  {
+    "subject_name": "DBMS",
+    "order_index": 7,
+    "level_number": 2,
+    "id": "32a96a1d-68cc-40a7-b1ae-09f26b959c40",
+    "level_id": "3d34acb3-56aa-4ee7-a0cb-45dc02dd20c4",
+    "question_text": "What is a 'Trivial Functional Dependency'?",
+    "option_a": "A dependency that is unimportant",
+    "option_b": "A dependency X -> Y where Y is a subset of X (e.g., {ID, Name} -> ID)",
+    "option_c": "A dependency on a null value",
+    "option_d": "None of the above",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 60,
+    "explanation": "Trivial dependencies always hold by definition and don't provide useful design info.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:50.707945"
+  },
+  {
+    "subject_name": "DBMS",
+    "order_index": 7,
+    "level_number": 2,
+    "id": "38aa6809-2f90-4873-843f-da2ca707a8fd",
+    "level_id": "3d34acb3-56aa-4ee7-a0cb-45dc02dd20c4",
+    "question_text": "If closure of {A, B} is {A, B, C, D}, can {A, B} be a candidate key?",
+    "option_a": "Yes, if no subset of {A, B} is a super key",
+    "option_b": "No, it must have all attributes",
+    "option_c": "Only if it is a primary key",
+    "option_d": "none of the above",
+    "correct_options": [
+      "A"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 45,
+    "explanation": "Candidate keys must be MAS (Minimal Superkeys).",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:50.80982"
+  },
+  {
+    "subject_name": "DBMS",
+    "order_index": 7,
+    "level_number": 2,
+    "id": "41e5b115-8289-4933-825a-ae581b820617",
+    "level_id": "3d34acb3-56aa-4ee7-a0cb-45dc02dd20c4",
+    "question_text": "What is 'Theta Join' (θ-join)?",
+    "option_a": "A join in a Greek database",
+    "option_b": "A general join that uses various comparison operators (like <, >, <=, >=) instead of just equality",
+    "option_c": "Joining 3 tables",
+    "option_d": "None of the above",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 40,
+    "explanation": "Equijoin is a specific type of Theta Join where θ is '='.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:50.740564"
+  },
+  {
+    "subject_name": "DBMS",
+    "order_index": 7,
+    "level_number": 2,
+    "id": "583b71bf-ea87-49ea-9093-54bec447882f",
+    "level_id": "3d34acb3-56aa-4ee7-a0cb-45dc02dd20c4",
+    "question_text": "What are 'Armstrong's Axioms' used for?",
+    "option_a": "Measuring the distance between servers",
+    "option_b": "A set of rules (Reflexivity, Augmentation, Transitivity) used to derive all functional dependencies that hold in a relation",
+    "option_c": "A way to encrypt passwords",
+    "option_d": "None of the above",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 60,
+    "explanation": "These axioms form the foundation of logical inference for database design.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:50.67386"
+  },
+  {
+    "subject_name": "DBMS",
+    "order_index": 7,
+    "level_number": 2,
+    "id": "5f15fda5-7408-4b12-9cdf-659b12c14bf8",
+    "level_id": "3d34acb3-56aa-4ee7-a0cb-45dc02dd20c4",
+    "question_text": "Which integrity constraint prevents a user from entering a NULL value in a column?",
+    "option_a": "UNIQUE",
+    "option_b": "NOT NULL",
+    "option_c": "CHECK",
+    "option_d": "PRIMARY KEY",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 30,
+    "explanation": "While PK implies NOT NULL, you can apply NOT NULL to regular columns too.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:50.724806"
+  },
+  {
+    "subject_name": "DBMS",
+    "order_index": 7,
+    "level_number": 2,
+    "id": "5f7cb509-9ee6-46c2-9c5a-324471212ec6",
+    "level_id": "3d34acb3-56aa-4ee7-a0cb-45dc02dd20c4",
+    "question_text": "A dependency X -> Y is a 'Full Functional Dependency' if:",
+    "option_a": "Y depends on all of X",
+    "option_b": "Removal of ANY attribute from X causes the dependency to no longer hold",
+    "option_c": "X is only one attribute",
+    "option_d": "none of the above",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 45,
+    "explanation": "This is a key requirement for 2NF.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:50.728339"
+  },
+  {
+    "subject_name": "DBMS",
+    "order_index": 7,
+    "level_number": 2,
+    "id": "62513c83-d521-450a-a6bb-6ddc32727b2e",
+    "level_id": "3d34acb3-56aa-4ee7-a0cb-45dc02dd20c4",
+    "question_text": "In FD notation X -> Y, what is 'X' called?",
+    "option_a": "Determinant",
+    "option_b": "Dependent",
+    "option_c": "Product",
+    "option_d": "Sum",
+    "correct_options": [
+      "A"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 30,
+    "explanation": "X determines the value of Y, so X is the determinant.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:50.73653"
+  },
+  {
+    "subject_name": "DBMS",
+    "order_index": 7,
+    "level_number": 2,
+    "id": "62e3bad8-8347-4d0b-a500-8309715eced9",
+    "level_id": "3d34acb3-56aa-4ee7-a0cb-45dc02dd20c4",
+    "question_text": "Which JOIN is the base case and only returns common rows?",
+    "option_a": "FULL JOIN",
+    "option_b": "INNER JOIN",
+    "option_c": "OUTER JOIN",
+    "option_d": "CROSS JOIN",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 25,
+    "explanation": "Inner joins filter out rows that don't have a match in the other table.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:50.805706"
+  },
+  {
+    "subject_name": "DBMS",
+    "order_index": 7,
+    "level_number": 2,
+    "id": "6ce65c16-67db-44c9-88df-5ce9660f78bc",
+    "level_id": "3d34acb3-56aa-4ee7-a0cb-45dc02dd20c4",
+    "question_text": "What is 'Partial Functional Dependency'?",
+    "option_a": "When only half the data is dependent",
+    "option_b": "When a non-prime attribute depends on only a part of a composite candidate key",
+    "option_c": "Dependency on null values",
+    "option_d": "None of the above",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 45,
+    "explanation": "Partial dependency violates 2NF and causes anomalies.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:50.644129"
+  },
+  {
+    "subject_name": "DBMS",
+    "order_index": 7,
+    "level_number": 2,
+    "id": "6d1aff7c-9dc6-47fe-a398-8a5ac0d90e62",
+    "level_id": "3d34acb3-56aa-4ee7-a0cb-45dc02dd20c4",
+    "question_text": "What is the 'Buffer Pool' in a DBMS?",
+    "option_a": "A place for swimming",
+    "option_b": "A region of main memory used to cache data blocks from disk to speed up read/write operations",
+    "option_c": "A list of logged-in users",
+    "option_d": "none of the above",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 30,
+    "explanation": "The buffer pool minimizes expensive disk I/O.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:50.827045"
+  },
+  {
+    "subject_name": "DBMS",
+    "order_index": 7,
+    "level_number": 2,
+    "id": "6d9786e1-a6f7-4c49-92b2-ecfd4309cb34",
+    "level_id": "3d34acb3-56aa-4ee7-a0cb-45dc02dd20c4",
+    "question_text": "What does 'EXISTS' check for in SQL?",
+    "option_a": "If the table exists",
+    "option_b": "If the subquery returns ANY result rows",
+    "option_c": "If the user exists",
+    "option_d": "none of the above",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 45,
+    "explanation": "EXISTS is typically more efficient for existence checks than COUNT(*) > 0.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:50.818757"
+  },
+  {
+    "subject_name": "DBMS",
+    "order_index": 7,
+    "level_number": 2,
+    "id": "6fccd68e-e69c-4097-95be-3d87042212a5",
+    "level_id": "3d34acb3-56aa-4ee7-a0cb-45dc02dd20c4",
+    "question_text": "A table is in 2nd Normal Form (2NF) if it is in 1NF and:",
+    "option_a": "Has no primary key",
+    "option_b": "Every non-prime attribute is fully functionally dependent on the primary key (no partial dependency)",
+    "option_c": "Has no transitive dependencies",
+    "option_d": "Is sorted",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 45,
+    "explanation": "2NF eliminates dependencies on part of a composite primary key.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:50.619144"
+  },
+  {
+    "subject_name": "DBMS",
+    "order_index": 7,
+    "level_number": 2,
+    "id": "707e89be-5af2-4799-a296-07d0b7b1667c",
+    "level_id": "3d34acb3-56aa-4ee7-a0cb-45dc02dd20c4",
+    "question_text": "Why do we rarely normalize beyond BCNF in many practical applications?",
+    "option_a": "Higher levels are impossible",
+    "option_b": "It often leads to too many small tables and excessive joins, which can hurt performance and query complexity",
+    "option_c": "Normal forms are secrets",
+    "option_d": "None of the above",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 60,
+    "explanation": "Designers often balance normalization with performance (sometimes even denormalizing for speed).",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:50.748393"
+  },
+  {
+    "subject_name": "DBMS",
+    "order_index": 7,
+    "level_number": 2,
+    "id": "7879db89-8d56-4d69-8be6-ca1e0aa5fba7",
+    "level_id": "3d34acb3-56aa-4ee7-a0cb-45dc02dd20c4",
+    "question_text": "What is 'Logical Data Independence'?",
+    "option_a": "Changing the database password",
+    "option_b": "The capacity to change the conceptual schema without having to change external schemas or applications",
+    "option_c": "A way to use multiple databases",
+    "option_d": "none of the above",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 30,
+    "explanation": "This allows changing the table structures without breaking the end-user queries (often using views).",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:50.814174"
+  },
+  {
+    "subject_name": "DBMS",
+    "order_index": 7,
+    "level_number": 2,
+    "id": "7c1aeed8-9f99-44e6-a4c8-3b57855c2c89",
+    "level_id": "3d34acb3-56aa-4ee7-a0cb-45dc02dd20c4",
+    "question_text": "What is 'Conflict Serializability'?",
+    "option_a": "When two users have a conflict",
+    "option_b": "A property of a schedule that means it can be transformed into a serial schedule by swapping non-conflicting concurrent operations",
+    "option_c": "Sorting data after an error",
+    "option_d": "None of the above",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 55,
+    "explanation": "Serializable schedules ensure that concurrent execution is equivalent to some serial ordering.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:50.680379"
+  },
+  {
+    "subject_name": "DBMS",
+    "order_index": 7,
+    "level_number": 2,
+    "id": "8b41d330-ea5d-4704-964f-2b26dfdcfe42",
+    "level_id": "3d34acb3-56aa-4ee7-a0cb-45dc02dd20c4",
+    "question_text": "In ACID properties, what does 'Atomicity' mean?",
+    "option_a": "All operations in a transaction succeed, or none of them do",
+    "option_b": "The database is always fast",
+    "option_c": "Data is stored on atoms",
+    "option_d": "Users cannot see each other's data",
+    "correct_options": [
+      "A"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 30,
+    "explanation": "Atomicity ensures 'all-or-nothing' execution for database transactions.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:50.632461"
+  },
+  {
+    "subject_name": "DBMS",
+    "order_index": 7,
+    "level_number": 2,
+    "id": "92f2cf87-ee8b-461b-a1af-e12d928e3731",
+    "level_id": "3d34acb3-56aa-4ee7-a0cb-45dc02dd20c4",
+    "question_text": "What characterizes 'Non-trivial' functional dependency?",
+    "option_a": "Important dependencies",
+    "option_b": "A dependency X -> Y where Y is NOT a subset of X",
+    "option_c": "Dependency on many tables",
+    "option_d": "None of the above",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 25,
+    "explanation": "Non-trivial dependencies are the 'meat' of the database design rules.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:50.752185"
+  },
+  {
+    "subject_name": "DBMS",
+    "order_index": 7,
+    "level_number": 2,
+    "id": "937df47a-eaf8-4273-bc6a-28ac375c63f5",
+    "level_id": "3d34acb3-56aa-4ee7-a0cb-45dc02dd20c4",
+    "question_text": "What is 'Isolation' in ACID properties?",
+    "option_a": "Separating users physically",
+    "option_b": "The property that concurrent execution of transactions results in a system state that would be obtained if transactions were executed serially",
+    "option_c": "Keeping the data in its own folder",
+    "option_d": "None of the above",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 30,
+    "explanation": "Isolation prevents transactions from interfering with each other's intermediate steps.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:50.764568"
+  },
+  {
+    "subject_name": "DBMS",
+    "order_index": 7,
+    "level_number": 2,
+    "id": "a2dcda32-ebe9-40c5-a8cf-65f1ba05f04b",
+    "level_id": "3d34acb3-56aa-4ee7-a0cb-45dc02dd20c4",
+    "question_text": "What characterizes a 'Correlated Subquery'?",
+    "option_a": "It uses more than one table",
+    "option_b": "It is a subquery that depends on values from the outer query, executing once for each row of the outer query",
+    "option_c": "It is encrypted",
+    "option_d": "None of the above",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 45,
+    "explanation": "Correlated subqueries are often powerful but can be slower than standard joins or non-correlated queries.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:50.71454"
+  },
+  {
+    "subject_name": "DBMS",
+    "order_index": 7,
+    "level_number": 2,
+    "id": "bb448007-d093-4405-b92d-bbb183e037c9",
+    "level_id": "3d34acb3-56aa-4ee7-a0cb-45dc02dd20c4",
+    "question_text": "What is a 'Dirty Read' anomaly?",
+    "option_a": "Reading data that is unencrypted",
+    "option_b": "When a transaction reads data that has been modified by another concurrent transaction that hasn't committed yet",
+    "option_c": "Reading from a deleted table",
+    "option_d": "None of the above",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 40,
+    "explanation": "If the modifying transaction rolls back, the first transaction's data becomes invalid (dirty).",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:50.651991"
+  },
+  {
+    "subject_name": "DBMS",
+    "order_index": 7,
+    "level_number": 2,
+    "id": "bb7cb954-499f-47c4-b716-eaf901cd7794",
+    "level_id": "3d34acb3-56aa-4ee7-a0cb-45dc02dd20c4",
+    "question_text": "What is the typical result of a 'Schedule' that is NOT serializable?",
+    "option_a": "Faster processing",
+    "option_b": "Database inconsistency and incorrect results",
+    "option_c": "Deleted tables",
+    "option_d": "none of the above",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 30,
+    "explanation": "Non-serializable schedules allow data races and logical errors.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:50.732155"
+  },
+  {
+    "subject_name": "DBMS",
+    "order_index": 7,
+    "level_number": 2,
+    "id": "bbaf98f2-ecdc-4264-9a1c-df9dc93f4f6c",
+    "level_id": "3d34acb3-56aa-4ee7-a0cb-45dc02dd20c4",
+    "question_text": "What is a 'Precedence Graph' (Serialization Graph) used for?",
+    "option_a": "To draw beautiful charts",
+    "option_b": "To determine whether a schedule is conflict serializable by checking for cycles in the graph",
+    "option_c": "To map user permissions",
+    "option_d": "None of the above",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 45,
+    "explanation": "If a cycle exists in the precedence graph, the schedule is NOT conflict serializable.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:50.69781"
+  },
+  {
+    "subject_name": "DBMS",
+    "order_index": 7,
+    "level_number": 2,
+    "id": "bc96b9bd-3ae1-40e8-9206-72a73214d4db",
+    "level_id": "3d34acb3-56aa-4ee7-a0cb-45dc02dd20c4",
+    "question_text": "Decomposition of a relation should ideally be:",
+    "option_a": "Lossy",
+    "option_b": "Lossless and Dependency Preserving",
+    "option_c": "Random",
+    "option_d": "One table only",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 30,
+    "explanation": "Lossless ensures you can recreate the original table; preserve dependency ensures constraints still check locally.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:50.718213"
+  },
+  {
+    "subject_name": "DBMS",
+    "order_index": 7,
+    "level_number": 2,
+    "id": "bece7c54-5704-407d-8a34-4c0fb6aef145",
+    "level_id": "3d34acb3-56aa-4ee7-a0cb-45dc02dd20c4",
+    "question_text": "A table is in 3rd Normal Form (3NF) if it is in 2NF and:",
+    "option_a": "Has no multi-valued attributes",
+    "option_b": "Has no transitive functional dependencies (non-prime attributes shouldn't depend on other non-prime attributes)",
+    "option_c": "Is always sorted by primary key",
+    "option_d": "None of the above",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 45,
+    "explanation": "3NF ensures that non-key attributes are dependent ONLY on the primary key.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:50.624635"
+  },
+  {
+    "subject_name": "DBMS",
+    "order_index": 7,
+    "level_number": 2,
+    "id": "bedeb32d-415d-4880-8008-8d23fce52121",
+    "level_id": "3d34acb3-56aa-4ee7-a0cb-45dc02dd20c4",
+    "question_text": "What happens if a Primary Key is updated and 'ON UPDATE CASCADE' is set?",
+    "option_a": "The update fails",
+    "option_b": "All matching foreign key values in related tables are automatically updated",
+    "option_c": "The old data is deleted",
+    "option_d": "none of the above",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 25,
+    "explanation": "Cascading updates maintain synchronization across related records.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:50.822872"
+  },
+  {
+    "subject_name": "DBMS",
+    "order_index": 7,
+    "level_number": 2,
+    "id": "c1d30d52-fc5a-4321-91fb-ac09a72ced2c",
+    "level_id": "3d34acb3-56aa-4ee7-a0cb-45dc02dd20c4",
+    "question_text": "In ACID properties, what does 'Durability' ensure?",
+    "option_a": "Data stays for a long time",
+    "option_b": "Once a transaction is committed, its changes are permanent, even in the event of a system failure",
+    "option_c": "The database never crashes",
+    "option_d": "Encryption",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 30,
+    "explanation": "Durability is usually guaranteed by writing changes to non-volatile storage (disk).",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:50.637171"
+  },
+  {
+    "subject_name": "DBMS",
+    "order_index": 7,
+    "level_number": 2,
+    "id": "cb57e0ed-5df6-4748-a47b-2eb9302496db",
+    "level_id": "3d34acb3-56aa-4ee7-a0cb-45dc02dd20c4",
+    "question_text": "A 'Serial Schedule' is one where:",
+    "option_a": "Transactions run at the same time",
+    "option_b": "Transactions are executed execution one after another, with no overlap",
+    "option_c": "The data is sorted",
+    "option_d": "None of the above",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 25,
+    "explanation": "Serial schedules are always consistent but offer poor performance for concurrent users.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:50.781256"
+  },
+  {
+    "subject_name": "DBMS",
+    "order_index": 7,
+    "level_number": 2,
+    "id": "cd5c65a6-ec9b-42ba-9b20-6283191c6a78",
+    "level_id": "3d34acb3-56aa-4ee7-a0cb-45dc02dd20c4",
+    "question_text": "What does 'ROLLBACK' do in a transaction session?",
+    "option_a": "Restarts the server",
+    "option_b": "Undoes all changes made during the current transaction, returning the database to its previous stable state",
+    "option_c": "Deletes the logs",
+    "option_d": "None of the above",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 35,
+    "explanation": "Rollback is used when an error occurs to maintain database consistency (Atomicity).",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:50.670672"
+  },
+  {
+    "subject_name": "DBMS",
+    "order_index": 7,
+    "level_number": 2,
+    "id": "d3ff0bf1-ffad-40db-b608-34411e67dec9",
+    "level_id": "3d34acb3-56aa-4ee7-a0cb-45dc02dd20c4",
+    "question_text": "What is 'Phantom Read' anomaly?",
+    "option_a": "A transparent reading mode",
+    "option_b": "When a transaction re-executes a query and finds new rows that were not there before because of a commit by another transaction",
+    "option_c": "Reading deleted data",
+    "option_d": "None of the above",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 40,
+    "explanation": "Phantom reads affect collective results like COUNT or SUM.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:50.659131"
+  },
+  {
+    "subject_name": "DBMS",
+    "order_index": 7,
+    "level_number": 2,
+    "id": "dc7e1e2d-e292-4bea-9fce-88e52649e8b4",
+    "level_id": "3d34acb3-56aa-4ee7-a0cb-45dc02dd20c4",
+    "question_text": "Which SQL constraint ensures that all values in a column are unique?",
+    "option_a": "PRIMARY KEY",
+    "option_b": "UNIQUE",
+    "option_c": "CHECK",
+    "option_d": "NOT NULL",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 25,
+    "explanation": "UNIQUE constraint prevents multiple rows from having same value, but allows NULLs unless specified otherwise.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:50.789201"
+  },
+  {
+    "subject_name": "DBMS",
+    "order_index": 7,
+    "level_number": 2,
+    "id": "de2223e6-28b3-4af5-922d-01103ab8a62d",
+    "level_id": "3d34acb3-56aa-4ee7-a0cb-45dc02dd20c4",
+    "question_text": "What is the 'Partially Committed' state?",
+    "option_a": "When the user thinks they are done",
+    "option_b": "After the final statement in a transaction has been executed but before changes are made durable to disk",
+    "option_c": "A failed transaction",
+    "option_d": "none of the above",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 30,
+    "explanation": "Final safety checks occur here before the permanent COMMIT.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:50.785454"
+  },
+  {
+    "subject_name": "DBMS",
+    "order_index": 7,
+    "level_number": 2,
+    "id": "de4c3d55-13b2-4d76-97e0-8e5586f93b63",
+    "level_id": "3d34acb3-56aa-4ee7-a0cb-45dc02dd20c4",
+    "question_text": "What is 'Lost Update' anomaly?",
+    "option_a": "The computer loses power",
+    "option_b": "When two transactions override each other's changes because they read the same initial value, resulting in only one change being saved",
+    "option_c": "A deleted update",
+    "option_d": "None of the above",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 60,
+    "explanation": "Lost updates are a major concurrency problem that requires locking or isolation levels.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:50.72153"
+  },
+  {
+    "subject_name": "DBMS",
+    "order_index": 7,
+    "level_number": 2,
+    "id": "e0a8520d-1f70-4cb3-8faf-2a492e51696a",
+    "level_id": "3d34acb3-56aa-4ee7-a0cb-45dc02dd20c4",
+    "question_text": "What is a 'Natural Join' (⨝)?",
+    "option_a": "Joining two tables with No common columns",
+    "option_b": "A join that automatically matches columns with the same name and eliminates the redundant duplicate column from the result",
+    "option_c": "A join defined by the user manually",
+    "option_d": "None of the above",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 45,
+    "explanation": "Natural join is a shorthand for an Inner Join on all identical field names.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:50.666472"
+  },
+  {
+    "subject_name": "DBMS",
+    "order_index": 7,
+    "level_number": 2,
+    "id": "e1ca036a-065c-4c0b-bcab-6cc1a3bacec1",
+    "level_id": "3d34acb3-56aa-4ee7-a0cb-45dc02dd20c4",
+    "question_text": "What is 'Recoverable Schedule'?",
+    "option_a": "A schedule that can be printed",
+    "option_b": "A schedule where if transaction T1 reads data modified by T2, then T2 must commit before T1 commits",
+    "option_c": "A schedule with no errors",
+    "option_d": "none of the above",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 45,
+    "explanation": "Recoverability prevents 'cascading rollbacks' and permanent data loss during failures.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:50.831465"
+  },
+  {
+    "subject_name": "DBMS",
+    "order_index": 7,
+    "level_number": 2,
+    "id": "e1f51820-4f1e-46c6-8124-f4a3b00e96c8",
+    "level_id": "3d34acb3-56aa-4ee7-a0cb-45dc02dd20c4",
+    "question_text": "What is 'Attribute Closure' (X+)?",
+    "option_a": "Closing the table for editing",
+    "option_b": "The set of all attributes that can be functionally determined by a given attribute set X",
+    "option_c": "Deleting an attribute",
+    "option_d": "None of the above",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 45,
+    "explanation": "Closure is used to find candidate keys and check if a dependency holds.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:50.67728"
+  },
+  {
+    "subject_name": "DBMS",
+    "order_index": 7,
+    "level_number": 2,
+    "id": "ebaab2c3-eadf-4179-8014-b83ce1daae40",
+    "level_id": "3d34acb3-56aa-4ee7-a0cb-45dc02dd20c4",
+    "question_text": "When is a table in BCNF (Boyce-Codd Normal Form)?",
+    "option_a": "When it is in 3NF and every determinant is a candidate key",
+    "option_b": "When it has no keys",
+    "option_c": "When all attributes are prime",
+    "option_d": "None of the above",
+    "correct_options": [
+      "A"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 55,
+    "explanation": "BCNF is a stricter version of 3NF that handles overlapping candidate keys.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:50.648093"
+  },
+  {
+    "subject_name": "DBMS",
+    "order_index": 7,
+    "level_number": 2,
+    "id": "ec8c6014-76a2-4b55-84e0-dd69a82939d2",
+    "level_id": "3d34acb3-56aa-4ee7-a0cb-45dc02dd20c4",
+    "question_text": "What is a 'Transaction State' called when it is executing?",
+    "option_a": "Active",
+    "option_b": "Ready",
+    "option_c": "Processing",
+    "option_d": "Running",
+    "correct_options": [
+      "A"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 25,
+    "explanation": "A transaction stays in 'Active' state while its operations are being performed.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:50.744407"
+  },
+  {
+    "subject_name": "DBMS",
+    "order_index": 7,
+    "level_number": 2,
+    "id": "f0ed882b-bb2c-4fc0-8545-d321ba3f6c28",
+    "level_id": "3d34acb3-56aa-4ee7-a0cb-45dc02dd20c4",
+    "question_text": "In SQL, which operator is used to get the intersection of two result sets?",
+    "option_a": "UNION",
+    "option_b": "INTERSECT",
+    "option_c": "AND",
+    "option_d": "CROSS",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 30,
+    "explanation": "INTERSECT returns only the rows that are present in both queries.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:50.689547"
+  },
+  {
+    "subject_name": "DBMS",
+    "order_index": 7,
+    "level_number": 2,
+    "id": "f39aba4d-e28c-434b-a99f-0623c0a5ed3f",
+    "level_id": "3d34acb3-56aa-4ee7-a0cb-45dc02dd20c4",
+    "question_text": "What is 'Domain Integrity'?",
+    "option_a": "The address of the website",
+    "option_b": "A constraint that defines the allowable values for a column (data type, range, format)",
+    "option_c": "The security of the domain",
+    "option_d": "None of the above",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 40,
+    "explanation": "Domain integrity ensures that data values fall within defined valid boundaries.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:50.704933"
+  },
+  {
+    "subject_name": "DBMS",
+    "order_index": 7,
+    "level_number": 2,
+    "id": "f9cd1625-7737-46ff-a6b3-85b45b729736",
+    "level_id": "3d34acb3-56aa-4ee7-a0cb-45dc02dd20c4",
+    "question_text": "In SQL, which operator returns the rows from the first query that are NOT present in the second query?",
+    "option_a": "NOT IN",
+    "option_b": "EXCEPT / MINUS",
+    "option_c": "DIFFERENCE",
+    "option_d": "NOT EXIST",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 30,
+    "explanation": "EXCEPT (Postgres/SQL Server) or MINUS (Oracle) performs set subtraction.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:50.694028"
+  },
+  {
+    "subject_name": "DBMS",
+    "order_index": 7,
+    "level_number": 2,
+    "id": "fb1e8880-879f-4a57-86f1-dca9ea694c26",
+    "level_id": "3d34acb3-56aa-4ee7-a0cb-45dc02dd20c4",
+    "question_text": "How many tables are involved in a 'Self Join'?",
+    "option_a": "One",
+    "option_b": "Two",
+    "option_c": "Three",
+    "option_d": "Many",
+    "correct_options": [
+      "A"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 30,
+    "explanation": "A table is joined with its own copy.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:50.759044"
+  },
+  {
+    "subject_name": "DBMS",
+    "order_index": 7,
+    "level_number": 2,
+    "id": "fc1fa234-2355-41ce-88f4-ce0b548c7d9c",
+    "level_id": "3d34acb3-56aa-4ee7-a0cb-45dc02dd20c4",
+    "question_text": "True or False: Every relation is in 1NF by definition in the relational model.",
+    "option_a": "True",
+    "option_b": "False",
+    "option_c": "Only for MySQL",
+    "option_d": "None of the above",
+    "correct_options": [
+      "A"
+    ],
+    "question_type": "tricky",
+    "timer_seconds": 40,
+    "explanation": "The relational model fundamentally requires atomic values (no sets in cells), which is 1NF.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:50.797504"
+  },
+  {
+    "subject_name": "DBMS",
+    "order_index": 7,
+    "level_number": 2,
+    "id": "fd60cb4e-828c-49a1-807a-56a0079bb405",
+    "level_id": "3d34acb3-56aa-4ee7-a0cb-45dc02dd20c4",
+    "question_text": "If A -> B and B -> C, then A -> C is an example of which rule?",
+    "option_a": "Reflexivity",
+    "option_b": "Augmentation",
+    "option_c": "Transitivity",
+    "option_d": "Union",
+    "correct_options": [
+      "C"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 30,
+    "explanation": "Transitivity allows inferring a relationship across a middle attribute.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:50.777371"
+  }
+]

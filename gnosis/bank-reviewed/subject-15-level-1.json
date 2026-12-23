@@ -1,0 +1,1002 @@
+[
+  {
+    "subject_name": "Kubernetes (K8s)",
+    "order_index": 15,
+    "level_number": 1,
+    "id": "0881691c-e71c-4731-ae9e-3523603503c5",
+    "level_id": "3135893a-3651-4224-8bde-943236b9f8f3",
+    "question_text": "Which command is used to apply a configuration from a file to a resource?",
+    "option_a": "kubectl run -f filename.yaml",
+    "option_b": "kubectl create -f filename.yaml",
+    "option_c": "kubectl apply -f filename.yaml",
+    "option_d": "Both B and C",
+    "correct_options": [
+      "D"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 25,
+    "explanation": "'create' is imperative, while 'apply' is declarative (recommended).",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:57.350693"
+  },
+  {
+    "subject_name": "Kubernetes (K8s)",
+    "order_index": 15,
+    "level_number": 1,
+    "id": "12dfc6c1-f342-4888-a933-25a41d413464",
+    "level_id": "3135893a-3651-4224-8bde-943236b9f8f3",
+    "question_text": "What is the primary purpose of a Deployment object?",
+    "option_a": "To create a secret",
+    "option_b": "To provide declarative updates for Pods and ReplicaSets (e.g. scaling, rollouts)",
+    "option_c": "To manage the storage",
+    "option_d": "none of the above",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 30,
+    "explanation": "Deployments represent the desired state and the controller works to make the actual state match it.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:57.357654"
+  },
+  {
+    "subject_name": "Kubernetes (K8s)",
+    "order_index": 15,
+    "level_number": 1,
+    "id": "2586fbd2-b3e0-4415-86e6-f8eb66602bbb",
+    "level_id": "3135893a-3651-4224-8bde-943236b9f8f3",
+    "question_text": "How do you view all nodes in your cluster?",
+    "option_a": "kubectl get computers",
+    "option_b": "kubectl get nodes",
+    "option_c": "kubectl status nodes",
+    "option_d": "none of the above",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 30,
+    "explanation": "This shows node names, roles, and status (Ready/NotReady).",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:57.503802"
+  },
+  {
+    "subject_name": "Kubernetes (K8s)",
+    "order_index": 15,
+    "level_number": 1,
+    "id": "28ebfc0f-da5d-4135-931c-d54352090c9f",
+    "level_id": "3135893a-3651-4224-8bde-943236b9f8f3",
+    "question_text": "If you want to scale a deployment 'web-app' to 5 replicas immediately via CLI, what command do you use?",
+    "option_a": "kubectl scale deployment web-app --replicas=5",
+    "option_b": "kubectl update deployment web-app --size=5",
+    "option_c": "kubectl grow web-app 5",
+    "option_d": "none of the above",
+    "correct_options": [
+      "A"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 30,
+    "explanation": "This is an imperative command to change the number of running pods.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:57.38233"
+  },
+  {
+    "subject_name": "Kubernetes (K8s)",
+    "order_index": 15,
+    "level_number": 1,
+    "id": "296a4643-e528-4b12-87f2-0057de6ec72f",
+    "level_id": "3135893a-3651-4224-8bde-943236b9f8f3",
+    "question_text": "In Kubernetes, what is a 'Node'?",
+    "option_a": "A single container",
+    "option_b": "A worker machine (physical or virtual) that runs containers",
+    "option_c": "The central server",
+    "option_d": "none of the above",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "easy",
+    "timer_seconds": 20,
+    "explanation": "A cluster usually consists of multiple nodes to provide high availability.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:57.401348"
+  },
+  {
+    "subject_name": "Kubernetes (K8s)",
+    "order_index": 15,
+    "level_number": 1,
+    "id": "2f5ff5aa-7970-43d4-b390-56f4943f0b0a",
+    "level_id": "3135893a-3651-4224-8bde-943236b9f8f3",
+    "question_text": "Which component manages the lifecycle of various controllers in the cluster?",
+    "option_a": "API Server",
+    "option_b": "Kube-controller-manager",
+    "option_c": "Cloud-controller-manager",
+    "option_d": "etcd",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 40,
+    "explanation": "It runs control loops that watch the state of the shared cluster state (via the apiserver).",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:57.396716"
+  },
+  {
+    "subject_name": "Kubernetes (K8s)",
+    "order_index": 15,
+    "level_number": 1,
+    "id": "30d3b54b-43c7-46e6-9c6e-b86a9971affb",
+    "level_id": "3135893a-3651-4224-8bde-943236b9f8f3",
+    "question_text": "By default, what happens to a container if its main process crashes?",
+    "option_a": "The pod is deleted",
+    "option_b": "Kubelet restarts the container (based on restartPolicy)",
+    "option_c": "The whole node reboots",
+    "option_d": "none of the above",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 25,
+    "explanation": "The default restartPolicy is 'Always'.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:57.463352"
+  },
+  {
+    "subject_name": "Kubernetes (K8s)",
+    "order_index": 15,
+    "level_number": 1,
+    "id": "32503fee-8d0f-474b-af6c-a5af4e619957",
+    "level_id": "3135893a-3651-4224-8bde-943236b9f8f3",
+    "question_text": "How do you view the logs of a container in a pod named 'backend'?",
+    "option_a": "kubectl show logs backend",
+    "option_b": "kubectl logs backend",
+    "option_c": "kubectl cat backend.log",
+    "option_d": "none of the above",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 25,
+    "explanation": "Logs are essential for investigating application failures.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:57.386918"
+  },
+  {
+    "subject_name": "Kubernetes (K8s)",
+    "order_index": 15,
+    "level_number": 1,
+    "id": "37d30615-1dd7-476b-8b60-5f62ff174f9d",
+    "level_id": "3135893a-3651-4224-8bde-943236b9f8f3",
+    "question_text": "Which add-on is responsible for providing cluster-wide DNS resolution for services?",
+    "option_a": "Kube-dns / CoreDNS",
+    "option_b": "Kube-proxy",
+    "option_c": "Ingress",
+    "option_d": "none of the above",
+    "correct_options": [
+      "A"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 40,
+    "explanation": "CoreDNS allows pods to resolve service names (e.g. 'db-service') to their ClusterIP.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:57.496233"
+  },
+  {
+    "subject_name": "Kubernetes (K8s)",
+    "order_index": 15,
+    "level_number": 1,
+    "id": "3b2acf7c-8d18-4d48-abc2-a0693f95c403",
+    "level_id": "3135893a-3651-4224-8bde-943236b9f8f3",
+    "question_text": "What is a 'PersistentVolume' (PV)?",
+    "option_a": "A temporary folder",
+    "option_b": "A piece of storage in the cluster that has been provisioned by an administrator or dynamically provisioned using Storage Classes",
+    "option_c": "RAM inside a pod",
+    "option_d": "none of the above",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 40,
+    "explanation": "PVs allow data to persist even after the pod is deleted.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:57.455942"
+  },
+  {
+    "subject_name": "Kubernetes (K8s)",
+    "order_index": 15,
+    "level_number": 1,
+    "id": "41b7b821-c9d7-4d17-ace0-8e8b86664c52",
+    "level_id": "3135893a-3651-4224-8bde-943236b9f8f3",
+    "question_text": "What is a 'PersistentVolumeClaim' (PVC)?",
+    "option_a": "A backup of a volume",
+    "option_b": "A request for storage by a user (pod), similar to how a pod consumes node resources",
+    "option_c": "The price of the storage",
+    "option_d": "none of the above",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 30,
+    "explanation": "PVCs 'bind' to suitable PVs to provide storage to the pod.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:57.459034"
+  },
+  {
+    "subject_name": "Kubernetes (K8s)",
+    "order_index": 15,
+    "level_number": 1,
+    "id": "4932ec85-5b4d-415b-ab51-75bd507f1f97",
+    "level_id": "3135893a-3651-4224-8bde-943236b9f8f3",
+    "question_text": "Which command is used to see all pods in the 'kube-system' namespace?",
+    "option_a": "kubectl get pods system",
+    "option_b": "kubectl get pods -n kube-system",
+    "option_c": "kubectl search pods kube-system",
+    "option_d": "none of the above",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 25,
+    "explanation": "The '-n' flag is used to target a specific namespace.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:57.485049"
+  },
+  {
+    "subject_name": "Kubernetes (K8s)",
+    "order_index": 15,
+    "level_number": 1,
+    "id": "4e95290a-d437-41d9-a706-f1ab0fe7731e",
+    "level_id": "3135893a-3651-4224-8bde-943236b9f8f3",
+    "question_text": "Which component manages network rules on nodes and performs connection forwarding?",
+    "option_a": "Kubelet",
+    "option_b": "Kube-proxy",
+    "option_c": "CoreDNS",
+    "option_d": "Ingress Controller",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 25,
+    "explanation": "Kube-proxy maintains network rules on nodes. These rules allow network communication to your Pods from inside or outside of your cluster.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:57.336807"
+  },
+  {
+    "subject_name": "Kubernetes (K8s)",
+    "order_index": 15,
+    "level_number": 1,
+    "id": "4fb90ef9-28f6-4a34-a001-6fa95ef91b8a",
+    "level_id": "3135893a-3651-4224-8bde-943236b9f8f3",
+    "question_text": "In a Kubernetes YAML, what field identifies the specific object type (e.g., Pod, Service)?",
+    "option_a": "type",
+    "option_b": "kind",
+    "option_c": "object",
+    "option_d": "apiVersion",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "easy",
+    "timer_seconds": 20,
+    "explanation": "The 'kind' field specifies the type of resource being defined.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:57.347319"
+  },
+  {
+    "subject_name": "Kubernetes (K8s)",
+    "order_index": 15,
+    "level_number": 1,
+    "id": "50804d52-b892-454a-9755-fbed754a1f4f",
+    "level_id": "3135893a-3651-4224-8bde-943236b9f8f3",
+    "question_text": "Which command allows you to open an interactive shell inside a running pod?",
+    "option_a": "kubectl shell podname",
+    "option_b": "kubectl exec -it podname -- /bin/bash",
+    "option_c": "kubectl run podname bash",
+    "option_d": "none of the above",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 35,
+    "explanation": "This is very common for manual debugging within a container.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:57.416395"
+  },
+  {
+    "subject_name": "Kubernetes (K8s)",
+    "order_index": 15,
+    "level_number": 1,
+    "id": "54ca621d-de94-472f-9ed8-fa397cbf1714",
+    "level_id": "3135893a-3651-4224-8bde-943236b9f8f3",
+    "question_text": "Which command is used to check the API resources available in your cluster?",
+    "option_a": "kubectl show resources",
+    "option_b": "kubectl api-resources",
+    "option_c": "kubectl get list",
+    "option_d": "none of the above",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 30,
+    "explanation": "This shows the Names, Short-names, and API groups for all resource types.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:57.499954"
+  },
+  {
+    "subject_name": "Kubernetes (K8s)",
+    "order_index": 15,
+    "level_number": 1,
+    "id": "551347f7-4f93-43f6-b264-961d23a3c4b3",
+    "level_id": "3135893a-3651-4224-8bde-943236b9f8f3",
+    "question_text": "Which field in a Kubernetes YAML manifest specifies the version of the Kubernetes API you're using?",
+    "option_a": "version",
+    "option_b": "apiVersion",
+    "option_c": "kind",
+    "option_d": "metadata",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 30,
+    "explanation": "apiVersion defines which version of the k8s API to use to create the object.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:57.343939"
+  },
+  {
+    "subject_name": "Kubernetes (K8s)",
+    "order_index": 15,
+    "level_number": 1,
+    "id": "5b61e86a-6838-4a0d-9524-9e8c602b75c9",
+    "level_id": "3135893a-3651-4224-8bde-943236b9f8f3",
+    "question_text": "Which command is used to get all resources (pods, services, etc.) in all namespaces?",
+    "option_a": "kubectl get all",
+    "option_b": "kubectl get all --all-namespaces",
+    "option_c": "kubectl list all -A",
+    "option_d": "Both A and B (depending on scope)",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 25,
+    "explanation": "'--all-namespaces' (or '-A') is used to see the global state.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:57.430731"
+  },
+  {
+    "subject_name": "Kubernetes (K8s)",
+    "order_index": 15,
+    "level_number": 1,
+    "id": "5bef0339-d29b-4cfd-8f7d-4489e160ba7c",
+    "level_id": "3135893a-3651-4224-8bde-943236b9f8f3",
+    "question_text": "Which Service type exposes the service on each Node's IP at a static port?",
+    "option_a": "ClusterIP",
+    "option_b": "NodePort",
+    "option_c": "ExternalName",
+    "option_d": "none of the above",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 35,
+    "explanation": "NodePort makes services accessible from outside the cluster using [NodeIP]:[NodePort].",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:57.449051"
+  },
+  {
+    "subject_name": "Kubernetes (K8s)",
+    "order_index": 15,
+    "level_number": 1,
+    "id": "5bf64126-2c2f-4116-82e3-3ea99cf0d995",
+    "level_id": "3135893a-3651-4224-8bde-943236b9f8f3",
+    "question_text": "Which component is responsible for deciding which node a pod should run on?",
+    "option_a": "API Server",
+    "option_b": "etcd",
+    "option_c": "Kube-scheduler",
+    "option_d": "Controller Manager",
+    "correct_options": [
+      "C"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 25,
+    "explanation": "The scheduler considers resource requirements, hardware constraints, and other policies to select the optimal node.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:57.328846"
+  },
+  {
+    "subject_name": "Kubernetes (K8s)",
+    "order_index": 15,
+    "level_number": 1,
+    "id": "60f49158-3fc8-4d86-a51a-b34dc6ddd557",
+    "level_id": "3135893a-3651-4224-8bde-943236b9f8f3",
+    "question_text": "When would you prefer a 'StatefulSet' over a 'Deployment'?",
+    "option_a": "For stateless web apps",
+    "option_b": "For applications that require stable network identifiers, persistent storage, and ordered deployment (like Databases)",
+    "option_c": "For one-off jobs",
+    "option_d": "none of the above",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 45,
+    "explanation": "StatefulSets provide unique IDs (e.g. mysql-0, mysql-1) that persist across restarts.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:57.507796"
+  },
+  {
+    "subject_name": "Kubernetes (K8s)",
+    "order_index": 15,
+    "level_number": 1,
+    "id": "6193325a-dda1-4b32-b05b-81cf84083dbe",
+    "level_id": "3135893a-3651-4224-8bde-943236b9f8f3",
+    "question_text": "Which component acts as the 'brain' of the cluster and stores all cluster data?",
+    "option_a": "Kubelet",
+    "option_b": "etcd",
+    "option_c": "Kube-scheduler",
+    "option_d": "Kube-proxy",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 30,
+    "explanation": "etcd is a consistent and highly-available key value store used as Kubernetes' backing store for all cluster data.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:57.325196"
+  },
+  {
+    "subject_name": "Kubernetes (K8s)",
+    "order_index": 15,
+    "level_number": 1,
+    "id": "669eaf61-3b9f-4c4a-91aa-23ed649ae253",
+    "level_id": "3135893a-3651-4224-8bde-943236b9f8f3",
+    "question_text": "What are key-value pairs attached to objects, such as pods, used for identification and selection?",
+    "option_a": "Annotations",
+    "option_b": "Labels",
+    "option_c": "Metadata",
+    "option_d": "Selectors",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "easy",
+    "timer_seconds": 20,
+    "explanation": "Labels are used to organize and to select subsets of objects.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:57.367837"
+  },
+  {
+    "subject_name": "Kubernetes (K8s)",
+    "order_index": 15,
+    "level_number": 1,
+    "id": "716aaaf2-2cd7-4f4e-b28d-04b9c6eaebe2",
+    "level_id": "3135893a-3651-4224-8bde-943236b9f8f3",
+    "question_text": "Which command tells you which version of Kubernetes client and server you are using?",
+    "option_a": "kubectl info",
+    "option_b": "kubectl version",
+    "option_c": "kubectl about",
+    "option_d": "none of the above",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "easy",
+    "timer_seconds": 20,
+    "explanation": "It's important to keep the client and server versions compatible.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:57.452368"
+  },
+  {
+    "subject_name": "Kubernetes (K8s)",
+    "order_index": 15,
+    "level_number": 1,
+    "id": "72cd1dda-32a3-4220-ba41-45600096f9ff",
+    "level_id": "3135893a-3651-4224-8bde-943236b9f8f3",
+    "question_text": "What is 'Minikube'?",
+    "option_a": "A tool for making small pods",
+    "option_b": "A tool that runs a single-node Kubernetes cluster inside a VM on your local machine for learning and development",
+    "option_c": "The smallest version of cloud",
+    "option_d": "none of the above",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 30,
+    "explanation": "Minikube is perfect for beginners and local testing.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:57.492589"
+  },
+  {
+    "subject_name": "Kubernetes (K8s)",
+    "order_index": 15,
+    "level_number": 1,
+    "id": "785b5a9c-2442-43d7-8759-9e194da9257e",
+    "level_id": "3135893a-3651-4224-8bde-943236b9f8f3",
+    "question_text": "Can a single Pod contain multiple containers?",
+    "option_a": "No, one container per pod",
+    "option_b": "Yes, they share the same network and storage",
+    "option_c": "Yes, but they must use different IPs",
+    "option_d": "Yes, but only in expert mode",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 35,
+    "explanation": "Multi-container pods (like sidecars) share the same network namespace (localhost) and can share volumes.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:57.354222"
+  },
+  {
+    "subject_name": "Kubernetes (K8s)",
+    "order_index": 15,
+    "level_number": 1,
+    "id": "7cf0d1ee-522c-4119-9336-9d1bf3cf6d36",
+    "level_id": "3135893a-3651-4224-8bde-943236b9f8f3",
+    "question_text": "Which command is used to see the status of all pods in the current namespace?",
+    "option_a": "kubectl get pods",
+    "option_b": "kubectl show pods",
+    "option_c": "kubectl list pods",
+    "option_d": "kubectl status pods",
+    "correct_options": [
+      "A"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 20,
+    "explanation": "'kubectl get pods' lists pods and shows their current state (Running, Pending, etc.).",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:57.320923"
+  },
+  {
+    "subject_name": "Kubernetes (K8s)",
+    "order_index": 15,
+    "level_number": 1,
+    "id": "8878d41c-89d5-4651-b6e9-9d763c417bfe",
+    "level_id": "3135893a-3651-4224-8bde-943236b9f8f3",
+    "question_text": "What does a Pod status of 'Pending' usually mean?",
+    "option_a": "The pod has crashed",
+    "option_b": "The pod is successfully scheduled but some containers have not started yet (e.g. image pulling)",
+    "option_c": "The pod is deleted",
+    "option_d": "none of the above",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 30,
+    "explanation": "Check Events in 'kubectl describe pod' to see why it remains pending.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:57.445148"
+  },
+  {
+    "subject_name": "Kubernetes (K8s)",
+    "order_index": 15,
+    "level_number": 1,
+    "id": "973c4603-82f6-4f96-81bd-166eb39bf6b3",
+    "level_id": "3135893a-3651-4224-8bde-943236b9f8f3",
+    "question_text": "What is the name of the default namespace when no other is specified?",
+    "option_a": "system",
+    "option_b": "default",
+    "option_c": "main",
+    "option_d": "k8s-core",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "easy",
+    "timer_seconds": 15,
+    "explanation": "Resources without a namespace are created in 'default'.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:57.481819"
+  },
+  {
+    "subject_name": "Kubernetes (K8s)",
+    "order_index": 15,
+    "level_number": 1,
+    "id": "a0145dc7-f481-463f-979a-fbc82b7a82af",
+    "level_id": "3135893a-3651-4224-8bde-943236b9f8f3",
+    "question_text": "What is the default type of a Kubernetes Service?",
+    "option_a": "NodePort",
+    "option_b": "LoadBalancer",
+    "option_c": "ClusterIP",
+    "option_d": "ExternalName",
+    "correct_options": [
+      "C"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 30,
+    "explanation": "ClusterIP exposes the service on a cluster-internal IP, making it reachable only from within the cluster.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:57.364241"
+  },
+  {
+    "subject_name": "Kubernetes (K8s)",
+    "order_index": 15,
+    "level_number": 1,
+    "id": "a6c91068-757f-4140-a603-e2bb3f508e95",
+    "level_id": "3135893a-3651-4224-8bde-943236b9f8f3",
+    "question_text": "Which command displays detailed information and events for a specific Pod named 'myapp'?",
+    "option_a": "kubectl show pod myapp",
+    "option_b": "kubectl describe pod myapp",
+    "option_c": "kubectl get pod myapp --detail",
+    "option_d": "none of the above",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 25,
+    "explanation": "'describe' is the go-to tool for debugging why a pod failed to start.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:57.360721"
+  },
+  {
+    "subject_name": "Kubernetes (K8s)",
+    "order_index": 15,
+    "level_number": 1,
+    "id": "a7653a12-a8be-4898-b00f-e04179cc8f6d",
+    "level_id": "3135893a-3651-4224-8bde-943236b9f8f3",
+    "question_text": "Can multiple pods have the same Label?",
+    "option_a": "No, labels must be unique for each pod",
+    "option_b": "Yes, grouping them allows you to target them as a single group through services or selectors",
+    "option_c": "Only if they are in different nodes",
+    "option_d": "none of the above",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 35,
+    "explanation": "Labels are the primary mechanism for grouping and selecting pods.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:57.488993"
+  },
+  {
+    "subject_name": "Kubernetes (K8s)",
+    "order_index": 15,
+    "level_number": 1,
+    "id": "b2cfd06c-16ec-4f78-8eef-ef0b2ab24b3c",
+    "level_id": "3135893a-3651-4224-8bde-943236b9f8f3",
+    "question_text": "In a Deployment, what is 'Rolling Update' strategy?",
+    "option_a": "Deleting all old pods first, then starting new ones",
+    "option_b": "Gradually replacing old Pods with new ones, ensuring a minimum number of pods remain available during the process",
+    "option_c": "Updating pods randomly",
+    "option_d": "none of the above",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 40,
+    "explanation": "Rolling updates prevent downtime for your application during deployment.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:57.474747"
+  },
+  {
+    "subject_name": "Kubernetes (K8s)",
+    "order_index": 15,
+    "level_number": 1,
+    "id": "b2df17d4-a1b6-49a2-b4f3-599fa4c39e9d",
+    "level_id": "3135893a-3651-4224-8bde-943236b9f8f3",
+    "question_text": "What are 'Annotations' used for in Kubernetes?",
+    "option_a": "To select pods",
+    "option_b": "To attach non-identifying metadata (e.g. build info, contact details) to objects",
+    "option_c": "To define storage limits",
+    "option_d": "none of the above",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "easy",
+    "timer_seconds": 15,
+    "explanation": "Annotations cannot be used to select objects with selectors.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:57.420975"
+  },
+  {
+    "subject_name": "Kubernetes (K8s)",
+    "order_index": 15,
+    "level_number": 1,
+    "id": "b6baf4d2-80a3-4c51-bea3-e898d0ee5ff5",
+    "level_id": "3135893a-3651-4224-8bde-943236b9f8f3",
+    "question_text": "What is the agent that runs on every node in the cluster and ensures containers are running in a pod?",
+    "option_a": "Kube-proxy",
+    "option_b": "Kubelet",
+    "option_c": "Docker Engine",
+    "option_d": "Containerd",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "easy",
+    "timer_seconds": 15,
+    "explanation": "Kubelet takes a set of PodSpecs and ensures that the containers described in those PodSpecs are running and healthy.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:57.332499"
+  },
+  {
+    "subject_name": "Kubernetes (K8s)",
+    "order_index": 15,
+    "level_number": 1,
+    "id": "c22c255e-097f-43f1-999a-173b15016811",
+    "level_id": "3135893a-3651-4224-8bde-943236b9f8f3",
+    "question_text": "What is the 'Container Runtime'?",
+    "option_a": "The time a container runs",
+    "option_b": "The software (like Docker, Containerd, or CRI-O) responsible for actually running the containers",
+    "option_c": "A script for the kubelet",
+    "option_d": "none of the above",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 25,
+    "explanation": "Kubernetes supports several container runtimes through the Container Runtime Interface (CRI).",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:57.511964"
+  },
+  {
+    "subject_name": "Kubernetes (K8s)",
+    "order_index": 15,
+    "level_number": 1,
+    "id": "c3e4e9ca-75c3-47e0-8ebc-e5dada288c4e",
+    "level_id": "3135893a-3651-4224-8bde-943236b9f8f3",
+    "question_text": "What is the smallest deployable unit in Kubernetes?",
+    "option_a": "Container",
+    "option_b": "Pod",
+    "option_c": "Service",
+    "option_d": "Namespace",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "easy",
+    "timer_seconds": 25,
+    "explanation": "A Pod is the smallest and simplest unit in the Kubernetes object model that you create or deploy.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:57.317121"
+  },
+  {
+    "subject_name": "Kubernetes (K8s)",
+    "order_index": 15,
+    "level_number": 1,
+    "id": "c978f563-bee6-48ce-b740-3ac2a8ae9963",
+    "level_id": "3135893a-3651-4224-8bde-943236b9f8f3",
+    "question_text": "Under which section in a YAML do you find the object's Name and Labels?",
+    "option_a": "spec",
+    "option_b": "metadata",
+    "option_c": "status",
+    "option_d": "apiVersion",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "easy",
+    "timer_seconds": 20,
+    "explanation": "Metadata identifies the object uniquely.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:57.440665"
+  },
+  {
+    "subject_name": "Kubernetes (K8s)",
+    "order_index": 15,
+    "level_number": 1,
+    "id": "ca5e6852-cf32-451e-b20c-f39e583ba77a",
+    "level_id": "3135893a-3651-4224-8bde-943236b9f8f3",
+    "question_text": "Which character is typically used as a label selector for 'and' operations in kubectl (e.g. app=myapp AND env=prod)?",
+    "option_a": ";",
+    "option_b": ",",
+    "option_c": "+",
+    "option_d": "&",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 25,
+    "explanation": "Example: kubectl get pods -l app=myapp,env=prod.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:57.51568"
+  },
+  {
+    "subject_name": "Kubernetes (K8s)",
+    "order_index": 15,
+    "level_number": 1,
+    "id": "cb9f4783-49e8-4086-8c91-485ce3cdc58d",
+    "level_id": "3135893a-3651-4224-8bde-943236b9f8f3",
+    "question_text": "What is used to group resources logically within a cluster?",
+    "option_a": "Pods",
+    "option_b": "Namespaces",
+    "option_c": "Tags",
+    "option_d": "Labels",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "easy",
+    "timer_seconds": 20,
+    "explanation": "Namespaces are intended for use in environments with many users spread across multiple teams or projects.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:57.340441"
+  },
+  {
+    "subject_name": "Kubernetes (K8s)",
+    "order_index": 15,
+    "level_number": 1,
+    "id": "d813f817-41de-4a31-a975-d06f41d5d80a",
+    "level_id": "3135893a-3651-4224-8bde-943236b9f8f3",
+    "question_text": "What is a 'ConfigMap'?",
+    "option_a": "A map of the server location",
+    "option_b": "An API object used to store non-confidential data in key-value pairs (e.g. settings, config files)",
+    "option_c": "A secret password",
+    "option_d": "none of the above",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 40,
+    "explanation": "ConfigMaps allow you to decouple environment-specific configuration from container images.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:57.466868"
+  },
+  {
+    "subject_name": "Kubernetes (K8s)",
+    "order_index": 15,
+    "level_number": 1,
+    "id": "daa3da0c-47d7-49d6-8b84-4a922352ca46",
+    "level_id": "3135893a-3651-4224-8bde-943236b9f8f3",
+    "question_text": "What does 'Desirable State' mean in Kubernetes?",
+    "option_a": "The fastest the cluster can run",
+    "option_b": "The configuration requested by the user (e.g. run 3 replicas), which the cluster works to maintain continuously",
+    "option_c": "The state when all pods are deleted",
+    "option_d": "none of the above",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 40,
+    "explanation": "Kubernetes controllers continuously compare actual state vs desired state and perform corrective actions.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:57.377121"
+  },
+  {
+    "subject_name": "Kubernetes (K8s)",
+    "order_index": 15,
+    "level_number": 1,
+    "id": "dce95b0b-2614-4c8a-8494-74e33c408b89",
+    "level_id": "3135893a-3651-4224-8bde-943236b9f8f3",
+    "question_text": "Which object should be used to store a database password safely?",
+    "option_a": "ConfigMap",
+    "option_b": "Secret",
+    "option_c": "Registry",
+    "option_d": "none of the above",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 30,
+    "explanation": "Secrets are encoded in base64 (by default) and intended for sensitive information.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:57.470952"
+  },
+  {
+    "subject_name": "Kubernetes (K8s)",
+    "order_index": 15,
+    "level_number": 1,
+    "id": "e5d9fba6-4a11-4b19-8492-df9b131a388a",
+    "level_id": "3135893a-3651-4224-8bde-943236b9f8f3",
+    "question_text": "What information does the 'Selector' in a Service provide?",
+    "option_a": "The type of IP to use",
+    "option_b": "A way to identify which Pods the service should direct traffic to (based on their Labels)",
+    "option_c": "The name of the service",
+    "option_d": "none of the above",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 35,
+    "explanation": "Services use selectors to match the labels of the target pods.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:57.391667"
+  },
+  {
+    "subject_name": "Kubernetes (K8s)",
+    "order_index": 15,
+    "level_number": 1,
+    "id": "ed68e875-6b16-4f77-ab59-4e8031a26d88",
+    "level_id": "3135893a-3651-4224-8bde-943236b9f8f3",
+    "question_text": "What is the main responsibility of a ReplicaSet?",
+    "option_a": "To load balance traffic",
+    "option_b": "To ensure that a specified number of pod replicas are running at any given time",
+    "option_c": "To monitor node health",
+    "option_d": "none of the above",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 25,
+    "explanation": "ReplicaSets are often managed by Deployments rather than being used directly.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:57.411314"
+  },
+  {
+    "subject_name": "Kubernetes (K8s)",
+    "order_index": 15,
+    "level_number": 1,
+    "id": "edbf08f7-850e-44d0-b5a3-368444f54735",
+    "level_id": "3135893a-3651-4224-8bde-943236b9f8f3",
+    "question_text": "Who is responsible for maintaining the High Availability of the Kubernetes Control Plane?",
+    "option_a": "The developer",
+    "option_b": "The cluster administrator (or the Cloud provider in managed services like GKE/EKS)",
+    "option_c": "The Kubelet",
+    "option_d": "none of the above",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 30,
+    "explanation": "A production cluster should have multiple manager nodes.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:57.47812"
+  },
+  {
+    "subject_name": "Kubernetes (K8s)",
+    "order_index": 15,
+    "level_number": 1,
+    "id": "f69bdcb3-6027-4111-ad67-0690519b1f69",
+    "level_id": "3135893a-3651-4224-8bde-943236b9f8f3",
+    "question_text": "What is the common shorthand for Kubernetes?",
+    "option_a": "Kube",
+    "option_b": "K8s",
+    "option_c": "Kuber",
+    "option_d": "none of the above",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "easy",
+    "timer_seconds": 15,
+    "explanation": "8 represents the characters between 'K' and 's'.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:57.519459"
+  },
+  {
+    "subject_name": "Kubernetes (K8s)",
+    "order_index": 15,
+    "level_number": 1,
+    "id": "f6cab6b5-3e6f-4117-b524-ca5518689bb7",
+    "level_id": "3135893a-3651-4224-8bde-943236b9f8f3",
+    "question_text": "What is the primary way to interact with a Kubernetes cluster?",
+    "option_a": "Editing files on the host machine",
+    "option_b": "Sending REST requests to the Kube-apiserver (usually via kubectl)",
+    "option_c": "Talking to the Kubelet",
+    "option_d": "none of the above",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 30,
+    "explanation": "The API server is the front end for the Kubernetes control plane.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:57.40649"
+  },
+  {
+    "subject_name": "Kubernetes (K8s)",
+    "order_index": 15,
+    "level_number": 1,
+    "id": "fba487fd-1c0f-45c2-9bd8-8461efc0a298",
+    "level_id": "3135893a-3651-4224-8bde-943236b9f8f3",
+    "question_text": "What happens if a node fails in a healthy Kubernetes cluster?",
+    "option_a": "The whole cluster stops",
+    "option_b": "The control plane detects the failure and reschedules the affected pods to other healthy nodes",
+    "option_c": "The user must manually move the pods",
+    "option_d": "none of the above",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 40,
+    "explanation": "Resilience is a core feature of Kubernetes.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:57.426329"
+  },
+  {
+    "subject_name": "Kubernetes (K8s)",
+    "order_index": 15,
+    "level_number": 1,
+    "id": "ff054a78-ce6f-43d4-b7a8-5755aaf29286",
+    "level_id": "3135893a-3651-4224-8bde-943236b9f8f3",
+    "question_text": "What is the command to delete a namespace named 'dev-env'?",
+    "option_a": "kubectl rm namespace dev-env",
+    "option_b": "kubectl delete namespace dev-env",
+    "option_c": "kubectl destroy namespace dev-env",
+    "option_d": "none of the above",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "easy",
+    "timer_seconds": 15,
+    "explanation": "Deleting a namespace deletes all resources inside it.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:57.371371"
+  }
+]

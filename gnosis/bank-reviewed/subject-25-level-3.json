@@ -1,0 +1,1004 @@
+[
+  {
+    "subject_name": "TOC",
+    "order_index": 25,
+    "level_number": 3,
+    "id": "031644fe-f346-41ce-8c97-57853a8d195a",
+    "level_id": "5adf8bf5-cb2e-4ec3-9e23-37a893d252ab",
+    "question_text": "For S → aSb or SS or ε, which string is impossible?",
+    "option_a": "abab",
+    "option_b": "aabb",
+    "option_c": "abba",
+    "option_d": "ε",
+    "correct_options": [
+      "C"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 75,
+    "explanation": "Every prefix must contain at least as many a symbols as b symbols. The prefix abb fails this invariant.",
+    "source": "original",
+    "created_at": "2026-12-22T20:34:25.607196"
+  },
+  {
+    "subject_name": "TOC",
+    "order_index": 25,
+    "level_number": 3,
+    "id": "0e0cefb6-b9fc-4a19-b8dd-be6f0073cae1",
+    "level_id": "5adf8bf5-cb2e-4ec3-9e23-37a893d252ab",
+    "question_text": "Is the 'Equivalence Problem' (L1 = L2) decidable for Context-Free languages?",
+    "option_a": "Yes",
+    "option_b": "No",
+    "option_c": "Only for deterministic CFLs",
+    "option_d": "Only if we use Greibach Normal Form",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 45,
+    "explanation": "Comparison of two arbitrary CFGs is undecidable.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:06.470942"
+  },
+  {
+    "subject_name": "TOC",
+    "order_index": 25,
+    "level_number": 3,
+    "id": "0f90f1ec-fe51-4b59-95f7-9162b19423e6",
+    "level_id": "5adf8bf5-cb2e-4ec3-9e23-37a893d252ab",
+    "question_text": "A complete binary DFA accepts strings with #0 divisible by 2 and #1 divisible by 3. What is its minimal size?",
+    "option_a": "3",
+    "option_b": "5",
+    "option_c": "6",
+    "option_d": "8",
+    "correct_options": [
+      "C"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 75,
+    "explanation": "All six residue pairs are reachable. A suffix completing one pair to (0,0) distinguishes it from every other pair.",
+    "source": "original",
+    "created_at": "2026-12-22T20:34:25.607196"
+  },
+  {
+    "subject_name": "TOC",
+    "order_index": 25,
+    "level_number": 3,
+    "id": "15bdc20b-2992-41e5-afdc-20a1f6d5f86a",
+    "level_id": "5adf8bf5-cb2e-4ec3-9e23-37a893d252ab",
+    "question_text": "If A reduces to B and A is undecidable, then:",
+    "option_a": "B is undecidable",
+    "option_b": "B is decidable",
+    "option_c": "B is regular",
+    "option_d": "Nothing can be said",
+    "correct_options": [
+      "A"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 45,
+    "explanation": "If B were decidable, A would be too (contradiction).",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:06.40544"
+  },
+  {
+    "subject_name": "TOC",
+    "order_index": 25,
+    "level_number": 3,
+    "id": "1f65819f-0c84-46c5-9298-0dad06456bd1",
+    "level_id": "5adf8bf5-cb2e-4ec3-9e23-37a893d252ab",
+    "question_text": "Is the language L = { (M, w) | M is a TM and M halts on input w } Recursively Enumerable?",
+    "option_a": "Yes",
+    "option_b": "No",
+    "option_c": "Only for finite w",
+    "option_d": "Only if M has < 10 states",
+    "correct_options": [
+      "A"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 40,
+    "explanation": "This is the Halting Language. We can simulate M on w and accept if it halts. If it loops, we loop.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:06.397988"
+  },
+  {
+    "subject_name": "TOC",
+    "order_index": 25,
+    "level_number": 3,
+    "id": "22b5885d-4098-4fd7-8341-807203b2ca04",
+    "level_id": "5adf8bf5-cb2e-4ec3-9e23-37a893d252ab",
+    "question_text": "Can a Turing machine write a blank symbol B on its tape?",
+    "option_a": "Yes",
+    "option_b": "No",
+    "option_c": "Only if the head is at the end",
+    "option_d": "Only for multi-tape TMs",
+    "correct_options": [
+      "A"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 30,
+    "explanation": "A TM can effectively 'erase' parts of its tape by writing the blank symbol.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:06.509258"
+  },
+  {
+    "subject_name": "TOC",
+    "order_index": 25,
+    "level_number": 3,
+    "id": "2d3d6864-018c-4607-bb6c-f38d42a432c2",
+    "level_id": "5adf8bf5-cb2e-4ec3-9e23-37a893d252ab",
+    "question_text": "Rice's Theorem states that:",
+    "option_a": "All languages are regular",
+    "option_b": "Any non-trivial property of the languages recognized by Turing machines is undecidable",
+    "option_c": "NP = P",
+    "option_d": "Context-free languages are closed under intersection",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 45,
+    "explanation": "Rice's Theorem is a powerful tool for proving undecidability of properties like emptiness, totality, etc.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:06.359538"
+  },
+  {
+    "subject_name": "TOC",
+    "order_index": 25,
+    "level_number": 3,
+    "id": "2dda742b-b4c1-4cd1-990e-92fd8d9da069",
+    "level_id": "5adf8bf5-cb2e-4ec3-9e23-37a893d252ab",
+    "question_text": "Does a Multi-tape Turing Machine have more computational power (can recognize more languages) than a Single-tape Turing Machine?",
+    "option_a": "Yes",
+    "option_b": "No, they are equivalent in power",
+    "option_c": "Only if it has more than 10 tapes",
+    "option_d": "Only for non-deterministic problems",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "tricky",
+    "timer_seconds": 35,
+    "explanation": "A multi-tape TM can be simulated by a single-tape TM with a quadratic slowdown, but they both recognize the same class of languages (Recursively Enumerable).",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:06.326796"
+  },
+  {
+    "subject_name": "TOC",
+    "order_index": 25,
+    "level_number": 3,
+    "id": "35d14f83-7664-4a2f-9071-54f02481dee8",
+    "level_id": "5adf8bf5-cb2e-4ec3-9e23-37a893d252ab",
+    "question_text": "Linear Bounded Automata (LBA) recognize which class of languages?",
+    "option_a": "Regular",
+    "option_b": "Context-Free",
+    "option_c": "Context-Sensitive",
+    "option_d": "Recursively Enumerable",
+    "correct_options": [
+      "C"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 40,
+    "explanation": "LBAs are Turing machines with a finite tape limited to the size of the input.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:06.355869"
+  },
+  {
+    "subject_name": "TOC",
+    "order_index": 25,
+    "level_number": 3,
+    "id": "37e7b7b2-8cb0-4aed-bd3e-3ff7d8d762c0",
+    "level_id": "5adf8bf5-cb2e-4ec3-9e23-37a893d252ab",
+    "question_text": "Is the language { (M) | M is a TM and M accepts infinitely many strings } decidable?",
+    "option_a": "Yes",
+    "option_b": "No",
+    "option_c": "Only for finite TMs",
+    "option_d": "none of the above",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 45,
+    "explanation": "By Rice's Theorem, this is an undecidable property.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:06.515515"
+  },
+  {
+    "subject_name": "TOC",
+    "order_index": 25,
+    "level_number": 3,
+    "id": "38826ec3-717b-4d12-8b76-02bde0957174",
+    "level_id": "5adf8bf5-cb2e-4ec3-9e23-37a893d252ab",
+    "question_text": "If L and its complement L' are both RE, then L is:",
+    "option_a": "Undecidable",
+    "option_b": "Decidable (Recursive)",
+    "option_c": "Context-free",
+    "option_d": "Empty",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 40,
+    "explanation": "This is a fundamental theorem: a language is decidable if and only if both it and its complement are semi-decidable (RE).",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:06.41791"
+  },
+  {
+    "subject_name": "TOC",
+    "order_index": 25,
+    "level_number": 3,
+    "id": "3c319232-fe90-4b1a-a3c3-219334549541",
+    "level_id": "5adf8bf5-cb2e-4ec3-9e23-37a893d252ab",
+    "question_text": "Does every Turing Machine have a reachable final state?",
+    "option_a": "Yes",
+    "option_b": "No, it might calculate forever (loop)",
+    "option_c": "Only for even inputs",
+    "option_d": "Only for regular languages",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 25,
+    "explanation": "A TM can loop indefinitely and never reach an accept/reject state.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:06.40933"
+  },
+  {
+    "subject_name": "TOC",
+    "order_index": 25,
+    "level_number": 3,
+    "id": "3f2272b6-15bf-402d-be14-717f4471c5f7",
+    "level_id": "5adf8bf5-cb2e-4ec3-9e23-37a893d252ab",
+    "question_text": "Unrestricted grammars (Type-0) correspond to which class of languages?",
+    "option_a": "Regular",
+    "option_b": "Context-Free",
+    "option_c": "Recursively Enumerable",
+    "option_d": "Context-Sensitive",
+    "correct_options": [
+      "C"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 30,
+    "explanation": "Type-0 grammars are the most general and can represent any language recognizable by a Turing machine.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:06.3403"
+  },
+  {
+    "subject_name": "TOC",
+    "order_index": 25,
+    "level_number": 3,
+    "id": "40453898-3174-47c9-b2ba-d2c2ca5d46a2",
+    "level_id": "5adf8bf5-cb2e-4ec3-9e23-37a893d252ab",
+    "question_text": "Is the 'Emptiness Problem' for regular languages decidable?",
+    "option_a": "Yes",
+    "option_b": "No",
+    "option_c": "Only for DFAs",
+    "option_d": "Only if Σ is small",
+    "correct_options": [
+      "A"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 30,
+    "explanation": "We can check if any final state is reachable from the start state in the DFA graph.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:06.445153"
+  },
+  {
+    "subject_name": "TOC",
+    "order_index": 25,
+    "level_number": 3,
+    "id": "47d1a57d-f6b9-4de2-99dd-3da6d11114fc",
+    "level_id": "5adf8bf5-cb2e-4ec3-9e23-37a893d252ab",
+    "question_text": "Which technique was used by Alan Turing to prove the undecidability of the Halting Problem?",
+    "option_a": "Mathematical Induction",
+    "option_b": "Cantor's Diagonalization",
+    "option_c": "Pumping Lemma",
+    "option_d": "Breadth-First Search",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 50,
+    "explanation": "Diagonalization is a method for showing that two sets have different cardinalities or that certain functions cannot exist.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:06.382684"
+  },
+  {
+    "subject_name": "TOC",
+    "order_index": 25,
+    "level_number": 3,
+    "id": "482c1334-fc61-4f8b-9713-f1976716bff6",
+    "level_id": "5adf8bf5-cb2e-4ec3-9e23-37a893d252ab",
+    "question_text": "If A reduces to B and B is decidable, then:",
+    "option_a": "A is undecidable",
+    "option_b": "A is decidable",
+    "option_c": "A is recursively enumerable",
+    "option_d": "Nothing can be said",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 45,
+    "explanation": "Reductions allow us to transfer properties between problems. If we can solve B, we can solve A.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:06.401778"
+  },
+  {
+    "subject_name": "TOC",
+    "order_index": 25,
+    "level_number": 3,
+    "id": "4ffa1cfe-dfcd-4986-a5a1-d43f237caaae",
+    "level_id": "5adf8bf5-cb2e-4ec3-9e23-37a893d252ab",
+    "question_text": "Are there more languages than there are Turing machines?",
+    "option_a": "Yes, infinitely many more",
+    "option_b": "No, they are the same amount",
+    "option_c": "No, there are more TMs",
+    "option_d": "Only for large alphabets",
+    "correct_options": [
+      "A"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 45,
+    "explanation": "Because languages are uncountable and TMs are countable, most languages cannot be recognized by any TM (Non-RE languages).",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:06.434172"
+  },
+  {
+    "subject_name": "TOC",
+    "order_index": 25,
+    "level_number": 3,
+    "id": "5b202ee4-c3bd-4fd2-8a35-ba88f1b8af6a",
+    "level_id": "5adf8bf5-cb2e-4ec3-9e23-37a893d252ab",
+    "question_text": "Is it possible to build an IDE that checks for 'Infinite Loops' and always gives the right answer?",
+    "option_a": "Yes, current compilers do this",
+    "option_b": "No, because the Halting Problem is undecidable",
+    "option_c": "Only for Java programs",
+    "option_d": "Only for programs with < 100 lines",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 45,
+    "explanation": "Determining if a program will loop forever for all cases is mathematically impossible for a general-purpose computer.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:06.520583"
+  },
+  {
+    "subject_name": "TOC",
+    "order_index": 25,
+    "level_number": 3,
+    "id": "5b87e8b5-4625-462e-8b8b-b584f5f6203d",
+    "level_id": "5adf8bf5-cb2e-4ec3-9e23-37a893d252ab",
+    "question_text": "Which operation always preserves context-freeness for L context-free and R regular?",
+    "option_a": "Intersection of L with R",
+    "option_b": "Complement of L",
+    "option_c": "Intersection of L with its reversal",
+    "option_d": "Difference R minus L",
+    "correct_options": [
+      "A"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 75,
+    "explanation": "A PDA can track the DFA state for R. For the reversal intersection use L={a^i b^i a^j}, which forces three matching counts. Complement and regular minus CFL fail in general.",
+    "source": "original",
+    "created_at": "2026-12-22T20:34:25.607196"
+  },
+  {
+    "subject_name": "TOC",
+    "order_index": 25,
+    "level_number": 3,
+    "id": "5bc26fe8-f2e9-4c9e-98b3-a09e9ba94cb0",
+    "level_id": "5adf8bf5-cb2e-4ec3-9e23-37a893d252ab",
+    "question_text": "Which of these is NOT a closure property of Recursively Enumerable languages?",
+    "option_a": "Union",
+    "option_b": "Intersection",
+    "option_c": "Complement",
+    "option_d": "Concatenation",
+    "correct_options": [
+      "C"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 40,
+    "explanation": "If RE was closed under complement, then every RE language would be Decidable (which is false).",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:06.378809"
+  },
+  {
+    "subject_name": "TOC",
+    "order_index": 25,
+    "level_number": 3,
+    "id": "5cc63155-49d5-4ccd-8e98-853694531d08",
+    "level_id": "5adf8bf5-cb2e-4ec3-9e23-37a893d252ab",
+    "question_text": "The set of all possible Turing machines is:",
+    "option_a": "Finite",
+    "option_b": "Countably Infinite",
+    "option_c": "Uncountably Infinite",
+    "option_d": "Empty",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 40,
+    "explanation": "Every TM can be described as a finite string, and the set of all finite strings over a finite alphabet is countable.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:06.425887"
+  },
+  {
+    "subject_name": "TOC",
+    "order_index": 25,
+    "level_number": 3,
+    "id": "5f11383b-75a1-479b-8f52-6ff79fc558d3",
+    "level_id": "5adf8bf5-cb2e-4ec3-9e23-37a893d252ab",
+    "question_text": "A 'Configuration' of a Turing Machine consists of:",
+    "option_a": "Current state, tape contents, and head position",
+    "option_b": "Only the state",
+    "option_c": "The code of the software",
+    "option_d": "The power supply status",
+    "correct_options": [
+      "A"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 25,
+    "explanation": "A configuration (or ID) completely describes the instantaneous state of the machine.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:06.477265"
+  },
+  {
+    "subject_name": "TOC",
+    "order_index": 25,
+    "level_number": 3,
+    "id": "6b03a50b-c866-4438-b046-9aac81130d07",
+    "level_id": "5adf8bf5-cb2e-4ec3-9e23-37a893d252ab",
+    "question_text": "A CNF grammar derives a word of length 9 without epsilon. How many production applications occur in its parse tree?",
+    "option_a": "9",
+    "option_b": "16",
+    "option_c": "17",
+    "option_d": "18",
+    "correct_options": [
+      "C"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 75,
+    "explanation": "Nine terminal rules form the leaves and a full binary tree with nine leaves has eight internal nodes.",
+    "source": "original",
+    "created_at": "2026-12-22T20:34:25.607196"
+  },
+  {
+    "subject_name": "TOC",
+    "order_index": 25,
+    "level_number": 3,
+    "id": "77da3c57-8b6e-4879-9beb-bc0a7f2bfad7",
+    "level_id": "5adf8bf5-cb2e-4ec3-9e23-37a893d252ab",
+    "question_text": "A problem is 'Decidable' if:",
+    "option_a": "It can be solved by a human",
+    "option_b": "There exists an algorithm that terminates with an answer for all inputs",
+    "option_c": "It can be written as a CFG",
+    "option_d": "It has no solution",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 30,
+    "explanation": "Decidability means there's a computational procedure that always finishes.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:06.39417"
+  },
+  {
+    "subject_name": "TOC",
+    "order_index": 25,
+    "level_number": 3,
+    "id": "780ce0a6-8679-4190-a38d-0f4384b94388",
+    "level_id": "5adf8bf5-cb2e-4ec3-9e23-37a893d252ab",
+    "question_text": "Can a Turing Machine head move beyond the initial input on the tape?",
+    "option_a": "Yes, the tape is infinite (usually extending to the right)",
+    "option_b": "No, it must stay within the input bounds",
+    "option_c": "Only if it is context-free",
+    "option_d": "Only for binary strings",
+    "correct_options": [
+      "A"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 30,
+    "explanation": "The extra 'workspace' on the tape is what gives TMs their power over LBAs.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:06.390173"
+  },
+  {
+    "subject_name": "TOC",
+    "order_index": 25,
+    "level_number": 3,
+    "id": "884df0bc-ad37-46e6-abba-3caadb33b8b8",
+    "level_id": "5adf8bf5-cb2e-4ec3-9e23-37a893d252ab",
+    "question_text": "Recursively Enumerable languages are Type-___ in the Chomsky hierarchy.",
+    "option_a": "0",
+    "option_b": "1",
+    "option_c": "2",
+    "option_d": "3",
+    "correct_options": [
+      "A"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 30,
+    "explanation": "Type-0 grammars are unrestricted grammars.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:06.370678"
+  },
+  {
+    "subject_name": "TOC",
+    "order_index": 25,
+    "level_number": 3,
+    "id": "88da5fd9-9f8f-44e0-9eed-6108592a2f21",
+    "level_id": "5adf8bf5-cb2e-4ec3-9e23-37a893d252ab",
+    "question_text": "A Universal Turing Machine (UTM) is a Turing machine that can:",
+    "option_a": "Connect to the internet",
+    "option_b": "Simulate any other Turing machine given its description and input",
+    "option_c": "Fix itself if it breaks",
+    "option_d": "Run on any hardware",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 30,
+    "explanation": "A UTM is the theoretical foundation of the programmable computer.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:06.335763"
+  },
+  {
+    "subject_name": "TOC",
+    "order_index": 25,
+    "level_number": 3,
+    "id": "8d823a95-2eb8-482e-b531-98547cc01218",
+    "level_id": "5adf8bf5-cb2e-4ec3-9e23-37a893d252ab",
+    "question_text": "The set of all possible languages over Σ is:",
+    "option_a": "Finite",
+    "option_b": "Countably Infinite",
+    "option_c": "Uncountably Infinite",
+    "option_d": "None of the above",
+    "correct_options": [
+      "C"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 45,
+    "explanation": "The set of all languages is the Power Set of Σ*, and the power set of a countably infinite set is uncountably infinite.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:06.429858"
+  },
+  {
+    "subject_name": "TOC",
+    "order_index": 25,
+    "level_number": 3,
+    "id": "8de4234a-d893-4c3d-a908-a72dcacb1e1f",
+    "level_id": "5adf8bf5-cb2e-4ec3-9e23-37a893d252ab",
+    "question_text": "Which language is context-free but nonregular, with n ranging over nonnegative integers?",
+    "option_a": "a* b*",
+    "option_b": "{a^n b^n}",
+    "option_c": "{a^n b^n c^n}",
+    "option_d": "(ab)*",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 75,
+    "explanation": "A stack matches the two counts. The regular pumping lemma fails on a^p b^p. Three synchronized blocks are not context-free.",
+    "source": "original",
+    "created_at": "2026-12-22T20:34:25.607196"
+  },
+  {
+    "subject_name": "TOC",
+    "order_index": 25,
+    "level_number": 3,
+    "id": "a14ed7f5-6fc4-41ea-96e5-090b20958237",
+    "level_id": "5adf8bf5-cb2e-4ec3-9e23-37a893d252ab",
+    "question_text": "How many parse trees does E → E+E or id give for four id tokens separated by plus signs?",
+    "option_a": "3",
+    "option_b": "4",
+    "option_c": "5",
+    "option_d": "6",
+    "correct_options": [
+      "C"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 75,
+    "explanation": "Split at the root plus sign. The three splits contribute 2, 1 and 2 binary parenthesizations.",
+    "source": "original",
+    "created_at": "2026-12-22T20:34:25.607196"
+  },
+  {
+    "subject_name": "TOC",
+    "order_index": 25,
+    "level_number": 3,
+    "id": "a2817b14-8530-42b3-b102-4b470b99d4ba",
+    "level_id": "5adf8bf5-cb2e-4ec3-9e23-37a893d252ab",
+    "question_text": "A TM can have an infinite alphabet.",
+    "option_a": "True",
+    "option_b": "False, the alphabet must be finite",
+    "option_c": "Only for quantum TMs",
+    "option_d": "Only if the tape is finite",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 30,
+    "explanation": "Formal definitions require the set of tape symbols to be finite.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:06.491241"
+  },
+  {
+    "subject_name": "TOC",
+    "order_index": 25,
+    "level_number": 3,
+    "id": "a4fef2af-6aae-49e3-9a20-cdd03d32b7ed",
+    "level_id": "5adf8bf5-cb2e-4ec3-9e23-37a893d252ab",
+    "question_text": "What is standardly used as the 'Reject' state behavior in a TM?",
+    "option_a": "Moving the head Left",
+    "option_b": "Halting and indicating failure",
+    "option_c": "Looping forever",
+    "option_d": "Resetting the machine",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 25,
+    "explanation": "A decider must halt in either q_accept or q_reject.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:06.50204"
+  },
+  {
+    "subject_name": "TOC",
+    "order_index": 25,
+    "level_number": 3,
+    "id": "abee1179-2db9-4be5-9fa1-3b1d5c8a24ac",
+    "level_id": "5adf8bf5-cb2e-4ec3-9e23-37a893d252ab",
+    "question_text": "A Turing machine that can move the head Left, Right, or Stay putting (S) is equivalent to a standard TM.",
+    "option_a": "True",
+    "option_b": "False",
+    "option_c": "Only for finite languages",
+    "option_d": "Only if Σ is {0,1}",
+    "correct_options": [
+      "A"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 30,
+    "explanation": "Staying in place can be simulated by moving Right and then immediately moving Left.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:06.422406"
+  },
+  {
+    "subject_name": "TOC",
+    "order_index": 25,
+    "level_number": 3,
+    "id": "b353c6c6-e9c1-49d0-8fd7-56737549b76c",
+    "level_id": "5adf8bf5-cb2e-4ec3-9e23-37a893d252ab",
+    "question_text": "The Church-Turing Thesis states that:",
+    "option_a": "Turing machines are faster than any human",
+    "option_b": "Everything 'effectively calculable' (algorithmic) can be computed by a Turing Machine",
+    "option_c": "Computers will never reach human intelligence",
+    "option_d": "All languages are regular",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 35,
+    "explanation": "This thesis identifies our intuitive concept of 'algorithm' with the formal model of the Turing machine.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:06.322732"
+  },
+  {
+    "subject_name": "TOC",
+    "order_index": 25,
+    "level_number": 3,
+    "id": "bdac845b-19b6-41fe-8ecc-41a0d2a0016a",
+    "level_id": "5adf8bf5-cb2e-4ec3-9e23-37a893d252ab",
+    "question_text": "Is the 'Equivalence Problem' (L1 = L2) decidable for Regular languages?",
+    "option_a": "Yes",
+    "option_b": "No",
+    "option_c": "Only if L1 is finite",
+    "option_d": "Only if Σ has 1 symbol",
+    "correct_options": [
+      "A"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 35,
+    "explanation": "We can construct the symmetric difference (L1 ∩ L2') ∪ (L1' ∩ L2) and check if it is empty.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:06.463806"
+  },
+  {
+    "subject_name": "TOC",
+    "order_index": 25,
+    "level_number": 3,
+    "id": "ce6dd063-0653-4c2d-80ca-4b44f418643e",
+    "level_id": "5adf8bf5-cb2e-4ec3-9e23-37a893d252ab",
+    "question_text": "Is non-determinism more powerful than determinism for Turing Machines?",
+    "option_a": "Yes",
+    "option_b": "No, NTMs and DTMs are equivalent in power",
+    "option_c": "Only for exponential time problems",
+    "option_d": "Only if N is prime",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 25,
+    "explanation": "A deterministic TM can simulate a non-deterministic one, though it might take significantly more time.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:06.363797"
+  },
+  {
+    "subject_name": "TOC",
+    "order_index": 25,
+    "level_number": 3,
+    "id": "d1bcb8d6-7cd2-434c-b197-3dccda6a8656",
+    "level_id": "5adf8bf5-cb2e-4ec3-9e23-37a893d252ab",
+    "question_text": "Is the 'Emptiness Problem' for Recursively Enumerable languages decidable?",
+    "option_a": "Yes",
+    "option_b": "No, it's undecidable",
+    "option_c": "Only for TMs with < 5 states",
+    "option_d": "Only for deterministic TMs",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 40,
+    "explanation": "Rice's Theorem proves this is undecidable since 'being empty' is a non-trivial property of RE languages.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:06.453533"
+  },
+  {
+    "subject_name": "TOC",
+    "order_index": 25,
+    "level_number": 3,
+    "id": "d3f4d644-7ae5-4028-a8e3-47bc072413fd",
+    "level_id": "5adf8bf5-cb2e-4ec3-9e23-37a893d252ab",
+    "question_text": "Turing machines can simulate Pushdown Automata.",
+    "option_a": "True",
+    "option_b": "False",
+    "option_c": "Only if the stack is small",
+    "option_d": "Only for deterministic PDAs",
+    "correct_options": [
+      "A"
+    ],
+    "question_type": "easy",
+    "timer_seconds": 20,
+    "explanation": "A TM can easily simulate a stack on its tape.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:06.49713"
+  },
+  {
+    "subject_name": "TOC",
+    "order_index": 25,
+    "level_number": 3,
+    "id": "d6874d9f-cb0e-4829-9e31-e513f710bda6",
+    "level_id": "5adf8bf5-cb2e-4ec3-9e23-37a893d252ab",
+    "question_text": "An 'Enumerator' is a variant of a Turing Machine that:",
+    "option_a": "Calculates sums",
+    "option_b": "Prints out all the strings in a language L one by one",
+    "option_c": "Counts the number of states",
+    "option_d": "Deletes the tape",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 40,
+    "explanation": "If a language can be enumerated by an Enumerator, it is Recursively Enumerable.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:06.367165"
+  },
+  {
+    "subject_name": "TOC",
+    "order_index": 25,
+    "level_number": 3,
+    "id": "d709cba8-7fe9-4b40-8140-7c7b50c40e28",
+    "level_id": "5adf8bf5-cb2e-4ec3-9e23-37a893d252ab",
+    "question_text": "What is the specific type of reduction used in decidability proofs?",
+    "option_a": "Exponential time reduction",
+    "option_b": "Mapping reduction (m-reduction)",
+    "option_c": "Greedy reduction",
+    "option_d": "Recursive descent",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 40,
+    "explanation": "Mapping reduction transforms an instance of problem A to an instance of problem B such that answers are preserved.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:06.485584"
+  },
+  {
+    "subject_name": "TOC",
+    "order_index": 25,
+    "level_number": 3,
+    "id": "e3948ac3-e0e0-4f1f-8458-cb4d3e0d7758",
+    "level_id": "5adf8bf5-cb2e-4ec3-9e23-37a893d252ab",
+    "question_text": "An epsilon-NFA has initial p, epsilon arcs p→q and r→s, and sole a arc q→r. Which subset follows a from the initial closure?",
+    "option_a": "{r}",
+    "option_b": "{p,q,r}",
+    "option_c": "{q,r,s}",
+    "option_d": "{r,s}",
+    "correct_options": [
+      "D"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 75,
+    "explanation": "Start in {p,q}. The symbol leads to r and the final epsilon closure adds s.",
+    "source": "original",
+    "created_at": "2026-12-22T20:34:25.607196"
+  },
+  {
+    "subject_name": "TOC",
+    "order_index": 25,
+    "level_number": 3,
+    "id": "e4078c0b-b910-41b1-94ae-171caa99389b",
+    "level_id": "5adf8bf5-cb2e-4ec3-9e23-37a893d252ab",
+    "question_text": "Is the 'Emptiness Problem' for context-free languages decidable?",
+    "option_a": "Yes",
+    "option_b": "No",
+    "option_c": "Not for NPDAs",
+    "option_d": "Only for finite sets",
+    "correct_options": [
+      "A"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 30,
+    "explanation": "We can check if the start symbol of the CFG can derive any string of terminals.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:06.44938"
+  },
+  {
+    "subject_name": "TOC",
+    "order_index": 25,
+    "level_number": 3,
+    "id": "e4968c49-594a-4e16-bc74-73375c342b89",
+    "level_id": "5adf8bf5-cb2e-4ec3-9e23-37a893d252ab",
+    "question_text": "Which of the following are true about Recursive (Decidable) languages?",
+    "option_a": "There exists a Turing machine that halts for every input",
+    "option_b": "They are a subset of Recursively Enumerable languages",
+    "option_c": "Their complement is also recursive",
+    "option_d": "They can only be recognized by Finite Automata",
+    "correct_options": [
+      "A",
+      "B",
+      "C"
+    ],
+    "question_type": "multi_correct",
+    "timer_seconds": 40,
+    "explanation": "Decidable languages always halt. They are a proper subset of RE languages. RE languages that are not recursive (like the Halting problem) do not have recursive complements.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:06.331434"
+  },
+  {
+    "subject_name": "TOC",
+    "order_index": 25,
+    "level_number": 3,
+    "id": "e811f85f-9913-45e7-8598-eb03c9bc9cf4",
+    "level_id": "5adf8bf5-cb2e-4ec3-9e23-37a893d252ab",
+    "question_text": "A language L is Recursively Enumerable (RE) if:",
+    "option_a": "A Turing machine halts and accepts all strings in L",
+    "option_b": "A Turing machine halts for strings not in L",
+    "option_c": "A Turing machine may loop forever for strings not in L",
+    "option_d": "Both A and C",
+    "correct_options": [
+      "D"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 40,
+    "explanation": "For RE languages, the machine is only guaranteed to halt and accept if the string is in the language.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:06.344166"
+  },
+  {
+    "subject_name": "TOC",
+    "order_index": 25,
+    "level_number": 3,
+    "id": "e9c1cf92-0a61-4bb9-8c26-d27085bf58d3",
+    "level_id": "5adf8bf5-cb2e-4ec3-9e23-37a893d252ab",
+    "question_text": "The class of Recursive (Decidable) languages is closed under which operation?",
+    "option_a": "Union",
+    "option_b": "Intersection",
+    "option_c": "Complement",
+    "option_d": "All of the above",
+    "correct_options": [
+      "D"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 40,
+    "explanation": "Decidable languages exhibit strong closure properties, unlike RE languages (not closed under complement).",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:06.37444"
+  },
+  {
+    "subject_name": "TOC",
+    "order_index": 25,
+    "level_number": 3,
+    "id": "ebdc5f11-69ce-439a-9d97-6dd18ef99a63",
+    "level_id": "5adf8bf5-cb2e-4ec3-9e23-37a893d252ab",
+    "question_text": "Context-Sensitive languages are Type-___ in the Chomsky hierarchy.",
+    "option_a": "0",
+    "option_b": "1",
+    "option_c": "2",
+    "option_d": "3",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 35,
+    "explanation": "Type-1 grammars have productions α -> β where |α| <= |β|.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:06.413371"
+  },
+  {
+    "subject_name": "TOC",
+    "order_index": 25,
+    "level_number": 3,
+    "id": "ecf50385-3ff4-4df9-8517-7712c7461889",
+    "level_id": "5adf8bf5-cb2e-4ec3-9e23-37a893d252ab",
+    "question_text": "The 'Halting Problem' is:",
+    "option_a": "Decidable",
+    "option_b": "Undecidable but Recursively Enumerable",
+    "option_c": "Not even Recursively Enumerable",
+    "option_d": "Regular",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 45,
+    "explanation": "We can build a TM that halts if another TM halts (RE), but we cannot build one that always gives a Yes/No answer for any TM-input pair (Undecidable).",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:06.348209"
+  },
+  {
+    "subject_name": "TOC",
+    "order_index": 25,
+    "level_number": 3,
+    "id": "f39033b4-4155-42d5-b38e-25a136d8b052",
+    "level_id": "5adf8bf5-cb2e-4ec3-9e23-37a893d252ab",
+    "question_text": "Post's Correspondence Problem (PCP) is:",
+    "option_a": "A sorting problem",
+    "option_b": "An undecidable problem regarding string matches in two lists",
+    "option_c": "A regular language",
+    "option_d": "Solved in linear time",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 45,
+    "explanation": "PCP is frequently used to prove other problems (like ambiguity of CFGs) are undecidable via reduction.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:06.386467"
+  },
+  {
+    "subject_name": "TOC",
+    "order_index": 25,
+    "level_number": 3,
+    "id": "f4a7c10f-5e52-43d2-ace8-aa1a8f751cac",
+    "level_id": "5adf8bf5-cb2e-4ec3-9e23-37a893d252ab",
+    "question_text": "What is the 'Tape Alphabet' (Γ) of a Turing Machine?",
+    "option_a": "The same as the input alphabet Σ",
+    "option_b": "A set of symbols that includes Σ and the blank symbol B",
+    "option_c": "Only 0 and 1",
+    "option_d": "The set of all possible states",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 30,
+    "explanation": "The tape alphabet includes characters the machine uses during computation that aren't part of the initial input.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:06.351972"
+  },
+  {
+    "subject_name": "TOC",
+    "order_index": 25,
+    "level_number": 3,
+    "id": "f55fb394-a700-42a9-9617-b09a3cee4e60",
+    "level_id": "5adf8bf5-cb2e-4ec3-9e23-37a893d252ab",
+    "question_text": "What is the primary feature of a Turing Machine that makes it a model for general-purpose computation?",
+    "option_a": "It has an infinite stack",
+    "option_b": "It has an infinite tape that can be read from and written to, and the head can move in both directions",
+    "option_c": "It uses binary code",
+    "option_d": "It can work without electricity",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 30,
+    "explanation": "The ability to read/write and move bidirectional on an infinite tape allows a Turing machine to simulate any algorithmic logic.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:06.318315"
+  }
+]

@@ -1,0 +1,1004 @@
+[
+  {
+    "subject_name": "Linux",
+    "order_index": 16,
+    "level_number": 3,
+    "id": "026d12a9-6318-47ef-9739-b22210282399",
+    "level_id": "7b8fa55f-021f-417f-8ff8-e0ef326bdfd1",
+    "question_text": "Which command is used to get information about USB devices?",
+    "option_a": "usblist",
+    "option_b": "lsusb",
+    "option_c": "showusb",
+    "option_d": "businfo",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 40,
+    "explanation": "lsusb shows internal and external USB buses and connected hardware.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:58.789592"
+  },
+  {
+    "subject_name": "Linux",
+    "order_index": 16,
+    "level_number": 3,
+    "id": "07f84b39-fe3a-4cba-bd99-5d2162857a5f",
+    "level_id": "7b8fa55f-021f-417f-8ff8-e0ef326bdfd1",
+    "question_text": "Which loop structure is used to iterate over a list of items in bash?",
+    "option_a": "while",
+    "option_b": "for",
+    "option_c": "until",
+    "option_d": "loop",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 30,
+    "explanation": "A 'for' loop is standard for iterating over arrays or command outputs.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:58.63576"
+  },
+  {
+    "subject_name": "Linux",
+    "order_index": 16,
+    "level_number": 3,
+    "id": "0948fe25-dab1-4887-9893-e054fd13f9a0",
+    "level_id": "7b8fa55f-021f-417f-8ff8-e0ef326bdfd1",
+    "question_text": "What is the 'Kernel' in Linux?",
+    "option_a": "The desktop environment",
+    "option_b": "The core part of the OS that manages hardware and system resources",
+    "option_c": "A type of shell",
+    "option_d": "A collection of apps",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "easy",
+    "timer_seconds": 20,
+    "explanation": "The kernel is the bridge between software and hardware.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:58.733136"
+  },
+  {
+    "subject_name": "Linux",
+    "order_index": 16,
+    "level_number": 3,
+    "id": "0974fe95-f1cf-4cee-8636-174866f2550c",
+    "level_id": "7b8fa55f-021f-417f-8ff8-e0ef326bdfd1",
+    "question_text": "Which virtual filesystem provides information about running processes?",
+    "option_a": "/bin",
+    "option_b": "/proc",
+    "option_c": "/tmp",
+    "option_d": "/var",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 35,
+    "explanation": "/proc is a pseudo-filesystem that allows viewing kernel and process data.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:58.691488"
+  },
+  {
+    "subject_name": "Linux",
+    "order_index": 16,
+    "level_number": 3,
+    "id": "0fddd0a1-6000-4852-b1db-a34a038a1bb6",
+    "level_id": "7b8fa55f-021f-417f-8ff8-e0ef326bdfd1",
+    "question_text": "Which command is preferred for loading kernel modules as it handles dependencies automatically?",
+    "option_a": "lsmod",
+    "option_b": "modprobe",
+    "option_c": "insmod",
+    "option_d": "rmmod",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 35,
+    "explanation": "modprobe looks at module dependency files to load everything required.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:58.656405"
+  },
+  {
+    "subject_name": "Linux",
+    "order_index": 16,
+    "level_number": 3,
+    "id": "194eee94-818a-402e-80fa-3569663c3b62",
+    "level_id": "7b8fa55f-021f-417f-8ff8-e0ef326bdfd1",
+    "question_text": "How do you remove an alias?",
+    "option_a": "alias -r",
+    "option_b": "unalias",
+    "option_c": "rmalias",
+    "option_d": "clear alias",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 25,
+    "explanation": "unalias alias_name removes it from the current session.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:58.781813"
+  },
+  {
+    "subject_name": "Linux",
+    "order_index": 16,
+    "level_number": 3,
+    "id": "274bda0f-4b34-4502-931b-41b80dde8633",
+    "level_id": "7b8fa55f-021f-417f-8ff8-e0ef326bdfd1",
+    "question_text": "What does an 'Inode' store in a Linux filesystem?",
+    "option_a": "The filename and path",
+    "option_b": "Metadata about a file like size, owner, and timestamps",
+    "option_c": "The actual text data inside the file",
+    "option_d": "The user's password",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 40,
+    "explanation": "An Inode stores everything about a file EXCEPT its name and the data itself.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:58.673862"
+  },
+  {
+    "subject_name": "Linux",
+    "order_index": 16,
+    "level_number": 3,
+    "id": "2c3d82d4-794b-4d48-94f0-936e098cb50b",
+    "level_id": "7b8fa55f-021f-417f-8ff8-e0ef326bdfd1",
+    "question_text": "Which command counts the number of lines, words, and characters in a file?",
+    "option_a": "count",
+    "option_b": "wc",
+    "option_c": "stats",
+    "option_d": "num",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 30,
+    "explanation": "wc stands for 'Word Count'.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:58.793041"
+  },
+  {
+    "subject_name": "Linux",
+    "order_index": 16,
+    "level_number": 3,
+    "id": "2c4187f7-426d-4892-9477-d0e889fa4cc6",
+    "level_id": "7b8fa55f-021f-417f-8ff8-e0ef326bdfd1",
+    "question_text": "How do you search for files modified in the last 24 hours?",
+    "option_a": "find . -mtime -1",
+    "option_b": "ls -t",
+    "option_c": "grep recent",
+    "option_d": "locate -recent",
+    "correct_options": [
+      "A"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 35,
+    "explanation": "-mtime (modification time) accepts days; -mmin accepts minutes.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:58.765505"
+  },
+  {
+    "subject_name": "Linux",
+    "order_index": 16,
+    "level_number": 3,
+    "id": "39b1b513-98bb-4324-92da-001ca3467daf",
+    "level_id": "7b8fa55f-021f-417f-8ff8-e0ef326bdfd1",
+    "question_text": "What does the 'Sticky Bit' on a directory do?",
+    "option_a": "Prevents anyone from deleting the directory",
+    "option_b": "Only the file owner, directory owner, or root can delete or rename files in that directory",
+    "option_c": "Makes all files inside read-only",
+    "option_d": "Fast-tracks file access",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 35,
+    "explanation": "The sticky bit is commonly set on /tmp to prevent users from deleting each other's files.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:58.639403"
+  },
+  {
+    "subject_name": "Linux",
+    "order_index": 16,
+    "level_number": 3,
+    "id": "3a1e2cf0-897e-464c-b78e-2d0e05976067",
+    "level_id": "7b8fa55f-021f-417f-8ff8-e0ef326bdfd1",
+    "question_text": "How do you delete a non-empty directory including all its contents?",
+    "option_a": "delete dir",
+    "option_b": "rm -f dir",
+    "option_c": "rm -rf dir",
+    "option_d": "rmdir -force dir",
+    "correct_options": [
+      "C"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 30,
+    "explanation": "r (recursive) and f (force) are needed to remove nested directories.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:58.757672"
+  },
+  {
+    "subject_name": "Linux",
+    "order_index": 16,
+    "level_number": 3,
+    "id": "3e1aa04a-d59a-4658-9acd-4d1ce97cedea",
+    "level_id": "7b8fa55f-021f-417f-8ff8-e0ef326bdfd1",
+    "question_text": "Which flag is used with 'tar' to compress the archive using gzip?",
+    "option_a": "-c",
+    "option_b": "-z",
+    "option_c": "-j",
+    "option_d": "-v",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 25,
+    "explanation": "-z invokes gzip; -j invokes bzip2; -J invokes xz.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:58.670411"
+  },
+  {
+    "subject_name": "Linux",
+    "order_index": 16,
+    "level_number": 3,
+    "id": "3f5eba18-1d7c-4150-9655-e3f1f507a2e1",
+    "level_id": "7b8fa55f-021f-417f-8ff8-e0ef326bdfd1",
+    "question_text": "What is a 'Cron Job'?",
+    "option_a": "A high-priority process",
+    "option_b": "A scheduled task that runs automatically at specified intervals",
+    "option_c": "A way to compile code",
+    "option_d": "A virus that slows down the clock",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 30,
+    "explanation": "Crontab is the utility used to schedule periodic tasks in Linux.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:58.62145"
+  },
+  {
+    "subject_name": "Linux",
+    "order_index": 16,
+    "level_number": 3,
+    "id": "50519581-2c2d-4514-bff5-0bc460e70b41",
+    "level_id": "7b8fa55f-021f-417f-8ff8-e0ef326bdfd1",
+    "question_text": "Which signal is sent when you press Ctrl+Z in the terminal?",
+    "option_a": "SIGINT",
+    "option_b": "SIGTSTP",
+    "option_c": "SIGQUIT",
+    "option_d": "SIGKILL",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 35,
+    "explanation": "SIGTSTP (Terminal Stop) pauses the process and sends it to the background.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:58.68411"
+  },
+  {
+    "subject_name": "Linux",
+    "order_index": 16,
+    "level_number": 3,
+    "id": "52409c98-f305-4a31-880d-34c146c01475",
+    "level_id": "7b8fa55f-021f-417f-8ff8-e0ef326bdfd1",
+    "question_text": "In 'grep', which flag is used for a case-insensitive search?",
+    "option_a": "-v",
+    "option_b": "-i",
+    "option_c": "-c",
+    "option_d": "-l",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 35,
+    "explanation": "-i ignores case; -v inverts matching; -c counts matches.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:58.748965"
+  },
+  {
+    "subject_name": "Linux",
+    "order_index": 16,
+    "level_number": 3,
+    "id": "542a598d-5011-4cfb-80f5-74908fecd284",
+    "level_id": "7b8fa55f-021f-417f-8ff8-e0ef326bdfd1",
+    "question_text": "Which bootloader is most commonly used in modern Linux distributions?",
+    "option_a": "LILO",
+    "option_b": "GRUB",
+    "option_c": "SYSLINUX",
+    "option_d": "BIOS",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 30,
+    "explanation": "GRUB (Grand Unified Bootloader) allows selecting OS and kernel versions at boot.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:58.646139"
+  },
+  {
+    "subject_name": "Linux",
+    "order_index": 16,
+    "level_number": 3,
+    "id": "5af58bed-ef6c-4f2a-9c6e-25491099afea",
+    "level_id": "7b8fa55f-021f-417f-8ff8-e0ef326bdfd1",
+    "question_text": "Which signal is sent when you press Ctrl+C in the terminal?",
+    "option_a": "SIGQUIT",
+    "option_b": "SIGINT",
+    "option_c": "SIGSTOP",
+    "option_d": "SIGKILL",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 35,
+    "explanation": "SIGINT (Signal Interrupt) cleanly tells a process to stop.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:58.680892"
+  },
+  {
+    "subject_name": "Linux",
+    "order_index": 16,
+    "level_number": 3,
+    "id": "68002b5e-5fdd-4cc2-aae6-8c7e4213d229",
+    "level_id": "7b8fa55f-021f-417f-8ff8-e0ef326bdfd1",
+    "question_text": "What is the 'Shebang' line at the top of a bash script?",
+    "option_a": "#!/bin/bash",
+    "option_b": "// start bash",
+    "option_c": "<-- bash -->",
+    "option_d": "@use bash",
+    "correct_options": [
+      "A"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 30,
+    "explanation": "The shebang tells the OS which interpreter to use to execute the script.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:58.610549"
+  },
+  {
+    "subject_name": "Linux",
+    "order_index": 16,
+    "level_number": 3,
+    "id": "69127b4c-bbe2-4116-b60a-cb0fea2afb40",
+    "level_id": "7b8fa55f-021f-417f-8ff8-e0ef326bdfd1",
+    "question_text": "Which framework provides Mandatory Access Control (MAC) in Linux?",
+    "option_a": "FirewallD",
+    "option_b": "SELinux",
+    "option_c": "AppArmor",
+    "option_d": "Both B and C",
+    "correct_options": [
+      "D"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 40,
+    "explanation": "SELinux and AppArmor reinforce security by restricting what programs can do.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:58.694974"
+  },
+  {
+    "subject_name": "Linux",
+    "order_index": 16,
+    "level_number": 3,
+    "id": "762f7f2c-b28c-4a92-87c5-ca3aa92ca1b5",
+    "level_id": "7b8fa55f-021f-417f-8ff8-e0ef326bdfd1",
+    "question_text": "Which command is used to change the priority of an already running process?",
+    "option_a": "nice",
+    "option_b": "renice",
+    "option_c": "chprio",
+    "option_d": "top",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 30,
+    "explanation": "renice allows you to adjust the priority via PID.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:58.663286"
+  },
+  {
+    "subject_name": "Linux",
+    "order_index": 16,
+    "level_number": 3,
+    "id": "79029e58-74e3-45b7-a175-8a1e48dfbf06",
+    "level_id": "7b8fa55f-021f-417f-8ff8-e0ef326bdfd1",
+    "question_text": "Which command removes duplicate adjacent lines from a sorted file?",
+    "option_a": "dedupe",
+    "option_b": "unique",
+    "option_c": "uniq",
+    "option_d": "single",
+    "correct_options": [
+      "C"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 30,
+    "explanation": "'uniq' only works on sorted input to find repeating lines.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:58.803286"
+  },
+  {
+    "subject_name": "Linux",
+    "order_index": 16,
+    "level_number": 3,
+    "id": "83138508-d92b-433b-8eed-c8ea8c1de870",
+    "level_id": "7b8fa55f-021f-417f-8ff8-e0ef326bdfd1",
+    "question_text": "How do you view help for a shell built-in command like 'cd' or 'alias'?",
+    "option_a": "man cd",
+    "option_b": "help cd",
+    "option_c": "guide cd",
+    "option_d": "built-in cd",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 20,
+    "explanation": "Shell built-ins have their own 'help' system separate from manual pages.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:58.796469"
+  },
+  {
+    "subject_name": "Linux",
+    "order_index": 16,
+    "level_number": 3,
+    "id": "836a7522-5314-42b0-98eb-871c6822db17",
+    "level_id": "7b8fa55f-021f-417f-8ff8-e0ef326bdfd1",
+    "question_text": "Which command is used to download files from the internet via CLI?",
+    "option_a": "get",
+    "option_b": "wget",
+    "option_c": "download",
+    "option_d": "fetch",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 30,
+    "explanation": "wget (or 'curl') are standard command-line download tools.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:58.761352"
+  },
+  {
+    "subject_name": "Linux",
+    "order_index": 16,
+    "level_number": 3,
+    "id": "874d3daf-9cc9-4eb6-a605-b459f842dae4",
+    "level_id": "7b8fa55f-021f-417f-8ff8-e0ef326bdfd1",
+    "question_text": "In a bash script, which variable holds the exit status of the most recently executed command?",
+    "option_a": "$0",
+    "option_b": "$#",
+    "option_c": "$?",
+    "option_d": "$$",
+    "correct_options": [
+      "C"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 35,
+    "explanation": "$? returns 0 if the previous command was successful, and a non-zero value otherwise.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:58.617209"
+  },
+  {
+    "subject_name": "Linux",
+    "order_index": 16,
+    "level_number": 3,
+    "id": "895ef5b7-a48f-4917-9602-9512bdeab3b2",
+    "level_id": "7b8fa55f-021f-417f-8ff8-e0ef326bdfd1",
+    "question_text": "Which command is used to get information about the PCI devices in a system?",
+    "option_a": "pcilist",
+    "option_b": "lspci",
+    "option_c": "showpci",
+    "option_d": "cardinfo",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 40,
+    "explanation": "lspci lists all PCI controllers and attached devices (GPU, NIC, etc.).",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:58.786358"
+  },
+  {
+    "subject_name": "Linux",
+    "order_index": 16,
+    "level_number": 3,
+    "id": "8f1864fb-858d-46dc-8c50-5fb04436a8e2",
+    "level_id": "7b8fa55f-021f-417f-8ff8-e0ef326bdfd1",
+    "question_text": "What is the main advantage of 'less' over 'more'?",
+    "option_a": "It uses less memory",
+    "option_b": "It allows backward scrolling in a file",
+    "option_c": "It is colorful",
+    "option_d": "It can edit files",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 30,
+    "explanation": "'less' doesn't have to read the entire file before starting, making it faster for large files.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:58.777353"
+  },
+  {
+    "subject_name": "Linux",
+    "order_index": 16,
+    "level_number": 3,
+    "id": "980785b3-f8f0-450c-9051-84af6ef04513",
+    "level_id": "7b8fa55f-021f-417f-8ff8-e0ef326bdfd1",
+    "question_text": "Which command is used to start a process with a specific 'niceness' value?",
+    "option_a": "nice",
+    "option_b": "renice",
+    "option_c": "priority",
+    "option_d": "setprio",
+    "correct_options": [
+      "A"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 30,
+    "explanation": "Niceness values range from -20 (highest priority) to 19 (lowest priority).",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:58.659733"
+  },
+  {
+    "subject_name": "Linux",
+    "order_index": 16,
+    "level_number": 3,
+    "id": "9c6183ad-013e-41a8-9f60-018f9d9262cd",
+    "level_id": "7b8fa55f-021f-417f-8ff8-e0ef326bdfd1",
+    "question_text": "Which file specifies the DNS nameservers for a Linux system?",
+    "option_a": "/etc/dns.conf",
+    "option_b": "/etc/resolv.conf",
+    "option_c": "/etc/network/dns",
+    "option_d": "/root/dns",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 40,
+    "explanation": "resolv.conf typically contains 'nameserver' lines with IP addresses.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:58.712452"
+  },
+  {
+    "subject_name": "Linux",
+    "order_index": 16,
+    "level_number": 3,
+    "id": "a674b01c-7972-4630-a9f4-97d5371cd088",
+    "level_id": "7b8fa55f-021f-417f-8ff8-e0ef326bdfd1",
+    "question_text": "What does LVM stand for in Linux storage?",
+    "option_a": "Linux Volume Manager",
+    "option_b": "Logical Volume Manager",
+    "option_c": "Linked Volume Map",
+    "option_d": "Low Volume Mode",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 40,
+    "explanation": "LVM allows for flexible resizing of partitions and spanning across multiple disks.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:58.642459"
+  },
+  {
+    "subject_name": "Linux",
+    "order_index": 16,
+    "level_number": 3,
+    "id": "a745c425-86e6-438a-8be5-8613a472a92b",
+    "level_id": "7b8fa55f-021f-417f-8ff8-e0ef326bdfd1",
+    "question_text": "What does the 'awk' command primarily focus on?",
+    "option_a": "Compressing files",
+    "option_b": "Pattern scanning and processing language for structured text files (like CSVs)",
+    "option_c": "Setting user passwords",
+    "option_d": "Building the kernel",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 40,
+    "explanation": "AWK is a powerful scripting language for field-based text manipulation.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:58.75373"
+  },
+  {
+    "subject_name": "Linux",
+    "order_index": 16,
+    "level_number": 3,
+    "id": "b03c2071-45bb-4b80-b4c7-ce1a14f83d3f",
+    "level_id": "7b8fa55f-021f-417f-8ff8-e0ef326bdfd1",
+    "question_text": "Which file map hostnames to IP addresses locally before checking DNS?",
+    "option_a": "/etc/dns",
+    "option_b": "/etc/hosts",
+    "option_c": "/var/net/hosts",
+    "option_d": "/root/network",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 35,
+    "explanation": "/etc/hosts provides local override for name resolution.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:58.649588"
+  },
+  {
+    "subject_name": "Linux",
+    "order_index": 16,
+    "level_number": 3,
+    "id": "b345a448-5601-4512-ad94-5b09fcd98a9d",
+    "level_id": "7b8fa55f-021f-417f-8ff8-e0ef326bdfd1",
+    "question_text": "Which file contains the encrypted passwords for Linux users?",
+    "option_a": "/etc/passwd",
+    "option_b": "/etc/shadow",
+    "option_c": "/etc/secure",
+    "option_d": "/root/pass",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 30,
+    "explanation": "/etc/shadow is only readable by root for security.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:58.739488"
+  },
+  {
+    "subject_name": "Linux",
+    "order_index": 16,
+    "level_number": 3,
+    "id": "babfa227-72ff-46dd-a2a9-ebac59912bd0",
+    "level_id": "7b8fa55f-021f-417f-8ff8-e0ef326bdfd1",
+    "question_text": "What does the '$0' variable represent in a script?",
+    "option_a": "The first argument",
+    "option_b": "The name of the script itself",
+    "option_c": "The number of arguments",
+    "option_d": "The process ID",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 35,
+    "explanation": "$1, $2, etc., are positional parameters; $0 is the script path/name.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:58.702222"
+  },
+  {
+    "subject_name": "Linux",
+    "order_index": 16,
+    "level_number": 3,
+    "id": "c1badd33-c409-4589-87c1-c68da31f0e9e",
+    "level_id": "7b8fa55f-021f-417f-8ff8-e0ef326bdfd1",
+    "question_text": "Which command is used to create a .gz file from a single text file?",
+    "option_a": "zip",
+    "option_b": "gzip",
+    "option_c": "tar",
+    "option_d": "compress",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 30,
+    "explanation": "gzip replaces the original file with a compressed .gz version.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:58.800206"
+  },
+  {
+    "subject_name": "Linux",
+    "order_index": 16,
+    "level_number": 3,
+    "id": "c4f19e6f-712f-4f64-aae0-6ed04090b9a2",
+    "level_id": "7b8fa55f-021f-417f-8ff8-e0ef326bdfd1",
+    "question_text": "What does the code `NAME='User'; echo \"Hello $NAME\"` output?",
+    "option_a": "Hello $NAME",
+    "option_b": "Hello User",
+    "option_c": "Hello NAME",
+    "option_d": "Nothing",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 35,
+    "explanation": "Double quotes allow variable expansion in bash.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:58.629123"
+  },
+  {
+    "subject_name": "Linux",
+    "order_index": 16,
+    "level_number": 3,
+    "id": "cad6b78f-9e8d-4a68-9de6-c560b320a7c0",
+    "level_id": "7b8fa55f-021f-417f-8ff8-e0ef326bdfd1",
+    "question_text": "Which command lists all currently defined shell and environment variables?",
+    "option_a": "list",
+    "option_b": "env",
+    "option_c": "printenv (or set)",
+    "option_d": "vars",
+    "correct_options": [
+      "C"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 25,
+    "explanation": "printenv shows environment variables, while 'set' shows all variables.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:58.744276"
+  },
+  {
+    "subject_name": "Linux",
+    "order_index": 16,
+    "level_number": 3,
+    "id": "cca716ea-86c9-4535-b8ae-b44ddd7503ab",
+    "level_id": "7b8fa55f-021f-417f-8ff8-e0ef326bdfd1",
+    "question_text": "Which directory contains device files like /dev/sda?",
+    "option_a": "/etc",
+    "option_b": "/dev",
+    "option_c": "/sys",
+    "option_d": "/proc",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 25,
+    "explanation": "/dev is the 'devices' directory representing hardware as files.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:58.687791"
+  },
+  {
+    "subject_name": "Linux",
+    "order_index": 16,
+    "level_number": 3,
+    "id": "ccc9de95-4cc2-422f-bfcb-bbf3a68fffb8",
+    "level_id": "7b8fa55f-021f-417f-8ff8-e0ef326bdfd1",
+    "question_text": "Which file is responsible for mounting filesystems automatically during boot?",
+    "option_a": "/etc/mount.conf",
+    "option_b": "/etc/fstab",
+    "option_c": "/etc/boot/mounts",
+    "option_d": "/proc/mounts",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 45,
+    "explanation": "fstab stands for 'File System Table'.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:58.720829"
+  },
+  {
+    "subject_name": "Linux",
+    "order_index": 16,
+    "level_number": 3,
+    "id": "d28e3064-0c8f-446a-aed2-f70387541321",
+    "level_id": "7b8fa55f-021f-417f-8ff8-e0ef326bdfd1",
+    "question_text": "What is the PID of the kernel itself?",
+    "option_a": "1",
+    "option_b": "0",
+    "option_c": "99",
+    "option_d": "No PID",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "easy",
+    "timer_seconds": 15,
+    "explanation": "The 'swapper' or 'idle' process is PID 0.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:58.77339"
+  },
+  {
+    "subject_name": "Linux",
+    "order_index": 16,
+    "level_number": 3,
+    "id": "d3efdf89-118e-442b-846b-40ee16e37f82",
+    "level_id": "7b8fa55f-021f-417f-8ff8-e0ef326bdfd1",
+    "question_text": "What is a 'Zombi' process?",
+    "option_a": "A process that steals CPU",
+    "option_b": "A process that has completed execution but still has an entry in the process table",
+    "option_c": "A virus that infects other processes",
+    "option_d": "A process that runs forever",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 30,
+    "explanation": "Zombies occur when a parent hasn't yet 'reaped' the exit status of its child.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:58.677223"
+  },
+  {
+    "subject_name": "Linux",
+    "order_index": 16,
+    "level_number": 3,
+    "id": "d7956003-7d2c-41ce-b2ce-81dde5eec60c",
+    "level_id": "7b8fa55f-021f-417f-8ff8-e0ef326bdfd1",
+    "question_text": "What does the 'export' command do?",
+    "option_a": "Saves a file to a USB drive",
+    "option_b": "Makes a shell variable available to child processes",
+    "option_c": "Installs a new package",
+    "option_d": "Sends an email",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 25,
+    "explanation": "Without export, a variable is only available in the current shell session.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:58.698678"
+  },
+  {
+    "subject_name": "Linux",
+    "order_index": 16,
+    "level_number": 3,
+    "id": "d8829ae3-7cf6-44f8-8473-7876cc3df583",
+    "level_id": "7b8fa55f-021f-417f-8ff8-e0ef326bdfd1",
+    "question_text": "Which command displays the Universally Unique Identifier (UUID) of disk partitions?",
+    "option_a": "uuid",
+    "option_b": "blkid",
+    "option_c": "diskid",
+    "option_d": "fdisk -l",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "tricky",
+    "timer_seconds": 35,
+    "explanation": "blkid (block ID) helps in identifying disks for /etc/fstab.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:58.716211"
+  },
+  {
+    "subject_name": "Linux",
+    "order_index": 16,
+    "level_number": 3,
+    "id": "d94cbe63-1fec-4b5c-a856-9d87a26bdaaa",
+    "level_id": "7b8fa55f-021f-417f-8ff8-e0ef326bdfd1",
+    "question_text": "Which command is used to copy files securely between hosts using SSH?",
+    "option_a": "cp",
+    "option_b": "scp",
+    "option_c": "ftp",
+    "option_d": "ssh-copy",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 30,
+    "explanation": "scp (secure copy) uses the SSH protocol for encryption.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:58.709028"
+  },
+  {
+    "subject_name": "Linux",
+    "order_index": 16,
+    "level_number": 3,
+    "id": "d9b73f5c-0fb7-4259-854a-a3e97833a61c",
+    "level_id": "7b8fa55f-021f-417f-8ff8-e0ef326bdfd1",
+    "question_text": "What does '$#' represent in a bash script?",
+    "option_a": "The value of the first argument",
+    "option_b": "The total number of arguments passed to the script",
+    "option_c": "A comment",
+    "option_d": "The root password",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 25,
+    "explanation": "$# allows scripts to check if the user provided enough input.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:58.705437"
+  },
+  {
+    "subject_name": "Linux",
+    "order_index": 16,
+    "level_number": 3,
+    "id": "dcc96bff-c61c-402b-8667-7c2b422e8334",
+    "level_id": "7b8fa55f-021f-417f-8ff8-e0ef326bdfd1",
+    "question_text": "Which of the following are valid conditional operators in a bash `if` statement?",
+    "option_a": "-eq (equal)",
+    "option_b": "-ne (not equal)",
+    "option_c": "-f (file exists)",
+    "option_d": "=== (strict equal)",
+    "correct_options": [
+      "A",
+      "B",
+      "C"
+    ],
+    "question_type": "multi_correct",
+    "timer_seconds": 40,
+    "explanation": "Bash uses flags like -eq for numbers and -f for file checks. === is a JavaScript operator.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:58.625677"
+  },
+  {
+    "subject_name": "Linux",
+    "order_index": 16,
+    "level_number": 3,
+    "id": "e2b8d911-c61d-4cbb-a554-5d816237a481",
+    "level_id": "7b8fa55f-021f-417f-8ff8-e0ef326bdfd1",
+    "question_text": "What is the function of the 'nohup' command?",
+    "option_a": "Clears all processes",
+    "option_b": "Allows a command to continue running even after the user logs out",
+    "option_c": "Hides the process from 'top'",
+    "option_d": "Speeds up the command",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 30,
+    "explanation": "nohup ignores the SIGHUP (Hangup) signal sent when a terminal closes.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:58.72616"
+  },
+  {
+    "subject_name": "Linux",
+    "order_index": 16,
+    "level_number": 3,
+    "id": "e8c84d3e-66d8-457f-b890-feeea450a9a9",
+    "level_id": "7b8fa55f-021f-417f-8ff8-e0ef326bdfd1",
+    "question_text": "Which tool is the modern systemd replacement for viewing system logs?",
+    "option_a": "logview",
+    "option_b": "journalctl",
+    "option_c": "syslog-cat",
+    "option_d": "system-logs",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 30,
+    "explanation": "journalctl queries the systemd journal database.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:58.666556"
+  },
+  {
+    "subject_name": "Linux",
+    "order_index": 16,
+    "level_number": 3,
+    "id": "eec6fa89-139f-4601-9383-79a692267162",
+    "level_id": "7b8fa55f-021f-417f-8ff8-e0ef326bdfd1",
+    "question_text": "In a bash script, how do you capture the output of a command into a variable?",
+    "option_a": "VAR = command",
+    "option_b": "VAR=$(command)",
+    "option_c": "VAR={command}",
+    "option_d": "VAR:command",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 30,
+    "explanation": "The $() syntax is called command substitution.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:58.632548"
+  },
+  {
+    "subject_name": "Linux",
+    "order_index": 16,
+    "level_number": 3,
+    "id": "f052f6d4-ec91-4893-9560-097b51554338",
+    "level_id": "7b8fa55f-021f-417f-8ff8-e0ef326bdfd1",
+    "question_text": "Which file stores the group information for the local system?",
+    "option_a": "/etc/passwd",
+    "option_b": "/etc/group",
+    "option_c": "/home/groups",
+    "option_d": "/root/group",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 30,
+    "explanation": "It lists group name, GID, and members.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:58.769217"
+  },
+  {
+    "subject_name": "Linux",
+    "order_index": 16,
+    "level_number": 3,
+    "id": "fe2a52b2-92f7-4cb0-b767-d265ce820528",
+    "level_id": "7b8fa55f-021f-417f-8ff8-e0ef326bdfd1",
+    "question_text": "Which command is used to insert a module into the Linux kernel?",
+    "option_a": "modload",
+    "option_b": "insmod",
+    "option_c": "kernload",
+    "option_d": "addmod",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 35,
+    "explanation": "insmod inserts a .ko file into the running kernel.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:58.653182"
+  }
+]

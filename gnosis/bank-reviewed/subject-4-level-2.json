@@ -1,0 +1,1002 @@
+[
+  {
+    "subject_name": "Cryptography (Ciphers & Numericals)",
+    "order_index": 4,
+    "level_number": 2,
+    "id": "013e1ea4-2213-4f02-96be-cf205d8a6d9e",
+    "level_id": "fdaed608-9934-4abc-b3ec-ef6397691c4b",
+    "question_text": "A record stores a 12-byte nonce, 40 bytes of ciphertext and a 16-byte authentication tag. What is its byte length without framing?",
+    "option_a": "71",
+    "option_b": "67",
+    "option_c": "68",
+    "option_d": "69",
+    "correct_options": [
+      "C"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 50,
+    "explanation": "Add both fixed fields to the ciphertext length. The result is 68.",
+    "source": "original",
+    "created_at": "2026-05-27T10:21:48.05395"
+  },
+  {
+    "subject_name": "Cryptography (Ciphers & Numericals)",
+    "order_index": 4,
+    "level_number": 2,
+    "id": "0fb22bbc-2626-49ef-afc2-6279985c2b2d",
+    "level_id": "fdaed608-9934-4abc-b3ec-ef6397691c4b",
+    "question_text": "A binary digest occupies 43 bytes. How many hexadecimal digits encode it with leading zeros retained?",
+    "option_a": "87",
+    "option_b": "89",
+    "option_c": "85",
+    "option_d": "86",
+    "correct_options": [
+      "D"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 50,
+    "explanation": "Each byte is two hexadecimal digits. The result is 86.",
+    "source": "original",
+    "created_at": "2026-05-27T10:21:48.073778"
+  },
+  {
+    "subject_name": "Cryptography (Ciphers & Numericals)",
+    "order_index": 4,
+    "level_number": 2,
+    "id": "13889a56-2c16-4184-9614-d211ae633c09",
+    "level_id": "fdaed608-9934-4abc-b3ec-ef6397691c4b",
+    "question_text": "A protocol stores 56 signed messages, each with a 4-byte payload and a 64-byte signature. What is their total byte count without framing?",
+    "option_a": "3811",
+    "option_b": "3807",
+    "option_c": "3808",
+    "option_d": "3809",
+    "correct_options": [
+      "C"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 50,
+    "explanation": "Each message contributes payload plus 64 bytes. The result is 3808.",
+    "source": "original",
+    "created_at": "2026-05-27T10:22:11.297373"
+  },
+  {
+    "subject_name": "Cryptography (Ciphers & Numericals)",
+    "order_index": 4,
+    "level_number": 2,
+    "id": "1c15bd38-b592-4377-984c-fa4707514176",
+    "level_id": "fdaed608-9934-4abc-b3ec-ef6397691c4b",
+    "question_text": "A protocol stores 51 signed messages, each with a 6-byte payload and a 64-byte signature. What is their total byte count without framing?",
+    "option_a": "3571",
+    "option_b": "3573",
+    "option_c": "3569",
+    "option_d": "3570",
+    "correct_options": [
+      "D"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 50,
+    "explanation": "Each message contributes payload plus 64 bytes. The result is 3570.",
+    "source": "original",
+    "created_at": "2026-05-27T10:22:11.262263"
+  },
+  {
+    "subject_name": "Cryptography (Ciphers & Numericals)",
+    "order_index": 4,
+    "level_number": 2,
+    "id": "2a0ec9e4-efdd-4c0a-b705-3101bc673308",
+    "level_id": "fdaed608-9934-4abc-b3ec-ef6397691c4b",
+    "question_text": "A binary envelope contains 57 bytes including its authentication tag. How many characters are in its padded Base64 encoding without line breaks?",
+    "option_a": "75",
+    "option_b": "76",
+    "option_c": "77",
+    "option_d": "79",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 50,
+    "explanation": "Round the byte count up to groups of three and emit four characters per group. The result is 76.",
+    "source": "original",
+    "created_at": "2026-05-27T10:22:11.301375"
+  },
+  {
+    "subject_name": "Cryptography (Ciphers & Numericals)",
+    "order_index": 4,
+    "level_number": 2,
+    "id": "2b37f89d-0024-4309-a741-e7c0bca9c341",
+    "level_id": "fdaed608-9934-4abc-b3ec-ef6397691c4b",
+    "question_text": "A protocol stores 36 signed messages, each with a 5-byte payload and a 64-byte signature. What is their total byte count without framing?",
+    "option_a": "2487",
+    "option_b": "2483",
+    "option_c": "2484",
+    "option_d": "2485",
+    "correct_options": [
+      "C"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 50,
+    "explanation": "Each message contributes payload plus 64 bytes. The result is 2484.",
+    "source": "original",
+    "created_at": "2026-05-27T10:21:48.039737"
+  },
+  {
+    "subject_name": "Cryptography (Ciphers & Numericals)",
+    "order_index": 4,
+    "level_number": 2,
+    "id": "3896af84-13cc-4fca-8345-d23afe4e89e5",
+    "level_id": "fdaed608-9934-4abc-b3ec-ef6397691c4b",
+    "question_text": "A binary envelope contains 32 bytes including its authentication tag. How many characters are in its padded Base64 encoding without line breaks?",
+    "option_a": "47",
+    "option_b": "43",
+    "option_c": "44",
+    "option_d": "45",
+    "correct_options": [
+      "C"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 50,
+    "explanation": "Round the byte count up to groups of three and emit four characters per group. The result is 44.",
+    "source": "original",
+    "created_at": "2026-05-27T10:21:48.026372"
+  },
+  {
+    "subject_name": "Cryptography (Ciphers & Numericals)",
+    "order_index": 4,
+    "level_number": 2,
+    "id": "4600f6b8-38a1-4440-b01d-0cd2406c34aa",
+    "level_id": "fdaed608-9934-4abc-b3ec-ef6397691c4b",
+    "question_text": "A storage format concatenates 69 independent 32-byte digest fields. How many bytes do these fields occupy?",
+    "option_a": "2207",
+    "option_b": "2208",
+    "option_c": "2209",
+    "option_d": "2211",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 50,
+    "explanation": "Multiply the record count by the fixed field size. The result is 2208.",
+    "source": "original",
+    "created_at": "2026-05-27T10:22:11.349658"
+  },
+  {
+    "subject_name": "Cryptography (Ciphers & Numericals)",
+    "order_index": 4,
+    "level_number": 2,
+    "id": "4e1559cd-91e3-4d89-9f65-392ed9d2444a",
+    "level_id": "fdaed608-9934-4abc-b3ec-ef6397691c4b",
+    "question_text": "A storage format concatenates 39 independent 32-byte digest fields. How many bytes do these fields occupy?",
+    "option_a": "1249",
+    "option_b": "1251",
+    "option_c": "1247",
+    "option_d": "1248",
+    "correct_options": [
+      "D"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 50,
+    "explanation": "Multiply the record count by the fixed field size. The result is 1248.",
+    "source": "original",
+    "created_at": "2026-05-27T10:21:48.050106"
+  },
+  {
+    "subject_name": "Cryptography (Ciphers & Numericals)",
+    "order_index": 4,
+    "level_number": 2,
+    "id": "5fad979a-4cae-4964-bd51-87a079d308e3",
+    "level_id": "fdaed608-9934-4abc-b3ec-ef6397691c4b",
+    "question_text": "A protocol stores 31 signed messages, each with a 7-byte payload and a 64-byte signature. What is their total byte count without framing?",
+    "option_a": "2202",
+    "option_b": "2204",
+    "option_c": "2200",
+    "option_d": "2201",
+    "correct_options": [
+      "D"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 50,
+    "explanation": "Each message contributes payload plus 64 bytes. The result is 2201.",
+    "source": "original",
+    "created_at": "2026-05-27T10:21:48.022909"
+  },
+  {
+    "subject_name": "Cryptography (Ciphers & Numericals)",
+    "order_index": 4,
+    "level_number": 2,
+    "id": "664d735e-2561-4b7d-b4a3-bdf23f69e246",
+    "level_id": "fdaed608-9934-4abc-b3ec-ef6397691c4b",
+    "question_text": "A protocol stores 21 signed messages, each with a 4-byte payload and a 64-byte signature. What is their total byte count without framing?",
+    "option_a": "1427",
+    "option_b": "1428",
+    "option_c": "1429",
+    "option_d": "1431",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 50,
+    "explanation": "Each message contributes payload plus 64 bytes. The result is 1428.",
+    "source": "original",
+    "created_at": "2026-05-27T10:21:47.98374"
+  },
+  {
+    "subject_name": "Cryptography (Ciphers & Numericals)",
+    "order_index": 4,
+    "level_number": 2,
+    "id": "6d074a9e-c983-4a64-ac28-c534e11215ba",
+    "level_id": "fdaed608-9934-4abc-b3ec-ef6397691c4b",
+    "question_text": "A binary digest occupies 58 bytes. How many hexadecimal digits encode it with leading zeros retained?",
+    "option_a": "116",
+    "option_b": "117",
+    "option_c": "119",
+    "option_d": "115",
+    "correct_options": [
+      "A"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 50,
+    "explanation": "Each byte is two hexadecimal digits. The result is 116.",
+    "source": "original",
+    "created_at": "2026-05-27T10:22:11.305396"
+  },
+  {
+    "subject_name": "Cryptography (Ciphers & Numericals)",
+    "order_index": 4,
+    "level_number": 2,
+    "id": "6dce43c4-786c-40d7-a3df-ef760eb89759",
+    "level_id": "fdaed608-9934-4abc-b3ec-ef6397691c4b",
+    "question_text": "A record stores a 12-byte nonce, 70 bytes of ciphertext and a 16-byte authentication tag. What is its byte length without framing?",
+    "option_a": "98",
+    "option_b": "99",
+    "option_c": "101",
+    "option_d": "97",
+    "correct_options": [
+      "A"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 50,
+    "explanation": "Add both fixed fields to the ciphertext length. The result is 98.",
+    "source": "original",
+    "created_at": "2026-05-27T10:22:11.35375"
+  },
+  {
+    "subject_name": "Cryptography (Ciphers & Numericals)",
+    "order_index": 4,
+    "level_number": 2,
+    "id": "6e17c644-5f4a-4f3e-8fd7-af230eb330f8",
+    "level_id": "fdaed608-9934-4abc-b3ec-ef6397691c4b",
+    "question_text": "A binary envelope contains 42 bytes including its authentication tag. How many characters are in its padded Base64 encoding without line breaks?",
+    "option_a": "56",
+    "option_b": "57",
+    "option_c": "59",
+    "option_d": "55",
+    "correct_options": [
+      "A"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 50,
+    "explanation": "Round the byte count up to groups of three and emit four characters per group. The result is 56.",
+    "source": "original",
+    "created_at": "2026-05-27T10:21:48.061711"
+  },
+  {
+    "subject_name": "Cryptography (Ciphers & Numericals)",
+    "order_index": 4,
+    "level_number": 2,
+    "id": "6e21c5e9-9d2f-4855-8b91-7e75aa1b1bb4",
+    "level_id": "fdaed608-9934-4abc-b3ec-ef6397691c4b",
+    "question_text": "A binary digest occupies 68 bytes. How many hexadecimal digits encode it with leading zeros retained?",
+    "option_a": "139",
+    "option_b": "135",
+    "option_c": "136",
+    "option_d": "137",
+    "correct_options": [
+      "C"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 50,
+    "explanation": "Each byte is two hexadecimal digits. The result is 136.",
+    "source": "original",
+    "created_at": "2026-05-27T10:22:11.346104"
+  },
+  {
+    "subject_name": "Cryptography (Ciphers & Numericals)",
+    "order_index": 4,
+    "level_number": 2,
+    "id": "74a3825c-b692-4b10-9e34-06a03b081a72",
+    "level_id": "fdaed608-9934-4abc-b3ec-ef6397691c4b",
+    "question_text": "A protocol stores 61 signed messages, each with a 9-byte payload and a 64-byte signature. What is their total byte count without framing?",
+    "option_a": "4452",
+    "option_b": "4453",
+    "option_c": "4454",
+    "option_d": "4456",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 50,
+    "explanation": "Each message contributes payload plus 64 bytes. The result is 4453.",
+    "source": "original",
+    "created_at": "2026-05-27T10:22:11.317406"
+  },
+  {
+    "subject_name": "Cryptography (Ciphers & Numericals)",
+    "order_index": 4,
+    "level_number": 2,
+    "id": "74ce8386-b6a3-4833-aa26-88852224795b",
+    "level_id": "fdaed608-9934-4abc-b3ec-ef6397691c4b",
+    "question_text": "A binary envelope contains 67 bytes including its authentication tag. How many characters are in its padded Base64 encoding without line breaks?",
+    "option_a": "93",
+    "option_b": "95",
+    "option_c": "91",
+    "option_d": "92",
+    "correct_options": [
+      "D"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 50,
+    "explanation": "Round the byte count up to groups of three and emit four characters per group. The result is 92.",
+    "source": "original",
+    "created_at": "2026-05-27T10:22:11.342215"
+  },
+  {
+    "subject_name": "Cryptography (Ciphers & Numericals)",
+    "order_index": 4,
+    "level_number": 2,
+    "id": "7ba3c68b-a056-46f7-b558-5aab90ddfd6a",
+    "level_id": "fdaed608-9934-4abc-b3ec-ef6397691c4b",
+    "question_text": "A record stores a 12-byte nonce, 55 bytes of ciphertext and a 16-byte authentication tag. What is its byte length without framing?",
+    "option_a": "84",
+    "option_b": "86",
+    "option_c": "82",
+    "option_d": "83",
+    "correct_options": [
+      "D"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 50,
+    "explanation": "Add both fixed fields to the ciphertext length. The result is 83.",
+    "source": "original",
+    "created_at": "2026-05-27T10:22:11.293435"
+  },
+  {
+    "subject_name": "Cryptography (Ciphers & Numericals)",
+    "order_index": 4,
+    "level_number": 2,
+    "id": "8482d6e5-61e1-4b47-8cc8-fe0087eb5683",
+    "level_id": "fdaed608-9934-4abc-b3ec-ef6397691c4b",
+    "question_text": "A storage format concatenates 54 independent 32-byte digest fields. How many bytes do these fields occupy?",
+    "option_a": "1728",
+    "option_b": "1729",
+    "option_c": "1731",
+    "option_d": "1727",
+    "correct_options": [
+      "A"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 50,
+    "explanation": "Multiply the record count by the fixed field size. The result is 1728.",
+    "source": "original",
+    "created_at": "2026-05-27T10:22:11.289345"
+  },
+  {
+    "subject_name": "Cryptography (Ciphers & Numericals)",
+    "order_index": 4,
+    "level_number": 2,
+    "id": "87cf590e-4e15-472d-b818-55d848b7e3dc",
+    "level_id": "fdaed608-9934-4abc-b3ec-ef6397691c4b",
+    "question_text": "A protocol stores 41 signed messages, each with a 3-byte payload and a 64-byte signature. What is their total byte count without framing?",
+    "option_a": "2746",
+    "option_b": "2747",
+    "option_c": "2748",
+    "option_d": "2750",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 50,
+    "explanation": "Each message contributes payload plus 64 bytes. The result is 2747.",
+    "source": "original",
+    "created_at": "2026-05-27T10:21:48.057069"
+  },
+  {
+    "subject_name": "Cryptography (Ciphers & Numericals)",
+    "order_index": 4,
+    "level_number": 2,
+    "id": "87e7bbed-6be0-45bc-8e12-6ad8e4385342",
+    "level_id": "fdaed608-9934-4abc-b3ec-ef6397691c4b",
+    "question_text": "A binary digest occupies 63 bytes. How many hexadecimal digits encode it with leading zeros retained?",
+    "option_a": "127",
+    "option_b": "129",
+    "option_c": "125",
+    "option_d": "126",
+    "correct_options": [
+      "D"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 50,
+    "explanation": "Each byte is two hexadecimal digits. The result is 126.",
+    "source": "original",
+    "created_at": "2026-05-27T10:22:11.325821"
+  },
+  {
+    "subject_name": "Cryptography (Ciphers & Numericals)",
+    "order_index": 4,
+    "level_number": 2,
+    "id": "8d035911-32c4-411b-8f21-48fa59508405",
+    "level_id": "fdaed608-9934-4abc-b3ec-ef6397691c4b",
+    "question_text": "A protocol stores 66 signed messages, each with a 7-byte payload and a 64-byte signature. What is their total byte count without framing?",
+    "option_a": "4686",
+    "option_b": "4687",
+    "option_c": "4689",
+    "option_d": "4685",
+    "correct_options": [
+      "A"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 50,
+    "explanation": "Each message contributes payload plus 64 bytes. The result is 4686.",
+    "source": "original",
+    "created_at": "2026-05-27T10:22:11.338308"
+  },
+  {
+    "subject_name": "Cryptography (Ciphers & Numericals)",
+    "order_index": 4,
+    "level_number": 2,
+    "id": "914de1dd-57e0-43f4-91d4-fc2ade00fa6d",
+    "level_id": "fdaed608-9934-4abc-b3ec-ef6397691c4b",
+    "question_text": "A binary digest occupies 33 bytes. How many hexadecimal digits encode it with leading zeros retained?",
+    "option_a": "65",
+    "option_b": "66",
+    "option_c": "67",
+    "option_d": "69",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 50,
+    "explanation": "Each byte is two hexadecimal digits. The result is 66.",
+    "source": "original",
+    "created_at": "2026-05-27T10:21:48.029903"
+  },
+  {
+    "subject_name": "Cryptography (Ciphers & Numericals)",
+    "order_index": 4,
+    "level_number": 2,
+    "id": "93bcc676-899a-42f2-8f37-267fd69a31e9",
+    "level_id": "fdaed608-9934-4abc-b3ec-ef6397691c4b",
+    "question_text": "A record stores a 12-byte nonce, 65 bytes of ciphertext and a 16-byte authentication tag. What is its byte length without framing?",
+    "option_a": "92",
+    "option_b": "93",
+    "option_c": "94",
+    "option_d": "96",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 50,
+    "explanation": "Add both fixed fields to the ciphertext length. The result is 93.",
+    "source": "original",
+    "created_at": "2026-05-27T10:22:11.334139"
+  },
+  {
+    "subject_name": "Cryptography (Ciphers & Numericals)",
+    "order_index": 4,
+    "level_number": 2,
+    "id": "975ab2fb-e07a-4fbe-819f-beb2e47fdbdb",
+    "level_id": "fdaed608-9934-4abc-b3ec-ef6397691c4b",
+    "question_text": "A binary envelope contains 37 bytes including its authentication tag. How many characters are in its padded Base64 encoding without line breaks?",
+    "option_a": "51",
+    "option_b": "52",
+    "option_c": "53",
+    "option_d": "55",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 50,
+    "explanation": "Round the byte count up to groups of three and emit four characters per group. The result is 52.",
+    "source": "original",
+    "created_at": "2026-05-27T10:21:48.043123"
+  },
+  {
+    "subject_name": "Cryptography (Ciphers & Numericals)",
+    "order_index": 4,
+    "level_number": 2,
+    "id": "9c273aa6-e021-41fb-ae66-62c4e2b4da21",
+    "level_id": "fdaed608-9934-4abc-b3ec-ef6397691c4b",
+    "question_text": "A binary envelope contains 22 bytes including its authentication tag. How many characters are in its padded Base64 encoding without line breaks?",
+    "option_a": "32",
+    "option_b": "33",
+    "option_c": "35",
+    "option_d": "31",
+    "correct_options": [
+      "A"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 50,
+    "explanation": "Round the byte count up to groups of three and emit four characters per group. The result is 32.",
+    "source": "original",
+    "created_at": "2026-05-27T10:21:47.987521"
+  },
+  {
+    "subject_name": "Cryptography (Ciphers & Numericals)",
+    "order_index": 4,
+    "level_number": 2,
+    "id": "a0e4d45d-7d85-4db2-98d6-f9a75f157cbc",
+    "level_id": "fdaed608-9934-4abc-b3ec-ef6397691c4b",
+    "question_text": "A binary digest occupies 23 bytes. How many hexadecimal digits encode it with leading zeros retained?",
+    "option_a": "47",
+    "option_b": "49",
+    "option_c": "45",
+    "option_d": "46",
+    "correct_options": [
+      "D"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 50,
+    "explanation": "Each byte is two hexadecimal digits. The result is 46.",
+    "source": "original",
+    "created_at": "2026-05-27T10:21:47.991506"
+  },
+  {
+    "subject_name": "Cryptography (Ciphers & Numericals)",
+    "order_index": 4,
+    "level_number": 2,
+    "id": "a755ae57-bda1-4776-900c-8f94b770f37e",
+    "level_id": "fdaed608-9934-4abc-b3ec-ef6397691c4b",
+    "question_text": "A binary digest occupies 28 bytes. How many hexadecimal digits encode it with leading zeros retained?",
+    "option_a": "59",
+    "option_b": "55",
+    "option_c": "56",
+    "option_d": "57",
+    "correct_options": [
+      "C"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 50,
+    "explanation": "Each byte is two hexadecimal digits. The result is 56.",
+    "source": "original",
+    "created_at": "2026-05-27T10:21:48.011148"
+  },
+  {
+    "subject_name": "Cryptography (Ciphers & Numericals)",
+    "order_index": 4,
+    "level_number": 2,
+    "id": "a7d02626-08fb-496d-9263-d04f5ddadc13",
+    "level_id": "fdaed608-9934-4abc-b3ec-ef6397691c4b",
+    "question_text": "A storage format concatenates 64 independent 32-byte digest fields. How many bytes do these fields occupy?",
+    "option_a": "2051",
+    "option_b": "2047",
+    "option_c": "2048",
+    "option_d": "2049",
+    "correct_options": [
+      "C"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 50,
+    "explanation": "Multiply the record count by the fixed field size. The result is 2048.",
+    "source": "original",
+    "created_at": "2026-05-27T10:22:11.330211"
+  },
+  {
+    "subject_name": "Cryptography (Ciphers & Numericals)",
+    "order_index": 4,
+    "level_number": 2,
+    "id": "a9936341-1428-40e1-8651-ca0758362039",
+    "level_id": "fdaed608-9934-4abc-b3ec-ef6397691c4b",
+    "question_text": "A record stores a 12-byte nonce, 50 bytes of ciphertext and a 16-byte authentication tag. What is its byte length without framing?",
+    "option_a": "78",
+    "option_b": "79",
+    "option_c": "81",
+    "option_d": "77",
+    "correct_options": [
+      "A"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 50,
+    "explanation": "Add both fixed fields to the ciphertext length. The result is 78.",
+    "source": "original",
+    "created_at": "2026-05-27T10:22:11.257499"
+  },
+  {
+    "subject_name": "Cryptography (Ciphers & Numericals)",
+    "order_index": 4,
+    "level_number": 2,
+    "id": "aa74eb54-0fef-408a-9dd9-1edd7028f92f",
+    "level_id": "fdaed608-9934-4abc-b3ec-ef6397691c4b",
+    "question_text": "A binary envelope contains 52 bytes including its authentication tag. How many characters are in its padded Base64 encoding without line breaks?",
+    "option_a": "75",
+    "option_b": "71",
+    "option_c": "72",
+    "option_d": "73",
+    "correct_options": [
+      "C"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 50,
+    "explanation": "Round the byte count up to groups of three and emit four characters per group. The result is 72.",
+    "source": "original",
+    "created_at": "2026-05-27T10:22:11.26662"
+  },
+  {
+    "subject_name": "Cryptography (Ciphers & Numericals)",
+    "order_index": 4,
+    "level_number": 2,
+    "id": "ab29019a-7025-4ef7-9f31-ab970e21d384",
+    "level_id": "fdaed608-9934-4abc-b3ec-ef6397691c4b",
+    "question_text": "A record stores a 12-byte nonce, 60 bytes of ciphertext and a 16-byte authentication tag. What is its byte length without framing?",
+    "option_a": "91",
+    "option_b": "87",
+    "option_c": "88",
+    "option_d": "89",
+    "correct_options": [
+      "C"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 50,
+    "explanation": "Add both fixed fields to the ciphertext length. The result is 88.",
+    "source": "original",
+    "created_at": "2026-05-27T10:22:11.312763"
+  },
+  {
+    "subject_name": "Cryptography (Ciphers & Numericals)",
+    "order_index": 4,
+    "level_number": 2,
+    "id": "ac5d6ca0-158b-4bde-8192-c71a34fc5a61",
+    "level_id": "fdaed608-9934-4abc-b3ec-ef6397691c4b",
+    "question_text": "A record stores a 12-byte nonce, 30 bytes of ciphertext and a 16-byte authentication tag. What is its byte length without framing?",
+    "option_a": "58",
+    "option_b": "59",
+    "option_c": "61",
+    "option_d": "57",
+    "correct_options": [
+      "A"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 50,
+    "explanation": "Add both fixed fields to the ciphertext length. The result is 58.",
+    "source": "original",
+    "created_at": "2026-05-27T10:21:48.019182"
+  },
+  {
+    "subject_name": "Cryptography (Ciphers & Numericals)",
+    "order_index": 4,
+    "level_number": 2,
+    "id": "b2cdc1ff-3e33-46a5-9f86-a1485875c24a",
+    "level_id": "fdaed608-9934-4abc-b3ec-ef6397691c4b",
+    "question_text": "A storage format concatenates 59 independent 32-byte digest fields. How many bytes do these fields occupy?",
+    "option_a": "1889",
+    "option_b": "1891",
+    "option_c": "1887",
+    "option_d": "1888",
+    "correct_options": [
+      "D"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 50,
+    "explanation": "Multiply the record count by the fixed field size. The result is 1888.",
+    "source": "original",
+    "created_at": "2026-05-27T10:22:11.309039"
+  },
+  {
+    "subject_name": "Cryptography (Ciphers & Numericals)",
+    "order_index": 4,
+    "level_number": 2,
+    "id": "b5476a4d-3c31-4768-9e4b-f624df1dce53",
+    "level_id": "fdaed608-9934-4abc-b3ec-ef6397691c4b",
+    "question_text": "A binary digest occupies 48 bytes. How many hexadecimal digits encode it with leading zeros retained?",
+    "option_a": "99",
+    "option_b": "95",
+    "option_c": "96",
+    "option_d": "97",
+    "correct_options": [
+      "C"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 50,
+    "explanation": "Each byte is two hexadecimal digits. The result is 96.",
+    "source": "original",
+    "created_at": "2026-05-27T10:21:48.10775"
+  },
+  {
+    "subject_name": "Cryptography (Ciphers & Numericals)",
+    "order_index": 4,
+    "level_number": 2,
+    "id": "bd1ae3da-7cb0-4c7d-81d6-b69cf26b2d63",
+    "level_id": "fdaed608-9934-4abc-b3ec-ef6397691c4b",
+    "question_text": "A storage format concatenates 24 independent 32-byte digest fields. How many bytes do these fields occupy?",
+    "option_a": "771",
+    "option_b": "767",
+    "option_c": "768",
+    "option_d": "769",
+    "correct_options": [
+      "C"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 50,
+    "explanation": "Multiply the record count by the fixed field size. The result is 768.",
+    "source": "original",
+    "created_at": "2026-05-27T10:21:47.994961"
+  },
+  {
+    "subject_name": "Cryptography (Ciphers & Numericals)",
+    "order_index": 4,
+    "level_number": 2,
+    "id": "cba66e0b-7fff-4a06-b1d1-7a6165f50145",
+    "level_id": "fdaed608-9934-4abc-b3ec-ef6397691c4b",
+    "question_text": "A binary envelope contains 47 bytes including its authentication tag. How many characters are in its padded Base64 encoding without line breaks?",
+    "option_a": "65",
+    "option_b": "67",
+    "option_c": "63",
+    "option_d": "64",
+    "correct_options": [
+      "D"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 50,
+    "explanation": "Round the byte count up to groups of three and emit four characters per group. The result is 64.",
+    "source": "original",
+    "created_at": "2026-05-27T10:21:48.096781"
+  },
+  {
+    "subject_name": "Cryptography (Ciphers & Numericals)",
+    "order_index": 4,
+    "level_number": 2,
+    "id": "d1f03d9e-80ea-4bb8-82ed-4692ce38219c",
+    "level_id": "fdaed608-9934-4abc-b3ec-ef6397691c4b",
+    "question_text": "A storage format concatenates 49 independent 32-byte digest fields. How many bytes do these fields occupy?",
+    "option_a": "1567",
+    "option_b": "1568",
+    "option_c": "1569",
+    "option_d": "1571",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 50,
+    "explanation": "Multiply the record count by the fixed field size. The result is 1568.",
+    "source": "original",
+    "created_at": "2026-05-27T10:21:48.119029"
+  },
+  {
+    "subject_name": "Cryptography (Ciphers & Numericals)",
+    "order_index": 4,
+    "level_number": 2,
+    "id": "dec19a0c-6a7c-4a19-a287-a87f05c65c21",
+    "level_id": "fdaed608-9934-4abc-b3ec-ef6397691c4b",
+    "question_text": "A binary digest occupies 53 bytes. How many hexadecimal digits encode it with leading zeros retained?",
+    "option_a": "105",
+    "option_b": "106",
+    "option_c": "107",
+    "option_d": "109",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 50,
+    "explanation": "Each byte is two hexadecimal digits. The result is 106.",
+    "source": "original",
+    "created_at": "2026-05-27T10:22:11.274411"
+  },
+  {
+    "subject_name": "Cryptography (Ciphers & Numericals)",
+    "order_index": 4,
+    "level_number": 2,
+    "id": "e39cf161-25d8-474e-8695-e797d486180f",
+    "level_id": "fdaed608-9934-4abc-b3ec-ef6397691c4b",
+    "question_text": "A binary digest occupies 38 bytes. How many hexadecimal digits encode it with leading zeros retained?",
+    "option_a": "76",
+    "option_b": "77",
+    "option_c": "79",
+    "option_d": "75",
+    "correct_options": [
+      "A"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 50,
+    "explanation": "Each byte is two hexadecimal digits. The result is 76.",
+    "source": "original",
+    "created_at": "2026-05-27T10:21:48.046687"
+  },
+  {
+    "subject_name": "Cryptography (Ciphers & Numericals)",
+    "order_index": 4,
+    "level_number": 2,
+    "id": "e5232991-b91c-4e2c-bfb1-2eac7c90b3f0",
+    "level_id": "fdaed608-9934-4abc-b3ec-ef6397691c4b",
+    "question_text": "A protocol stores 46 signed messages, each with a 8-byte payload and a 64-byte signature. What is their total byte count without framing?",
+    "option_a": "3312",
+    "option_b": "3313",
+    "option_c": "3315",
+    "option_d": "3311",
+    "correct_options": [
+      "A"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 50,
+    "explanation": "Each message contributes payload plus 64 bytes. The result is 3312.",
+    "source": "original",
+    "created_at": "2026-05-27T10:21:48.092009"
+  },
+  {
+    "subject_name": "Cryptography (Ciphers & Numericals)",
+    "order_index": 4,
+    "level_number": 2,
+    "id": "e61b4335-d08d-4895-88bd-db71a421adac",
+    "level_id": "fdaed608-9934-4abc-b3ec-ef6397691c4b",
+    "question_text": "A storage format concatenates 29 independent 32-byte digest fields. How many bytes do these fields occupy?",
+    "option_a": "927",
+    "option_b": "928",
+    "option_c": "929",
+    "option_d": "931",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 50,
+    "explanation": "Multiply the record count by the fixed field size. The result is 928.",
+    "source": "original",
+    "created_at": "2026-05-27T10:21:48.015453"
+  },
+  {
+    "subject_name": "Cryptography (Ciphers & Numericals)",
+    "order_index": 4,
+    "level_number": 2,
+    "id": "e8e8fa30-05d8-4392-bbaf-8d7c8f236649",
+    "level_id": "fdaed608-9934-4abc-b3ec-ef6397691c4b",
+    "question_text": "A protocol stores 26 signed messages, each with a 9-byte payload and a 64-byte signature. What is their total byte count without framing?",
+    "option_a": "1898",
+    "option_b": "1899",
+    "option_c": "1901",
+    "option_d": "1897",
+    "correct_options": [
+      "A"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 50,
+    "explanation": "Each message contributes payload plus 64 bytes. The result is 1898.",
+    "source": "original",
+    "created_at": "2026-05-27T10:21:48.003416"
+  },
+  {
+    "subject_name": "Cryptography (Ciphers & Numericals)",
+    "order_index": 4,
+    "level_number": 2,
+    "id": "edb40adf-fa22-48c5-8fd8-c4b59ea3c0e8",
+    "level_id": "fdaed608-9934-4abc-b3ec-ef6397691c4b",
+    "question_text": "A record stores a 12-byte nonce, 25 bytes of ciphertext and a 16-byte authentication tag. What is its byte length without framing?",
+    "option_a": "52",
+    "option_b": "53",
+    "option_c": "54",
+    "option_d": "56",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 50,
+    "explanation": "Add both fixed fields to the ciphertext length. The result is 53.",
+    "source": "original",
+    "created_at": "2026-05-27T10:21:47.999666"
+  },
+  {
+    "subject_name": "Cryptography (Ciphers & Numericals)",
+    "order_index": 4,
+    "level_number": 2,
+    "id": "f2dfa365-73b8-47ad-b43c-f0dd97ca0fca",
+    "level_id": "fdaed608-9934-4abc-b3ec-ef6397691c4b",
+    "question_text": "A binary envelope contains 27 bytes including its authentication tag. How many characters are in its padded Base64 encoding without line breaks?",
+    "option_a": "37",
+    "option_b": "39",
+    "option_c": "35",
+    "option_d": "36",
+    "correct_options": [
+      "D"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 50,
+    "explanation": "Round the byte count up to groups of three and emit four characters per group. The result is 36.",
+    "source": "original",
+    "created_at": "2026-05-27T10:21:48.007501"
+  },
+  {
+    "subject_name": "Cryptography (Ciphers & Numericals)",
+    "order_index": 4,
+    "level_number": 2,
+    "id": "f8c8c6ce-34b0-46f3-ba02-140005090754",
+    "level_id": "fdaed608-9934-4abc-b3ec-ef6397691c4b",
+    "question_text": "A storage format concatenates 34 independent 32-byte digest fields. How many bytes do these fields occupy?",
+    "option_a": "1088",
+    "option_b": "1089",
+    "option_c": "1091",
+    "option_d": "1087",
+    "correct_options": [
+      "A"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 50,
+    "explanation": "Multiply the record count by the fixed field size. The result is 1088.",
+    "source": "original",
+    "created_at": "2026-05-27T10:21:48.033434"
+  },
+  {
+    "subject_name": "Cryptography (Ciphers & Numericals)",
+    "order_index": 4,
+    "level_number": 2,
+    "id": "f93374c7-9529-45c8-87dd-7953ed6c95d3",
+    "level_id": "fdaed608-9934-4abc-b3ec-ef6397691c4b",
+    "question_text": "A binary envelope contains 62 bytes including its authentication tag. How many characters are in its padded Base64 encoding without line breaks?",
+    "option_a": "84",
+    "option_b": "85",
+    "option_c": "87",
+    "option_d": "83",
+    "correct_options": [
+      "A"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 50,
+    "explanation": "Round the byte count up to groups of three and emit four characters per group. The result is 84.",
+    "source": "original",
+    "created_at": "2026-05-27T10:22:11.321181"
+  },
+  {
+    "subject_name": "Cryptography (Ciphers & Numericals)",
+    "order_index": 4,
+    "level_number": 2,
+    "id": "f9744448-062d-4a76-aee2-71b44c4f5847",
+    "level_id": "fdaed608-9934-4abc-b3ec-ef6397691c4b",
+    "question_text": "A storage format concatenates 44 independent 32-byte digest fields. How many bytes do these fields occupy?",
+    "option_a": "1411",
+    "option_b": "1407",
+    "option_c": "1408",
+    "option_d": "1409",
+    "correct_options": [
+      "C"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 50,
+    "explanation": "Multiply the record count by the fixed field size. The result is 1408.",
+    "source": "original",
+    "created_at": "2026-05-27T10:21:48.07817"
+  },
+  {
+    "subject_name": "Cryptography (Ciphers & Numericals)",
+    "order_index": 4,
+    "level_number": 2,
+    "id": "fb48ff7a-12c4-47c4-a5c9-9988eecf0d09",
+    "level_id": "fdaed608-9934-4abc-b3ec-ef6397691c4b",
+    "question_text": "A record stores a 12-byte nonce, 35 bytes of ciphertext and a 16-byte authentication tag. What is its byte length without framing?",
+    "option_a": "64",
+    "option_b": "66",
+    "option_c": "62",
+    "option_d": "63",
+    "correct_options": [
+      "D"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 50,
+    "explanation": "Add both fixed fields to the ciphertext length. The result is 63.",
+    "source": "original",
+    "created_at": "2026-05-27T10:21:48.036566"
+  },
+  {
+    "subject_name": "Cryptography (Ciphers & Numericals)",
+    "order_index": 4,
+    "level_number": 2,
+    "id": "fbbdf864-896a-4d8a-81af-38203b398014",
+    "level_id": "fdaed608-9934-4abc-b3ec-ef6397691c4b",
+    "question_text": "A record stores a 12-byte nonce, 45 bytes of ciphertext and a 16-byte authentication tag. What is its byte length without framing?",
+    "option_a": "72",
+    "option_b": "73",
+    "option_c": "74",
+    "option_d": "76",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 50,
+    "explanation": "Add both fixed fields to the ciphertext length. The result is 73.",
+    "source": "original",
+    "created_at": "2026-05-27T10:21:48.086541"
+  }
+]

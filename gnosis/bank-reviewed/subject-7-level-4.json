@@ -1,0 +1,1002 @@
+[
+  {
+    "subject_name": "DBMS",
+    "order_index": 7,
+    "level_number": 4,
+    "id": "067bd282-ddf9-4f02-8b10-52e3339b484e",
+    "level_id": "69e9579b-7875-4352-b33b-c20aea6c6c30",
+    "question_text": "What is 'Horizontal Fragmentation' (Sharding)?",
+    "option_a": "Splitting a table into many columns",
+    "option_b": "Splitting a table into groups of rows and storing them on different servers based on a shard key",
+    "option_c": "Deleting half of the data",
+    "option_d": "None of the above",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 60,
+    "explanation": "Sharding is the most common way to horizontally scale relational databases.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:51.067893"
+  },
+  {
+    "subject_name": "DBMS",
+    "order_index": 7,
+    "level_number": 4,
+    "id": "1323c99b-c61d-4bbc-84ba-ce61af2c8b6b",
+    "level_id": "69e9579b-7875-4352-b33b-c20aea6c6c30",
+    "question_text": "In ARIES recovery, what is the 'Analysis' pass?",
+    "option_a": "Analyzing the user's code",
+    "option_b": "The first phase after a crash that identifies which transactions were active and which pages were 'dirty' (not yet on disk) at the time of failure",
+    "option_c": "Deleting all database logs",
+    "option_d": "none of the above",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 60,
+    "explanation": "Analysis pass sets the stage for Redo and Undo phases.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:51.218612"
+  },
+  {
+    "subject_name": "DBMS",
+    "order_index": 7,
+    "level_number": 4,
+    "id": "15a5cdcc-0780-4755-977d-e12475cbbaec",
+    "level_id": "69e9579b-7875-4352-b33b-c20aea6c6c30",
+    "question_text": "What is a 'Merkle Tree' in distributed ledger technologies?",
+    "option_a": "A type of family tree",
+    "option_b": "A cryptographic hash tree where each leaf node is a hash of a block of data, used for efficient and secure verification of data integrity",
+    "option_c": "A way to grow computer trees",
+    "option_d": "None of the above",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 45,
+    "explanation": "Merkle trees ensure that if one bit of data changes in 100GB of storage, the root hash will detect it instantly.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:51.12855"
+  },
+  {
+    "subject_name": "DBMS",
+    "order_index": 7,
+    "level_number": 4,
+    "id": "177aafef-4102-4bbd-9dca-40772ce33f62",
+    "level_id": "69e9579b-7875-4352-b33b-c20aea6c6c30",
+    "question_text": "What does 'BASE' property stand for in NoSQL databases?",
+    "option_a": "Basic Atomic Storage Entry",
+    "option_b": "Basically Available, Soft-state, Eventually consistent",
+    "option_c": "Binary Access System Engine",
+    "option_d": "None of the above",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 45,
+    "explanation": "BASE is a relaxed consistency model used by NoSQL to achieve high availability and scale.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:51.050832"
+  },
+  {
+    "subject_name": "DBMS",
+    "order_index": 7,
+    "level_number": 4,
+    "id": "1899cef6-5e69-46d8-9326-4913f4d5e238",
+    "level_id": "69e9579b-7875-4352-b33b-c20aea6c6c30",
+    "question_text": "What is 'Multi-Master Replication'?",
+    "option_a": "Using many computers as monitors",
+    "option_b": "A system where data can be both read and written to multiple database nodes simultaneously, with the system handling synchronization",
+    "option_c": "Copying data to a master disk",
+    "option_d": "none of the above",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 45,
+    "explanation": "Multi-master allows for ultra-high write availability but introduces complex conflict resolution (e.g., 'Last Write Wins').",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:51.161853"
+  },
+  {
+    "subject_name": "DBMS",
+    "order_index": 7,
+    "level_number": 4,
+    "id": "204b144a-3793-4d30-95ba-5e3c46627904",
+    "level_id": "69e9579b-7875-4352-b33b-c20aea6c6c30",
+    "question_text": "What is 'Vertical Fragmentation' in a distributed DBMS?",
+    "option_a": "Splitting the rows of a table",
+    "option_b": "Splitting the columns of a table across different sites, keeping only the primary key in each fragment to allow reconstruction",
+    "option_c": "Putting data in a vertical folder",
+    "option_d": "None of the above",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 60,
+    "explanation": "Vertical fragmentation can be used to store personally identifiable info on a more secure server.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:51.072311"
+  },
+  {
+    "subject_name": "DBMS",
+    "order_index": 7,
+    "level_number": 4,
+    "id": "20b3eac8-e03d-4434-80c5-e5def94d2380",
+    "level_id": "69e9579b-7875-4352-b33b-c20aea6c6c30",
+    "question_text": "What is 'Erasure Coding' used for in large-scale storage (like HDFS or S3)?",
+    "option_a": "Deleting the code for better performance",
+    "option_b": "A highly efficient way to provide fault tolerance by splitting data into fragments and calculating redundant data chunks, allowing for recovery from multiple drive failures",
+    "option_c": "Hiding passwords",
+    "option_d": "none of the above",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 45,
+    "explanation": "Erasure coding is more space-efficient than simple replication (3x mirrored) for giant cloud systems.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:51.165232"
+  },
+  {
+    "subject_name": "DBMS",
+    "order_index": 7,
+    "level_number": 4,
+    "id": "25c322d7-80fb-4213-8f4f-1c52c1be1009",
+    "level_id": "69e9579b-7875-4352-b33b-c20aea6c6c30",
+    "question_text": "Why are 'Column-oriented' databases (like BigQuery or ClickHouse) much faster for big analytical queries?",
+    "option_a": "They use fewer columns",
+    "option_b": "They read only the columns required for the query from disk, minimizing I/O for large-scale aggregations",
+    "option_c": "They are in the cloud",
+    "option_d": "none of the above",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 45,
+    "explanation": "Columnar storage is optimized for data warehousing where you might read 10 columns out of 500.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:51.107451"
+  },
+  {
+    "subject_name": "DBMS",
+    "order_index": 7,
+    "level_number": 4,
+    "id": "2ca81d8b-97b6-4d86-a5a5-2b7f9dd41ef2",
+    "level_id": "69e9579b-7875-4352-b33b-c20aea6c6c30",
+    "question_text": "What is 'NewSQL' (e.g., CockroachDB, Google Spanner)?",
+    "option_a": "A newer version of MySQL",
+    "option_b": "Modern scalable databases that provide the ACID guarantees of traditional RDBMS with the horizontal scalability of NoSQL systems",
+    "option_c": "A database that only saves data once",
+    "option_d": "None of the above",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 60,
+    "explanation": "NewSQL systems are ideally suited for global-scale mission-critical financial applications.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:51.154392"
+  },
+  {
+    "subject_name": "DBMS",
+    "order_index": 7,
+    "level_number": 4,
+    "id": "30e8c521-345c-4bcd-a78f-268698d9a0ca",
+    "level_id": "69e9579b-7875-4352-b33b-c20aea6c6c30",
+    "question_text": "When would you prefer a 'Graph Database' (like Neo4j) over a Relational database?",
+    "option_a": "For storing simple user lists",
+    "option_b": "When the data has complex, interconnected relationships that are more important than the data points themselves (e.g., social networks, fraud detection)",
+    "option_c": "For storing image files",
+    "option_d": "none of the above",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 45,
+    "explanation": "Graph databases excel at 'relationship traversal' which is expensive in relational SQL (many joins).",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:51.100382"
+  },
+  {
+    "subject_name": "DBMS",
+    "order_index": 7,
+    "level_number": 4,
+    "id": "3108806a-0967-4d9f-9815-d51d30abf267",
+    "level_id": "69e9579b-7875-4352-b33b-c20aea6c6c30",
+    "question_text": "What characterizes 'Linearizability' in distributed consistency?",
+    "option_a": "Drawing data in a line",
+    "option_b": "The strongest form of consistency where every operation appears to occur atomically and instantaneously at some point between its start and finish",
+    "option_c": "Deleting data after it is read",
+    "option_d": "none of the above",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 60,
+    "explanation": "Linearizability provides users with the most intuitive view of a distributed system, as if it were a single machine.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:51.18832"
+  },
+  {
+    "subject_name": "DBMS",
+    "order_index": 7,
+    "level_number": 4,
+    "id": "35fa0c16-b9ee-46b8-90cb-a6d8f1bff9fa",
+    "level_id": "69e9579b-7875-4352-b33b-c20aea6c6c30",
+    "question_text": "What is 'Shared Nothing' architecture in parallel databases?",
+    "option_a": "Computers that don't share data",
+    "option_b": "An architecture where each processor has its own private memory and its own private disk storage, communicating via an interconnection network",
+    "option_c": "Deleting no data",
+    "option_d": "None of the above",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 60,
+    "explanation": "Shared nothing is highly scalable and is used by almost all modern web-scale data systems.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:51.110992"
+  },
+  {
+    "subject_name": "DBMS",
+    "order_index": 7,
+    "level_number": 4,
+    "id": "42ffcd24-9b54-448f-b620-d3571158736a",
+    "level_id": "69e9579b-7875-4352-b33b-c20aea6c6c30",
+    "question_text": "What is 'Bit-Slicing' in column databases?",
+    "option_a": "Cutting the CPU into parts",
+    "option_b": "A high-performance aggregation technique where data is stored in slices of bits to allow for ultra-fast parallel calculations in the CPU's SIMD registers",
+    "option_c": "A way to hide passwords",
+    "option_d": "none of the above",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 45,
+    "explanation": "Bit-slicing can significantly speed up massive analytical summations.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:51.229792"
+  },
+  {
+    "subject_name": "DBMS",
+    "order_index": 7,
+    "level_number": 4,
+    "id": "46fa8a87-04c6-48b8-ae60-4e8f01323a3e",
+    "level_id": "69e9579b-7875-4352-b33b-c20aea6c6c30",
+    "question_text": "What is 'Serverless Database' (e.g., Aurora Serverless, PlanetScale)?",
+    "option_a": "A database for people without servers",
+    "option_b": "A cloud-native database that automatically scales capacity based on real-time application demand, with the user paying only for what they use",
+    "option_c": "A way to use a different cloud for free",
+    "option_d": "none of the above",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 30,
+    "explanation": "Serverless databases simplify operations for modern reactive applications.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:51.233366"
+  },
+  {
+    "subject_name": "DBMS",
+    "order_index": 7,
+    "level_number": 4,
+    "id": "4c072ff3-419a-40b5-9206-fd22fe7f6cd2",
+    "level_id": "69e9579b-7875-4352-b33b-c20aea6c6c30",
+    "question_text": "What is 'Direct I/O' in a DBMS?",
+    "option_a": "I/O that skips the cable",
+    "option_b": "Bypassing the OS kernel's file system cache so the DBMS can manage its own buffer pool entirely, giving it more predictable performance",
+    "option_c": "Using a faster internet port",
+    "option_d": "none of the above",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 45,
+    "explanation": "Most expert-level databases (like SQL Server or Oracle) use Direct I/O to avoid 'double buffering' memory waste.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:51.226086"
+  },
+  {
+    "subject_name": "DBMS",
+    "order_index": 7,
+    "level_number": 4,
+    "id": "536fa357-ff96-4283-b42d-a7d568aa5053",
+    "level_id": "69e9579b-7875-4352-b33b-c20aea6c6c30",
+    "question_text": "What is 'TF-IDF' in the context of full-text search indexing?",
+    "option_a": "A new database brand",
+    "option_b": "Term Frequency-Inverse Document Frequency: A statistical measure used to evaluate how important a word is to a document in a collection or corpus",
+    "option_c": "A way to encrypt data",
+    "option_d": "none of the above",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 45,
+    "explanation": "TF-IDF is used to rank search results by relevance.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:51.214007"
+  },
+  {
+    "subject_name": "DBMS",
+    "order_index": 7,
+    "level_number": 4,
+    "id": "575f0543-dbb4-4919-9b1f-1736b6c01c5b",
+    "level_id": "69e9579b-7875-4352-b33b-c20aea6c6c30",
+    "question_text": "What is 'Consensus Replication' using the 'Raft' or 'Paxos' protocol?",
+    "option_a": "Asking everyone to vote on what to eat",
+    "option_b": "A leader-follower algorithm that ensures a group of distributed servers agree on a sequence of state changes even if some fail",
+    "option_c": "Deleting all copies of the data",
+    "option_d": "None of the above",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 60,
+    "explanation": "Raft/Paxos form the basis of highly available, consistent distributed systems like etcd (used in K8s).",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:51.117874"
+  },
+  {
+    "subject_name": "DBMS",
+    "order_index": 7,
+    "level_number": 4,
+    "id": "6081be9e-e88f-481a-9082-eebb0eb79ced",
+    "level_id": "69e9579b-7875-4352-b33b-c20aea6c6c30",
+    "question_text": "How does 'Three-Phase Commit' (3PC) improve upon Two-Phase Commit?",
+    "option_a": "It adds a third Cloud backup",
+    "option_b": "It eliminates the 'Blocking' problem of 2PC by introducing a 'Pre-commit' phase that allows participants to safely abort if the coordinator fails",
+    "option_c": "It is exactly the same",
+    "option_d": "None of the above",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 60,
+    "explanation": "3PC is non-blocking but more expensive in terms of network communication.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:51.090276"
+  },
+  {
+    "subject_name": "DBMS",
+    "order_index": 7,
+    "level_number": 4,
+    "id": "63448ceb-eac6-4284-b96b-b2a3ce06439f",
+    "level_id": "69e9579b-7875-4352-b33b-c20aea6c6c30",
+    "question_text": "What is the 'Object-Relational Impedance Mismatch'?",
+    "option_a": "When the programmer is tired",
+    "option_b": "The conceptual and technical difference between how data is represented in Object-Oriented code (objects) vs Relational Tables",
+    "option_c": "A hardware cable mismatch",
+    "option_d": "None of the above",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 45,
+    "explanation": "ORM libraries (like Hibernate or Prisma) bridge this gap but can introduce performance issues if not careful.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:51.151165"
+  },
+  {
+    "subject_name": "DBMS",
+    "order_index": 7,
+    "level_number": 4,
+    "id": "6e4fb7d9-61bf-43b0-a087-bf5d28e195a3",
+    "level_id": "69e9579b-7875-4352-b33b-c20aea6c6c30",
+    "question_text": "What is 'ARIES' algorithm in database recovery?",
+    "option_a": "A security scan from the cloud",
+    "option_b": "A sophisticated recovery algorithm based on 'Write-Ahead Logging' that repeats history, undoes uncommitted transactions, and handles multiple crashes during recovery",
+    "option_c": "A way to delete all logs after commit",
+    "option_d": "none of the above",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 60,
+    "explanation": "ARIES (Algorithm for Recovery and Isolation Exploiting Semantics) is implemented in many industrial databases.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:51.082766"
+  },
+  {
+    "subject_name": "DBMS",
+    "order_index": 7,
+    "level_number": 4,
+    "id": "70f0b4e8-2e84-4528-b9cc-6b2f9f1726cd",
+    "level_id": "69e9579b-7875-4352-b33b-c20aea6c6c30",
+    "question_text": "What is '5th Normal Form' (5NF) / Join-Project Normal Form?",
+    "option_a": "A high level of security",
+    "option_b": "A advanced normalization level that handles join dependencies, where a table cannot be reconstructed from several smaller tables without losing data integrity",
+    "option_c": "A way to backup the database",
+    "option_d": "None of the above",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 60,
+    "explanation": "5NF is rare in practice but theoretically important for multi-valued multi-table dependencies.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:51.12115"
+  },
+  {
+    "subject_name": "DBMS",
+    "order_index": 7,
+    "level_number": 4,
+    "id": "73cb9796-069c-41d6-8fba-07f5fa2415cc",
+    "level_id": "69e9579b-7875-4352-b33b-c20aea6c6c30",
+    "question_text": "What is 'Polyalphabetic Substitution' in the context of database column encryption?",
+    "option_a": "A type of database indexing",
+    "option_b": "An encryption technique that uses multiple substitution alphabets, making frequency analysis attacks much harder for attackers",
+    "option_c": "Using many fonts in SQL",
+    "option_d": "None of the above",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 45,
+    "explanation": "This is a classic cryptographic principle used in secure data storage.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:51.093424"
+  },
+  {
+    "subject_name": "DBMS",
+    "order_index": 7,
+    "level_number": 4,
+    "id": "754da10d-c14e-4f84-853b-2f4732970a34",
+    "level_id": "69e9579b-7875-4352-b33b-c20aea6c6c30",
+    "question_text": "What is 'Predicate Pushdown' in distributed query engines?",
+    "option_a": "Pushing the button for data",
+    "option_b": "Sending filtering logic (WHERE clauses) as close to the data source as possible to minimize the amount of data transferred over the network",
+    "option_c": "A way to delete database logs",
+    "option_d": "none of the above",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 60,
+    "explanation": "Predicate pushdown is critical for performance in systems like Spark or Hadoop.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:51.1803"
+  },
+  {
+    "subject_name": "DBMS",
+    "order_index": 7,
+    "level_number": 4,
+    "id": "7da397eb-ba23-4a31-b1d1-b1e3d2e4f96b",
+    "level_id": "69e9579b-7875-4352-b33b-c20aea6c6c30",
+    "question_text": "What is 'Bitmap Indexing' primarily used for?",
+    "option_a": "Storing photos in the database",
+    "option_b": "Indexing columns with low cardinality (few unique values, e.g., Gender, Marital Status) for highly efficient bitwise queries",
+    "option_c": "Speeding up primary key lookups",
+    "option_d": "None of the above",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 60,
+    "explanation": "Bitmap indexes are extremely space-efficient and fast for complex search filtering in data warehouses.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:51.058965"
+  },
+  {
+    "subject_name": "DBMS",
+    "order_index": 7,
+    "level_number": 4,
+    "id": "8c821be0-3524-481c-a3d6-96e1e1a7dc42",
+    "level_id": "69e9579b-7875-4352-b33b-c20aea6c6c30",
+    "question_text": "What is the 'CAP Theorem' in distributed systems?",
+    "option_a": "Consistency, Availability, and Partition Tolerance: You can only have two out of three in a distributed database when a network partition occurs",
+    "option_b": "Computers, Applications, and Programs must work together",
+    "option_c": "Cloud, APIs, and Parallelism are the keys to success",
+    "option_d": "None of the above",
+    "correct_options": [
+      "A"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 60,
+    "explanation": "CAP theorem highlights the unavoidable trade-offs in distributed data storage design.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:51.045855"
+  },
+  {
+    "subject_name": "DBMS",
+    "order_index": 7,
+    "level_number": 4,
+    "id": "912189c5-bbaa-488f-86a4-1af0c18a6761",
+    "level_id": "69e9579b-7875-4352-b33b-c20aea6c6c30",
+    "question_text": "What is 'Disaster Recovery' (DR) in database management?",
+    "option_a": "The computer breaking",
+    "option_b": "The technical process of restoring database service after a catastrophic event, usually involving failover to a georeplicated site",
+    "option_c": "A error in the code",
+    "option_d": "none of the above",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 45,
+    "explanation": "D/R recovery time objective (RTO) and recovery point objective (RPO) are key business metrics.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:51.206159"
+  },
+  {
+    "subject_name": "DBMS",
+    "order_index": 7,
+    "level_number": 4,
+    "id": "96710712-53f3-4528-881f-1660c06a6e99",
+    "level_id": "69e9579b-7875-4352-b33b-c20aea6c6c30",
+    "question_text": "What is the 'Write-Write Conflict' problem?",
+    "option_a": "Writing at night",
+    "option_b": "When two transactions attempt to update the same record at the same time, necessitating a resolution strategy",
+    "option_c": "Using two different pens for code",
+    "option_d": "none of the above",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 60,
+    "explanation": "Write-write conflicts are the hardest part of distributed multi-master synchronization.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:51.195779"
+  },
+  {
+    "subject_name": "DBMS",
+    "order_index": 7,
+    "level_number": 4,
+    "id": "98bb123d-2b1f-4f72-aeb6-41960bb3526c",
+    "level_id": "69e9579b-7875-4352-b33b-c20aea6c6c30",
+    "question_text": "How does 'MapReduce' handle massive data processing in a cluster?",
+    "option_a": "By using a large map of the world",
+    "option_b": "By dividing a large task into smaller units (Map), processing them in parallel on many nodes, and then combining the results (Reduce)",
+    "option_c": "By compressing the data",
+    "option_d": "None of the above",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 45,
+    "explanation": "MapReduce allows for distributed computation on Petabytes of data across thousands of machines.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:51.096602"
+  },
+  {
+    "subject_name": "DBMS",
+    "order_index": 7,
+    "level_number": 4,
+    "id": "9fef8106-a83d-4f5f-b749-d9e23b22f90b",
+    "level_id": "69e9579b-7875-4352-b33b-c20aea6c6c30",
+    "question_text": "In Vector Databases, what is 'HNSW' (Hierarchical Navigable Small World)?",
+    "option_a": "A map of the whole world",
+    "option_b": "A state-of-the-art graph-based algorithm for Approximate Nearest Neighbor (ANN) search, providing sub-linear search time in high-dimensional spaces",
+    "option_c": "A way to encrypt passwords",
+    "option_d": "None of the above",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 60,
+    "explanation": "HNSW is one of the most popular algorithms for implementing fast RAG (Retrieval-Augmented Generation) in AI apps.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:51.133139"
+  },
+  {
+    "subject_name": "DBMS",
+    "order_index": 7,
+    "level_number": 4,
+    "id": "a08464af-71df-4f78-b28d-8385dd60a061",
+    "level_id": "69e9579b-7875-4352-b33b-c20aea6c6c30",
+    "question_text": "What is a 'JSONB' data type in Postgres?",
+    "option_a": "A JSON file that is blue",
+    "option_b": "A binary representation of JSON that is pre-parsed and can be indexed, making it much faster for querying than plain JSON text",
+    "option_c": "A way to encrypt data",
+    "option_d": "None of the above",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 40,
+    "explanation": "JSONB bridges the gap between relational and document-oriented databases.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:51.172517"
+  },
+  {
+    "subject_name": "DBMS",
+    "order_index": 7,
+    "level_number": 4,
+    "id": "a21e828b-402f-4be1-9306-9ae31f1de3fc",
+    "level_id": "69e9579b-7875-4352-b33b-c20aea6c6c30",
+    "question_text": "What is 'Database Hardening'?",
+    "option_a": "Freezing the server with liquid nitrogen",
+    "option_b": "A series of actions (like disabling unused features, changing default accounts, and encrypting connections) to reduce the attack surface of the DB instance",
+    "option_c": "Adding more RAM to the computer",
+    "option_d": "none of the above",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 45,
+    "explanation": "Hardening is a critical step before putting a database into production on the internet.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:51.147771"
+  },
+  {
+    "subject_name": "DBMS",
+    "order_index": 7,
+    "level_number": 4,
+    "id": "a84a6679-0e20-41b8-89ad-2b41c0cdd556",
+    "level_id": "69e9579b-7875-4352-b33b-c20aea6c6c30",
+    "question_text": "What is 'Database Grooming' (Vacuuming)?",
+    "option_a": "Cleaning the database with soap",
+    "option_b": "The process of reclaiming space from deleted rows and updating statistics to keep the database running efficiently",
+    "option_c": "Replacing the hard drive",
+    "option_d": "none of the above",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 30,
+    "explanation": "In MVCC systems (like Postgres), 'Vacuuming' is essential to prevent 'bloat' and maintain speed.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:51.175942"
+  },
+  {
+    "subject_name": "DBMS",
+    "order_index": 7,
+    "level_number": 4,
+    "id": "acb60e94-3baf-4771-a419-3711d012c68f",
+    "level_id": "69e9579b-7875-4352-b33b-c20aea6c6c30",
+    "question_text": "How does 'OLAP' differ from 'OLTP'?",
+    "option_a": "OLAP is for daily sales (short queries); OLTP is for long-term reports (long queries)",
+    "option_b": "OLTP is for transaction processing (many short writes/reads); OLAP is for analytical processing (complex aggregate queries on historical data)",
+    "option_c": "They are the same",
+    "option_d": "None of the above",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 45,
+    "explanation": "OLTP optimizes for operational speed; OLAP optimizes for deep insightful analysis.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:51.063642"
+  },
+  {
+    "subject_name": "DBMS",
+    "order_index": 7,
+    "level_number": 4,
+    "id": "ad07c3ef-ce56-4d72-86da-483a8e729a0e",
+    "level_id": "69e9579b-7875-4352-b33b-c20aea6c6c30",
+    "question_text": "What is 'Join Reordering' in a query optimizer?",
+    "option_a": "Sorting the columns by name",
+    "option_b": "A complex task of finding the sequence of joins (e.g., (A⨝B)⨝C vs A⨝(B⨝C)) that results in the minimum total disk reads",
+    "option_c": "Deleting unused tables from a join",
+    "option_d": "none of the above",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 60,
+    "explanation": "The difference between join orders can mean the difference between a 1-second query and a 1-hour query.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:51.210352"
+  },
+  {
+    "subject_name": "DBMS",
+    "order_index": 7,
+    "level_number": 4,
+    "id": "af787f89-8481-4f69-9d2b-d4ede32b902e",
+    "level_id": "69e9579b-7875-4352-b33b-c20aea6c6c30",
+    "question_text": "What is an 'R-Tree' primarily used for?",
+    "option_a": "Sorting text",
+    "option_b": "Indexing spatial and geographic data (points, polygons, lines) for proximity queries",
+    "option_c": "Storing family trees",
+    "option_d": "None of the above",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 45,
+    "explanation": "R-Trees allow you to find 'all coffee shops within 1km' very quickly.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:51.124584"
+  },
+  {
+    "subject_name": "DBMS",
+    "order_index": 7,
+    "level_number": 4,
+    "id": "b27d9924-ece9-4af8-8d2e-d8c4f4ecd4bc",
+    "level_id": "69e9579b-7875-4352-b33b-c20aea6c6c30",
+    "question_text": "What is 'Quorum' in distributed consistency models (R+W > N)?",
+    "option_a": "The maximum number of users",
+    "option_b": "A configuration where the number of successful reads (R) and writes (W) plus the total replicas (N) ensure you always read the latest data",
+    "option_c": "A tool to delete logs",
+    "option_d": "None of the above",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 60,
+    "explanation": "Quorum-based systems allow you to tune for either higher read speed or higher write consistency.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:51.137037"
+  },
+  {
+    "subject_name": "DBMS",
+    "order_index": 7,
+    "level_number": 4,
+    "id": "b9a2eeca-75f0-4da4-b33c-a0286f3c8acb",
+    "level_id": "69e9579b-7875-4352-b33b-c20aea6c6c30",
+    "question_text": "What is 'Distributed Deadlock Detection' via a Global Wait-for Graph?",
+    "option_a": "Asking every user to wait",
+    "option_b": "Maintaining a graph representing all dependencies across all nodes to find and resolve cycles that span multiple machines",
+    "option_c": "Deleting all transactions and starting over",
+    "option_d": "none of the above",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 60,
+    "explanation": "Global deadlock occurs when T1 on Site A waits for T2, and T2 on Site B waits for T1.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:51.104271"
+  },
+  {
+    "subject_name": "DBMS",
+    "order_index": 7,
+    "level_number": 4,
+    "id": "bccda9c5-a4f8-4346-93f4-03e258022090",
+    "level_id": "69e9579b-7875-4352-b33b-c20aea6c6c30",
+    "question_text": "What characterizes 'Optimistic Concurrency Control' (OCC)?",
+    "option_a": "Hoping the computer won't crash",
+    "option_b": "Checking for conflicts only at the end (commit) of a transaction rather than locking data up front, assuming conflicts are rare (optimism)",
+    "option_c": "Always using a password",
+    "option_d": "none of the above",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 60,
+    "explanation": "OCC is efficient for high-scale systems where most transactions don't touch the same data rows.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:51.222617"
+  },
+  {
+    "subject_name": "DBMS",
+    "order_index": 7,
+    "level_number": 4,
+    "id": "be0215bc-828e-42f1-96e2-c1a57481b41d",
+    "level_id": "69e9579b-7875-4352-b33b-c20aea6c6c30",
+    "question_text": "What is a 'Business Rule' in database constraints?",
+    "option_a": "A law for the economy",
+    "option_b": "A complex constraint that defines specific data logic (e.g., 'Total balance cannot be less than zero') that is often enforced via triggers or stored procedures",
+    "option_c": "A rule for the boss",
+    "option_d": "None of the above",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 60,
+    "explanation": "DBMS-enforced business rules are more reliable than application-level checks which can be bypassed via other tools.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:51.168742"
+  },
+  {
+    "subject_name": "DBMS",
+    "order_index": 7,
+    "level_number": 4,
+    "id": "c1a8aa60-1d5f-418f-a8fc-e76d3c4af0b7",
+    "level_id": "69e9579b-7875-4352-b33b-c20aea6c6c30",
+    "question_text": "What is 'Saga Pattern' for long-running transactions?",
+    "option_a": "A very long story about data",
+    "option_b": "A sequence of local transactions where each one updates the DB and publishes an event; if one fails, 'compensating' transactions are run to undo previous steps",
+    "option_c": "Deleting the database and starting over",
+    "option_d": "none of the above",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 60,
+    "explanation": "Sagas are the standard for maintaining 'eventual consistency' in microservices where ACID 2PC is too expensive.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:51.202798"
+  },
+  {
+    "subject_name": "DBMS",
+    "order_index": 7,
+    "level_number": 4,
+    "id": "c2c7dc29-ca19-4c67-ac6e-9c72ffc9a580",
+    "level_id": "69e9579b-7875-4352-b33b-c20aea6c6c30",
+    "question_text": "What is the primary role of the 'Two-Phase Commit' (2PC) protocol?",
+    "option_a": "To commit the data twice",
+    "option_b": "To ensure atomicity in distributed transactions by having all participating nodes agree to either commit or abort the transaction together",
+    "option_c": "To backup the database to two different clouds",
+    "option_d": "None of the above",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 60,
+    "explanation": "2PC involves a coordinator and participants in 'Prepare' and 'Commit' phases.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:51.041168"
+  },
+  {
+    "subject_name": "DBMS",
+    "order_index": 7,
+    "level_number": 4,
+    "id": "d5225de8-8e2a-4b0d-9531-f51bdd2c0507",
+    "level_id": "69e9579b-7875-4352-b33b-c20aea6c6c30",
+    "question_text": "What is an 'Inverted Index' used for most commonly?",
+    "option_a": "Sorting data backwards",
+    "option_b": "Full-text search, where it maps words to the documents (or rows) where they appear",
+    "option_c": "Indexing the primary key",
+    "option_d": "None of the above",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 60,
+    "explanation": "Inverted index (used in Elasticsearch) allows for lightning-fast keyword search across large text corpora.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:51.11451"
+  },
+  {
+    "subject_name": "DBMS",
+    "order_index": 7,
+    "level_number": 4,
+    "id": "d7bffb40-d7af-412e-9af7-2dfb27b370c6",
+    "level_id": "69e9579b-7875-4352-b33b-c20aea6c6c30",
+    "question_text": "What is a 'Vector Database' primarily used for in modern AI applications?",
+    "option_a": "Storing mathematical formulas",
+    "option_b": "Storing and performing similarity search on high-dimensional vectors (embeddings) generated by Large Language Models",
+    "option_c": "Calculating physics vectors",
+    "option_d": "none of the above",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 45,
+    "explanation": "Vector databases (like Pinecone, Milvus) empower AI with 'long-term memory' via semantic search.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:51.079348"
+  },
+  {
+    "subject_name": "DBMS",
+    "order_index": 7,
+    "level_number": 4,
+    "id": "e16d2cba-4b38-429e-b19b-a761f3680da9",
+    "level_id": "69e9579b-7875-4352-b33b-c20aea6c6c30",
+    "question_text": "What characterizes a 'Snowflake Schema' compared to a 'Star Schema'?",
+    "option_a": "It looks like a snow flake",
+    "option_b": "Dimension tables are normalized into multiple related tables, whereas a Star Schema uses single large denormalized dimension tables",
+    "option_c": "There is no difference",
+    "option_d": "None of the above",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 45,
+    "explanation": "Snowflake schema saves space through normalization but requires more complex joins.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:51.086663"
+  },
+  {
+    "subject_name": "DBMS",
+    "order_index": 7,
+    "level_number": 4,
+    "id": "eaed7bae-2942-4c18-9dac-6b648ace4e22",
+    "level_id": "69e9579b-7875-4352-b33b-c20aea6c6c30",
+    "question_text": "What access pattern suggests promoting an archived object to hot storage?",
+    "option_a": "Scheduled expiration tomorrow with no reads",
+    "option_b": "Frequent latency-sensitive reads",
+    "option_c": "No access for years",
+    "option_d": "Only annual compliance retention",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 45,
+    "explanation": "Frequent retrieval and latency requirements favor hot storage.",
+    "source": "original",
+    "created_at": "2026-05-27T10:21:51.19176"
+  },
+  {
+    "subject_name": "DBMS",
+    "order_index": 7,
+    "level_number": 4,
+    "id": "eb455b8d-3753-4143-966a-c613bf9c46ad",
+    "level_id": "69e9579b-7875-4352-b33b-c20aea6c6c30",
+    "question_text": "What is 'Row-Level Security' (RLS)?",
+    "option_a": "Locking the whole table",
+    "option_b": "A security feature that restricts which rows a user can see based on their identity or a boolean condition (e.g., 'manager can only see their department')",
+    "option_c": "Encryption for only one row",
+    "option_d": "none of the above",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 45,
+    "explanation": "RLS allows building multi-tenant applications securely at the database level.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:51.184242"
+  },
+  {
+    "subject_name": "DBMS",
+    "order_index": 7,
+    "level_number": 4,
+    "id": "eebeb488-66d2-4990-a769-398088248ade",
+    "level_id": "69e9579b-7875-4352-b33b-c20aea6c6c30",
+    "question_text": "What is the 'Lambda Architecture' in data engineering?",
+    "option_a": "A high-speed networking cable",
+    "option_b": "A design pattern that processes massive amounts of data using both a batch layer (high accuracy) and a speed layer (low latency) for real-time analysis",
+    "option_c": "An encryption standard",
+    "option_d": "None of the above",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 60,
+    "explanation": "Lambda architecture attempts to provide the best of both worlds: robust history and near-real-time insights.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:51.144031"
+  },
+  {
+    "subject_name": "DBMS",
+    "order_index": 7,
+    "level_number": 4,
+    "id": "f4a78dc4-4590-416b-a389-22895cfb31f0",
+    "level_id": "69e9579b-7875-4352-b33b-c20aea6c6c30",
+    "question_text": "What is a 'Data Lakehouse'?",
+    "option_a": "A house for data",
+    "option_b": "A modern architecture that combines the flexible storage of a Data Lake with the management and performance of a Data Warehouse",
+    "option_c": "A floating server on water",
+    "option_d": "none of the above",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 45,
+    "explanation": "Data lakehouses (like Databricks) allow for both AI/ML exploration and structured reporting in one place.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:51.199185"
+  },
+  {
+    "subject_name": "DBMS",
+    "order_index": 7,
+    "level_number": 4,
+    "id": "f5124cbb-311b-4e93-80ac-fde8a80c30f1",
+    "level_id": "69e9579b-7875-4352-b33b-c20aea6c6c30",
+    "question_text": "What is 'Cardinality Estimation' in query optimization?",
+    "option_a": "Counting the stars",
+    "option_b": "The process of predicting how many rows will be returned by various parts of a query plan, allowing for accurate cost prediction",
+    "option_c": "A way to delete database logs",
+    "option_d": "none of the above",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 60,
+    "explanation": "Poor cardinality estimates (due to outdated statistics) lead to the engine picking extremely slow query plans.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:51.158316"
+  },
+  {
+    "subject_name": "DBMS",
+    "order_index": 7,
+    "level_number": 4,
+    "id": "f6f0ce2e-0d5f-4b17-9b5c-8466278249dc",
+    "level_id": "69e9579b-7875-4352-b33b-c20aea6c6c30",
+    "question_text": "What is a 'Document Store' (like MongoDB) database?",
+    "option_a": "A system to store PDF files only",
+    "option_b": "A NoSQL database that stores data in flexible semi-structured JSON or BSON documents, allowing for dynamic schemas",
+    "option_c": "A way to backup MS Word documents",
+    "option_d": "None of the above",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 45,
+    "explanation": "Document stores are preferred for fast prototyping and hierarchical data that changes often.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:51.140455"
+  }
+]

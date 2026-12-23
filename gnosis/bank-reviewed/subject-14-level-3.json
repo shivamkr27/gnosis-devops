@@ -1,0 +1,1010 @@
+[
+  {
+    "subject_name": "Java Development",
+    "order_index": 14,
+    "level_number": 3,
+    "id": "05036d72-04c7-4a05-b9ba-07f4d9b2857d",
+    "level_id": "828c9603-a790-4679-afd9-c97ba74cee31",
+    "question_text": "What is a 'Wildcard' with 'Lower Bound' in Generics?",
+    "option_a": "<? extends T>",
+    "option_b": "<? super T>",
+    "option_c": "<T extends Class>",
+    "option_d": "<T super Class>",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 30,
+    "explanation": "The 'super' keyword establishes a lower bound (T or any superclass of T).",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:56.927871"
+  },
+  {
+    "subject_name": "Java Development",
+    "order_index": 14,
+    "level_number": 3,
+    "id": "10b40ab1-870d-4ef5-873c-370f4ae35c68",
+    "level_id": "828c9603-a790-4679-afd9-c97ba74cee31",
+    "question_text": "Which method is used to add an element to an ArrayList?",
+    "option_a": "insert()",
+    "option_b": "add()",
+    "option_c": "put()",
+    "option_d": "append()",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "easy",
+    "timer_seconds": 20,
+    "explanation": "The 'add()' method is used across most Collection implementations to add elements.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:56.870426"
+  },
+  {
+    "subject_name": "Java Development",
+    "order_index": 14,
+    "level_number": 3,
+    "id": "1d2f6ad1-be5d-406f-b08b-838e15e06d4a",
+    "level_id": "828c9603-a790-4679-afd9-c97ba74cee31",
+    "question_text": "Which principle is key to a good HashMap implementation?",
+    "option_a": "A hashCode method that distributes keys uniformly across buckets",
+    "option_b": "An equals method that always returns true",
+    "option_c": "Using a very small load factor to save memory",
+    "option_d": "Avoiding null values",
+    "correct_options": [
+      "A"
+    ],
+    "question_type": "core_concept",
+    "timer_seconds": 30,
+    "explanation": "Uniform distribution minimizes collisions, keeping the average access time close to O(1).",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:57.040235"
+  },
+  {
+    "subject_name": "Java Development",
+    "order_index": 14,
+    "level_number": 3,
+    "id": "1f046091-2104-474d-826d-bb46c11c3482",
+    "level_id": "828c9603-a790-4679-afd9-c97ba74cee31",
+    "question_text": "What happens if you use a primitive type (like int) directly in a Generic collection?",
+    "option_a": "It works perfectly",
+    "option_b": "Compiler error; only Reference types are allowed",
+    "option_c": "JVM converts it to binary",
+    "option_d": "It is stored as a String",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 20,
+    "explanation": "Generics only support Reference types (Objects). Auto-boxing allows us to use 'int' in an 'ArrayList<Integer>', but not 'ArrayList<int>'.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:56.900756"
+  },
+  {
+    "subject_name": "Java Development",
+    "order_index": 14,
+    "level_number": 3,
+    "id": "347e102b-6ffa-4195-91ca-0b1481cd2f96",
+    "level_id": "828c9603-a790-4679-afd9-c97ba74cee31",
+    "question_text": "Which collection allows duplicate elements?",
+    "option_a": "Set",
+    "option_b": "List",
+    "option_c": "SortedSet",
+    "option_d": "Map (Keys)",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "easy",
+    "timer_seconds": 20,
+    "explanation": "Lists (like ArrayList, LinkedList) are ordered collections that allow duplicate elements.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:56.855586"
+  },
+  {
+    "subject_name": "Java Development",
+    "order_index": 14,
+    "level_number": 3,
+    "id": "362ffc7a-66b5-4689-b72d-3d9f33d64ecc",
+    "level_id": "828c9603-a790-4679-afd9-c97ba74cee31",
+    "question_text": "Which of these classes implement the List interface?",
+    "option_a": "ArrayList",
+    "option_b": "Vector",
+    "option_c": "HashSet",
+    "option_d": "Stack",
+    "correct_options": [
+      "A",
+      "B",
+      "D"
+    ],
+    "question_type": "multi_correct",
+    "timer_seconds": 20,
+    "explanation": "ArrayList, Vector, and Stack are all part of the List hierarchy. HashSet is a Set.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:56.914355"
+  },
+  {
+    "subject_name": "Java Development",
+    "order_index": 14,
+    "level_number": 3,
+    "id": "38dc6cdd-f664-405a-9644-6550cb9250c6",
+    "level_id": "828c9603-a790-4679-afd9-c97ba74cee31",
+    "question_text": "Which Map implementation allows null keys and null values?",
+    "option_a": "Hashtable",
+    "option_b": "TreeMap",
+    "option_c": "HashMap",
+    "option_d": "ConcurrentHashMap",
+    "correct_options": [
+      "C"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 20,
+    "explanation": "HashMap allows one null key and multiple null values. Hashtable and ConcurrentHashMap do not allow nulls.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:56.89722"
+  },
+  {
+    "subject_name": "Java Development",
+    "order_index": 14,
+    "level_number": 3,
+    "id": "38fa0cab-26e3-4ebf-8ee4-b09db9d000a8",
+    "level_id": "828c9603-a790-4679-afd9-c97ba74cee31",
+    "question_text": "In a HashMap, if two different objects have the same hashCode but are not equal, how are they stored?",
+    "option_a": "The second object replaces the first",
+    "option_b": "They are stored in the same bucket using a linked list or tree (Collision)",
+    "option_c": "An exception is thrown",
+    "option_d": "The hashCode is recalculated until it is unique",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 30,
+    "explanation": "This is hash collision. HashMap handles this by chaining (linked list) or treeification (Red-Black tree) within the bucket.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:56.931238"
+  },
+  {
+    "subject_name": "Java Development",
+    "order_index": 14,
+    "level_number": 3,
+    "id": "43d1ae14-1cc3-4ce8-a995-1583eab17bdc",
+    "level_id": "828c9603-a790-4679-afd9-c97ba74cee31",
+    "question_text": "Which interface is the root of the Collections hierarchy?",
+    "option_a": "Collection",
+    "option_b": "List",
+    "option_c": "Map",
+    "option_d": "Set",
+    "correct_options": [
+      "A"
+    ],
+    "question_type": "easy",
+    "timer_seconds": 20,
+    "explanation": "The 'Collection' interface is the root interface in the collections hierarchy, though Map is often considered part of the framework but doesn't inherit from Collection.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:56.851609"
+  },
+  {
+    "subject_name": "Java Development",
+    "order_index": 14,
+    "level_number": 3,
+    "id": "51077578-fda9-4a54-ac44-2a2651d58b3e",
+    "level_id": "828c9603-a790-4679-afd9-c97ba74cee31",
+    "question_text": "What is the difference between Comparable and Comparator?",
+    "option_a": "Comparable provides internal sorting; Comparator provides external sorting",
+    "option_b": "Comparable is in java.util; Comparator is in java.lang",
+    "option_c": "Comparable uses compareTo(); Comparator uses compare()",
+    "option_d": "Both A and C",
+    "correct_options": [
+      "D"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 30,
+    "explanation": "Comparable defines natural order inside the class; Comparator creates separate sorting logic (useful for multiple sort criteria or sorting classes you don't own).",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:56.924721"
+  },
+  {
+    "subject_name": "Java Development",
+    "order_index": 14,
+    "level_number": 3,
+    "id": "5359419f-d1da-4261-aa84-3d97fe78ef18",
+    "level_id": "828c9603-a790-4679-afd9-c97ba74cee31",
+    "question_text": "What happens when 'List<?> genericList = new ArrayList<String>(); genericList.add('test');' is compiled?",
+    "option_a": "Works fine",
+    "option_b": "Compile time error",
+    "option_c": "Warning",
+    "option_d": "ClassCastException at runtime",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "tricky",
+    "timer_seconds": 30,
+    "explanation": "You cannot add anything (except null) to a collection with a wildcard (?) because the compiler cannot guarantee the specific type of the list.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:56.995897"
+  },
+  {
+    "subject_name": "Java Development",
+    "order_index": 14,
+    "level_number": 3,
+    "id": "59ea803d-15cd-48e7-a5d9-a92cbb423624",
+    "level_id": "828c9603-a790-4679-afd9-c97ba74cee31",
+    "question_text": "What represents the 'contract' for sorting in Java?",
+    "option_a": "The equals() and hashCode() rule",
+    "option_b": "The Comparable and Comparator interfaces",
+    "option_c": "The for-each loop",
+    "option_d": "The static sorting script",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "core_concept",
+    "timer_seconds": 30,
+    "explanation": "These interfaces provide the standardization for comparing and ordering objects.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:57.054117"
+  },
+  {
+    "subject_name": "Java Development",
+    "order_index": 14,
+    "level_number": 3,
+    "id": "61e92e6e-8d22-4b8a-af31-de16348ba94b",
+    "level_id": "828c9603-a790-4679-afd9-c97ba74cee31",
+    "question_text": "What is 'Iteration' in the context of Collections?",
+    "option_a": "Redefining a collection recursively",
+    "option_b": "Accessing elements of a collection one by one",
+    "option_c": "Converting a collection to an array",
+    "option_d": "Deleting every second element",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "core_concept",
+    "timer_seconds": 30,
+    "explanation": "Iteration allows for processing each member of a collection sequentially.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:57.047608"
+  },
+  {
+    "subject_name": "Java Development",
+    "order_index": 14,
+    "level_number": 3,
+    "id": "66b2d677-e95f-4046-8d98-41a1fabf0add",
+    "level_id": "828c9603-a790-4679-afd9-c97ba74cee31",
+    "question_text": "Can a class implement both Comparable and have multiple Comparators?",
+    "option_a": "No, only one sorting strategy allowed",
+    "option_b": "Yes, natural order via Comparable and custom orders via Comparators",
+    "option_c": "Only if one is static",
+    "option_d": "Comparable is deprecated",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "tricky",
+    "timer_seconds": 30,
+    "explanation": "You can provide a 'natural' sort (e.g., ID) inside the class, and offer various Comparator instances (e.g., by Name, by Date) for other use cases.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:56.982458"
+  },
+  {
+    "subject_name": "Java Development",
+    "order_index": 14,
+    "level_number": 3,
+    "id": "694516d5-298f-4e6b-93ea-2318a9607faf",
+    "level_id": "828c9603-a790-4679-afd9-c97ba74cee31",
+    "question_text": "What is 'Type Erasure' in Java Generics?",
+    "option_a": "Manual removal of generic types by the developer",
+    "option_b": "The process where the compiler removes all type parameters and replaces them with their bounds or Object",
+    "option_c": "A runtime feature that prevents type casting",
+    "option_d": "A bug in older JVM versions",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 30,
+    "explanation": "Generics are implemented via erasure to maintain backward compatibility with non-generic code. Runtime code has no knowledge of the specific type.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:56.921471"
+  },
+  {
+    "subject_name": "Java Development",
+    "order_index": 14,
+    "level_number": 3,
+    "id": "6a5f8894-d049-47cc-addf-438150439727",
+    "level_id": "828c9603-a790-4679-afd9-c97ba74cee31",
+    "question_text": "What is the difference between 'fail-fast' and 'fail-safe' iterators?",
+    "option_a": "Fail-fast throws Exception on concurrent change; Fail-safe works on a copy",
+    "option_b": "Fail-safe is faster than fail-fast",
+    "option_c": "ArrayList uses fail-safe",
+    "option_d": "CopyOnWriteArrayList uses fail-fast",
+    "correct_options": [
+      "A"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 30,
+    "explanation": "Fail-fast (standard collections) throws ConcurrentModificationException. Fail-safe (concurrent collections) avoids this by iterating over a snapshot.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:56.934454"
+  },
+  {
+    "subject_name": "Java Development",
+    "order_index": 14,
+    "level_number": 3,
+    "id": "6d267a06-9c0a-47e6-ae82-4ea324ffbf37",
+    "level_id": "828c9603-a790-4679-afd9-c97ba74cee31",
+    "question_text": "Which method do you use to remove all elements from a collection?",
+    "option_a": "removeAll()",
+    "option_b": "clear()",
+    "option_c": "delete()",
+    "option_d": "reset()",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 20,
+    "explanation": "'clear()' removes all elements. 'removeAll()' takes another collection as a parameter.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:56.889891"
+  },
+  {
+    "subject_name": "Java Development",
+    "order_index": 14,
+    "level_number": 3,
+    "id": "772c6c9f-812b-454c-8d54-5eae9f16f297",
+    "level_id": "828c9603-a790-4679-afd9-c97ba74cee31",
+    "question_text": "What is 'Load Factor' in HashMap?",
+    "option_a": "Number of items currently in the map",
+    "option_b": "Measure that decides when to increase the capacity (resize) of the hash map",
+    "option_c": "Maximum size of a single bucket",
+    "option_d": "Time taken to calculate hash code",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 30,
+    "explanation": "The default is 0.75. When 75% of the buckets are filled, the map's capacity is doubled.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:56.94575"
+  },
+  {
+    "subject_name": "Java Development",
+    "order_index": 14,
+    "level_number": 3,
+    "id": "79d6c944-1fda-4b8f-a349-681e0230c962",
+    "level_id": "828c9603-a790-4679-afd9-c97ba74cee31",
+    "question_text": "Which Iterator method is safe to use for removing elements while iterating?",
+    "option_a": "List.remove()",
+    "option_b": "Collection.remove()",
+    "option_c": "Iterator.remove()",
+    "option_d": "System.arraycopy()",
+    "correct_options": [
+      "C"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 20,
+    "explanation": "Calling collection.remove() while iterating leads to ConcurrentModificationException. The Iterator's own remove() method is safe.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:56.904085"
+  },
+  {
+    "subject_name": "Java Development",
+    "order_index": 14,
+    "level_number": 3,
+    "id": "7e83fd2e-fcaa-431e-86c4-4a6e133e1dc2",
+    "level_id": "828c9603-a790-4679-afd9-c97ba74cee31",
+    "question_text": "What does the diamond operator '<>' do in Generics?",
+    "option_a": "Declares a new type",
+    "option_b": "Allows compiler to infer type arguments from the context",
+    "option_c": "Generates random types",
+    "option_d": "Deletes generic information",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "easy",
+    "timer_seconds": 20,
+    "explanation": "Introduced in Java 7, '<>' allows you to omit type arguments during instantiation if they can be inferred.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:56.866597"
+  },
+  {
+    "subject_name": "Java Development",
+    "order_index": 14,
+    "level_number": 3,
+    "id": "91329754-f859-48ba-891c-a0b41f900ccf",
+    "level_id": "828c9603-a790-4679-afd9-c97ba74cee31",
+    "question_text": "Which statements about HashSet are true?",
+    "option_a": "It uses HashMap internally to store elements",
+    "option_b": "It maintains the order of elements",
+    "option_c": "It allows a single null element",
+    "option_d": "Performance is independent of number of buckets",
+    "correct_options": [
+      "A",
+      "C"
+    ],
+    "question_type": "multi_correct",
+    "timer_seconds": 30,
+    "explanation": "HashSet is a wrapper around HashMap (the element is the key, a dummy object is the value). It is un-ordered.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:57.015154"
+  },
+  {
+    "subject_name": "Java Development",
+    "order_index": 14,
+    "level_number": 3,
+    "id": "92e7b7e4-f3f2-433a-aba9-369a167b30b9",
+    "level_id": "828c9603-a790-4679-afd9-c97ba74cee31",
+    "question_text": "Which collection does not allow duplicate elements?",
+    "option_a": "ArrayList",
+    "option_b": "LinkedList",
+    "option_c": "Stack",
+    "option_d": "HashSet",
+    "correct_options": [
+      "D"
+    ],
+    "question_type": "easy",
+    "timer_seconds": 20,
+    "explanation": "Sets (like HashSet, TreeSet) do not allow duplicate elements based on equals() and hashCode().",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:56.859325"
+  },
+  {
+    "subject_name": "Java Development",
+    "order_index": 14,
+    "level_number": 3,
+    "id": "98b5435d-2583-46af-9a39-c62c59fb9da3",
+    "level_id": "828c9603-a790-4679-afd9-c97ba74cee31",
+    "question_text": "What is the importance of Immutable objects as keys in a Map?",
+    "option_a": "They ensure the hashCode stays consistent throughout the life of the map",
+    "option_b": "They prevent the value from being modified",
+    "option_c": "They use less heap space",
+    "option_d": "JVM can optimize their lookup frequency",
+    "correct_options": [
+      "A"
+    ],
+    "question_type": "core_concept",
+    "timer_seconds": 30,
+    "explanation": "If a key's state changes, its hashCode might change, making the element 'lost' in the wrong bucket.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:57.07153"
+  },
+  {
+    "subject_name": "Java Development",
+    "order_index": 14,
+    "level_number": 3,
+    "id": "9dd7564e-9924-4241-aa92-e5592e6300f5",
+    "level_id": "828c9603-a790-4679-afd9-c97ba74cee31",
+    "question_text": "Which interface represents a First-In-First-Out (FIFO) data structure?",
+    "option_a": "Stack",
+    "option_b": "Queue",
+    "option_c": "Map",
+    "option_d": "SortedSet",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "easy",
+    "timer_seconds": 20,
+    "explanation": "Queue is designed for holding elements prior to processing in a FIFO manner.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:56.883568"
+  },
+  {
+    "subject_name": "Java Development",
+    "order_index": 14,
+    "level_number": 3,
+    "id": "a0c815ce-c1fa-47e2-bd2e-6197b065737f",
+    "level_id": "828c9603-a790-4679-afd9-c97ba74cee31",
+    "question_text": "Which methods are essential for objects used as keys in a HashMap?",
+    "option_a": "equals()",
+    "option_b": "toString()",
+    "option_c": "hashCode()",
+    "option_d": "clone()",
+    "correct_options": [
+      "A",
+      "C"
+    ],
+    "question_type": "multi_correct",
+    "timer_seconds": 30,
+    "explanation": "HashMap relies on hashCode() for bucket placement and equals() for finding the exact match within a bucket.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:56.952594"
+  },
+  {
+    "subject_name": "Java Development",
+    "order_index": 14,
+    "level_number": 3,
+    "id": "a1a3ab69-142a-40e0-8313-f038547728df",
+    "level_id": "828c9603-a790-4679-afd9-c97ba74cee31",
+    "question_text": "What does 'PECS' stand for in Generics?",
+    "option_a": "Parameter Entry, Class Search",
+    "option_b": "Producer Extends, Consumer Super",
+    "option_c": "Public Entry, Constant Static",
+    "option_d": "Parent Extends, Child Super",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 30,
+    "explanation": "Use 'extends' when you want to read from a generic collection (Producer); use 'super' when you want to write into it (Consumer).",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:56.941968"
+  },
+  {
+    "subject_name": "Java Development",
+    "order_index": 14,
+    "level_number": 3,
+    "id": "a6fa3669-0069-48f6-bcea-260fe7d7c439",
+    "level_id": "828c9603-a790-4679-afd9-c97ba74cee31",
+    "question_text": "Which of these are valid generic method signatures?",
+    "option_a": "public <T> T show(T t)",
+    "option_b": "public T show(T t)",
+    "option_c": "public <K, V> void display(K k, V v)",
+    "option_d": "public <?> void display(? x)",
+    "correct_options": [
+      "A",
+      "C"
+    ],
+    "question_type": "multi_correct",
+    "timer_seconds": 30,
+    "explanation": "Generic type parameters must be declared before the return type. Wildcards cannot be used in method type parameter declarations.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:57.020874"
+  },
+  {
+    "subject_name": "Java Development",
+    "order_index": 14,
+    "level_number": 3,
+    "id": "a9870b23-a6ee-4fe8-b35b-e9ead1f52483",
+    "level_id": "828c9603-a790-4679-afd9-c97ba74cee31",
+    "question_text": "What is the difference between ArrayList and LinkedList?",
+    "option_a": "ArrayList is faster for insertions in the middle",
+    "option_b": "LinkedList is faster for random access",
+    "option_c": "ArrayList is backed by an array, LinkedList by a doubly-linked list",
+    "option_d": "LinkedList uses less memory",
+    "correct_options": [
+      "C"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 20,
+    "explanation": "ArrayList uses a dynamic array (faster search); LinkedList uses pointers (faster middle insertion).",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:56.886559"
+  },
+  {
+    "subject_name": "Java Development",
+    "order_index": 14,
+    "level_number": 3,
+    "id": "aecb251e-40c1-4611-beff-812d1796e760",
+    "level_id": "828c9603-a790-4679-afd9-c97ba74cee31",
+    "question_text": "Which method is used to retrieve an element from a specific index in a List?",
+    "option_a": "fetch()",
+    "option_b": "get()",
+    "option_c": "read()",
+    "option_d": "element()",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "easy",
+    "timer_seconds": 20,
+    "explanation": "The 'get(int index)' method allows indexed access to List elements.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:56.876909"
+  },
+  {
+    "subject_name": "Java Development",
+    "order_index": 14,
+    "level_number": 3,
+    "id": "afac2f70-ca69-46cc-bce6-a92871f8f088",
+    "level_id": "828c9603-a790-4679-afd9-c97ba74cee31",
+    "question_text": "Which interface is used to traverse a collection in both directions?",
+    "option_a": "Iterator",
+    "option_b": "ListIterator",
+    "option_c": "Enumerate",
+    "option_d": "Stream",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "tricky",
+    "timer_seconds": 30,
+    "explanation": "ListIterator extends Iterator and adds hasPrevious() and previous() for bi-directional traversal (available only for Lists).",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:57.005645"
+  },
+  {
+    "subject_name": "Java Development",
+    "order_index": 14,
+    "level_number": 3,
+    "id": "b1b0b39c-0897-44fa-9b3d-48399af15f76",
+    "level_id": "828c9603-a790-4679-afd9-c97ba74cee31",
+    "question_text": "Which class implements the Map interface and maintains insertion order?",
+    "option_a": "HashMap",
+    "option_b": "TreeMap",
+    "option_c": "LinkedHashMap",
+    "option_d": "Hashtable",
+    "correct_options": [
+      "C"
+    ],
+    "question_type": "easy",
+    "timer_seconds": 20,
+    "explanation": "LinkedHashMap uses a doubly-linked list running through all its entries to maintain predictable iteration order (usually insertion order).",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:56.862961"
+  },
+  {
+    "subject_name": "Java Development",
+    "order_index": 14,
+    "level_number": 3,
+    "id": "b753a2ec-86ca-41ca-8860-b711579d7bbc",
+    "level_id": "828c9603-a790-4679-afd9-c97ba74cee31",
+    "question_text": "What is the time complexity of 'ArrayList.remove(0)'?",
+    "option_a": "O(1)",
+    "option_b": "O(log n)",
+    "option_c": "O(n)",
+    "option_d": "O(n log n)",
+    "correct_options": [
+      "C"
+    ],
+    "question_type": "tricky",
+    "timer_seconds": 30,
+    "explanation": "Since all subsequent elements must be shifted one position to the left, it takes linear time.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:57.010646"
+  },
+  {
+    "subject_name": "Java Development",
+    "order_index": 14,
+    "level_number": 3,
+    "id": "b7e1ca3a-f1ad-40bc-b4de-3a018eac6fb8",
+    "level_id": "828c9603-a790-4679-afd9-c97ba74cee31",
+    "question_text": "What is the 'Utility Class' used for common operations on Collections?",
+    "option_a": "CollectionHelper",
+    "option_b": "Collections",
+    "option_c": "ArrayListUtils",
+    "option_d": "Stream",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "core_concept",
+    "timer_seconds": 30,
+    "explanation": "The 'java.util.Collections' class provides static methods like sort(), reverse(), shuffle(), and synchronizedList().",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:57.065532"
+  },
+  {
+    "subject_name": "Java Development",
+    "order_index": 14,
+    "level_number": 3,
+    "id": "bd2c0e49-fbe6-4d3f-bbd8-768c3b7b0720",
+    "level_id": "828c9603-a790-4679-afd9-c97ba74cee31",
+    "question_text": "Can you add an Integer to a 'List<Object>'?",
+    "option_a": "Yes, Object is a superclass of Integer",
+    "option_b": "No, only Object instances can be added",
+    "option_c": "Compile error",
+    "option_d": "Only if cast to Object manually",
+    "correct_options": [
+      "A"
+    ],
+    "question_type": "tricky",
+    "timer_seconds": 30,
+    "explanation": "A List<Object> can hold any object type. Covariance doesn't apply to adding items here; polymorphism does.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:56.955779"
+  },
+  {
+    "subject_name": "Java Development",
+    "order_index": 14,
+    "level_number": 3,
+    "id": "bf987dcb-e424-4768-a360-9c2d3ff7cd4e",
+    "level_id": "828c9603-a790-4679-afd9-c97ba74cee31",
+    "question_text": "Which interface should be used for a collection of unique keys mapped to values?",
+    "option_a": "List",
+    "option_b": "Queue",
+    "option_c": "Map",
+    "option_d": "Set",
+    "correct_options": [
+      "C"
+    ],
+    "question_type": "easy",
+    "timer_seconds": 20,
+    "explanation": "Map interface models the mathematical function of a domain-to-range mapping (key-value pairs).",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:56.873692"
+  },
+  {
+    "subject_name": "Java Development",
+    "order_index": 14,
+    "level_number": 3,
+    "id": "bfc3ed56-af90-40e4-8858-01f82c45da2c",
+    "level_id": "828c9603-a790-4679-afd9-c97ba74cee31",
+    "question_text": "In Java 8, how were HashMaps improved?",
+    "option_a": "They became thread-safe by default",
+    "option_b": "Buckets with many collisions convert from linked lists to Red-Black trees to maintain performance",
+    "option_c": "They no longer require hashCode",
+    "option_d": "They became faster than ArrayList",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "core_concept",
+    "timer_seconds": 30,
+    "explanation": "This improvement changed worst-case performance from O(n) to O(log n).",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:57.077013"
+  },
+  {
+    "subject_name": "Java Development",
+    "order_index": 14,
+    "level_number": 3,
+    "id": "c0e9d88e-2617-4005-943a-404437fc98d5",
+    "level_id": "828c9603-a790-4679-afd9-c97ba74cee31",
+    "question_text": "Which of these are legacy collections (pre-Java 2)?",
+    "option_a": "Hashtable",
+    "option_b": "Vector",
+    "option_c": "HashMap",
+    "option_d": "ArrayList",
+    "correct_options": [
+      "A",
+      "B"
+    ],
+    "question_type": "multi_correct",
+    "timer_seconds": 20,
+    "explanation": "Hashtable and Vector were part of JDK 1.0 and were later retrofitted to implement the Collections framework.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:56.917833"
+  },
+  {
+    "subject_name": "Java Development",
+    "order_index": 14,
+    "level_number": 3,
+    "id": "cbf50a77-3a74-4cde-93c2-746d92eda963",
+    "level_id": "828c9603-a790-4679-afd9-c97ba74cee31",
+    "question_text": "What is the purpose of 'Collections.unmodifiableList()'? ",
+    "option_a": "To sort a list",
+    "option_b": "To create a read-only wrapper around a list",
+    "option_c": "To encrypt a list",
+    "option_d": "To make a list thread-safe",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 20,
+    "explanation": "It returns a view of the list where add/remove operations throw UnsupportedOperationException.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:56.911321"
+  },
+  {
+    "subject_name": "Java Development",
+    "order_index": 14,
+    "level_number": 3,
+    "id": "cdc4808c-782c-4df0-b195-1da734e9b181",
+    "level_id": "828c9603-a790-4679-afd9-c97ba74cee31",
+    "question_text": "Which interface represents an ordered collection that supports LIFO?",
+    "option_a": "Queue",
+    "option_b": "Deque",
+    "option_c": "Set",
+    "option_d": "Map",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "core_concept",
+    "timer_seconds": 30,
+    "explanation": "Deque (Double Ended Queue) supports both FIFO and LIFO (Stack-like behavior).",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:57.081733"
+  },
+  {
+    "subject_name": "Java Development",
+    "order_index": 14,
+    "level_number": 3,
+    "id": "db71571f-ff20-4d42-a457-6cdae3072892",
+    "level_id": "828c9603-a790-4679-afd9-c97ba74cee31",
+    "question_text": "Which collection performs best for frequently adding/removing elements from BOTH ends?",
+    "option_a": "ArrayList",
+    "option_b": "ArrayDeque",
+    "option_c": "LinkedList",
+    "option_d": "PriorityQueue",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "tricky",
+    "timer_seconds": 30,
+    "explanation": "ArrayDeque is generally more efficient than LinkedList for stack/queue operations as it avoids node allocation overhead.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:56.974299"
+  },
+  {
+    "subject_name": "Java Development",
+    "order_index": 14,
+    "level_number": 3,
+    "id": "dd0aab40-f0c8-48af-8ffb-380e2926b142",
+    "level_id": "828c9603-a790-4679-afd9-c97ba74cee31",
+    "question_text": "If a PriorityQueue is created without a Comparator, what happens if you add non-Comparable objects?",
+    "option_a": "They are stored but not sorted",
+    "option_b": "Throws ClassCastException at runtime",
+    "option_c": "Compile error",
+    "option_d": "Default hash sorting is used",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "tricky",
+    "timer_seconds": 30,
+    "explanation": "PriorityQueue needs to compare elements to maintain order. If no comparator is provided, elements must implement Comparable.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:56.964075"
+  },
+  {
+    "subject_name": "Java Development",
+    "order_index": 14,
+    "level_number": 3,
+    "id": "e3e47d7e-14eb-4cce-9ab4-7098cd0890bc",
+    "level_id": "828c9603-a790-4679-afd9-c97ba74cee31",
+    "question_text": "Why do we use 'Wrapper Classes' (like Integer) with Generics?",
+    "option_a": "Native types are slow",
+    "option_b": "Generics require object references, and wrappers turn primitives into objects",
+    "option_c": "Wrappers use less memory than primitives",
+    "option_d": "Wrappers are easier to type",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "core_concept",
+    "timer_seconds": 30,
+    "explanation": "Since Generics operate with Object-based logic (erasure to Object), they cannot handle native memory blocks (primitives).",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:57.060516"
+  },
+  {
+    "subject_name": "Java Development",
+    "order_index": 14,
+    "level_number": 3,
+    "id": "e4162e54-76e9-4f36-8bac-b137a18bb9ef",
+    "level_id": "828c9603-a790-4679-afd9-c97ba74cee31",
+    "question_text": "Which Set implementation keeps elements in their natural sorted order?",
+    "option_a": "HashSet",
+    "option_b": "LinkedHashSet",
+    "option_c": "TreeSet",
+    "option_d": "BitSet",
+    "correct_options": [
+      "C"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 20,
+    "explanation": "TreeSet is backed by a TreeMap (Red-Black tree) and keeps elements sorted (using Comparable or Comparator).",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:56.907801"
+  },
+  {
+    "subject_name": "Java Development",
+    "order_index": 14,
+    "level_number": 3,
+    "id": "e919d61d-b292-46c0-8f6c-50a553841d1b",
+    "level_id": "828c9603-a790-4679-afd9-c97ba74cee31",
+    "question_text": "What is the default initial capacity of an ArrayList in Java?",
+    "option_a": "0",
+    "option_b": "10",
+    "option_c": "16",
+    "option_d": "32",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "easy",
+    "timer_seconds": 20,
+    "explanation": "By default, an ArrayList is created with an internal capacity of 10 elements.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:56.880134"
+  },
+  {
+    "subject_name": "Java Development",
+    "order_index": 14,
+    "level_number": 3,
+    "id": "f013574d-eeb1-42f4-be00-12e23afcaad6",
+    "level_id": "828c9603-a790-4679-afd9-c97ba74cee31",
+    "question_text": "What does a 'Generic Class' definition like 'MyClass<T>' mean?",
+    "option_a": "The class can only be used with type 'T'",
+    "option_b": "The class can be parameterized with different types during instantiation",
+    "option_c": "T is a special keyword for Threading",
+    "option_d": "The class is synchronized automatically",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "core_concept",
+    "timer_seconds": 30,
+    "explanation": "Generic classes create a flexible template that works with any object type while maintaining type safety.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:57.035068"
+  },
+  {
+    "subject_name": "Java Development",
+    "order_index": 14,
+    "level_number": 3,
+    "id": "f36eeb1c-1224-4c38-8a76-f9859597a51a",
+    "level_id": "828c9603-a790-4679-afd9-c97ba74cee31",
+    "question_text": "What is the benefit of 'Bounded Wildcards' like <T extends Number>?",
+    "option_a": "It allows use of any object",
+    "option_b": "It restricts the types allowed, ensuring we can use methods of the bound (e.g., doubleValue())",
+    "option_c": "It makes the code harder to read",
+    "option_d": "It deletes the type information at runtime",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "core_concept",
+    "timer_seconds": 30,
+    "explanation": "Bounding gives the compiler insurance that the generic type will at least have the behavior of the designated parent.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:57.089193"
+  },
+  {
+    "subject_name": "Java Development",
+    "order_index": 14,
+    "level_number": 3,
+    "id": "f73673ee-f468-4aa2-94c9-d82129b33a2b",
+    "level_id": "828c9603-a790-4679-afd9-c97ba74cee31",
+    "question_text": "What is the output of 'List<String> list = new ArrayList<Object>();'?",
+    "option_a": "Compile error",
+    "option_b": "Valid code",
+    "option_c": "Runtime error",
+    "option_d": "Warning about raw types",
+    "correct_options": [
+      "A"
+    ],
+    "question_type": "tricky",
+    "timer_seconds": 30,
+    "explanation": "Generics are NOT covariant. Even though String is an Object, List<String> is NOT a List<Object>.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:56.959795"
+  },
+  {
+    "subject_name": "Java Development",
+    "order_index": 14,
+    "level_number": 3,
+    "id": "fea1cf0d-ca33-436a-8b10-8c3545c07e40",
+    "level_id": "828c9603-a790-4679-afd9-c97ba74cee31",
+    "question_text": "Which collection would you choose for highly efficient search/retrieval when keys are unique and order doesn't matter?",
+    "option_a": "LinkedList",
+    "option_b": "HashMap",
+    "option_c": "TreeSet",
+    "option_d": "PriorityQueue",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 30,
+    "explanation": "HashMap provides O(1) average time complexity for basic operations like get() and put().",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:56.938229"
+  },
+  {
+    "subject_name": "Java Development",
+    "order_index": 14,
+    "level_number": 3,
+    "id": "ff7b88e0-f6ea-4206-bd65-03b814ef2c2c",
+    "level_id": "828c9603-a790-4679-afd9-c97ba74cee31",
+    "question_text": "Which of these are thread-safe collections?",
+    "option_a": "Hashtable",
+    "option_b": "ConcurrentHashMap",
+    "option_c": "HashMap",
+    "option_d": "CopyOnWriteArrayList",
+    "correct_options": [
+      "A",
+      "B",
+      "D"
+    ],
+    "question_type": "multi_correct",
+    "timer_seconds": 30,
+    "explanation": "Hashtable (legacy), ConcurrentHashMap (optimized), and CopyOnWriteArrayList (snapshot-based) are all thread-safe.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:56.949245"
+  },
+  {
+    "subject_name": "Java Development",
+    "order_index": 14,
+    "level_number": 3,
+    "id": "ff9ec3b9-cac9-4383-a02f-f6d47163c422",
+    "level_id": "828c9603-a790-4679-afd9-c97ba74cee31",
+    "question_text": "What is the main advantage of using Generics in Java?",
+    "option_a": "Faster execution at runtime",
+    "option_b": "Compile-time type safety and elimination of explicit casting",
+    "option_c": "Automatic memory management",
+    "option_d": "Smaller bytecode size",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 20,
+    "explanation": "Generics catch type errors during compilation rather than failing at runtime with ClassCastException.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:56.893569"
+  }
+]

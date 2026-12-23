@@ -1,0 +1,1002 @@
+[
+  {
+    "subject_name": "AWS Cloud Mastery",
+    "order_index": 1,
+    "level_number": 1,
+    "id": "03270df6-67d4-43c1-aa50-a8d102d9a60d",
+    "level_id": "d0fd9a9d-6856-4e6e-919b-5de4f9fcfaf5",
+    "question_text": "Which AWS tool helps you estimate the cost of moving to the cloud?",
+    "option_a": "Cost Explorer",
+    "option_b": "AWS Pricing Calculator",
+    "option_c": "Trusted Advisor",
+    "option_d": "Budgets",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "easy",
+    "timer_seconds": 15,
+    "explanation": "The Pricing Calculator lets you estimate costs for your unique use cases.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:45.276374"
+  },
+  {
+    "subject_name": "AWS Cloud Mastery",
+    "order_index": 1,
+    "level_number": 1,
+    "id": "0592a111-d2bb-4660-9f28-8ff1e0cb9b6e",
+    "level_id": "d0fd9a9d-6856-4e6e-919b-5de4f9fcfaf5",
+    "question_text": "Which service provides protection against DDoS attacks?",
+    "option_a": "AWS Shield",
+    "option_b": "AWS WAF",
+    "option_c": "Inspector",
+    "option_d": "KMS",
+    "correct_options": [
+      "A"
+    ],
+    "question_type": "easy",
+    "timer_seconds": 15,
+    "explanation": "AWS Shield is a managed Distributed Denial of Service (DDoS) protection service.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:45.330747"
+  },
+  {
+    "subject_name": "AWS Cloud Mastery",
+    "order_index": 1,
+    "level_number": 1,
+    "id": "0d9c1085-45e4-4039-b000-8ac0c759bac1",
+    "level_id": "d0fd9a9d-6856-4e6e-919b-5de4f9fcfaf5",
+    "question_text": "What is the purpose of 'AWS Auto Scaling'?",
+    "option_a": "To delete old servers",
+    "option_b": "To automatically add or remove resources to meet demand",
+    "option_c": "To rename servers",
+    "option_d": "To backup data",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "easy",
+    "timer_seconds": 15,
+    "explanation": "Auto Scaling helps maintain application availability and allows you to scale up or down automatically.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:45.32363"
+  },
+  {
+    "subject_name": "AWS Cloud Mastery",
+    "order_index": 1,
+    "level_number": 1,
+    "id": "1470ca29-3815-4a67-8eac-bec51e58b3e6",
+    "level_id": "d0fd9a9d-6856-4e6e-919b-5de4f9fcfaf5",
+    "question_text": "Which service is a web application firewall that helps protect your web applications from common web exploits?",
+    "option_a": "AWS WAF",
+    "option_b": "Shield",
+    "option_c": "IAM",
+    "option_d": "Certificate Manager",
+    "correct_options": [
+      "A"
+    ],
+    "question_type": "easy",
+    "timer_seconds": 15,
+    "explanation": "AWS WAF gives you control over which traffic to allow or block to your web applications.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:45.334826"
+  },
+  {
+    "subject_name": "AWS Cloud Mastery",
+    "order_index": 1,
+    "level_number": 1,
+    "id": "1d332baf-d453-4987-843b-6385387ed709",
+    "level_id": "d0fd9a9d-6856-4e6e-919b-5de4f9fcfaf5",
+    "question_text": "Which S3 storage class is best for low-cost, long-term archiving where data is rarely accessed?",
+    "option_a": "S3 Standard",
+    "option_b": "S3 Glacier",
+    "option_c": "S3 Intelligent-Tiering",
+    "option_d": "S3 One Zone-IA",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "easy",
+    "timer_seconds": 20,
+    "explanation": "Glacier is designed for data archiving with retrieval times ranging from minutes to hours.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:45.272564"
+  },
+  {
+    "subject_name": "AWS Cloud Mastery",
+    "order_index": 1,
+    "level_number": 1,
+    "id": "1da4aa3a-e5d8-408a-8127-2a7c2ec111f2",
+    "level_id": "d0fd9a9d-6856-4e6e-919b-5de4f9fcfaf5",
+    "question_text": "Which service is a fully managed message queuing service (MQS)?",
+    "option_a": "SNS",
+    "option_b": "SQS",
+    "option_c": "SES",
+    "option_d": "SWF",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "easy",
+    "timer_seconds": 15,
+    "explanation": "Simple Queue Service (SQS) allows you to decouple and scale microservices.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:45.3767"
+  },
+  {
+    "subject_name": "AWS Cloud Mastery",
+    "order_index": 1,
+    "level_number": 1,
+    "id": "215c51bd-61a2-4b0d-b2ce-02efb7947169",
+    "level_id": "d0fd9a9d-6856-4e6e-919b-5de4f9fcfaf5",
+    "question_text": "What is 'EBS' stand for?",
+    "option_a": "Elastic Block Store",
+    "option_b": "External Backup System",
+    "option_c": "Extended Building Service",
+    "option_d": "none of the above",
+    "correct_options": [
+      "A"
+    ],
+    "question_type": "easy",
+    "timer_seconds": 15,
+    "explanation": "EBS provides persistent block storage volumes for use with EC2 instances.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:45.312078"
+  },
+  {
+    "subject_name": "AWS Cloud Mastery",
+    "order_index": 1,
+    "level_number": 1,
+    "id": "276018fb-8563-49f7-833d-558ffc10943f",
+    "level_id": "d0fd9a9d-6856-4e6e-919b-5de4f9fcfaf5",
+    "question_text": "Which AWS service automatically distributes incoming application traffic across multiple targets, such as EC2 instances?",
+    "option_a": "Route 53",
+    "option_b": "Elastic Load Balancing (ELB)",
+    "option_c": "Auto Scaling",
+    "option_d": "CloudFront",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "easy",
+    "timer_seconds": 20,
+    "explanation": "ELB scaling ensures high availability by distributing traffic.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:45.316047"
+  },
+  {
+    "subject_name": "AWS Cloud Mastery",
+    "order_index": 1,
+    "level_number": 1,
+    "id": "2a63db79-25a5-4f1e-b82e-ae857d94774f",
+    "level_id": "d0fd9a9d-6856-4e6e-919b-5de4f9fcfaf5",
+    "question_text": "Which AWS service is a petabyte-scale data transport solution that uses physical devices?",
+    "option_a": "Direct Connect",
+    "option_b": "AWS Snowball",
+    "option_c": "Transfer Family",
+    "option_d": "Storage Gateway",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "easy",
+    "timer_seconds": 20,
+    "explanation": "Snowball is used for large-scale data transfers into or out of AWS.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:45.338138"
+  },
+  {
+    "subject_name": "AWS Cloud Mastery",
+    "order_index": 1,
+    "level_number": 1,
+    "id": "2df5fed6-0ccc-4f24-adfe-3b102009c01f",
+    "level_id": "d0fd9a9d-6856-4e6e-919b-5de4f9fcfaf5",
+    "question_text": "What is 'Amazon EFS'?",
+    "option_a": "Elastic File System: a simple, scalable, serverless, set-and-forget file system",
+    "option_b": "Extra Fast Storage",
+    "option_c": "Easy Folder Service",
+    "option_d": "none of the above",
+    "correct_options": [
+      "A"
+    ],
+    "question_type": "easy",
+    "timer_seconds": 15,
+    "explanation": "EFS provides a managed file system that can be accessed by multiple EC2 instances simultaneously.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:45.347777"
+  },
+  {
+    "subject_name": "AWS Cloud Mastery",
+    "order_index": 1,
+    "level_number": 1,
+    "id": "2e9f74eb-dbd4-4148-ac16-3e1137a79a7a",
+    "level_id": "d0fd9a9d-6856-4e6e-919b-5de4f9fcfaf5",
+    "question_text": "What is the primary storage type of Amazon S3?",
+    "option_a": "Block Storage",
+    "option_b": "Object Storage",
+    "option_c": "File Storage",
+    "option_d": "Archive Storage",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "easy",
+    "timer_seconds": 15,
+    "explanation": "S3 stores data as objects within buckets.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:45.241129"
+  },
+  {
+    "subject_name": "AWS Cloud Mastery",
+    "order_index": 1,
+    "level_number": 1,
+    "id": "384aa830-b1da-456e-8a16-db43b48b76ce",
+    "level_id": "d0fd9a9d-6856-4e6e-919b-5de4f9fcfaf5",
+    "question_text": "Which service uses machine learning and pattern matching to discover and protect your sensitive data in AWS?",
+    "option_a": "GuardDuty",
+    "option_b": "Amazon Macie",
+    "option_c": "Inspector",
+    "option_d": "KMS",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "easy",
+    "timer_seconds": 20,
+    "explanation": "Macie helps you maintain security and compliance by discovering and protecting sensitive PII data.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:45.441781"
+  },
+  {
+    "subject_name": "AWS Cloud Mastery",
+    "order_index": 1,
+    "level_number": 1,
+    "id": "3b78bd3e-de0f-4293-9b05-0f49de4e7cdd",
+    "level_id": "d0fd9a9d-6856-4e6e-919b-5de4f9fcfaf5",
+    "question_text": "What is an 'Availability Zone' (AZ)?",
+    "option_a": "A single data center",
+    "option_b": "One or more discrete data centers with redundant power, networking, and connectivity in an AWS Region",
+    "option_c": "A collection of regions",
+    "option_d": "A backup server",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "easy",
+    "timer_seconds": 20,
+    "explanation": "AZs are designed to provide high availability and fault tolerance within a Region.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:45.231974"
+  },
+  {
+    "subject_name": "AWS Cloud Mastery",
+    "order_index": 1,
+    "level_number": 1,
+    "id": "3bf03183-5f5c-43db-a77f-a2fa37e8a97f",
+    "level_id": "d0fd9a9d-6856-4e6e-919b-5de4f9fcfaf5",
+    "question_text": "What is 'AWS CodeCommit'?",
+    "option_a": "A fully managed source control service that hosts secure Git-based repositories",
+    "option_b": "A ways to name code",
+    "option_c": "A tool to delete branches",
+    "option_d": "none of the above",
+    "correct_options": [
+      "A"
+    ],
+    "question_type": "easy",
+    "timer_seconds": 15,
+    "explanation": "CodeCommit makes it easy for teams to collaborate on code.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:45.455774"
+  },
+  {
+    "subject_name": "AWS Cloud Mastery",
+    "order_index": 1,
+    "level_number": 1,
+    "id": "442059ce-c87a-4d9a-b84a-63ec60bbea4e",
+    "level_id": "d0fd9a9d-6856-4e6e-919b-5de4f9fcfaf5",
+    "question_text": "What is the primary benefit of Amazon Lambda?",
+    "option_a": "It's always running",
+    "option_b": "Serverless compute that runs code in response to events without managing servers",
+    "option_c": "It provides storage",
+    "option_d": "It manages databases",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "easy",
+    "timer_seconds": 20,
+    "explanation": "Lambda is a serverless FaaS (Function as a Service) offering.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:45.258152"
+  },
+  {
+    "subject_name": "AWS Cloud Mastery",
+    "order_index": 1,
+    "level_number": 1,
+    "id": "68619055-7cd1-4eec-bac9-d606602182bf",
+    "level_id": "d0fd9a9d-6856-4e6e-919b-5de4f9fcfaf5",
+    "question_text": "What is the purpose of 'AWS Secrets Manager'?",
+    "option_a": "To hide your files",
+    "option_b": "To rotatable, manage, and retrieve database credentials, API keys, and other secrets throughout their lifecycle",
+    "option_c": "To encrypt your code",
+    "option_d": "none of the above",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "easy",
+    "timer_seconds": 20,
+    "explanation": "Secrets Manager helps you replace hardcoded credentials in your code with an API call.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:45.392653"
+  },
+  {
+    "subject_name": "AWS Cloud Mastery",
+    "order_index": 1,
+    "level_number": 1,
+    "id": "6bef66fc-74ef-4868-825d-e354fd897761",
+    "level_id": "d0fd9a9d-6856-4e6e-919b-5de4f9fcfaf5",
+    "question_text": "Which AWS service is a fast, fully managed data warehouse that makes it simple and cost-effective to analyze all your data?",
+    "option_a": "Athena",
+    "option_b": "Redshift",
+    "option_c": "Glue",
+    "option_d": "Kinesis",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "easy",
+    "timer_seconds": 20,
+    "explanation": "Redshift uses SQL to analyze large amounts of data across your data warehouse and data lake.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:45.361332"
+  },
+  {
+    "subject_name": "AWS Cloud Mastery",
+    "order_index": 1,
+    "level_number": 1,
+    "id": "6c18eed0-b95d-406f-9104-341b3bb2a248",
+    "level_id": "d0fd9a9d-6856-4e6e-919b-5de4f9fcfaf5",
+    "question_text": "Which interactive query service makes it easy to analyze data in Amazon S3 using standard SQL?",
+    "option_a": "Redshift",
+    "option_b": "Athena",
+    "option_c": "EMR",
+    "option_d": "QuickSight",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "easy",
+    "timer_seconds": 20,
+    "explanation": "Athena is serverless, so there is no infrastructure to manage, and you pay only for the queries that you run.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:45.366336"
+  },
+  {
+    "subject_name": "AWS Cloud Mastery",
+    "order_index": 1,
+    "level_number": 1,
+    "id": "6d11d230-139d-4606-81ab-a2e2d53e1ed3",
+    "level_id": "d0fd9a9d-6856-4e6e-919b-5de4f9fcfaf5",
+    "question_text": "What is the Amazon service for running Kubernetes in the cloud?",
+    "option_a": "ECS",
+    "option_b": "EKS",
+    "option_c": "EB",
+    "option_d": "Lambda",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "easy",
+    "timer_seconds": 15,
+    "explanation": "Elastic Kubernetes Service (EKS) makes it easy to deploy, manage, and scale containerized applications using Kubernetes.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:45.30772"
+  },
+  {
+    "subject_name": "AWS Cloud Mastery",
+    "order_index": 1,
+    "level_number": 1,
+    "id": "6f5a1e04-1c1a-45c6-bde1-b0306c1033f7",
+    "level_id": "d0fd9a9d-6856-4e6e-919b-5de4f9fcfaf5",
+    "question_text": "What is Amazon Route 53?",
+    "option_a": "A highway navigation tool",
+    "option_b": "A highly available and scalable Domain Name System (DNS) web service",
+    "option_c": "A database service",
+    "option_d": "A ways to name servers",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "easy",
+    "timer_seconds": 15,
+    "explanation": "Route 53 translates domain names into IP addresses.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:45.268042"
+  },
+  {
+    "subject_name": "AWS Cloud Mastery",
+    "order_index": 1,
+    "level_number": 1,
+    "id": "7ceb83d7-0d4b-4d91-9c23-ddff8f3bf4e3",
+    "level_id": "d0fd9a9d-6856-4e6e-919b-5de4f9fcfaf5",
+    "question_text": "Which AWS service records API calls for your account for auditing purposes?",
+    "option_a": "CloudWatch",
+    "option_b": "CloudTrail",
+    "option_c": "Inspector",
+    "option_d": "GuardDuty",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "easy",
+    "timer_seconds": 15,
+    "explanation": "CloudTrail provides a history of AWS API calls for security and compliance.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:45.291324"
+  },
+  {
+    "subject_name": "AWS Cloud Mastery",
+    "order_index": 1,
+    "level_number": 1,
+    "id": "7d2bc3ea-cec7-4bb3-9d0a-489f7e2e1fc4",
+    "level_id": "d0fd9a9d-6856-4e6e-919b-5de4f9fcfaf5",
+    "question_text": "Which AWS service is a Content Delivery Network (CDN)?",
+    "option_a": "Route 53",
+    "option_b": "CloudFront",
+    "option_c": "Direct Connect",
+    "option_d": "API Gateway",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "easy",
+    "timer_seconds": 15,
+    "explanation": "CloudFront speeds up distribution of static and dynamic web content.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:45.262975"
+  },
+  {
+    "subject_name": "AWS Cloud Mastery",
+    "order_index": 1,
+    "level_number": 1,
+    "id": "7f92a583-7cff-4e60-bfa4-2a339816c3fc",
+    "level_id": "d0fd9a9d-6856-4e6e-919b-5de4f9fcfaf5",
+    "question_text": "What does AWS stand for?",
+    "option_a": "Advanced Web Services",
+    "option_b": "Amazon Web Services",
+    "option_c": "American Web Systems",
+    "option_d": "Application Web Security",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "easy",
+    "timer_seconds": 15,
+    "explanation": "AWS is the cloud computing platform provided by Amazon.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:45.223548"
+  },
+  {
+    "subject_name": "AWS Cloud Mastery",
+    "order_index": 1,
+    "level_number": 1,
+    "id": "82ae66fc-6887-4eed-a636-8297a0c65478",
+    "level_id": "d0fd9a9d-6856-4e6e-919b-5de4f9fcfaf5",
+    "question_text": "Which AWS service is a serverless, key-value NoSQL database service?",
+    "option_a": "RDS",
+    "option_b": "DynamoDB",
+    "option_c": "Aurora",
+    "option_d": "Neptune",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "easy",
+    "timer_seconds": 20,
+    "explanation": "DynamoDB offers consistent, single-digit millisecond latency at any scale.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:45.284178"
+  },
+  {
+    "subject_name": "AWS Cloud Mastery",
+    "order_index": 1,
+    "level_number": 1,
+    "id": "86380846-c36f-421d-a17a-62577a97f3e5",
+    "level_id": "d0fd9a9d-6856-4e6e-919b-5de4f9fcfaf5",
+    "question_text": "Which service provides an easy way to create and manage a collection of related AWS resources, provisioning and updating them in an orderly fashion?",
+    "option_a": "Beanstalk",
+    "option_b": "CloudFormation",
+    "option_c": "OpsWorks",
+    "option_d": "CodeDeploy",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "easy",
+    "timer_seconds": 20,
+    "explanation": "CloudFormation is the primary IaC (Infrastructure as Code) tool on AWS.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:45.407791"
+  },
+  {
+    "subject_name": "AWS Cloud Mastery",
+    "order_index": 1,
+    "level_number": 1,
+    "id": "88fdefb9-4482-4bdb-9584-b422021d8385",
+    "level_id": "d0fd9a9d-6856-4e6e-919b-5de4f9fcfaf5",
+    "question_text": "What is 'IAM' used for in AWS?",
+    "option_a": "Indexing and Memory",
+    "option_b": "Identity and Access Management: managing users and their access to AWS resources",
+    "option_c": "Internal Application Monitoring",
+    "option_d": "none of the above",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "easy",
+    "timer_seconds": 20,
+    "explanation": "IAM allows you to securely control access to AWS services and resources for your users.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:45.245975"
+  },
+  {
+    "subject_name": "AWS Cloud Mastery",
+    "order_index": 1,
+    "level_number": 1,
+    "id": "892ea85f-8242-4e12-aaa5-d2809b097de5",
+    "level_id": "d0fd9a9d-6856-4e6e-919b-5de4f9fcfaf5",
+    "question_text": "What is a 'VPC'?",
+    "option_a": "Virtual Private Center",
+    "option_b": "Virtual Private Cloud: a private network in AWS dedicated to your account",
+    "option_c": "Variable Power Consumption",
+    "option_d": "none of the above",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "easy",
+    "timer_seconds": 20,
+    "explanation": "A VPC gives you full control over your virtual networking environment.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:45.250271"
+  },
+  {
+    "subject_name": "AWS Cloud Mastery",
+    "order_index": 1,
+    "level_number": 1,
+    "id": "8ad51c05-a56f-4bba-abf2-50f23be7b41d",
+    "level_id": "d0fd9a9d-6856-4e6e-919b-5de4f9fcfaf5",
+    "question_text": "Which service enables you to assess, audit, and evaluate the configurations of your AWS resources?",
+    "option_a": "AWS Config",
+    "option_b": "CloudTrail",
+    "option_c": "CloudWatch",
+    "option_d": "Inspector",
+    "correct_options": [
+      "A"
+    ],
+    "question_type": "easy",
+    "timer_seconds": 15,
+    "explanation": "Config provides a detailed view of the configuration of AWS resources in your account.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:45.417449"
+  },
+  {
+    "subject_name": "AWS Cloud Mastery",
+    "order_index": 1,
+    "level_number": 1,
+    "id": "9542f5da-a73e-4084-8504-c005afb5d382",
+    "level_id": "d0fd9a9d-6856-4e6e-919b-5de4f9fcfaf5",
+    "question_text": "What is the name of the Amazon web-scale container orchestration service?",
+    "option_a": "ECS",
+    "option_b": "EKS",
+    "option_c": "EC2",
+    "option_d": "S3",
+    "correct_options": [
+      "A"
+    ],
+    "question_type": "easy",
+    "timer_seconds": 15,
+    "explanation": "Elastic Container Service (ECS) is a highly scalable, high-performance container management service.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:45.303589"
+  },
+  {
+    "subject_name": "AWS Cloud Mastery",
+    "order_index": 1,
+    "level_number": 1,
+    "id": "993ac377-f080-4be0-9fb6-f1c504767bac",
+    "level_id": "d0fd9a9d-6856-4e6e-919b-5de4f9fcfaf5",
+    "question_text": "Which service provides a fully managed service that enables developers to quickly build, train, and deploy machine learning models?",
+    "option_a": "Rekognition",
+    "option_b": "SageMaker",
+    "option_c": "Lex",
+    "option_d": "Polly",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "easy",
+    "timer_seconds": 20,
+    "explanation": "SageMaker takes away the heavy lifting of machine learning.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:45.387502"
+  },
+  {
+    "subject_name": "AWS Cloud Mastery",
+    "order_index": 1,
+    "level_number": 1,
+    "id": "9b796f7a-91d7-4338-9684-00ee0c3577e2",
+    "level_id": "d0fd9a9d-6856-4e6e-919b-5de4f9fcfaf5",
+    "question_text": "Which service is a threat detection service that continuously monitors for malicious activity and unauthorized behavior?",
+    "option_a": "Inspector",
+    "option_b": "Amazon GuardDuty",
+    "option_c": "WAF",
+    "option_d": "Shield",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "easy",
+    "timer_seconds": 20,
+    "explanation": "GuardDuty uses machine learning, anomaly detection, and integrated threat intelligence to identify and prioritize potential threats.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:45.436957"
+  },
+  {
+    "subject_name": "AWS Cloud Mastery",
+    "order_index": 1,
+    "level_number": 1,
+    "id": "afd75934-d6d3-4716-8e3a-ae381421aa3f",
+    "level_id": "d0fd9a9d-6856-4e6e-919b-5de4f9fcfaf5",
+    "question_text": "Which service is a managed service that makes it easy for you to create and control the master keys used to encrypt your data?",
+    "option_a": "IAM",
+    "option_b": "AWS KMS (Key Management Service)",
+    "option_c": "CloudHSM",
+    "option_d": "Secrets Manager",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "easy",
+    "timer_seconds": 20,
+    "explanation": "KMS integrates with most other AWS services to help you protect your data.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:45.398466"
+  },
+  {
+    "subject_name": "AWS Cloud Mastery",
+    "order_index": 1,
+    "level_number": 1,
+    "id": "b0a3c628-b864-4dfa-857c-b6a354cae394",
+    "level_id": "d0fd9a9d-6856-4e6e-919b-5de4f9fcfaf5",
+    "question_text": "What is an AWS 'Region'?",
+    "option_a": "A single data center",
+    "option_b": "A physical location in the world where AWS has multiple Availability Zones",
+    "option_c": "A ways to name servers",
+    "option_d": "A collection of countries",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "easy",
+    "timer_seconds": 15,
+    "explanation": "Regions are geographically isolated areas where AWS resources reside.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:45.320115"
+  },
+  {
+    "subject_name": "AWS Cloud Mastery",
+    "order_index": 1,
+    "level_number": 1,
+    "id": "b513685c-90f3-42a5-b56f-edb6f040e5ec",
+    "level_id": "d0fd9a9d-6856-4e6e-919b-5de4f9fcfaf5",
+    "question_text": "What is 'AWS Organizations' used for?",
+    "option_a": "To name your departments",
+    "option_b": "To centrally manage and govern your environment as you grow and scale your AWS resources",
+    "option_c": "To backup your account",
+    "option_d": "none of the above",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "easy",
+    "timer_seconds": 15,
+    "explanation": "Organizations helps with billing, security, and compliance across multiple AWS accounts.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:45.403239"
+  },
+  {
+    "subject_name": "AWS Cloud Mastery",
+    "order_index": 1,
+    "level_number": 1,
+    "id": "b5469611-67f8-437d-ad57-88332eafe878",
+    "level_id": "d0fd9a9d-6856-4e6e-919b-5de4f9fcfaf5",
+    "question_text": "Which AWS service helps you migrate databases to AWS quickly and securely?",
+    "option_a": "SMS",
+    "option_b": "Database Migration Service (DMS)",
+    "option_c": "Snowball",
+    "option_d": "S3",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "easy",
+    "timer_seconds": 20,
+    "explanation": "DMS can migrate your data to and from most widely used commercial and open-source databases.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:45.460176"
+  },
+  {
+    "subject_name": "AWS Cloud Mastery",
+    "order_index": 1,
+    "level_number": 1,
+    "id": "b63e91a3-a06d-4dc5-a05b-fd4ca1ac7466",
+    "level_id": "d0fd9a9d-6856-4e6e-919b-5de4f9fcfaf5",
+    "question_text": "What does 'AWS Trusted Advisor' do?",
+    "option_a": "It manages your servers",
+    "option_b": "It provides recommendations in categories like cost optimization, performance, and security",
+    "option_c": "It's a person you can call",
+    "option_d": "It writes your code",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "easy",
+    "timer_seconds": 20,
+    "explanation": "Trusted Advisor checks your environment against AWS best practices.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:45.29536"
+  },
+  {
+    "subject_name": "AWS Cloud Mastery",
+    "order_index": 1,
+    "level_number": 1,
+    "id": "b7ca1237-5f70-4f3c-b855-67f104301c52",
+    "level_id": "d0fd9a9d-6856-4e6e-919b-5de4f9fcfaf5",
+    "question_text": "What is 'AWS Outposts'?",
+    "option_a": "A ways to name servers",
+    "option_b": "A fully managed service that offers the same AWS infrastructure, AWS services, APIs, and tools to virtually any data center, co-location space, or on-premises facility",
+    "option_c": "A backup server",
+    "option_d": "none of the above",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "easy",
+    "timer_seconds": 15,
+    "explanation": "Outposts provides a truly consistent hybrid experience.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:45.450963"
+  },
+  {
+    "subject_name": "AWS Cloud Mastery",
+    "order_index": 1,
+    "level_number": 1,
+    "id": "c3036669-750b-4106-ad10-2cc9d614aeb4",
+    "level_id": "d0fd9a9d-6856-4e6e-919b-5de4f9fcfaf5",
+    "question_text": "Which service allows you to run Docker containers on AWS without managing servers?",
+    "option_a": "EC2",
+    "option_b": "Fargate",
+    "option_c": "S3",
+    "option_d": "VPC",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "easy",
+    "timer_seconds": 15,
+    "explanation": "AWS Fargate is a serverless compute engine for containers that works with both ECS and EKS.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:45.299766"
+  },
+  {
+    "subject_name": "AWS Cloud Mastery",
+    "order_index": 1,
+    "level_number": 1,
+    "id": "c5ae2851-f887-494b-92f0-0bb897444b02",
+    "level_id": "d0fd9a9d-6856-4e6e-919b-5de4f9fcfaf5",
+    "question_text": "What is the 'Shared Responsibility Model' in AWS?",
+    "option_a": "AWS handles everything",
+    "option_b": "AWS is responsible for security OF the cloud; the customer is responsible for security IN the cloud",
+    "option_c": "Customers handle everything",
+    "option_d": "Shared responsibility for software development",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "easy",
+    "timer_seconds": 20,
+    "explanation": "This model defines the boundary between the service provider and the user.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:45.280319"
+  },
+  {
+    "subject_name": "AWS Cloud Mastery",
+    "order_index": 1,
+    "level_number": 1,
+    "id": "c991b62e-e8fe-471f-90a1-6f010440cf7d",
+    "level_id": "d0fd9a9d-6856-4e6e-919b-5de4f9fcfaf5",
+    "question_text": "Which service is a fully managed in-memory data store?",
+    "option_a": "Redshift",
+    "option_b": "ElastiCache",
+    "option_c": "RDS",
+    "option_d": "Neptune",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "easy",
+    "timer_seconds": 15,
+    "explanation": "ElastiCache improves application performance by retrieving data from fast in-memory caches.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:45.354087"
+  },
+  {
+    "subject_name": "AWS Cloud Mastery",
+    "order_index": 1,
+    "level_number": 1,
+    "id": "cbae88dc-d157-4be1-b7b7-5c7dbe2e3f99",
+    "level_id": "d0fd9a9d-6856-4e6e-919b-5de4f9fcfaf5",
+    "question_text": "What is 'AWS Artifact'?",
+    "option_a": "A ways to name files",
+    "option_b": "A central resource for compliance-related information that provides on-demand access to AWS’ security and compliance reports",
+    "option_c": "A backup service",
+    "option_d": "none of the above",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "easy",
+    "timer_seconds": 15,
+    "explanation": "Artifact helps you demonstrate compliance to auditors or regulators.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:45.446026"
+  },
+  {
+    "subject_name": "AWS Cloud Mastery",
+    "order_index": 1,
+    "level_number": 1,
+    "id": "d44c5754-5f1b-4d7e-9f67-23d42c637349",
+    "level_id": "d0fd9a9d-6856-4e6e-919b-5de4f9fcfaf5",
+    "question_text": "What is the main advantage of 'Serverless' computing?",
+    "option_a": "There are no servers",
+    "option_b": "Developers can focus on code without worrying about server provisioning, management, or scaling",
+    "option_c": "It's always free",
+    "option_d": "It's faster than EC2",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "easy",
+    "timer_seconds": 20,
+    "explanation": "Serverless (like Lambda) abstracts away the underlying infrastructure management.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:45.342289"
+  },
+  {
+    "subject_name": "AWS Cloud Mastery",
+    "order_index": 1,
+    "level_number": 1,
+    "id": "d4cc1227-6dae-42d0-af47-fa2ab88a9246",
+    "level_id": "d0fd9a9d-6856-4e6e-919b-5de4f9fcfaf5",
+    "question_text": "Which service is a fully managed pub/sub messaging service?",
+    "option_a": "SQS",
+    "option_b": "SNS",
+    "option_c": "SES",
+    "option_d": "Pinpoint",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "easy",
+    "timer_seconds": 15,
+    "explanation": "Simple Notification Service (SNS) enables fast, highly scalable messaging.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:45.382197"
+  },
+  {
+    "subject_name": "AWS Cloud Mastery",
+    "order_index": 1,
+    "level_number": 1,
+    "id": "d4eab58b-d82a-4b72-bc83-1d48578f0882",
+    "level_id": "d0fd9a9d-6856-4e6e-919b-5de4f9fcfaf5",
+    "question_text": "What is 'AWS Elastic Beanstalk'?",
+    "option_a": "A ways to grow plants",
+    "option_b": "An easy-to-use service for deploying and scaling web applications and services developed with Java, .NET, PHP, Node.js, Python, Ruby, Go, and Docker",
+    "option_c": "A ways to store data",
+    "option_d": "none of the above",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "easy",
+    "timer_seconds": 20,
+    "explanation": "Beanstalk is a PaaS (Platform as a Service) that automates deployment tasks.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:45.412958"
+  },
+  {
+    "subject_name": "AWS Cloud Mastery",
+    "order_index": 1,
+    "level_number": 1,
+    "id": "dcb5ec2b-b72e-4052-a213-46bab07d1c6c",
+    "level_id": "d0fd9a9d-6856-4e6e-919b-5de4f9fcfaf5",
+    "question_text": "Which service is an automated security assessment service that helps improve the security and compliance of applications deployed on AWS?",
+    "option_a": "GuardDuty",
+    "option_b": "Amazon Inspector",
+    "option_c": "Shield",
+    "option_d": "Macie",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "easy",
+    "timer_seconds": 20,
+    "explanation": "Inspector automatically assesses applications for exposure, vulnerabilities, and deviations from best practices.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:45.424185"
+  },
+  {
+    "subject_name": "AWS Cloud Mastery",
+    "order_index": 1,
+    "level_number": 1,
+    "id": "eb3d49c5-83de-4877-aeca-2d0ad5d8ebd5",
+    "level_id": "d0fd9a9d-6856-4e6e-919b-5de4f9fcfaf5",
+    "question_text": "Which AWS service is a managed relational database service?",
+    "option_a": "DynamoDB",
+    "option_b": "RDS",
+    "option_c": "ElastiCache",
+    "option_d": "Redshift",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "easy",
+    "timer_seconds": 15,
+    "explanation": "RDS (Relational Database Service) supports engines like MySQL, PostgreSQL, and SQL Server.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:45.254108"
+  },
+  {
+    "subject_name": "AWS Cloud Mastery",
+    "order_index": 1,
+    "level_number": 1,
+    "id": "f1a7bb48-388a-4210-b672-6d444b6f4dea",
+    "level_id": "d0fd9a9d-6856-4e6e-919b-5de4f9fcfaf5",
+    "question_text": "Which AWS service provides resizable virtual servers in the cloud?",
+    "option_a": "S3",
+    "option_b": "EC2",
+    "option_c": "RDS",
+    "option_d": "Lambda",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "easy",
+    "timer_seconds": 15,
+    "explanation": "Elastic Compute Cloud (EC2) is the fundamental core of AWS compute.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:45.236705"
+  },
+  {
+    "subject_name": "AWS Cloud Mastery",
+    "order_index": 1,
+    "level_number": 1,
+    "id": "f8d6ddfe-e044-407c-905a-5d64f043bf2a",
+    "level_id": "d0fd9a9d-6856-4e6e-919b-5de4f9fcfaf5",
+    "question_text": "Which AWS service is used for monitoring and observability of metrics and logs?",
+    "option_a": "CloudTrail",
+    "option_b": "CloudWatch",
+    "option_c": "Config",
+    "option_d": "X-Ray",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "easy",
+    "timer_seconds": 15,
+    "explanation": "CloudWatch provides data and actionable insights for AWS resources.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:45.287537"
+  },
+  {
+    "subject_name": "AWS Cloud Mastery",
+    "order_index": 1,
+    "level_number": 1,
+    "id": "fae0a448-0f77-46d3-b681-fa19827406bc",
+    "level_id": "d0fd9a9d-6856-4e6e-919b-5de4f9fcfaf5",
+    "question_text": "Which AWS tool gives you the ability to set custom budgets that alert you when your costs or usage exceed (or are forecasted to exceed) your budgeted amount?",
+    "option_a": "Cost Explorer",
+    "option_b": "AWS Budgets",
+    "option_c": "Pricing Calculator",
+    "option_d": "none of the above",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "easy",
+    "timer_seconds": 15,
+    "explanation": "Budgets help you stay informed about your AWS spending.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:45.464809"
+  },
+  {
+    "subject_name": "AWS Cloud Mastery",
+    "order_index": 1,
+    "level_number": 1,
+    "id": "fe2ba21b-8809-42e3-9370-7a20244bbf3c",
+    "level_id": "d0fd9a9d-6856-4e6e-919b-5de4f9fcfaf5",
+    "question_text": "Which pricing model allows you to pay less by committing to a consistent amount of usage (e.g. 1 or 3 years)?",
+    "option_a": "On-Demand",
+    "option_b": "Reserved Instances / Savings Plans",
+    "option_c": "Spot Instances",
+    "option_d": "none of the above",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "easy",
+    "timer_seconds": 20,
+    "explanation": "Reserved Instances and Savings Plans provide significant discounts compared to On-Demand pricing.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:45.327338"
+  }
+]

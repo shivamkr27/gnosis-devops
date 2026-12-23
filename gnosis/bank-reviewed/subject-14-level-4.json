@@ -1,0 +1,1013 @@
+[
+  {
+    "subject_name": "Java Development",
+    "order_index": 14,
+    "level_number": 4,
+    "id": "02915783-2350-4d7b-b957-fba8b58e1391",
+    "level_id": "85d69874-575e-436f-8786-e5bbb924f083",
+    "question_text": "Which methods are used for inter-thread communication?",
+    "option_a": "wait()",
+    "option_b": "notify()",
+    "option_c": "notifyAll()",
+    "option_d": "sleep()",
+    "correct_options": [
+      "A",
+      "B",
+      "C"
+    ],
+    "question_type": "multi_correct",
+    "timer_seconds": 20,
+    "explanation": "wait, notify, and notifyAll must be called from a synchronized context to communicate state changes between threads. sleep just pauses the current thread.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:57.175041"
+  },
+  {
+    "subject_name": "Java Development",
+    "order_index": 14,
+    "level_number": 4,
+    "id": "057343fe-a09f-4a2b-ba68-66ce41e9997d",
+    "level_id": "85d69874-575e-436f-8786-e5bbb924f083",
+    "question_text": "Which method in the Files class can be used to write a string to a file?",
+    "option_a": "write()",
+    "option_b": "output()",
+    "option_c": "writeString()",
+    "option_d": "save()",
+    "correct_options": [
+      "C"
+    ],
+    "question_type": "easy",
+    "timer_seconds": 20,
+    "explanation": "Files.writeString() (introduced later in Java 11) or Files.write() are common for simple write operations.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:57.135782"
+  },
+  {
+    "subject_name": "Java Development",
+    "order_index": 14,
+    "level_number": 4,
+    "id": "05e61508-a3e8-4105-8271-ba06090769b0",
+    "level_id": "85d69874-575e-436f-8786-e5bbb924f083",
+    "question_text": "Which class is the modern replacement for 'File' for creating directories or deleting files?",
+    "option_a": "DirectoryManager",
+    "option_b": "Files",
+    "option_c": "NioOperations",
+    "option_d": "SystemIO",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "core_concept",
+    "timer_seconds": 30,
+    "explanation": "The 'java.nio.file.Files' utility class contains static methods for all common file system tasks.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:57.311886"
+  },
+  {
+    "subject_name": "Java Development",
+    "order_index": 14,
+    "level_number": 4,
+    "id": "066f9920-68c3-4770-a653-e16502a8604b",
+    "level_id": "85d69874-575e-436f-8786-e5bbb924f083",
+    "question_text": "Which method in Path can be used to combine two path segments?",
+    "option_a": "join()",
+    "option_b": "resolve()",
+    "option_c": "append()",
+    "option_d": "merge()",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 30,
+    "explanation": "'path.resolve(other)' is the standard way to concatenate paths in a platform-independent manner.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:57.196364"
+  },
+  {
+    "subject_name": "Java Development",
+    "order_index": 14,
+    "level_number": 4,
+    "id": "0da8e4f3-b7b6-420c-91dd-3fda7071a3a3",
+    "level_id": "85d69874-575e-436f-8786-e5bbb924f083",
+    "question_text": "Which Stream method should you use for debugging intermediate steps?",
+    "option_a": "debug()",
+    "option_b": "peek()",
+    "option_c": "log()",
+    "option_d": "inspect()",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "tricky",
+    "timer_seconds": 30,
+    "explanation": "peek() allows you to perform an action (like printing) for each element as it flows past without altering the stream.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:57.253684"
+  },
+  {
+    "subject_name": "Java Development",
+    "order_index": 14,
+    "level_number": 4,
+    "id": "0fe86053-29e3-479f-9d28-3c4e6cbf0f06",
+    "level_id": "85d69874-575e-436f-8786-e5bbb924f083",
+    "question_text": "Which interface must be implemented to create a thread in Java?",
+    "option_a": "Thread",
+    "option_b": "Runnable",
+    "option_c": "Process",
+    "option_d": "Executive",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "easy",
+    "timer_seconds": 20,
+    "explanation": "The 'Runnable' interface with the run() method is the standard way to define a task for execution by a thread.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:57.097024"
+  },
+  {
+    "subject_name": "Java Development",
+    "order_index": 14,
+    "level_number": 4,
+    "id": "121df507-b518-4185-a5bf-251bc72998d3",
+    "level_id": "85d69874-575e-436f-8786-e5bbb924f083",
+    "question_text": "Which of these are valid method references?",
+    "option_a": "System.out::println",
+    "option_b": "String::toUpperCase",
+    "option_c": "Integer::new",
+    "option_d": "ArrayList.add",
+    "correct_options": [
+      "A",
+      "B",
+      "C"
+    ],
+    "question_type": "multi_correct",
+    "timer_seconds": 30,
+    "explanation": "Method references use the '::' syntax for static methods, instance methods, or constructors. D is missing the syntax.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:57.268068"
+  },
+  {
+    "subject_name": "Java Development",
+    "order_index": 14,
+    "level_number": 4,
+    "id": "1237659b-6fe0-44aa-8c36-bf3ddf8213b4",
+    "level_id": "85d69874-575e-436f-8786-e5bbb924f083",
+    "question_text": "Why do we use 'Method References' over 'Lambdas'?",
+    "option_a": "They are significantly faster",
+    "option_b": "They improve readability when you are just calling an existing method",
+    "option_c": "Lambdas are being deprecated",
+    "option_d": "Method references avoid type erasure",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "core_concept",
+    "timer_seconds": 30,
+    "explanation": "If a lambda just passes its argument directly to an existing method (like 's -> System.out.println(s)'), the method reference ('System.out::println') is cleaner.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:57.295973"
+  },
+  {
+    "subject_name": "Java Development",
+    "order_index": 14,
+    "level_number": 4,
+    "id": "1c38105e-6acc-48e0-88bb-808d8fe68df8",
+    "level_id": "85d69874-575e-436f-8786-e5bbb924f083",
+    "question_text": "What is 'Thread Local' storage?",
+    "option_a": "Memory shared by all threads in a package",
+    "option_b": "Variables that are unique to each thread that accesses them",
+    "option_c": "Variable stored in the local registry",
+    "option_d": "A cache for thread performance",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 30,
+    "explanation": "ThreadLocal class allows you to store data that is local to the current thread (useful for context like UserID or DB connection).",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:57.193252"
+  },
+  {
+    "subject_name": "Java Development",
+    "order_index": 14,
+    "level_number": 4,
+    "id": "2234d0e2-a445-46ad-ba49-31b486047a26",
+    "level_id": "85d69874-575e-436f-8786-e5bbb924f083",
+    "question_text": "What is the purpose of 'ExecutorService'?",
+    "option_a": "To kill unresponsive threads",
+    "option_b": "To manage a pool of threads and schedule tasks",
+    "option_c": "To compile java files faster",
+    "option_d": "To synchronize all methods in a class",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "core_concept",
+    "timer_seconds": 30,
+    "explanation": "Executors decouple task submission from task execution, managing thread recycling and queuing.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:57.287337"
+  },
+  {
+    "subject_name": "Java Development",
+    "order_index": 14,
+    "level_number": 4,
+    "id": "25231b98-57e2-4051-895e-fe69e469ff50",
+    "level_id": "85d69874-575e-436f-8786-e5bbb924f083",
+    "question_text": "What is 'Non-blocking I/O' (NIO)?",
+    "option_a": "I/O that doesn't use the disk",
+    "option_b": "Operations that allow a thread to do other work while waiting for completion",
+    "option_c": "A way to write files that cannot be edited",
+    "option_d": "I/O that uses double the bandwidth",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "core_concept",
+    "timer_seconds": 30,
+    "explanation": "NIO allows single threads to handle multiple connections by not 'blocking' (parking) the thread during wait states.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:57.303913"
+  },
+  {
+    "subject_name": "Java Development",
+    "order_index": 14,
+    "level_number": 4,
+    "id": "2b74fd17-b212-45a6-9805-83b7996aff78",
+    "level_id": "85d69874-575e-436f-8786-e5bbb924f083",
+    "question_text": "What is a 'Daemon Thread' in Java?",
+    "option_a": "A very fast thread",
+    "option_b": "A background thread that does not prevent the JVM from exiting",
+    "option_c": "A thread with high priority",
+    "option_d": "A thread that runs on the OS kernel only",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "tricky",
+    "timer_seconds": 30,
+    "explanation": "Garbage collection is a classic example of a daemon thread. If all non-daemon threads finish, the JVM stops even if daemons are running.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:57.249245"
+  },
+  {
+    "subject_name": "Java Development",
+    "order_index": 14,
+    "level_number": 4,
+    "id": "2f33aaed-944f-4368-9414-7a5c6084318b",
+    "level_id": "85d69874-575e-436f-8786-e5bbb924f083",
+    "question_text": "What is the consequence of catching 'InterruptedException' and then ignoring it?",
+    "option_a": "Nothing if code finishes",
+    "option_b": "The 'interrupted' status is cleared, and parent callers won't know the thread was stopped",
+    "option_c": "The thread restarts automatically",
+    "option_d": "Compiler warning",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "tricky",
+    "timer_seconds": 30,
+    "explanation": "Best practice is to re-interrupt the thread or throw a runtime exception so the cancellation signal propagates.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:57.259069"
+  },
+  {
+    "subject_name": "Java Development",
+    "order_index": 14,
+    "level_number": 4,
+    "id": "2f4de169-4348-4c89-afc2-d4ccb60f3a0e",
+    "level_id": "85d69874-575e-436f-8786-e5bbb924f083",
+    "question_text": "What is the difference between 'Path' and 'File' in NIO.2?",
+    "option_a": "Path is for relative paths only",
+    "option_b": "File is older; Path is an enhanced representation of the file system location",
+    "option_c": "Path can handle network drives; File cannot",
+    "option_d": "There is no functional difference",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 20,
+    "explanation": "Path (Interface) is more versatile and works with the Files utility class. File (Class) is the legacy I/O representation.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:57.155659"
+  },
+  {
+    "subject_name": "Java Development",
+    "order_index": 14,
+    "level_number": 4,
+    "id": "348d7e57-c34d-4eea-8310-567c27014264",
+    "level_id": "85d69874-575e-436f-8786-e5bbb924f083",
+    "question_text": "What is 'Immutability' and why is it good for concurrent programming?",
+    "option_a": "Objects that cannot be changed; they are inherently thread-safe",
+    "option_b": "Objects that can only be shared",
+    "option_c": "Objects that are stored in the stack only",
+    "option_d": "It allows deleting objects instantly",
+    "correct_options": [
+      "A"
+    ],
+    "question_type": "core_concept",
+    "timer_seconds": 30,
+    "explanation": "If state cannot change, there can be no data races or consistency issues between threads.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:57.283447"
+  },
+  {
+    "subject_name": "Java Development",
+    "order_index": 14,
+    "level_number": 4,
+    "id": "3bc88979-1ffc-4312-98f9-763f21867764",
+    "level_id": "85d69874-575e-436f-8786-e5bbb924f083",
+    "question_text": "Can 'Optional.of(null)' be used to represent a missing value?",
+    "option_a": "Yes",
+    "option_b": "No, it throws NullPointerException",
+    "option_c": "Only if stored in a variable",
+    "option_d": "Yes, if cast to Optional<Void>",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "tricky",
+    "timer_seconds": 30,
+    "explanation": "Use 'Optional.empty()' for missing values or 'Optional.ofNullable()' if the value might be null. .of() forbids null.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:57.243923"
+  },
+  {
+    "subject_name": "Java Development",
+    "order_index": 14,
+    "level_number": 4,
+    "id": "3d894600-b96b-4bb1-9759-d035b89709f7",
+    "level_id": "85d69874-575e-436f-8786-e5bbb924f083",
+    "question_text": "What happens if you call 'run()' instead of 'start()' on a Thread object?",
+    "option_a": "A new thread is started",
+    "option_b": "The run() method executes in the CURRENT thread",
+    "option_c": "Compiler error",
+    "option_d": "The JVM crashes",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "tricky",
+    "timer_seconds": 30,
+    "explanation": "Calling run() is just a normal method call. To initiate a true concurrent task, start() must be used.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:57.239426"
+  },
+  {
+    "subject_name": "Java Development",
+    "order_index": 14,
+    "level_number": 4,
+    "id": "48b9d70c-6d09-4e01-8ba3-215c73e230c3",
+    "level_id": "85d69874-575e-436f-8786-e5bbb924f083",
+    "question_text": "What is the difference between 'synchronized' on a method and 'synchronized' on a block?",
+    "option_a": "No difference",
+    "option_b": "Block synchronization can target a specific object and is more granular",
+    "option_c": "Method synchronization is always faster",
+    "option_d": "Block synchronization cannot be used with static objects",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 20,
+    "explanation": "Synchronized blocks allow locking only the necessary lines of code using any object as a lock reference, improving concurrency.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:57.140272"
+  },
+  {
+    "subject_name": "Java Development",
+    "order_index": 14,
+    "level_number": 4,
+    "id": "498dff16-5934-4bc6-a87d-f4fd71d986ec",
+    "level_id": "85d69874-575e-436f-8786-e5bbb924f083",
+    "question_text": "Which method is used to start the execution of a thread?",
+    "option_a": "run()",
+    "option_b": "execute()",
+    "option_c": "start()",
+    "option_d": "launch()",
+    "correct_options": [
+      "C"
+    ],
+    "question_type": "easy",
+    "timer_seconds": 20,
+    "explanation": "Calling start() creates a new thread of execution and then calls the run() method in that new thread.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:57.111832"
+  },
+  {
+    "subject_name": "Java Development",
+    "order_index": 14,
+    "level_number": 4,
+    "id": "4be2e352-9468-4006-b6f1-287cc752c46f",
+    "level_id": "85d69874-575e-436f-8786-e5bbb924f083",
+    "question_text": "In NIO.2, what is the 'WatchService' used for?",
+    "option_a": "Monitoring thread health",
+    "option_b": "Monitoring file system changes (Create/Modify/Delete events)",
+    "option_c": "Timed execution of tasks",
+    "option_d": "Debugging network I/O",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "tricky",
+    "timer_seconds": 30,
+    "explanation": "WatchService allows you to subscribe to a directory and get notified of changes without polling.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:57.264005"
+  },
+  {
+    "subject_name": "Java Development",
+    "order_index": 14,
+    "level_number": 4,
+    "id": "4c1d4fc3-1b16-486b-bacd-d2b32ce8542f",
+    "level_id": "85d69874-575e-436f-8786-e5bbb924f083",
+    "question_text": "Which package contains the New I/O (NIO.2) classes in Java?",
+    "option_a": "java.io",
+    "option_b": "java.nio",
+    "option_c": "java.nio.file",
+    "option_d": "java.file",
+    "correct_options": [
+      "C"
+    ],
+    "question_type": "easy",
+    "timer_seconds": 20,
+    "explanation": "java.nio.file introduced the Path and Files classes for more robust file handling.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:57.116323"
+  },
+  {
+    "subject_name": "Java Development",
+    "order_index": 14,
+    "level_number": 4,
+    "id": "4e39fbc1-57fa-4e8f-a1db-3ad79e298c3a",
+    "level_id": "85d69874-575e-436f-8786-e5bbb924f083",
+    "question_text": "What is the purpose of 'Collectors' in the Stream API?",
+    "option_a": "To delete unused data",
+    "option_b": "To accumulate stream elements into a final structure (like a List or Map)",
+    "option_c": "To find bugs in the stream",
+    "option_d": "To sort the elements alphabetically",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "core_concept",
+    "timer_seconds": 30,
+    "explanation": "The 'collect' terminal operation uses objects that implement the Collector interface to gather results.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:57.300008"
+  },
+  {
+    "subject_name": "Java Development",
+    "order_index": 14,
+    "level_number": 4,
+    "id": "615d1a75-2485-47f5-9d5f-b51d5e54687c",
+    "level_id": "85d69874-575e-436f-8786-e5bbb924f083",
+    "question_text": "What can trigger a thread to wake up from 'wait()'?",
+    "option_a": "Calling notify() on the same object",
+    "option_b": "Calling notifyAll() on the same object",
+    "option_c": "The thread is interrupted",
+    "option_d": "The wait time expires (if specified)",
+    "correct_options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "question_type": "multi_correct",
+    "timer_seconds": 30,
+    "explanation": "Threads wake up when notified, interrupted, or when the timer exceeds. They must re-acquire the lock before continuing.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:57.220074"
+  },
+  {
+    "subject_name": "Java Development",
+    "order_index": 14,
+    "level_number": 4,
+    "id": "674207c7-15e6-4c83-86e5-13db4c78c2f3",
+    "level_id": "85d69874-575e-436f-8786-e5bbb924f083",
+    "question_text": "How does 'Optional.flatMap' differ from 'Optional.map'?",
+    "option_a": "map returns a nested Optional; flatMap 'flattens' the nested result",
+    "option_b": "flatMap is for collections; map is for objects",
+    "option_c": "map is faster",
+    "option_d": "flatMap is only available in Java 11+",
+    "correct_options": [
+      "A"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 30,
+    "explanation": "If the mapping function already returns an Optional, map would produce Optional<Optional<T>>. flatMap returns Optional<T>.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:57.185971"
+  },
+  {
+    "subject_name": "Java Development",
+    "order_index": 14,
+    "level_number": 4,
+    "id": "79474044-e29d-46d7-ae2c-63e76ba30eb5",
+    "level_id": "85d69874-575e-436f-8786-e5bbb924f083",
+    "question_text": "What does the 'volatile' keyword ensure in multithreading?",
+    "option_a": "Exclusivity (one thread at a time)",
+    "option_b": "Atomicity of complex operations",
+    "option_c": "Visibility of changes to other threads",
+    "option_d": "Prevents deadlocks",
+    "correct_options": [
+      "C"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 20,
+    "explanation": "Volatile ensures that value changes made by one thread are immediately visible to others by reading/writing directly to main memory.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:57.144268"
+  },
+  {
+    "subject_name": "Java Development",
+    "order_index": 14,
+    "level_number": 4,
+    "id": "7fac4a5e-cdae-45e7-9517-371a5bafbadd",
+    "level_id": "85d69874-575e-436f-8786-e5bbb924f083",
+    "question_text": "What is the primary motivation for 'Concurrency'?",
+    "option_a": "To make code simpler to read",
+    "option_b": "To use system resources better (CPU overlap with I/O)",
+    "option_c": "To replace functional programming",
+    "option_d": "To force the JVM to use more memory",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "core_concept",
+    "timer_seconds": 30,
+    "explanation": "Concurrency allows a program to deal with multiple things at once, improving responsiveness and throughput.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:57.276026"
+  },
+  {
+    "subject_name": "Java Development",
+    "order_index": 14,
+    "level_number": 4,
+    "id": "80d49d7b-8719-4bd3-a6f7-eec53344d197",
+    "level_id": "85d69874-575e-436f-8786-e5bbb924f083",
+    "question_text": "What is 'Race Condition'?",
+    "option_a": "Competition between developers to finish code",
+    "option_b": "When the final outcome of code depends on the timing/interleaving of thread execution",
+    "option_c": "Speeding up a loop using threads",
+    "option_d": "A bug in the network card",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "core_concept",
+    "timer_seconds": 30,
+    "explanation": "Race conditions result in unpredictable and inconsistent data.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:57.307693"
+  },
+  {
+    "subject_name": "Java Development",
+    "order_index": 14,
+    "level_number": 4,
+    "id": "8a9b6986-f7f2-48cb-8849-8126ac25e8f4",
+    "level_id": "85d69874-575e-436f-8786-e5bbb924f083",
+    "question_text": "Which class provides atomic operations for integers without using synchronized blocks?",
+    "option_a": "VolatileInteger",
+    "option_b": "AtomicInteger",
+    "option_c": "LockedInteger",
+    "option_d": "ThreadSafeInt",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 30,
+    "explanation": "AtomicInteger uses low-level 'Compare-and-Swap' (CAS) instructions to safely update values from multiple threads.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:57.189912"
+  },
+  {
+    "subject_name": "Java Development",
+    "order_index": 14,
+    "level_number": 4,
+    "id": "9a36e229-e94b-44c3-9d28-53a744ff92e0",
+    "level_id": "85d69874-575e-436f-8786-e5bbb924f083",
+    "question_text": "What is a 'Functional Interface'?",
+    "option_a": "An interface used in functional programming",
+    "option_b": "An interface with exactly one abstract method",
+    "option_c": "An interface with only default methods",
+    "option_d": "A class that behaves like a function",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 20,
+    "explanation": "Functional interfaces (can have multiple default/static methods) are the target types for lambda expressions.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:57.147889"
+  },
+  {
+    "subject_name": "Java Development",
+    "order_index": 14,
+    "level_number": 4,
+    "id": "9b87d35d-a654-4a17-a027-b99e19892424",
+    "level_id": "85d69874-575e-436f-8786-e5bbb924f083",
+    "question_text": "What is the difference between 'Stream.parallel()' and 'Stream.sequential()'?",
+    "option_a": "Parallel uses multiple threads; Sequential uses a single thread",
+    "option_b": "Parallel is for files; Sequential is for lists",
+    "option_c": "Parallel always preserves order; Sequential does not",
+    "option_d": "There is no difference in execution",
+    "correct_options": [
+      "A"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 30,
+    "explanation": "Parallel streams divide tasks between cores using the ForkJoinPool; however, they require thread-safe logic and have overhead.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:57.178515"
+  },
+  {
+    "subject_name": "Java Development",
+    "order_index": 14,
+    "level_number": 4,
+    "id": "9ed1cebc-aab9-4058-a08f-ba4c9542605f",
+    "level_id": "85d69874-575e-436f-8786-e5bbb924f083",
+    "question_text": "What is the result of '10 / 0' in a Java thread?",
+    "option_a": "Infinity",
+    "option_b": "0",
+    "option_c": "ArithmeticException",
+    "option_d": "Compiler error",
+    "correct_options": [
+      "C"
+    ],
+    "question_type": "easy",
+    "timer_seconds": 20,
+    "explanation": "Division by zero for integral types throws ArithmeticException at runtime.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:57.120849"
+  },
+  {
+    "subject_name": "Java Development",
+    "order_index": 14,
+    "level_number": 4,
+    "id": "a2507b93-d0ce-4648-affe-8a5b30dae9d8",
+    "level_id": "85d69874-575e-436f-8786-e5bbb924f083",
+    "question_text": "Which class was introduced in Java 8 to handle null values more effectively?",
+    "option_a": "NullPointerHandler",
+    "option_b": "Nullable",
+    "option_c": "Optional",
+    "option_d": "Maybe",
+    "correct_options": [
+      "C"
+    ],
+    "question_type": "easy",
+    "timer_seconds": 20,
+    "explanation": "Optional is a container object used to contain not-null objects, helping to avoid NullPointerExceptions.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:57.10788"
+  },
+  {
+    "subject_name": "Java Development",
+    "order_index": 14,
+    "level_number": 4,
+    "id": "b6b6d7ae-984b-4fde-af39-553c6079c18e",
+    "level_id": "85d69874-575e-436f-8786-e5bbb924f083",
+    "question_text": "What is the keyword used to prevent multiple threads from accessing a method simultaneously?",
+    "option_a": "volatile",
+    "option_b": "atomic",
+    "option_c": "synchronized",
+    "option_d": "locked",
+    "correct_options": [
+      "C"
+    ],
+    "question_type": "easy",
+    "timer_seconds": 20,
+    "explanation": "Synchronized creates a critical section that only one thread can enter at a time for a given object or class.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:57.128585"
+  },
+  {
+    "subject_name": "Java Development",
+    "order_index": 14,
+    "level_number": 4,
+    "id": "b8b380b3-fea2-4401-bd8c-24417f4b0b22",
+    "level_id": "85d69874-575e-436f-8786-e5bbb924f083",
+    "question_text": "What is 'Lock Contention'?",
+    "option_a": "When a thread cannot acquire a lock because another thread holds it",
+    "option_b": "When two threads release locks at the same time",
+    "option_c": "When a lock is deleted by the GC",
+    "option_d": "When a thread holds too many locks",
+    "correct_options": [
+      "A"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 30,
+    "explanation": "Contention indicates that threads are waiting for resources, which can degrade application performance.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:57.1819"
+  },
+  {
+    "subject_name": "Java Development",
+    "order_index": 14,
+    "level_number": 4,
+    "id": "bd22f87d-57b2-4616-858f-2ce317beae71",
+    "level_id": "85d69874-575e-436f-8786-e5bbb924f083",
+    "question_text": "What does 'CompletableFuture' provide?",
+    "option_a": "A thread that never stops",
+    "option_b": "Asynchronous programming with a callback/continuation model",
+    "option_c": "Faster file compression",
+    "option_d": "Automatic retry for failed transactions",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 30,
+    "explanation": "CompletableFuture (Java 8) allows for complex async pipelines with methods like thenApply, thenAccept, and handle.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:57.200742"
+  },
+  {
+    "subject_name": "Java Development",
+    "order_index": 14,
+    "level_number": 4,
+    "id": "beb1e378-068e-456c-82b3-99fc3aff17a5",
+    "level_id": "85d69874-575e-436f-8786-e5bbb924f083",
+    "question_text": "Which Stream operation is used to transform elements?",
+    "option_a": "filter()",
+    "option_b": "map()",
+    "option_c": "reduce()",
+    "option_d": "collect()",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "easy",
+    "timer_seconds": 20,
+    "explanation": "The 'map' operation applies a function to each element of the stream and returns a new stream of the results.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:57.1249"
+  },
+  {
+    "subject_name": "Java Development",
+    "order_index": 14,
+    "level_number": 4,
+    "id": "c5725ae1-a665-437f-9b12-a9f80e4fb22f",
+    "level_id": "85d69874-575e-436f-8786-e5bbb924f083",
+    "question_text": "Which Stream method is used to remove duplicates from a stream?",
+    "option_a": "unique()",
+    "option_b": "distinct()",
+    "option_c": "noDuplicates()",
+    "option_d": "filter(Objects::nonNull)",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 20,
+    "explanation": "The 'distinct()' operation uses equals() to filter out duplicate elements in a stream.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:57.151495"
+  },
+  {
+    "subject_name": "Java Development",
+    "order_index": 14,
+    "level_number": 4,
+    "id": "c7034ba2-63dd-4ecb-9039-60c173c9667a",
+    "level_id": "85d69874-575e-436f-8786-e5bbb924f083",
+    "question_text": "What is a 'Deadlock'?",
+    "option_a": "A thread that has completed execution",
+    "option_b": "A situation where two or more threads are blocked forever, waiting for each other",
+    "option_c": "An error when calling stop() on a thread",
+    "option_d": "Memory leak caused by threads",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 20,
+    "explanation": "Deadlock occurs when Thread A holds Lock 1 and wants Lock 2, while Thread B holds Lock 2 and wants Lock 1.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:57.159478"
+  },
+  {
+    "subject_name": "Java Development",
+    "order_index": 14,
+    "level_number": 4,
+    "id": "c7224f2f-cf44-4088-972a-393f9fce0ab5",
+    "level_id": "85d69874-575e-436f-8786-e5bbb924f083",
+    "question_text": "What does a Lambda expression allow in Java 8?",
+    "option_a": "Creation of new classes",
+    "option_b": "Writing anonymous functions in a concise way",
+    "option_c": "Speeding up network calls",
+    "option_d": "Deleting objects manually",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "easy",
+    "timer_seconds": 20,
+    "explanation": "Lambdas provide a clear and concise way to represent one method interface using an expression.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:57.102715"
+  },
+  {
+    "subject_name": "Java Development",
+    "order_index": 14,
+    "level_number": 4,
+    "id": "d08f974b-675a-466d-b6d5-e764fd8a043b",
+    "level_id": "85d69874-575e-436f-8786-e5bbb924f083",
+    "question_text": "Can a lambda expression access non-final variables in its outer scope?",
+    "option_a": "Yes, always",
+    "option_b": "No, variables must be final or 'effectively final'",
+    "option_c": "Only if they are static",
+    "option_d": "Only if they are primatives",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "tricky",
+    "timer_seconds": 30,
+    "explanation": "To ensure thread safety and predictability, variables accessed in lambda must not be modified after assignment.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:57.226001"
+  },
+  {
+    "subject_name": "Java Development",
+    "order_index": 14,
+    "level_number": 4,
+    "id": "d19b2331-adfd-474b-bbbc-fb90b59db84b",
+    "level_id": "85d69874-575e-436f-8786-e5bbb924f083",
+    "question_text": "Which terminal operation returns a single value from a Stream reduction?",
+    "option_a": "transform()",
+    "option_b": "collect()",
+    "option_c": "reduce()",
+    "option_d": "map()",
+    "correct_options": [
+      "C"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 20,
+    "explanation": "The 'reduce' operation takes multiple elements and combines them into one result (like sum or concatenation).",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:57.162915"
+  },
+  {
+    "subject_name": "Java Development",
+    "order_index": 14,
+    "level_number": 4,
+    "id": "d522c842-1abc-44f3-9157-742370d0ff75",
+    "level_id": "85d69874-575e-436f-8786-e5bbb924f083",
+    "question_text": "Which concept describes the memory visibility issues in Java multithreading?",
+    "option_a": "Happen-Before relationship",
+    "option_b": "Wait-Notify protocol",
+    "option_c": "Lock-Free design",
+    "option_d": "Stack Trace consistency",
+    "correct_options": [
+      "A"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 30,
+    "explanation": "The 'happen-before' rule in JMM (Java Memory Model) guarantees that memory writes by one specific statement are visible to another specific statement.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:57.206284"
+  },
+  {
+    "subject_name": "Java Development",
+    "order_index": 14,
+    "level_number": 4,
+    "id": "d7628ccd-de3a-4343-9dff-5fa5482f2a3b",
+    "level_id": "85d69874-575e-436f-8786-e5bbb924f083",
+    "question_text": "Which of these are thread-safe ways to iterate over a list?",
+    "option_a": "Using synchronizedList and a manual synchronized block on the list",
+    "option_b": "Using CopyOnWriteArrayList",
+    "option_c": "Using a standard ArrayList and for-each loop in multiple threads",
+    "option_d": "Using ConcurrentLinkedQueue",
+    "correct_options": [
+      "A",
+      "B"
+    ],
+    "question_type": "multi_correct",
+    "timer_seconds": 30,
+    "explanation": "Standard ArrayList iteration is NOT thread-safe. synchronizedList requires manual synchronization for iteration, while CopyOnWriteArrayList is safe by design (snapshot).",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:57.211714"
+  },
+  {
+    "subject_name": "Java Development",
+    "order_index": 14,
+    "level_number": 4,
+    "id": "defc7b98-70d2-4ffd-a369-fd3cf3c6ede7",
+    "level_id": "85d69874-575e-436f-8786-e5bbb924f083",
+    "question_text": "What does a 'Stream' in Java ideally represent?",
+    "option_a": "A fixed data structure",
+    "option_b": "A sequence of elements supporting functional-style operations",
+    "option_c": "A list of strings",
+    "option_d": "A physical file on disk",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "core_concept",
+    "timer_seconds": 30,
+    "explanation": "Streams provide a high-level abstraction for processing data without storing it.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:57.279719"
+  },
+  {
+    "subject_name": "Java Development",
+    "order_index": 14,
+    "level_number": 4,
+    "id": "e10a9340-bb99-4d3b-9b60-9af5447c1f5d",
+    "level_id": "85d69874-575e-436f-8786-e5bbb924f083",
+    "question_text": "Which interface represents a task that can return a value and throw an exception?",
+    "option_a": "Runnable",
+    "option_b": "Callable",
+    "option_c": "Future",
+    "option_d": "Thread",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 20,
+    "explanation": "Unlike Runnable.run() (void), Callable.call() returns a generic value of type T and can throw checked exceptions.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:57.166937"
+  },
+  {
+    "subject_name": "Java Development",
+    "order_index": 14,
+    "level_number": 4,
+    "id": "e973135e-2f4d-4b7d-ae04-6ac69ba67f80",
+    "level_id": "85d69874-575e-436f-8786-e5bbb924f083",
+    "question_text": "What is the output of 'Stream.of(1, 2, 3).map(n -> n * 2);' if no terminal operation follows?",
+    "option_a": "2, 4, 6",
+    "option_b": "Nothing (Processing is lazy)",
+    "option_c": "Runtime error",
+    "option_d": "Reference to the Stream object",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "tricky",
+    "timer_seconds": 30,
+    "explanation": "Intermediate operations are not executed until a terminal operation (like collect or forEach) is called.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:57.234741"
+  },
+  {
+    "subject_name": "Java Development",
+    "order_index": 14,
+    "level_number": 4,
+    "id": "ea4cc9ca-961a-4ade-aa9a-e3b464f00bd3",
+    "level_id": "85d69874-575e-436f-8786-e5bbb924f083",
+    "question_text": "What is 'Pipelines' in the context of Streams?",
+    "option_a": "The connection between the CPU and RAM",
+    "option_b": "The sequence of zero or more intermediate operations followed by a terminal operation",
+    "option_c": "The speed of the network",
+    "option_d": "A way to read files in parts",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "core_concept",
+    "timer_seconds": 30,
+    "explanation": "Pipeline allows for fluent, readable chain of operations on data.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:57.291548"
+  },
+  {
+    "subject_name": "Java Development",
+    "order_index": 14,
+    "level_number": 4,
+    "id": "ec8f71b8-5f79-43df-98f0-16fbd288026d",
+    "level_id": "85d69874-575e-436f-8786-e5bbb924f083",
+    "question_text": "Which of these are intermediate operations in Java Streams?",
+    "option_a": "filter",
+    "option_b": "map",
+    "option_c": "count",
+    "option_d": "sorted",
+    "correct_options": [
+      "A",
+      "B",
+      "D"
+    ],
+    "question_type": "multi_correct",
+    "timer_seconds": 20,
+    "explanation": "Intermediate operations are lazy and return a new stream. 'count' is a terminal operation that triggers processing.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:57.17101"
+  },
+  {
+    "subject_name": "Java Development",
+    "order_index": 14,
+    "level_number": 4,
+    "id": "fb3e7ae9-72d0-4c29-93b0-df9f8c0662c7",
+    "level_id": "85d69874-575e-436f-8786-e5bbb924f083",
+    "question_text": "Which functional interface matches a method that takes one argument and returns a boolean?",
+    "option_a": "Consumer",
+    "option_b": "Supplier",
+    "option_c": "Predicate",
+    "option_d": "Function",
+    "correct_options": [
+      "C"
+    ],
+    "question_type": "easy",
+    "timer_seconds": 20,
+    "explanation": "Predicate<T> represents a boolean-valued function of one argument.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:57.132366"
+  },
+  {
+    "subject_name": "Java Development",
+    "order_index": 14,
+    "level_number": 4,
+    "id": "fd8bee7c-69a1-4e06-ab43-4f564eebfb0e",
+    "level_id": "85d69874-575e-436f-8786-e5bbb924f083",
+    "question_text": "Which factors can lead to 'Thread Starvation'?",
+    "option_a": "A thread with very low priority never gets CPU time",
+    "option_b": "Synchronized blocks that take too long to execute",
+    "option_c": "Infinite loops in high-priority threads",
+    "option_d": "Calling join() on a finished thread",
+    "correct_options": [
+      "A",
+      "C"
+    ],
+    "question_type": "multi_correct",
+    "timer_seconds": 30,
+    "explanation": "Starvation occurs when a thread is constantly denied access to shared resources or CPU time.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:57.271798"
+  }
+]

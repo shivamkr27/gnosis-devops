@@ -1,0 +1,1002 @@
+[
+  {
+    "subject_name": "DevSecOps",
+    "order_index": 9,
+    "level_number": 1,
+    "id": "03aea889-ed8e-4587-be74-be6c1022e77d",
+    "level_id": "6acfb9ed-75e1-4ef0-8cb4-2324ff4f106f",
+    "question_text": "What is the primary target of Social Engineering?",
+    "option_a": "Servers",
+    "option_b": "Human psychology",
+    "option_c": "Firewalls",
+    "option_d": "Databases",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "easy",
+    "timer_seconds": 20,
+    "explanation": "Social engineering uses manipulation to trick people into revealing secrets or granting access.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:52.144217"
+  },
+  {
+    "subject_name": "DevSecOps",
+    "order_index": 9,
+    "level_number": 1,
+    "id": "04ef73e2-c71d-487b-8431-4e90ae258a61",
+    "level_id": "6acfb9ed-75e1-4ef0-8cb4-2324ff4f106f",
+    "question_text": "What is the 'Principle of Least Privilege' (PoLP)?",
+    "option_a": "Sharing all passwords with everyone",
+    "option_b": "Giving users only the minimum access necessary to perform their job functions",
+    "option_c": "Deleting all users",
+    "option_d": "Giving everyone admin access for speed",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "easy",
+    "timer_seconds": 20,
+    "explanation": "Least privilege reduces the 'blast radius' if an account is compromised.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:52.16732"
+  },
+  {
+    "subject_name": "DevSecOps",
+    "order_index": 9,
+    "level_number": 1,
+    "id": "06752917-d260-432c-9b79-e2f95283aef0",
+    "level_id": "6acfb9ed-75e1-4ef0-8cb4-2324ff4f106f",
+    "question_text": "What is 'Ransomware'?",
+    "option_a": "Malware that speeds up the computer",
+    "option_b": "Malware that encrypts files and demands payment for the decryption key",
+    "option_c": "A ways to delete files",
+    "option_d": "Naming the pods",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "easy",
+    "timer_seconds": 20,
+    "explanation": "Ransomware is a major threat that can lock organizations out of their critical data.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:52.148204"
+  },
+  {
+    "subject_name": "DevSecOps",
+    "order_index": 9,
+    "level_number": 1,
+    "id": "0959566a-1b01-4a08-8eed-753b8e839c35",
+    "level_id": "6acfb9ed-75e1-4ef0-8cb4-2324ff4f106f",
+    "question_text": "What is 'Salting' in the context of password storage?",
+    "option_a": "Adding salt to the server",
+    "option_b": "Adding a unique, random string of characters to a password before hashing it",
+    "option_c": "Deleting old passwords",
+    "option_d": "none of the above",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "easy",
+    "timer_seconds": 15,
+    "explanation": "Salting prevents attackers from using 'Rainbow Tables' to crack many passwords at once.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:52.179768"
+  },
+  {
+    "subject_name": "DevSecOps",
+    "order_index": 9,
+    "level_number": 1,
+    "id": "15eae3e8-42fa-4279-8442-801cc52e2052",
+    "level_id": "6acfb9ed-75e1-4ef0-8cb4-2324ff4f106f",
+    "question_text": "What is a 'Computer Worm'?",
+    "option_a": "A ways to name a user",
+    "option_b": "A standalone malware computer program that replicates itself in order to spread to other computers",
+    "option_c": "A tool to delete files",
+    "option_d": "none of the above",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "easy",
+    "timer_seconds": 15,
+    "explanation": "Unlike a virus, a worm doesn't need to attach itself to an existing program to spread.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:52.234119"
+  },
+  {
+    "subject_name": "DevSecOps",
+    "order_index": 9,
+    "level_number": 1,
+    "id": "1d528137-0b3e-457f-bbf2-cf8c7ff740ba",
+    "level_id": "6acfb9ed-75e1-4ef0-8cb4-2324ff4f106f",
+    "question_text": "What is a 'Trojan Horse' in computing?",
+    "option_a": "A fast computer",
+    "option_b": "Malware that misleads users of its true intent by appearing as useful software",
+    "option_c": "A ways to name a file",
+    "option_d": "none of the above",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "easy",
+    "timer_seconds": 20,
+    "explanation": "The term comes from the Greek story of the wooden horse used to invade Troy.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:52.238465"
+  },
+  {
+    "subject_name": "DevSecOps",
+    "order_index": 9,
+    "level_number": 1,
+    "id": "2b9758ae-133f-426a-8c71-ff83c11b5e67",
+    "level_id": "6acfb9ed-75e1-4ef0-8cb4-2324ff4f106f",
+    "question_text": "Which regulation focuses on the security of credit card transactions?",
+    "option_a": "HIPAA",
+    "option_b": "GDPR",
+    "option_c": "PCI-DSS",
+    "option_d": "SOX",
+    "correct_options": [
+      "C"
+    ],
+    "question_type": "easy",
+    "timer_seconds": 15,
+    "explanation": "PCI-DSS (Payment Card Industry Data Security Standard) is required for any company that handles credit card information.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:52.258724"
+  },
+  {
+    "subject_name": "DevSecOps",
+    "order_index": 9,
+    "level_number": 1,
+    "id": "332b92f1-20cc-46f0-aaf8-b7ca6e8d0db6",
+    "level_id": "6acfb9ed-75e1-4ef0-8cb4-2324ff4f106f",
+    "question_text": "In the CIA Triad, what does 'C' stand for?",
+    "option_a": "Configuration",
+    "option_b": "Confidentiality",
+    "option_c": "Completeness",
+    "option_d": "Cost",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "easy",
+    "timer_seconds": 20,
+    "explanation": "Confidentiality ensures that information is accessible only to those authorized to have access.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:52.112989"
+  },
+  {
+    "subject_name": "DevSecOps",
+    "order_index": 9,
+    "level_number": 1,
+    "id": "33c2f841-4c64-4fc1-95ff-fb871efac2c5",
+    "level_id": "6acfb9ed-75e1-4ef0-8cb4-2324ff4f106f",
+    "question_text": "What is a 'Brute Force' attack?",
+    "option_a": "An attack using physical force on servers",
+    "option_b": "A trial-and-error method used to decode encrypted data such as passwords through exhaustive effort",
+    "option_c": "Deleting the database",
+    "option_d": "none of the above",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "easy",
+    "timer_seconds": 20,
+    "explanation": "Brute force attacks try every possible password combination until one works.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:52.212312"
+  },
+  {
+    "subject_name": "DevSecOps",
+    "order_index": 9,
+    "level_number": 1,
+    "id": "348f9249-085b-4d46-9465-8160251882e0",
+    "level_id": "6acfb9ed-75e1-4ef0-8cb4-2324ff4f106f",
+    "question_text": "Which of these should NEVER be stored in a public Git repository?",
+    "option_a": "API Keys and Passwords",
+    "option_b": "Documentation",
+    "option_c": "Source Code",
+    "option_d": "Icons",
+    "correct_options": [
+      "A"
+    ],
+    "question_type": "easy",
+    "timer_seconds": 20,
+    "explanation": "Secrets must be managed securely using tools like Vault or environment variables, never hardcoded in Git.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:52.132333"
+  },
+  {
+    "subject_name": "DevSecOps",
+    "order_index": 9,
+    "level_number": 1,
+    "id": "44a7f805-c6be-4d3f-9598-4ce0da035ea7",
+    "level_id": "6acfb9ed-75e1-4ef0-8cb4-2324ff4f106f",
+    "question_text": "What is the difference between Authentication and Authorization?",
+    "option_a": "There is no difference",
+    "option_b": "Authentication is proving WHO you are; Authorization is determining WHAT you are allowed to do",
+    "option_c": "Authentication is for robots, Authorization is for humans",
+    "option_d": "Authorization is for robots, Authentication is for humans",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "easy",
+    "timer_seconds": 20,
+    "explanation": "You first authenticate (login) and then the system authorizes your requests based on your roles.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:52.159838"
+  },
+  {
+    "subject_name": "DevSecOps",
+    "order_index": 9,
+    "level_number": 1,
+    "id": "474a56b0-5e87-4a4a-817f-564e47eca8cf",
+    "level_id": "6acfb9ed-75e1-4ef0-8cb4-2324ff4f106f",
+    "question_text": "In the CIA Triad, what does 'Integrity' stand for?",
+    "option_a": "Maintaining the accuracy and consistency of data over its entire life cycle",
+    "option_b": "Proving identity",
+    "option_c": "Keeping secrets",
+    "option_d": "Deleting the database",
+    "correct_options": [
+      "A"
+    ],
+    "question_type": "easy",
+    "timer_seconds": 20,
+    "explanation": "Integrity ensures that data is not modified by unauthorized parties.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:52.163466"
+  },
+  {
+    "subject_name": "DevSecOps",
+    "order_index": 9,
+    "level_number": 1,
+    "id": "50dcee10-53ee-469e-91dc-62c44506af90",
+    "level_id": "6acfb9ed-75e1-4ef0-8cb4-2324ff4f106f",
+    "question_text": "What is a 'Honey Pot' in network security?",
+    "option_a": "A ways to catch bees",
+    "option_b": "A decoy system intended to attract and distract attackers, allowing security teams to study their methods",
+    "option_c": "A ways to name a user",
+    "option_d": "none of the above",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "easy",
+    "timer_seconds": 20,
+    "explanation": "Honeypots provide valuable threat intelligence by observing real-world attack patterns.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:52.267241"
+  },
+  {
+    "subject_name": "DevSecOps",
+    "order_index": 9,
+    "level_number": 1,
+    "id": "52913652-282f-4839-b2ef-fb7469154cae",
+    "level_id": "6acfb9ed-75e1-4ef0-8cb4-2324ff4f106f",
+    "question_text": "What characterizes 'Biometric' authentication?",
+    "option_a": "Using a password",
+    "option_b": "Using unique biological characteristics like fingerprints, iris scans, or facial recognition to verify identity",
+    "option_c": "Using a physical key",
+    "option_d": "none of the above",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "easy",
+    "timer_seconds": 20,
+    "explanation": "Biometrics identify users based on 'something they are'.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:52.271089"
+  },
+  {
+    "subject_name": "DevSecOps",
+    "order_index": 9,
+    "level_number": 1,
+    "id": "534bfdd9-31cc-4ca0-ad98-0242d442d009",
+    "level_id": "6acfb9ed-75e1-4ef0-8cb4-2324ff4f106f",
+    "question_text": "Which regulation focuses on data privacy for citizens of the European Union?",
+    "option_a": "HIPAA",
+    "option_b": "GDPR",
+    "option_c": "COPPA",
+    "option_d": "PCI-DSS",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "easy",
+    "timer_seconds": 15,
+    "explanation": "GDPR (General Data Protection Regulation) is a legal framework that sets guidelines for the collection and processing of personal information.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:52.204359"
+  },
+  {
+    "subject_name": "DevSecOps",
+    "order_index": 9,
+    "level_number": 1,
+    "id": "537e6352-f949-45ce-915f-9ac09ea8c1af",
+    "level_id": "6acfb9ed-75e1-4ef0-8cb4-2324ff4f106f",
+    "question_text": "What is 'Vulnerability Management'?",
+    "option_a": "Ignoring bugs",
+    "option_b": "The practice of identifying, classifying, prioritizing, remediating, and mitigating software vulnerabilities",
+    "option_c": "Deleting the code",
+    "option_d": "none of the above",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "easy",
+    "timer_seconds": 15,
+    "explanation": "It is a continuous process of staying ahead of potential threats.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:52.302289"
+  },
+  {
+    "subject_name": "DevSecOps",
+    "order_index": 9,
+    "level_number": 1,
+    "id": "540b6fd4-82b6-4b61-be7d-c0e424c56a17",
+    "level_id": "6acfb9ed-75e1-4ef0-8cb4-2324ff4f106f",
+    "question_text": "What is 'URL Redirection' abuse?",
+    "option_a": "Renaming a website",
+    "option_b": "A vulnerability that redirects users to a malicious website without their knowledge",
+    "option_c": "Deleting the URL",
+    "option_d": "none of the above",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "easy",
+    "timer_seconds": 20,
+    "explanation": "Attackers use 'open redirects' to trick users into trusting a link that actually goes to a phishing site.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:52.298737"
+  },
+  {
+    "subject_name": "DevSecOps",
+    "order_index": 9,
+    "level_number": 1,
+    "id": "544d7756-02bd-4a2f-85ab-99eb1a77de93",
+    "level_id": "6acfb9ed-75e1-4ef0-8cb4-2324ff4f106f",
+    "question_text": "What is 'SSO'?",
+    "option_a": "Single Sign-On: allowing a user to log in with a single ID and password to any of several related, but independent, software systems",
+    "option_b": "Service Software Only",
+    "option_c": "System Security Officer",
+    "option_d": "none of the above",
+    "correct_options": [
+      "A"
+    ],
+    "question_type": "easy",
+    "timer_seconds": 20,
+    "explanation": "SSO improves user experience and centralizes identity management.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:52.294759"
+  },
+  {
+    "subject_name": "DevSecOps",
+    "order_index": 9,
+    "level_number": 1,
+    "id": "54bedcc6-ed20-4db4-9c44-41ce59556966",
+    "level_id": "6acfb9ed-75e1-4ef0-8cb4-2324ff4f106f",
+    "question_text": "What is an 'Insider Threat'?",
+    "option_a": "A hacker from another country",
+    "option_b": "A security risk that originates from within the organization (e.g. an employee or contractor)",
+    "option_c": "A bug in the code",
+    "option_d": "none of the above",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "easy",
+    "timer_seconds": 20,
+    "explanation": "Insider threats can be malicious or simply accidental, such as a user clicking a bad link.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:52.222118"
+  },
+  {
+    "subject_name": "DevSecOps",
+    "order_index": 9,
+    "level_number": 1,
+    "id": "5db0c6f2-119e-42c7-bc3a-cc985a21ab1d",
+    "level_id": "6acfb9ed-75e1-4ef0-8cb4-2324ff4f106f",
+    "question_text": "What is a 'VPN' used for?",
+    "option_a": "Virtual Private Network: creating a secure, encrypted tunnel over a public network",
+    "option_b": "Very Public Network",
+    "option_c": "A ways to name a user",
+    "option_d": "none of the above",
+    "correct_options": [
+      "A"
+    ],
+    "question_type": "easy",
+    "timer_seconds": 15,
+    "explanation": "VPNs allow users to securely access private network resources from remote locations.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:52.2169"
+  },
+  {
+    "subject_name": "DevSecOps",
+    "order_index": 9,
+    "level_number": 1,
+    "id": "5ed4453a-50dd-45c0-be1c-8c8993787706",
+    "level_id": "6acfb9ed-75e1-4ef0-8cb4-2324ff4f106f",
+    "question_text": "What is 'Encryption at Rest'?",
+    "option_a": "Encrypting data while it is stored on a disk or database",
+    "option_b": "Encrypting data while the computer is off",
+    "option_c": "Deleting old data",
+    "option_d": "none of the above",
+    "correct_options": [
+      "A"
+    ],
+    "question_type": "easy",
+    "timer_seconds": 15,
+    "explanation": "Encryption at rest protects data if the physical hardware is stolen or accessed improperly.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:52.2425"
+  },
+  {
+    "subject_name": "DevSecOps",
+    "order_index": 9,
+    "level_number": 1,
+    "id": "5ee52bba-2a4b-4bbe-81a7-86424f7518c1",
+    "level_id": "6acfb9ed-75e1-4ef0-8cb4-2324ff4f106f",
+    "question_text": "What does 'Sourcing' vs 'Sinking' mean in code analysis?",
+    "option_a": "Naming variables",
+    "option_b": "Tracing data from its 'source' (user input) to its 'sink' (where it is used, like a database query or web page)",
+    "option_c": "Deleting the code",
+    "option_d": "none of the above",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "easy",
+    "timer_seconds": 15,
+    "explanation": "Tracing source-to-sink is how SAST tools find vulnerabilities like SQLi or XSS.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:52.26297"
+  },
+  {
+    "subject_name": "DevSecOps",
+    "order_index": 9,
+    "level_number": 1,
+    "id": "633c9f97-31a9-4888-aee7-4ad50e5f1b46",
+    "level_id": "6acfb9ed-75e1-4ef0-8cb4-2324ff4f106f",
+    "question_text": "What is a 'Firewall'?",
+    "option_a": "A wall on fire",
+    "option_b": "A network security system that monitors and controls incoming and outgoing network traffic based on predetermined security rules",
+    "option_c": "A ways to delete servers",
+    "option_d": "A tool to name users",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "easy",
+    "timer_seconds": 15,
+    "explanation": "Firewalls act as a barrier between trusted internal networks and untrusted external ones (like the internet).",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:52.152039"
+  },
+  {
+    "subject_name": "DevSecOps",
+    "order_index": 9,
+    "level_number": 1,
+    "id": "6bafe350-0fa2-4663-8fba-2d36b06e7aca",
+    "level_id": "6acfb9ed-75e1-4ef0-8cb4-2324ff4f106f",
+    "question_text": "What does the 'S' in HTTPS stand for?",
+    "option_a": "Stable",
+    "option_b": "Secure",
+    "option_c": "Simple",
+    "option_d": "Speed",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "easy",
+    "timer_seconds": 15,
+    "explanation": "HTTPS provides encrypted communication and secure identification of a network web server.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:52.195812"
+  },
+  {
+    "subject_name": "DevSecOps",
+    "order_index": 9,
+    "level_number": 1,
+    "id": "6fe1fa46-4aad-4c1b-b272-c8457238850d",
+    "level_id": "6acfb9ed-75e1-4ef0-8cb4-2324ff4f106f",
+    "question_text": "Which RBAC constraint prevents one person from holding both requester and approver roles simultaneously?",
+    "option_a": "Password expiration",
+    "option_b": "Session timeout",
+    "option_c": "Load balancing",
+    "option_d": "Static separation of duties",
+    "correct_options": [
+      "D"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 45,
+    "explanation": "Mutually exclusive assignments enforce separation before activation.",
+    "source": "original",
+    "created_at": "2026-05-27T10:21:52.248742"
+  },
+  {
+    "subject_name": "DevSecOps",
+    "order_index": 9,
+    "level_number": 1,
+    "id": "72490b14-3b0b-4a69-847f-9f45a457aefe",
+    "level_id": "6acfb9ed-75e1-4ef0-8cb4-2324ff4f106f",
+    "question_text": "What does 'OWASP' stand for?",
+    "option_a": "Open Web Application Security Project",
+    "option_b": "Online World Application Security Protocol",
+    "option_c": "Official Web App Safety Plan",
+    "option_d": "none of the above",
+    "correct_options": [
+      "A"
+    ],
+    "question_type": "easy",
+    "timer_seconds": 20,
+    "explanation": "OWASP is a non-profit foundation that works to improve software security.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:52.183325"
+  },
+  {
+    "subject_name": "DevSecOps",
+    "order_index": 9,
+    "level_number": 1,
+    "id": "7896d663-0c60-47e1-9b73-48f6bdc27731",
+    "level_id": "6acfb9ed-75e1-4ef0-8cb4-2324ff4f106f",
+    "question_text": "What is the primary goal of DevSecOps?",
+    "option_a": "To replace developers with security experts",
+    "option_b": "To integrate security practices early and throughout the DevOps lifecycle",
+    "option_c": "To stop all releases until they are perfect",
+    "option_d": "To delete old servers",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "easy",
+    "timer_seconds": 20,
+    "explanation": "DevSecOps emphasizes that security is a shared responsibility integrated into the entire development pipeline.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:52.104841"
+  },
+  {
+    "subject_name": "DevSecOps",
+    "order_index": 9,
+    "level_number": 1,
+    "id": "7d72c86a-c9f3-4ce8-8c16-30ae3603b3f3",
+    "level_id": "6acfb9ed-75e1-4ef0-8cb4-2324ff4f106f",
+    "question_text": "What does 'Security through Obscurity' mean, and is it recommended?",
+    "option_a": "Relying on secrecy (like hiding the URL) as a primary security measure; it is NOT recommended as a sole security strategy",
+    "option_b": "Making the code very complex; it is recommended",
+    "option_c": "Deleting the logs; it is recommended",
+    "option_d": "none of the above",
+    "correct_options": [
+      "A"
+    ],
+    "question_type": "easy",
+    "timer_seconds": 20,
+    "explanation": "Hiding something doesn't make it secure once it's found. Real security relies on robust controls like encryption.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:52.229901"
+  },
+  {
+    "subject_name": "DevSecOps",
+    "order_index": 9,
+    "level_number": 1,
+    "id": "8b4cad99-3638-4e44-9417-a56f284c50ac",
+    "level_id": "6acfb9ed-75e1-4ef0-8cb4-2324ff4f106f",
+    "question_text": "Why should users avoid using the same password for multiple accounts?",
+    "option_a": "It's too easy to remember",
+    "option_b": "If one account is compromised, the attacker can use that password to access all other accounts",
+    "option_c": "It's illegal",
+    "option_d": "It slow down the computer",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "easy",
+    "timer_seconds": 15,
+    "explanation": "Password managers are recommended to generate and store unique passwords for every site.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:52.306376"
+  },
+  {
+    "subject_name": "DevSecOps",
+    "order_index": 9,
+    "level_number": 1,
+    "id": "8daa2733-d5ca-46f3-9864-3d35a185b149",
+    "level_id": "6acfb9ed-75e1-4ef0-8cb4-2324ff4f106f",
+    "question_text": "Which implementation separates SQL syntax from an untrusted search value?",
+    "option_a": "Concatenate the value into SQL",
+    "option_b": "Hide the form field",
+    "option_c": "Use a longer table name",
+    "option_d": "Bind the value as a query parameter",
+    "correct_options": [
+      "D"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 45,
+    "explanation": "A bound parameter represents data.",
+    "source": "original",
+    "created_at": "2026-05-27T10:21:52.187627"
+  },
+  {
+    "subject_name": "DevSecOps",
+    "order_index": 9,
+    "level_number": 1,
+    "id": "92b0da89-8648-466c-afe2-439eec1f0f69",
+    "level_id": "6acfb9ed-75e1-4ef0-8cb4-2324ff4f106f",
+    "question_text": "What is 'Spyware'?",
+    "option_a": "Malware that deletes files",
+    "option_b": "Software that enables a user to obtain covert information about another's computer activities by transmitting data covertly from their hard drive",
+    "option_c": "A ways to name a user",
+    "option_d": "none of the above",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "easy",
+    "timer_seconds": 15,
+    "explanation": "Spyware is often used for identity theft or corporate espionage.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:52.27864"
+  },
+  {
+    "subject_name": "DevSecOps",
+    "order_index": 9,
+    "level_number": 1,
+    "id": "9c1a3cb8-0fb2-46ca-a3d6-3fd4b14671ea",
+    "level_id": "6acfb9ed-75e1-4ef0-8cb4-2324ff4f106f",
+    "question_text": "What is an 'Intrusion Detection System' (IDS)?",
+    "option_a": "A ways to delete users",
+    "option_b": "A device or software application that monitors a network or systems for malicious activity or policy violations",
+    "option_c": "A tool to name servers",
+    "option_d": "none of the above",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "easy",
+    "timer_seconds": 15,
+    "explanation": "Unlike a firewall, an IDS primary job is to alert you to suspicious activity rather than just blocking it.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:52.282398"
+  },
+  {
+    "subject_name": "DevSecOps",
+    "order_index": 9,
+    "level_number": 1,
+    "id": "9df91680-727b-46c1-ba88-bc2ab9450c6d",
+    "level_id": "6acfb9ed-75e1-4ef0-8cb4-2324ff4f106f",
+    "question_text": "What is a 'Bug Bounty' program?",
+    "option_a": "A ways to catch actual bugs (insects)",
+    "option_b": "A deal offered by many websites and software developers by which individuals can receive recognition and compensation for reporting bugs",
+    "option_c": "Deleting the code",
+    "option_d": "none of the above",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "easy",
+    "timer_seconds": 15,
+    "explanation": "Bug bounties encourage 'ethical hackers' to find and report vulnerabilities responsibly.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:52.22583"
+  },
+  {
+    "subject_name": "DevSecOps",
+    "order_index": 9,
+    "level_number": 1,
+    "id": "a003c386-b6aa-4a61-b395-fce5ced6e63c",
+    "level_id": "6acfb9ed-75e1-4ef0-8cb4-2324ff4f106f",
+    "question_text": "What is 'Penetration Testing'?",
+    "option_a": "Fixing the code",
+    "option_b": "An authorized simulated cyberattack on a computer system to evaluate its security",
+    "option_c": "Deleting the code",
+    "option_d": "Writing the code",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "easy",
+    "timer_seconds": 20,
+    "explanation": "Penetration tests (Ethical Hacking) identify weaknesses that real attackers could exploit.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:52.140321"
+  },
+  {
+    "subject_name": "DevSecOps",
+    "order_index": 9,
+    "level_number": 1,
+    "id": "a996d978-3018-4fda-9ee4-2135646f5d11",
+    "level_id": "6acfb9ed-75e1-4ef0-8cb4-2324ff4f106f",
+    "question_text": "What is a primary characteristic of a 'Cryptographic Hash' function?",
+    "option_a": "It is reversible",
+    "option_b": "It is a one-way function - you cannot easily recreate the input from the output",
+    "option_c": "It makes the file larger",
+    "option_d": "It deletes the data",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "easy",
+    "timer_seconds": 20,
+    "explanation": "Hashes are used for verifying data integrity and storing passwords securely.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:52.175851"
+  },
+  {
+    "subject_name": "DevSecOps",
+    "order_index": 9,
+    "level_number": 1,
+    "id": "b3528756-3b6c-4f39-b4a1-a0eb7196f702",
+    "level_id": "6acfb9ed-75e1-4ef0-8cb4-2324ff4f106f",
+    "question_text": "What does 'Defense in Depth' mean?",
+    "option_a": "Digging a deep hole around the server",
+    "option_b": "Using multiple layers of security controls to protect data and systems",
+    "option_c": "Deleting the code",
+    "option_d": "none of the above",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "easy",
+    "timer_seconds": 15,
+    "explanation": "If one layer fails (e.g. firewall), other layers (e.g. encryption) still protect the data.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:52.171961"
+  },
+  {
+    "subject_name": "DevSecOps",
+    "order_index": 9,
+    "level_number": 1,
+    "id": "b99b8a32-740a-4499-98fa-3085a01a606f",
+    "level_id": "6acfb9ed-75e1-4ef0-8cb4-2324ff4f106f",
+    "question_text": "What is 'Social Engineering'?",
+    "option_a": "Building social networks",
+    "option_b": "Psychological manipulation of people into performing actions or divulging confidential information",
+    "option_c": "Deleting the database",
+    "option_d": "none of the above",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "easy",
+    "timer_seconds": 20,
+    "explanation": "Social engineering targets the 'human' element, often considered the weakest link in security.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:52.253539"
+  },
+  {
+    "subject_name": "DevSecOps",
+    "order_index": 9,
+    "level_number": 1,
+    "id": "bd5235d5-e037-4b0c-9e47-1b0639ef1ed7",
+    "level_id": "6acfb9ed-75e1-4ef0-8cb4-2324ff4f106f",
+    "question_text": "What is the process of converting readable text into scrambled data called?",
+    "option_a": "Hashing",
+    "option_b": "Encryption",
+    "option_c": "Encoding",
+    "option_d": "Compression",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "easy",
+    "timer_seconds": 15,
+    "explanation": "Encryption protects data by making it unreadable without the correct decryption key.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:52.128357"
+  },
+  {
+    "subject_name": "DevSecOps",
+    "order_index": 9,
+    "level_number": 1,
+    "id": "bf23158c-9124-4f32-8e3d-6c5a1ee518ef",
+    "level_id": "6acfb9ed-75e1-4ef0-8cb4-2324ff4f106f",
+    "question_text": "What does MFA stand for?",
+    "option_a": "Managed File Access",
+    "option_b": "Multi-Factor Authentication",
+    "option_c": "Master File Archive",
+    "option_d": "Main Frame Account",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "easy",
+    "timer_seconds": 15,
+    "explanation": "MFA requires more than one piece of evidence (like a password and a code) to verify identity.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:52.124828"
+  },
+  {
+    "subject_name": "DevSecOps",
+    "order_index": 9,
+    "level_number": 1,
+    "id": "cfa27ad0-767b-4249-aea6-1cc690a2c9b4",
+    "level_id": "6acfb9ed-75e1-4ef0-8cb4-2324ff4f106f",
+    "question_text": "In the CIA Triad, what does 'A' stand for?",
+    "option_a": "Authorization",
+    "option_b": "Availability",
+    "option_c": "Automation",
+    "option_d": "Audit",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "easy",
+    "timer_seconds": 20,
+    "explanation": "Availability ensures that systems and data are available when needed by authorized users.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:52.116822"
+  },
+  {
+    "subject_name": "DevSecOps",
+    "order_index": 9,
+    "level_number": 1,
+    "id": "d7596d0f-01b2-4af4-bbaf-ef62a9fab944",
+    "level_id": "6acfb9ed-75e1-4ef0-8cb4-2324ff4f106f",
+    "question_text": "Why are 'Backups' critical for security?",
+    "option_a": "To make more copies of code",
+    "option_b": "To allow for data recovery in case of a ransomware attack or accidental loss",
+    "option_c": "To delete old data",
+    "option_d": "none of the above",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "easy",
+    "timer_seconds": 15,
+    "explanation": "Offline, immutable backups are the best defense against data-destroying malware.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:52.286669"
+  },
+  {
+    "subject_name": "DevSecOps",
+    "order_index": 9,
+    "level_number": 1,
+    "id": "da794f50-5043-411e-bb7a-a360fb4bfdff",
+    "level_id": "6acfb9ed-75e1-4ef0-8cb4-2324ff4f106f",
+    "question_text": "Why is 'Logging' important for security?",
+    "option_a": "To name the files",
+    "option_b": "To provide a trail of activities that can be audited after an incident occurs",
+    "option_c": "To speed up the computer",
+    "option_d": "none of the above",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "easy",
+    "timer_seconds": 15,
+    "explanation": "Logs are the 'black box' for security forensics, showing what happened during an attack.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:52.208408"
+  },
+  {
+    "subject_name": "DevSecOps",
+    "order_index": 9,
+    "level_number": 1,
+    "id": "dd580b9c-1249-4904-ae75-f3c7c3447b0a",
+    "level_id": "6acfb9ed-75e1-4ef0-8cb4-2324ff4f106f",
+    "question_text": "Why is it important to apply security 'patches' regularly?",
+    "option_a": "To make the software look better",
+    "option_b": "To fix known vulnerabilities that attackers could use",
+    "option_c": "To delete old data",
+    "option_d": "To change the colors",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "easy",
+    "timer_seconds": 15,
+    "explanation": "Unpatched systems are one of the most common ways for attackers to gain entry.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:52.15602"
+  },
+  {
+    "subject_name": "DevSecOps",
+    "order_index": 9,
+    "level_number": 1,
+    "id": "de0a01d9-5d9c-4c94-9bd8-aaa614a5a9aa",
+    "level_id": "6acfb9ed-75e1-4ef0-8cb4-2324ff4f106f",
+    "question_text": "What is 'Phishing'?",
+    "option_a": "A ways to catch fish",
+    "option_b": "A fraudulent attempt to obtain sensitive information by masquerading as a trustworthy entity in electronic communication",
+    "option_c": "Deleting the database",
+    "option_d": "Naming the files",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "easy",
+    "timer_seconds": 20,
+    "explanation": "Phishing often uses emails or websites to trick users into giving away credentials.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:52.136321"
+  },
+  {
+    "subject_name": "DevSecOps",
+    "order_index": 9,
+    "level_number": 1,
+    "id": "e6304908-a07c-40fc-a628-ff508801e30c",
+    "level_id": "6acfb9ed-75e1-4ef0-8cb4-2324ff4f106f",
+    "question_text": "What is 'Cross-Site Scripting' (XSS)?",
+    "option_a": "A ways to name a website",
+    "option_b": "An attack where malicious scripts are injected into otherwise benign and trusted websites",
+    "option_c": "Deleting the website",
+    "option_d": "none of the above",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "easy",
+    "timer_seconds": 20,
+    "explanation": "XSS allows attackers to execute scripts in a victim's browser, potentially stealing cookies or session tokens.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:52.191647"
+  },
+  {
+    "subject_name": "DevSecOps",
+    "order_index": 9,
+    "level_number": 1,
+    "id": "ede1a1c7-53cc-432a-9694-82569dd64906",
+    "level_id": "6acfb9ed-75e1-4ef0-8cb4-2324ff4f106f",
+    "question_text": "What is a 'White Hat' hacker?",
+    "option_a": "A ways to name a user",
+    "option_b": "An ethical security specialist who uses their skills to find and fix vulnerabilities, often working with organizations",
+    "option_c": "A hacker who steals money",
+    "option_d": "none of the above",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "easy",
+    "timer_seconds": 20,
+    "explanation": "White hats help defend systems; Black hats attack them.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:52.274577"
+  },
+  {
+    "subject_name": "DevSecOps",
+    "order_index": 9,
+    "level_number": 1,
+    "id": "ee443742-9cdb-4385-80aa-14b56e3293f3",
+    "level_id": "6acfb9ed-75e1-4ef0-8cb4-2324ff4f106f",
+    "question_text": "What does 'Shift Left' mean in security?",
+    "option_a": "Moving security to the end of the project",
+    "option_b": "Moving security testing earlier into the development stage",
+    "option_c": "Buying more security software",
+    "option_d": "Deleting the code",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "easy",
+    "timer_seconds": 15,
+    "explanation": "Shifting left means addressing security issues as soon as possible, often during coding or design.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:52.109076"
+  },
+  {
+    "subject_name": "DevSecOps",
+    "order_index": 9,
+    "level_number": 1,
+    "id": "f9b4c3c7-1099-4a93-9f28-1f52442346b5",
+    "level_id": "6acfb9ed-75e1-4ef0-8cb4-2324ff4f106f",
+    "question_text": "What is a 'Zero-Day' vulnerability?",
+    "option_a": "A vulnerability found in zero days",
+    "option_b": "A vulnerability that is known only to the attacker, with zero days of protection available for the user",
+    "option_c": "A vulnerability that is zero bytes in size",
+    "option_d": "A ways to name a user",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "easy",
+    "timer_seconds": 20,
+    "explanation": "A Zero-Day is a security flaw that is exploited before the vendor has a patch available.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:52.120898"
+  },
+  {
+    "subject_name": "DevSecOps",
+    "order_index": 9,
+    "level_number": 1,
+    "id": "fc01fcc4-ac3b-4144-8282-6f9b1167996c",
+    "level_id": "6acfb9ed-75e1-4ef0-8cb4-2324ff4f106f",
+    "question_text": "What is an 'Acceptable Use Policy' (AUP)?",
+    "option_a": "A list of users",
+    "option_b": "A set of rules applied by the owner, creator or administrator of a network, website, or service, that restrict the ways in which the network, website or system may be used",
+    "option_c": "A software for writing code",
+    "option_d": "none of the above",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "easy",
+    "timer_seconds": 20,
+    "explanation": "AUPs define what behaviors are allowed on an organization's systems.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:52.29045"
+  },
+  {
+    "subject_name": "DevSecOps",
+    "order_index": 9,
+    "level_number": 1,
+    "id": "fddbfc20-66e5-4f4d-8159-b45f6cfaa5c2",
+    "level_id": "6acfb9ed-75e1-4ef0-8cb4-2324ff4f106f",
+    "question_text": "Which regulation focuses on protecting patient health information (PII)?",
+    "option_a": "GDPR",
+    "option_b": "HIPAA",
+    "option_c": "PCI-DSS",
+    "option_d": "SOX",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "easy",
+    "timer_seconds": 15,
+    "explanation": "HIPAA (Health Insurance Portability and Accountability Act) is a US law providing data privacy and security provisions for safeguarding medical information.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:52.199837"
+  }
+]

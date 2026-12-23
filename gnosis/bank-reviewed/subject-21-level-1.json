@@ -1,0 +1,1002 @@
+[
+  {
+    "subject_name": "Quantitative Ability",
+    "order_index": 21,
+    "level_number": 1,
+    "id": "025bdbc3-9ba4-446f-80bc-f7b033108909",
+    "level_id": "86f76cf0-67fd-451a-8da9-eda6ff541052",
+    "question_text": "Which is the greatest among 3/4, 5/6, 7/8, 9/10?",
+    "option_a": "3/4",
+    "option_b": "5/6",
+    "option_c": "7/8",
+    "option_d": "9/10",
+    "correct_options": [
+      "D"
+    ],
+    "question_type": "easy",
+    "timer_seconds": 40,
+    "explanation": "If the difference between numerator and denominator is same, the fraction with larger numbers is greater.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:02.54449"
+  },
+  {
+    "subject_name": "Quantitative Ability",
+    "order_index": 21,
+    "level_number": 1,
+    "id": "03ef557d-8727-459f-a95d-e038b3a80de4",
+    "level_id": "86f76cf0-67fd-451a-8da9-eda6ff541052",
+    "question_text": "A can do a piece of work in 10 days and B can do it in 15 days. How many days will they take if they work together?",
+    "option_a": "6",
+    "option_b": "8",
+    "option_c": "9",
+    "option_d": "12",
+    "correct_options": [
+      "A"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 50,
+    "explanation": "Resultant = (10*15)/(10+15) = 150/25 = 6 days.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:02.513694"
+  },
+  {
+    "subject_name": "Quantitative Ability",
+    "order_index": 21,
+    "level_number": 1,
+    "id": "041ff766-66af-4c60-8b42-f5e50084c6e4",
+    "level_id": "86f76cf0-67fd-451a-8da9-eda6ff541052",
+    "question_text": "The average weight of 8 men is increased by 1.5 kg when one of them who weighs 65 kg is replaced by a new man. The weight of the new man is:",
+    "option_a": "70 kg",
+    "option_b": "74 kg",
+    "option_c": "76 kg",
+    "option_d": "77 kg",
+    "correct_options": [
+      "D"
+    ],
+    "question_type": "easy",
+    "timer_seconds": 35,
+    "explanation": "Total increase = 8 * 1.5 = 12 kg. New weight = 65 + 12 = 77 kg.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:02.621123"
+  },
+  {
+    "subject_name": "Quantitative Ability",
+    "order_index": 21,
+    "level_number": 1,
+    "id": "069aca2b-ef77-4b97-9430-5c9cd1783cbc",
+    "level_id": "86f76cf0-67fd-451a-8da9-eda6ff541052",
+    "question_text": "If A's height is 40% less than that of B, how much percent B's height is more than that of A?",
+    "option_a": "33.33%",
+    "option_b": "40%",
+    "option_c": "60%",
+    "option_d": "66.66%",
+    "correct_options": [
+      "D"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 45,
+    "explanation": "A = 0.6B. B = A/0.6 = 1.666...A. So B is 66.66% more than A.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:02.661681"
+  },
+  {
+    "subject_name": "Quantitative Ability",
+    "order_index": 21,
+    "level_number": 1,
+    "id": "08ae7d30-9cb3-422e-bb51-44f8d35c6bad",
+    "level_id": "86f76cf0-67fd-451a-8da9-eda6ff541052",
+    "question_text": "The length of a rectangle is increased by 20% and its breadth is decreased by 20%. What is the area change?",
+    "option_a": "0%",
+    "option_b": "4% increase",
+    "option_c": "4% decrease",
+    "option_d": "2% decrease",
+    "correct_options": [
+      "C"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 50,
+    "explanation": "Net change = 20 - 20 - (20*20)/100 = -4%.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:02.578619"
+  },
+  {
+    "subject_name": "Quantitative Ability",
+    "order_index": 21,
+    "level_number": 1,
+    "id": "158d9276-0f43-4f04-b908-dcd8415d026d",
+    "level_id": "86f76cf0-67fd-451a-8da9-eda6ff541052",
+    "question_text": "Calculation of the area of a circle with a radius of 7 cm is (use π = 22/7):",
+    "option_a": "44 sq cm",
+    "option_b": "154 sq cm",
+    "option_c": "308 sq cm",
+    "option_d": "616 sq cm",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 50,
+    "explanation": "Area = πr^2 = (22/7) * 7 * 7 = 154.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:02.581856"
+  },
+  {
+    "subject_name": "Quantitative Ability",
+    "order_index": 21,
+    "level_number": 1,
+    "id": "1c146a9f-2929-41e2-91cb-53a421b3346b",
+    "level_id": "86f76cf0-67fd-451a-8da9-eda6ff541052",
+    "question_text": "A tank is 25 m long, 12 m wide and 6 m deep. The cost of plastering its walls and bottom at 75 paise per sq m is:",
+    "option_a": "450",
+    "option_b": "558",
+    "option_c": "600",
+    "option_d": "744",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 50,
+    "explanation": "Area = (25*12) + 2*(25*6 + 12*6) = 300 + 2*(150 + 72) = 300 + 444 = 744 sq m. Cost = 744 * 0.75 = 558.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:02.643484"
+  },
+  {
+    "subject_name": "Quantitative Ability",
+    "order_index": 21,
+    "level_number": 1,
+    "id": "21ff5cb6-0df6-464b-b72b-5829697bea84",
+    "level_id": "86f76cf0-67fd-451a-8da9-eda6ff541052",
+    "question_text": "The HCF of two numbers is 11 and their LCM is 693. If one of the numbers is 77, find the other company.",
+    "option_a": "7",
+    "option_b": "9",
+    "option_c": "63",
+    "option_d": "99",
+    "correct_options": [
+      "D"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 45,
+    "explanation": "Product of numbers = HCF * LCM. 77 * X = 11 * 693 => X = (11 * 693)/77 = 693/7 = 99.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:02.539876"
+  },
+  {
+    "subject_name": "Quantitative Ability",
+    "order_index": 21,
+    "level_number": 1,
+    "id": "23dd97bb-bafb-4055-b5e5-2d5ff86122d3",
+    "level_id": "86f76cf0-67fd-451a-8da9-eda6ff541052",
+    "question_text": "The simple interest on $5000 at 10% per annum for 3 years is:",
+    "option_a": "500",
+    "option_b": "1000",
+    "option_c": "1500",
+    "option_d": "2000",
+    "correct_options": [
+      "C"
+    ],
+    "question_type": "easy",
+    "timer_seconds": 45,
+    "explanation": "SI = (P * R * T) / 100 = (5000 * 10 * 3) / 100 = 1500.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:02.524137"
+  },
+  {
+    "subject_name": "Quantitative Ability",
+    "order_index": 21,
+    "level_number": 1,
+    "id": "2a810c57-ff6b-4e07-8d4b-c198b60f5ead",
+    "level_id": "86f76cf0-67fd-451a-8da9-eda6ff541052",
+    "question_text": "The area of a square is 225 sq cm. What is its perimeter?",
+    "option_a": "15 cm",
+    "option_b": "30 cm",
+    "option_c": "60 cm",
+    "option_d": "45 cm",
+    "correct_options": [
+      "C"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 45,
+    "explanation": "Side = sqrt(225) = 15. Perimeter = 4 * 15 = 60.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:02.675572"
+  },
+  {
+    "subject_name": "Quantitative Ability",
+    "order_index": 21,
+    "level_number": 1,
+    "id": "2de92fa0-2af6-440e-9054-8a85522114f5",
+    "level_id": "86f76cf0-67fd-451a-8da9-eda6ff541052",
+    "question_text": "A pipe can fill a tank in 8 hours and another can empty it in 16 hours. If both are opened, in how many hours will the tank be full?",
+    "option_a": "8",
+    "option_b": "10",
+    "option_c": "15",
+    "option_d": "16",
+    "correct_options": [
+      "D"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 50,
+    "explanation": "Net rate = 1/8 - 1/16 = 1/16. So it takes 16 hours.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:02.567617"
+  },
+  {
+    "subject_name": "Quantitative Ability",
+    "order_index": 21,
+    "level_number": 1,
+    "id": "4236b91d-b553-4d5c-978e-410c4a808286",
+    "level_id": "86f76cf0-67fd-451a-8da9-eda6ff541052",
+    "question_text": "In what time will $64000 yield $4921 interest at 5% per annum compounded half-yearly?",
+    "option_a": "1.5 years",
+    "option_b": "2 years",
+    "option_c": "3 years",
+    "option_d": "4 years",
+    "correct_options": [
+      "A"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 50,
+    "explanation": "64000 * (1 + 2.5/100)^n = 64000 + 4921 = 68921. (41/40)^n = 68921/64000 = (41/40)^3. n=3 half-years = 1.5 yrs.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:02.629142"
+  },
+  {
+    "subject_name": "Quantitative Ability",
+    "order_index": 21,
+    "level_number": 1,
+    "id": "474fc1b4-f3f0-470c-b5bb-c7df8b6ab2b1",
+    "level_id": "86f76cf0-67fd-451a-8da9-eda6ff541052",
+    "question_text": "A shopkeeper sells an article at a loss of 10%. Had he sold it for $75 more, he would have gained 5%. The cost price of the article is:",
+    "option_a": "500",
+    "option_b": "750",
+    "option_c": "1000",
+    "option_d": "1250",
+    "correct_options": [
+      "A"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 60,
+    "explanation": "Difference in % = 5 - (-10) = 15%. 15% of CP = 75. CP = 75/0.15 = 500.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:02.571603"
+  },
+  {
+    "subject_name": "Quantitative Ability",
+    "order_index": 21,
+    "level_number": 1,
+    "id": "5b0c9eb8-898f-4547-be05-932f0c9de3c8",
+    "level_id": "86f76cf0-67fd-451a-8da9-eda6ff541052",
+    "question_text": "Two trains of length 110m and 90m are running in opposite directions with speeds 36km/h and 54km/h respectively. In what time will they pass each other?",
+    "option_a": "8 seconds",
+    "option_b": "10 seconds",
+    "option_c": "12 seconds",
+    "option_d": "15 seconds",
+    "correct_options": [
+      "A"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 45,
+    "explanation": "Relative Speed = 90 km/h = 25 m/s. Total Distance = 200 m. Time = 200 / 25 = 8.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:02.624813"
+  },
+  {
+    "subject_name": "Quantitative Ability",
+    "order_index": 21,
+    "level_number": 1,
+    "id": "6205db33-c2a7-484e-93a8-c8a8379a8dc4",
+    "level_id": "86f76cf0-67fd-451a-8da9-eda6ff541052",
+    "question_text": "Two numbers are in the ratio 3:5. If 9 is subtracted from each, the new ratio is 12:23. The smaller number is:",
+    "option_a": "27",
+    "option_b": "33",
+    "option_c": "49",
+    "option_d": "55",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "easy",
+    "timer_seconds": 45,
+    "explanation": "Let numbers be 3x, 5x. (3x-9)/(5x-9) = 12/23. 69x - 207 = 60x - 108. 9x = 99. x = 11. Smaller number = 3*11 = 33.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:02.509245"
+  },
+  {
+    "subject_name": "Quantitative Ability",
+    "order_index": 21,
+    "level_number": 1,
+    "id": "6485011b-bd2f-4527-8b08-82f4da972be5",
+    "level_id": "86f76cf0-67fd-451a-8da9-eda6ff541052",
+    "question_text": "What is the least number which when divided by 8, 12, 16 leaves remainder 3 in each case?",
+    "option_a": "45",
+    "option_b": "48",
+    "option_c": "51",
+    "option_d": "54",
+    "correct_options": [
+      "C"
+    ],
+    "question_type": "easy",
+    "timer_seconds": 30,
+    "explanation": "LCM of 8, 12, 16 is 48. Number = 48 + 3 = 51.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:02.632712"
+  },
+  {
+    "subject_name": "Quantitative Ability",
+    "order_index": 21,
+    "level_number": 1,
+    "id": "6b683b4f-f199-4b83-87d2-9a16c46a7e7b",
+    "level_id": "86f76cf0-67fd-451a-8da9-eda6ff541052",
+    "question_text": "If 15 men can reap a field in 35 days, in how many days will 21 men reap the same field?",
+    "option_a": "25",
+    "option_b": "20",
+    "option_c": "30",
+    "option_d": "22",
+    "correct_options": [
+      "A"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 50,
+    "explanation": "M1D1 = M2D2 => 15 * 35 = 21 * D2 => D2 = (15 * 35) / 21 = 5 * 5 = 25.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:02.671815"
+  },
+  {
+    "subject_name": "Quantitative Ability",
+    "order_index": 21,
+    "level_number": 1,
+    "id": "721b5398-bc77-42b9-a52c-73e63c5e8d95",
+    "level_id": "86f76cf0-67fd-451a-8da9-eda6ff541052",
+    "question_text": "The LCM of two numbers is 48. The numbers are in the ratio 2:3. The sum of the numbers is:",
+    "option_a": "28",
+    "option_b": "32",
+    "option_c": "40",
+    "option_d": "64",
+    "correct_options": [
+      "C"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 45,
+    "explanation": "Let numbers be 2x, 3x. LCM(2x, 3x) = 6x = 48 => x = 8. Numbers are 16, 24. Sum = 40.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:02.68272"
+  },
+  {
+    "subject_name": "Quantitative Ability",
+    "order_index": 21,
+    "level_number": 1,
+    "id": "76006118-b421-421b-801e-a63e4c990994",
+    "level_id": "86f76cf0-67fd-451a-8da9-eda6ff541052",
+    "question_text": "Which of the following is a prime number?",
+    "option_a": "33",
+    "option_b": "81",
+    "option_c": "93",
+    "option_d": "97",
+    "correct_options": [
+      "D"
+    ],
+    "question_type": "easy",
+    "timer_seconds": 40,
+    "explanation": "97 is a prime number as it has only two factors, 1 and itself.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:02.532189"
+  },
+  {
+    "subject_name": "Quantitative Ability",
+    "order_index": 21,
+    "level_number": 1,
+    "id": "8cee0e76-7e85-4c12-b657-9528533c9d4f",
+    "level_id": "86f76cf0-67fd-451a-8da9-eda6ff541052",
+    "question_text": "The last day of a century cannot be:",
+    "option_a": "Monday",
+    "option_b": "Wednesday",
+    "option_c": "Tuesday",
+    "option_d": "Friday",
+    "correct_options": [
+      "C"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 55,
+    "explanation": "Last day of 100th, 200th, 300th, 400th century are Friday, Wednesday, Monday, Sunday. (5, 3, 1, 0). Tuesday is never a last day.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:02.636424"
+  },
+  {
+    "subject_name": "Quantitative Ability",
+    "order_index": 21,
+    "level_number": 1,
+    "id": "92abbf85-d5b7-4b4b-8cf7-bcc9aa20b6c3",
+    "level_id": "86f76cf0-67fd-451a-8da9-eda6ff541052",
+    "question_text": "3.5 can be expressed in terms of percentage as:",
+    "option_a": "0.35%",
+    "option_b": "3.5%",
+    "option_c": "35%",
+    "option_d": "350%",
+    "correct_options": [
+      "D"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 45,
+    "explanation": "3.5 * 100 = 350%.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:02.650969"
+  },
+  {
+    "subject_name": "Quantitative Ability",
+    "order_index": 21,
+    "level_number": 1,
+    "id": "95be0c7a-a5af-4160-85bd-ef0636019f11",
+    "level_id": "86f76cf0-67fd-451a-8da9-eda6ff541052",
+    "question_text": "A man buys a cycle for $1400 and sells it at a loss of 15%. What is the selling price of the cycle?",
+    "option_a": "$1090",
+    "option_b": "$1160",
+    "option_c": "$1190",
+    "option_d": "$1202",
+    "correct_options": [
+      "C"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 45,
+    "explanation": "SP = 85% of 1400 = 0.85 * 1400 = 1190.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:02.658077"
+  },
+  {
+    "subject_name": "Quantitative Ability",
+    "order_index": 21,
+    "level_number": 1,
+    "id": "a1c1e0df-29f9-463e-8286-deeef39d4004",
+    "level_id": "86f76cf0-67fd-451a-8da9-eda6ff541052",
+    "question_text": "The value of (256)^0.16 * (256)^0.09 is:",
+    "option_a": "4",
+    "option_b": "16",
+    "option_c": "64",
+    "option_d": "256.25",
+    "correct_options": [
+      "A"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 40,
+    "explanation": "Sum of indices = 0.16 + 0.09 = 0.25. (256)^0.25 = (256)^(1/4) = 4.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:02.599633"
+  },
+  {
+    "subject_name": "Quantitative Ability",
+    "order_index": 21,
+    "level_number": 1,
+    "id": "a338f46a-8d81-4bbe-a358-0b2ecc394e12",
+    "level_id": "86f76cf0-67fd-451a-8da9-eda6ff541052",
+    "question_text": "Father is four times as old as his son. In 20 years, he will be only twice as old as his son. The father's present age is:",
+    "option_a": "40",
+    "option_b": "60",
+    "option_c": "80",
+    "option_d": "90",
+    "correct_options": [
+      "A"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 50,
+    "explanation": "F = 4S. F+20 = 2(S+20). 4S+20 = 2S+40 => 2S = 20 => S=10. F = 40.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:02.557356"
+  },
+  {
+    "subject_name": "Quantitative Ability",
+    "order_index": 21,
+    "level_number": 1,
+    "id": "a9a8dbe7-e2d5-4055-a796-6fffb8a0bc22",
+    "level_id": "86f76cf0-67fd-451a-8da9-eda6ff541052",
+    "question_text": "A sum of money at simple interest amounts to $815 in 3 years and to $854 in 4 years. The sum is:",
+    "option_a": "$650",
+    "option_b": "$690",
+    "option_c": "$698",
+    "option_d": "$700",
+    "correct_options": [
+      "C"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 55,
+    "explanation": "Interest for 1 year = 854 - 815 = 39. Interest for 3 years = 39 * 3 = 117. Principal = 815 - 117 = 698.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:02.678804"
+  },
+  {
+    "subject_name": "Quantitative Ability",
+    "order_index": 21,
+    "level_number": 1,
+    "id": "b0e09ac2-2f8d-43c7-b41f-099a57d0b52f",
+    "level_id": "86f76cf0-67fd-451a-8da9-eda6ff541052",
+    "question_text": "How many 3-digit numbers can be formed from digits 1, 2, 3, 4, 5 if repetition is allowed?",
+    "option_a": "60",
+    "option_b": "120",
+    "option_c": "125",
+    "option_d": "150",
+    "correct_options": [
+      "C"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 55,
+    "explanation": "For each place, we have 5 choices. 5 * 5 * 5 = 125.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:02.575415"
+  },
+  {
+    "subject_name": "Quantitative Ability",
+    "order_index": 21,
+    "level_number": 1,
+    "id": "b703c187-0ba8-4eb6-a3b2-f3a0c31641fa",
+    "level_id": "86f76cf0-67fd-451a-8da9-eda6ff541052",
+    "question_text": "If 0.75 : x :: 5 : 8, then x is equal to:",
+    "option_a": "1.12",
+    "option_b": "1.2",
+    "option_c": "1.25",
+    "option_d": "1.30",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "easy",
+    "timer_seconds": 35,
+    "explanation": "0.75/x = 5/8 => 5x = 6.00 => x = 1.2.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:02.686059"
+  },
+  {
+    "subject_name": "Quantitative Ability",
+    "order_index": 21,
+    "level_number": 1,
+    "id": "c1e7f1d6-50ac-4800-9042-8e69aa4bd29e",
+    "level_id": "86f76cf0-67fd-451a-8da9-eda6ff541052",
+    "question_text": "What is the smallest three-digit prime number?",
+    "option_a": "101",
+    "option_b": "103",
+    "option_c": "107",
+    "option_d": "109",
+    "correct_options": [
+      "A"
+    ],
+    "question_type": "easy",
+    "timer_seconds": 35,
+    "explanation": "100 is even, 101 is prime.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:02.664963"
+  },
+  {
+    "subject_name": "Quantitative Ability",
+    "order_index": 21,
+    "level_number": 1,
+    "id": "c397f93a-5cca-4fd9-bd97-528e4bee44c0",
+    "level_id": "86f76cf0-67fd-451a-8da9-eda6ff541052",
+    "question_text": "The fourth proportional to 5, 8, 15 is:",
+    "option_a": "18",
+    "option_b": "21",
+    "option_c": "24",
+    "option_d": "28",
+    "correct_options": [
+      "C"
+    ],
+    "question_type": "easy",
+    "timer_seconds": 35,
+    "explanation": "5/8 = 15/x => 5x = 120 => x = 24.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:02.654765"
+  },
+  {
+    "subject_name": "Quantitative Ability",
+    "order_index": 21,
+    "level_number": 1,
+    "id": "c65d7d83-254a-41ae-81ef-a8e87aec1cd1",
+    "level_id": "86f76cf0-67fd-451a-8da9-eda6ff541052",
+    "question_text": "If log (x/y) + log (y/x) = log (x+y), then:",
+    "option_a": "x + y = 1",
+    "option_b": "x + y = 0",
+    "option_c": "xy = 1",
+    "option_d": "x = y",
+    "correct_options": [
+      "A"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 55,
+    "explanation": "log( (x/y)*(y/x) ) = log(1) = log(x+y). So x+y=1.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:02.603208"
+  },
+  {
+    "subject_name": "Quantitative Ability",
+    "order_index": 21,
+    "level_number": 1,
+    "id": "c6e759dd-7cfe-47f8-ac65-815104871adc",
+    "level_id": "86f76cf0-67fd-451a-8da9-eda6ff541052",
+    "question_text": "A train 240 m long passes a pole in 24 seconds. How long will it take to pass a platform 650 m long?",
+    "option_a": "65 seconds",
+    "option_b": "89 seconds",
+    "option_c": "100 seconds",
+    "option_d": "150 seconds",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 50,
+    "explanation": "Speed = Distance / Time = 240 / 24 = 10 m/s. Time to cross platform = (240 + 650) / 10 = 890 / 10 = 89 seconds.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:02.519478"
+  },
+  {
+    "subject_name": "Quantitative Ability",
+    "order_index": 21,
+    "level_number": 1,
+    "id": "ca04bcbf-71c7-4c6f-9e47-f2afa0bba230",
+    "level_id": "86f76cf0-67fd-451a-8da9-eda6ff541052",
+    "question_text": "If A:B = 2:3 and B:C = 4:5, then A:B:C is:",
+    "option_a": "8:12:15",
+    "option_b": "2:4:5",
+    "option_c": "2:3:5",
+    "option_d": "8:10:15",
+    "correct_options": [
+      "A"
+    ],
+    "question_type": "easy",
+    "timer_seconds": 35,
+    "explanation": "Multiply first ratio by 4 and second by 3. A:B=8:12, B:C=12:15.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:02.610741"
+  },
+  {
+    "subject_name": "Quantitative Ability",
+    "order_index": 21,
+    "level_number": 1,
+    "id": "cb8c0bbc-6709-4957-996d-240c18309c8b",
+    "level_id": "86f76cf0-67fd-451a-8da9-eda6ff541052",
+    "question_text": "A mixture contains milk and water in ratio 5:1. On adding 5 liters of water, ratio becomes 5:2. The quantity of milk is:",
+    "option_a": "15 liters",
+    "option_b": "25 liters",
+    "option_c": "30 liters",
+    "option_d": "5 liters",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 50,
+    "explanation": "Milk=5x, Water=x. (x+5) part of water is now 2 parts. Since milk remains 5x. x+5 = 2x => x=5. Milk = 5*5=25.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:02.61388"
+  },
+  {
+    "subject_name": "Quantitative Ability",
+    "order_index": 21,
+    "level_number": 1,
+    "id": "d1952fb8-a297-479d-8461-59b4d41a418c",
+    "level_id": "86f76cf0-67fd-451a-8da9-eda6ff541052",
+    "question_text": "The difference between a number and its three-fifths is 50. What is the number?",
+    "option_a": "75",
+    "option_b": "100",
+    "option_c": "125",
+    "option_d": "150",
+    "correct_options": [
+      "C"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 45,
+    "explanation": "X - 3X/5 = 50 => 2X/5 = 50 => X = 125.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:02.592619"
+  },
+  {
+    "subject_name": "Quantitative Ability",
+    "order_index": 21,
+    "level_number": 1,
+    "id": "d2b7582f-87b3-436a-8104-ccf4bcf105a1",
+    "level_id": "86f76cf0-67fd-451a-8da9-eda6ff541052",
+    "question_text": "Find the average of first five multiples of 3.",
+    "option_a": "3",
+    "option_b": "9",
+    "option_c": "12",
+    "option_d": "15",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "easy",
+    "timer_seconds": 40,
+    "explanation": "Multiples: 3, 6, 9, 12, 15. Sum = 45. Average = 45/5 = 9.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:02.503994"
+  },
+  {
+    "subject_name": "Quantitative Ability",
+    "order_index": 21,
+    "level_number": 1,
+    "id": "d31ab622-0af6-477b-abb1-75e84711006c",
+    "level_id": "86f76cf0-67fd-451a-8da9-eda6ff541052",
+    "question_text": "If 20% of a number is 120, then 120% of that number will be:",
+    "option_a": "20",
+    "option_b": "120",
+    "option_c": "480",
+    "option_d": "720",
+    "correct_options": [
+      "D"
+    ],
+    "question_type": "easy",
+    "timer_seconds": 45,
+    "explanation": "20% of X = 120 => X = 600. 120% of 600 = 720.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:02.496206"
+  },
+  {
+    "subject_name": "Quantitative Ability",
+    "order_index": 21,
+    "level_number": 1,
+    "id": "d35391ae-81c8-41f8-a5f4-fd6c1089b0f7",
+    "level_id": "86f76cf0-67fd-451a-8da9-eda6ff541052",
+    "question_text": "By selling an article for $100, a person gains $15. What is his gain percentage?",
+    "option_a": "15%",
+    "option_b": "12.5%",
+    "option_c": "17.6%",
+    "option_d": "20%",
+    "correct_options": [
+      "C"
+    ],
+    "question_type": "easy",
+    "timer_seconds": 40,
+    "explanation": "CP = 100 - 15 = 85. Gain% = (15/85)*100 ≈ 17.64%.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:02.607148"
+  },
+  {
+    "subject_name": "Quantitative Ability",
+    "order_index": 21,
+    "level_number": 1,
+    "id": "dd7dbfec-01b0-4bde-93e6-1ca33a262055",
+    "level_id": "86f76cf0-67fd-451a-8da9-eda6ff541052",
+    "question_text": "A can do a work in 15 days and B in 20 days. They work together for 4 days, then A leaves. In how many days B will finish the remaining work?",
+    "option_a": "10",
+    "option_b": "10(2/3)",
+    "option_c": "8",
+    "option_d": "12",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 60,
+    "explanation": "1 day's work together = 7/60. 4 days' work = 28/60 = 7/15. Remaining = 8/15. B takes (8/15) / (1/20) = 32/3 = 10(2/3) days.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:02.617496"
+  },
+  {
+    "subject_name": "Quantitative Ability",
+    "order_index": 21,
+    "level_number": 1,
+    "id": "ddfa6c0f-7ded-498f-862a-ede2ecc68a9a",
+    "level_id": "86f76cf0-67fd-451a-8da9-eda6ff541052",
+    "question_text": "The sum of all even numbers between 1 and 31 is:",
+    "option_a": "16",
+    "option_b": "240",
+    "option_c": "480",
+    "option_d": "512",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 50,
+    "explanation": "Even numbers: 2, 4, ..., 30. This is an AP with n=15. Sum = (n/2)(first + last) = (15/2)(2+30) = 15*16 = 240.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:02.535982"
+  },
+  {
+    "subject_name": "Quantitative Ability",
+    "order_index": 21,
+    "level_number": 1,
+    "id": "df416f2e-5479-4e4d-b936-a947433250e8",
+    "level_id": "86f76cf0-67fd-451a-8da9-eda6ff541052",
+    "question_text": "In what ratio must tea at $62/kg be mixed with tea at $72/kg so that the mixture is worth $64.50/kg?",
+    "option_a": "3:1",
+    "option_b": "3:2",
+    "option_c": "4:3",
+    "option_d": "5:3",
+    "correct_options": [
+      "A"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 55,
+    "explanation": "Ratio = (72 - 64.5) / (64.5 - 62) = 7.5 / 2.5 = 3/1.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:02.56368"
+  },
+  {
+    "subject_name": "Quantitative Ability",
+    "order_index": 21,
+    "level_number": 1,
+    "id": "e01d811a-faaa-44c8-a983-d971288cb73f",
+    "level_id": "86f76cf0-67fd-451a-8da9-eda6ff541052",
+    "question_text": "A boat travels upstream at 6km/h and downstream at 14km/h. Speed of boat in still water is:",
+    "option_a": "8 km/h",
+    "option_b": "10 km/h",
+    "option_c": "12 km/h",
+    "option_d": "20 km/h",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 60,
+    "explanation": "Speed in still water = (Downstream + Upstream) / 2 = (14+6)/2 = 10.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:02.589466"
+  },
+  {
+    "subject_name": "Quantitative Ability",
+    "order_index": 21,
+    "level_number": 1,
+    "id": "e52b6f5e-c6a9-41c3-8c8d-702dfc987635",
+    "level_id": "86f76cf0-67fd-451a-8da9-eda6ff541052",
+    "question_text": "Find compound interest on $10000 at 10% per annum for 2 years compounded annually.",
+    "option_a": "2000",
+    "option_b": "2100",
+    "option_c": "2200",
+    "option_d": "2500",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 60,
+    "explanation": "Amount = 10000 * (1 + 10/100)^2 = 10000 * 1.21 = 12100. CI = 12100 - 10000 = 2100.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:02.528191"
+  },
+  {
+    "subject_name": "Quantitative Ability",
+    "order_index": 21,
+    "level_number": 1,
+    "id": "ec040826-f848-42f3-9d68-27efb911cc18",
+    "level_id": "86f76cf0-67fd-451a-8da9-eda6ff541052",
+    "question_text": "The average of 7 consecutive numbers is 20. The largest of these numbers is:",
+    "option_a": "20",
+    "option_b": "22",
+    "option_c": "23",
+    "option_d": "24",
+    "correct_options": [
+      "C"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 45,
+    "explanation": "If average of 7 consecutive is 20, the middle (4th) number is 20. The sequence is 17, 18, 19, 20, 21, 22, 23.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:02.668618"
+  },
+  {
+    "subject_name": "Quantitative Ability",
+    "order_index": 21,
+    "level_number": 1,
+    "id": "ef51375b-d981-456c-a25f-98b24908e5b7",
+    "level_id": "86f76cf0-67fd-451a-8da9-eda6ff541052",
+    "question_text": "Find the annual income from $2500, 8% stock at 125.",
+    "option_a": "200",
+    "option_b": "160",
+    "option_c": "150",
+    "option_d": "250",
+    "correct_options": [
+      "A"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 60,
+    "explanation": "Income = (Face Value * Income%) = (2500 * 8) / 100 = 200.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:02.585923"
+  },
+  {
+    "subject_name": "Quantitative Ability",
+    "order_index": 21,
+    "level_number": 1,
+    "id": "ef8ac808-78cb-4f18-b969-ef0f84bc4a6b",
+    "level_id": "86f76cf0-67fd-451a-8da9-eda6ff541052",
+    "question_text": "In order to have an income of $600 from 3% stock at 90, one must invest:",
+    "option_a": "15000",
+    "option_b": "18000",
+    "option_c": "20000",
+    "option_d": "25000",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 50,
+    "explanation": "Income 3 -> investment 90. Income 600 -> investment (90/3)*600 = 18000.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:02.647366"
+  },
+  {
+    "subject_name": "Quantitative Ability",
+    "order_index": 21,
+    "level_number": 1,
+    "id": "efe32463-01d0-43b3-b191-3e361f951a47",
+    "level_id": "86f76cf0-67fd-451a-8da9-eda6ff541052",
+    "question_text": "A man rows downstream 32 km and upstream 14 km, taking 6 hours each time. The velocity of current is:",
+    "option_a": "1.5 km/h",
+    "option_b": "2.5 km/h",
+    "option_c": "3 km/h",
+    "option_d": "1 km/h",
+    "correct_options": [
+      "A"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 60,
+    "explanation": "Down speed = 32/6, Up speed = 14/6. Current speed = (32/6 - 14/6)/2 = (18/6)/2 = 3/2 = 1.5.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:02.639935"
+  },
+  {
+    "subject_name": "Quantitative Ability",
+    "order_index": 21,
+    "level_number": 1,
+    "id": "f1a29e6e-5afc-41fc-9310-1f3b83032427",
+    "level_id": "86f76cf0-67fd-451a-8da9-eda6ff541052",
+    "question_text": "A student has to obtain 33% of the total marks to pass. He got 125 marks and failed by 40 marks. The maximum marks are:",
+    "option_a": "300",
+    "option_b": "500",
+    "option_c": "800",
+    "option_d": "1000",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 45,
+    "explanation": "Pass marks = 125 + 40 = 165. 33% of X = 165 => X = 165/0.33 = 500.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:02.596026"
+  },
+  {
+    "subject_name": "Quantitative Ability",
+    "order_index": 21,
+    "level_number": 1,
+    "id": "f31a61fe-bb5a-4676-a9c7-ba6d4654ae8d",
+    "level_id": "86f76cf0-67fd-451a-8da9-eda6ff541052",
+    "question_text": "Two dice are thrown simultaneously. What is the probability of getting two numbers whose product is even?",
+    "option_a": "1/2",
+    "option_b": "3/4",
+    "option_c": "3/8",
+    "option_d": "5/16",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 45,
+    "explanation": "Total 36. Product is odd only if both are odd (3*3 = 9 outcomes). Remaining 27 have even product. Prob = 27/36 = 3/4.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:02.549325"
+  },
+  {
+    "subject_name": "Quantitative Ability",
+    "order_index": 21,
+    "level_number": 1,
+    "id": "fd568da2-d8eb-4df2-aab4-27d2b7fa4f2d",
+    "level_id": "86f76cf0-67fd-451a-8da9-eda6ff541052",
+    "question_text": "What is the cube root of 729?",
+    "option_a": "7",
+    "option_b": "8",
+    "option_c": "9",
+    "option_d": "11",
+    "correct_options": [
+      "C"
+    ],
+    "question_type": "easy",
+    "timer_seconds": 45,
+    "explanation": "9 * 9 * 9 = 729.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:02.491674"
+  },
+  {
+    "subject_name": "Quantitative Ability",
+    "order_index": 21,
+    "level_number": 1,
+    "id": "fdcfdc11-749f-4449-b324-01023d42e26c",
+    "level_id": "86f76cf0-67fd-451a-8da9-eda6ff541052",
+    "question_text": "A person fetches a book for $500 and sells it for $600. What is the profit percentage?",
+    "option_a": "10%",
+    "option_b": "20%",
+    "option_c": "25%",
+    "option_d": "50%",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "easy",
+    "timer_seconds": 45,
+    "explanation": "Profit = 600 - 500 = 100. Profit% = (100/500)*100 = 20%.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:02.499944"
+  }
+]

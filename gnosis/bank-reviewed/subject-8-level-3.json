@@ -1,0 +1,1002 @@
+[
+  {
+    "subject_name": "Computer Networks (DCN)",
+    "order_index": 8,
+    "level_number": 3,
+    "id": "011be49c-b739-47f6-a367-c716c6ebf0c8",
+    "level_id": "b825ad24-9d3e-47fc-844f-f1d6a995cdba",
+    "question_text": "What does ICMP 'Source Quench' request from the sender?",
+    "option_a": "To stop sending forever",
+    "option_b": "To slow down its rate of transmission because of network congestion (deprecated)",
+    "option_c": "To send more data",
+    "option_d": "To encrypt the data",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 40,
+    "explanation": "Source Quench was an early form of congestion control, though mostly ignored in modern TCP.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:51.798151"
+  },
+  {
+    "subject_name": "Computer Networks (DCN)",
+    "order_index": 8,
+    "level_number": 3,
+    "id": "01986c82-ea84-4192-a604-93c1f5de039a",
+    "level_id": "b825ad24-9d3e-47fc-844f-f1d6a995cdba",
+    "question_text": "What is 'PAT' (Port Address Translation) also known as?",
+    "option_a": "Static NAT",
+    "option_b": "NAT Overload",
+    "option_c": "Dynamic NAT",
+    "option_d": "Proxy NAT",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 45,
+    "explanation": "PAT allows multiple devices on a local network to share a single public IP by using unique port numbers for each connection.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:51.73228"
+  },
+  {
+    "subject_name": "Computer Networks (DCN)",
+    "order_index": 8,
+    "level_number": 3,
+    "id": "05942f16-5c4a-4447-af0e-229e97a47bcb",
+    "level_id": "b825ad24-9d3e-47fc-844f-f1d6a995cdba",
+    "question_text": "In TCP, what does 'Fast Retransmit' do?",
+    "option_a": "It retransmits a segment after receiving 3 duplicate ACKs, without waiting for the retransmission timer to expire",
+    "option_b": "It doubles the transmission speed",
+    "option_c": "It sends packets even if the receiver is not ready",
+    "option_d": "It deletes the congestion window",
+    "correct_options": [
+      "A"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 45,
+    "explanation": "Fast retransmit speeds up loss recovery by inferring a lost packet from out-of-order ACKs.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:51.681627"
+  },
+  {
+    "subject_name": "Computer Networks (DCN)",
+    "order_index": 8,
+    "level_number": 3,
+    "id": "08675521-fca5-4832-8b15-97ea86e22cba",
+    "level_id": "b825ad24-9d3e-47fc-844f-f1d6a995cdba",
+    "question_text": "What is 'VLSM' (Variable Length Subnet Masking)?",
+    "option_a": "Using the same mask for all subnets in a network",
+    "option_b": "A technique that allows subnets to have different masks, enabling efficient use of the IP address space",
+    "option_c": "Changing the IP address every hour",
+    "option_d": "A way to hide subnets",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 50,
+    "explanation": "VLSM allows you to allocate addresses based on the specific number of hosts needed in each subnet.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:51.707121"
+  },
+  {
+    "subject_name": "Computer Networks (DCN)",
+    "order_index": 8,
+    "level_number": 3,
+    "id": "0b6cd0af-222c-452f-9ec8-50e09526be3a",
+    "level_id": "b825ad24-9d3e-47fc-844f-f1d6a995cdba",
+    "question_text": "What is 'Poison Reverse' in distance-vector routing?",
+    "option_a": "A security attack on neighbors",
+    "option_b": "Setting the distance to a failed route to infinity when telling the neighbor you learned it from",
+    "option_c": "Reversing the direction of packets",
+    "option_d": "A way to speed up IP resolution",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 45,
+    "explanation": "Poison Reverse, combined with Split Horizon, helps eliminate routing loops quickly.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:51.824882"
+  },
+  {
+    "subject_name": "Computer Networks (DCN)",
+    "order_index": 8,
+    "level_number": 3,
+    "id": "0fba700d-977b-43af-86ae-94c05edad106",
+    "level_id": "b825ad24-9d3e-47fc-844f-f1d6a995cdba",
+    "question_text": "What is 'VLAN Trunking' (IEEE 802.1Q)?",
+    "option_a": "Buying more cables for VLANs",
+    "option_b": "The method of carrying multiple VLANs over a single physical link by adding meta-information (tags)",
+    "option_c": "A way to merge two VLANs into one",
+    "option_d": "None of the above",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 30,
+    "explanation": "Trunking allows switches to share multiple VLANs across a single cable.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:51.787352"
+  },
+  {
+    "subject_name": "Computer Networks (DCN)",
+    "order_index": 8,
+    "level_number": 3,
+    "id": "16a37db5-5773-4fb0-a261-27ea89ad1a74",
+    "level_id": "b825ad24-9d3e-47fc-844f-f1d6a995cdba",
+    "question_text": "What is a 'Routing Loop'?",
+    "option_a": "A high-speed server loop",
+    "option_b": "When a failure or incorrect config causes a packet to be continuously forwarded between routers without reaching its destination",
+    "option_c": "Repeating the same code in a router",
+    "option_d": "A way to speed up routing",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 45,
+    "explanation": "Routing loops waste bandwidth and can crash a network.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:51.790723"
+  },
+  {
+    "subject_name": "Computer Networks (DCN)",
+    "order_index": 8,
+    "level_number": 3,
+    "id": "17492566-9398-43ac-994f-9070f615c7db",
+    "level_id": "b825ad24-9d3e-47fc-844f-f1d6a995cdba",
+    "question_text": "What is 'Jitter' in a network stream?",
+    "option_a": "Excessive packet loss",
+    "option_b": "Variation in the delay of received packets, which can cause poor quality in real-time voice and video",
+    "option_c": "The speed of the network",
+    "option_d": "A physical bug in the router",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 45,
+    "explanation": "High jitter requires a 'jitter buffer' at the receiver to smooth out packet playback.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:51.703309"
+  },
+  {
+    "subject_name": "Computer Networks (DCN)",
+    "order_index": 8,
+    "level_number": 3,
+    "id": "196295cc-580f-4bba-9ac1-c4b25c2e2f20",
+    "level_id": "b825ad24-9d3e-47fc-844f-f1d6a995cdba",
+    "question_text": "What is 'ESP' (Encapsulating Security Payload) in IPSec?",
+    "option_a": "A header for low-speed networks",
+    "option_b": "Provides confidentiality (encryption), integrity, and authentication of packets",
+    "option_c": "Hiding the MAC address",
+    "option_d": "Redirecting internet traffic",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 60,
+    "explanation": "ESP is the primary protocol for building encrypted VPN tunnels.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:51.805793"
+  },
+  {
+    "subject_name": "Computer Networks (DCN)",
+    "order_index": 8,
+    "level_number": 3,
+    "id": "2907c80c-af46-4a0f-94e9-ac62d4b43248",
+    "level_id": "b825ad24-9d3e-47fc-844f-f1d6a995cdba",
+    "question_text": "What is 'AH' (Authentication Header) in IPSec?",
+    "option_a": "A header that provides data confidentiality",
+    "option_b": "A header that provides connectionless integrity and data origin authentication, but NO encryption",
+    "option_c": "A way to hide IP addresses",
+    "option_d": "None of the above",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 45,
+    "explanation": "AH proves the data hasn't been tampered with but doesn't hide the content (unlike ESP).",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:51.802104"
+  },
+  {
+    "subject_name": "Computer Networks (DCN)",
+    "order_index": 8,
+    "level_number": 3,
+    "id": "290afcf5-486b-4762-887f-f21cb435f379",
+    "level_id": "b825ad24-9d3e-47fc-844f-f1d6a995cdba",
+    "question_text": "What does 'MTU' stand for?",
+    "option_a": "Maximum Transmission Unit",
+    "option_b": "Main Transfer Utility",
+    "option_c": "Minimum Tier Unit",
+    "option_d": "Master Traffic Universal",
+    "correct_options": [
+      "A"
+    ],
+    "question_type": "tricky",
+    "timer_seconds": 40,
+    "explanation": "The MTU is the largest size packet or frame that can be sent in a single network transaction.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:51.779287"
+  },
+  {
+    "subject_name": "Computer Networks (DCN)",
+    "order_index": 8,
+    "level_number": 3,
+    "id": "297e2555-76a4-43bf-8e3e-caf2478527b2",
+    "level_id": "b825ad24-9d3e-47fc-844f-f1d6a995cdba",
+    "question_text": "In TCP, what is the 'Window Scaling' option used for?",
+    "option_a": "To decrease the window size for safety",
+    "option_b": "To allow for receive window sizes larger than 64KB for high-bandwidth/high-latency links (Long Fat Pipes)",
+    "option_c": "To scale the website's window globally",
+    "option_d": "None of the above",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 45,
+    "explanation": "Standard 16-bit window field is too small for modern fast networks; scaling allows for windows up to 1GB.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:51.749868"
+  },
+  {
+    "subject_name": "Computer Networks (DCN)",
+    "order_index": 8,
+    "level_number": 3,
+    "id": "2e5898d6-ad01-4ac7-8bac-0ff8dae1e95f",
+    "level_id": "b825ad24-9d3e-47fc-844f-f1d6a995cdba",
+    "question_text": "In RIP (Routing Information Protocol), what is the 'Infinity' metric defined as?",
+    "option_a": "Unlimited",
+    "option_b": "15 hops",
+    "option_c": "255 hops",
+    "option_d": "10 hops",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 40,
+    "explanation": "RIP uses hop count as a metric; a value of 16 means the destination is unreachable.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:51.71811"
+  },
+  {
+    "subject_name": "Computer Networks (DCN)",
+    "order_index": 8,
+    "level_number": 3,
+    "id": "33a28da6-b2a1-426f-8ae7-fc8cf85d4ed1",
+    "level_id": "b825ad24-9d3e-47fc-844f-f1d6a995cdba",
+    "question_text": "What is the 'Network Diameter'?",
+    "option_a": "The thickness of the cable",
+    "option_b": "The maximum shortest path (number of hops) between any two nodes in a network",
+    "option_c": "The cost of the network to build",
+    "option_d": "The total number of users",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 30,
+    "explanation": "Lower diameter networks generally have lower latency.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:51.813401"
+  },
+  {
+    "subject_name": "Computer Networks (DCN)",
+    "order_index": 8,
+    "level_number": 3,
+    "id": "3a2d789a-3025-4c61-841c-8da9a7e3b3e8",
+    "level_id": "b825ad24-9d3e-47fc-844f-f1d6a995cdba",
+    "question_text": "What is the 'Random Early Detection' (RED) algorithm used for in routers?",
+    "option_a": "Detecting hardware failures",
+    "option_b": "Congestion avoidance by periodically dropping packets before the queue becomes completely full, signaling senders to slow down",
+    "option_c": "Finding the fastest route",
+    "option_d": "Randomly selecting a port",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 55,
+    "explanation": "RED prevents 'Global Synchronization' of TCP flows and manages queue size proactively.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:51.710564"
+  },
+  {
+    "subject_name": "Computer Networks (DCN)",
+    "order_index": 8,
+    "level_number": 3,
+    "id": "3aa38594-1f84-4dcb-8991-ccb39eb25dd0",
+    "level_id": "b825ad24-9d3e-47fc-844f-f1d6a995cdba",
+    "question_text": "What is the IPv6 'All-Nodes' multicast address for a local link?",
+    "option_a": "FF02::1",
+    "option_b": "FF02::2",
+    "option_c": "FF01::1",
+    "option_d": "::1",
+    "correct_options": [
+      "A"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 25,
+    "explanation": "FF02::1 is the IPv6 equivalent of a broadcast to all nodes on the immediate segment.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:51.85844"
+  },
+  {
+    "subject_name": "Computer Networks (DCN)",
+    "order_index": 8,
+    "level_number": 3,
+    "id": "3e0c4070-428c-4e3d-88ef-a3e4b98d3996",
+    "level_id": "b825ad24-9d3e-47fc-844f-f1d6a995cdba",
+    "question_text": "What is 'Tunneling' in networking?",
+    "option_a": "Digging for cables",
+    "option_b": "Encapsulating one network protocol inside another (e.g., IPv6 inside IPv4)",
+    "option_c": "A faster way to send data",
+    "option_d": "Direct peer-to-peer connection",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 45,
+    "explanation": "Tunneling is used for VPNs and transitioning between incompatible network technologies.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:51.833101"
+  },
+  {
+    "subject_name": "Computer Networks (DCN)",
+    "order_index": 8,
+    "level_number": 3,
+    "id": "41626aa3-3a6f-4e4e-87e5-a0afb9ec1ee2",
+    "level_id": "b825ad24-9d3e-47fc-844f-f1d6a995cdba",
+    "question_text": "What is 'Route Summarization' (Supernetting)?",
+    "option_a": "Combining all IP addresses into one",
+    "option_b": "Consolidating multiple smaller route entries into a single advertisement to reduce the size of routing tables",
+    "option_c": "Simplifying the code for routing",
+    "option_d": "Deleting unused routes",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 45,
+    "explanation": "Supernetting prevents routing tables from becoming unmanageably large.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:51.765816"
+  },
+  {
+    "subject_name": "Computer Networks (DCN)",
+    "order_index": 8,
+    "level_number": 3,
+    "id": "41a82c40-b971-4560-807d-e20172fc2fc5",
+    "level_id": "b825ad24-9d3e-47fc-844f-f1d6a995cdba",
+    "question_text": "What is the difference between 'Transport Mode' and 'Tunnel Mode' in IPSec?",
+    "option_a": "Transport mode is for VPNs, Tunnel mode is for local networks",
+    "option_b": "Transport mode encrypts only the payload; Tunnel mode encrypts the entire IP packet including the original header",
+    "option_c": "Tunnel mode is faster than Transport mode",
+    "option_d": "There is no difference",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 45,
+    "explanation": "Tunnel mode is typically used for site-to-site VPNs because it hides the original source/destination IPs.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:51.692396"
+  },
+  {
+    "subject_name": "Computer Networks (DCN)",
+    "order_index": 8,
+    "level_number": 3,
+    "id": "483e37cd-1fc3-4137-b04b-bcfcb492b8e3",
+    "level_id": "b825ad24-9d3e-47fc-844f-f1d6a995cdba",
+    "question_text": "What is a 'Stateful Firewall'?",
+    "option_a": "A firewall that only works in one country",
+    "option_b": "A firewall that keeps track of the state of active connections and makes decisions based on established communication flows",
+    "option_c": "A firewall that reboots every hour",
+    "option_d": "A firewall for text files only",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 45,
+    "explanation": "Stateful firewalls are more secure than simple packet filters as they understand context (e.g., denying an unsolicited packet).",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:51.756221"
+  },
+  {
+    "subject_name": "Computer Networks (DCN)",
+    "order_index": 8,
+    "level_number": 3,
+    "id": "57224b0e-364d-437c-9a4b-1e11e0ac7e6e",
+    "level_id": "b825ad24-9d3e-47fc-844f-f1d6a995cdba",
+    "question_text": "What is 'SDN' (Software Defined Networking)?",
+    "option_a": "Using software to draw network diagrams",
+    "option_b": "Decoupling the network's control logic (Control Plane) from the underlying hardware that forwards traffic (Data Plane)",
+    "option_c": "A network that only has virtual machines",
+    "option_d": "A way to install software over the net",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 40,
+    "explanation": "SDN allows networks to be programmed and managed centrally with a global view of the topology.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:51.853668"
+  },
+  {
+    "subject_name": "Computer Networks (DCN)",
+    "order_index": 8,
+    "level_number": 3,
+    "id": "5731e89f-4373-4ed9-8f25-0567432dda17",
+    "level_id": "b825ad24-9d3e-47fc-844f-f1d6a995cdba",
+    "question_text": "What is 'TFTP' and how does it differ from FTP?",
+    "option_a": "TFTP is for Text only",
+    "option_b": "TFTP uses UDP and has no login/authentication, designed for simple bootloading or config transfers",
+    "option_c": "TFTP is faster than regular FTP but more secure",
+    "option_d": "TFTP requires a dedicated physical cable",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 30,
+    "explanation": "Trivial File Transfer Protocol (TFTP) is extremely simple and suitable for devices with low memory.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:51.769119"
+  },
+  {
+    "subject_name": "Computer Networks (DCN)",
+    "order_index": 8,
+    "level_number": 3,
+    "id": "628f0c5c-0c85-414f-ac2f-fcdf409735ca",
+    "level_id": "b825ad24-9d3e-47fc-844f-f1d6a995cdba",
+    "question_text": "In DiffServ (Differentiated Services), what is 'DSCP'?",
+    "option_a": "Data Stream Center Point",
+    "option_b": "Differentiated Services Code Point",
+    "option_c": "Digital Segment Communication Port",
+    "option_d": "None of the above",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 45,
+    "explanation": "The DSCP field in the IP header is used to mark packets for specific priority treatment in a network.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:51.775994"
+  },
+  {
+    "subject_name": "Computer Networks (DCN)",
+    "order_index": 8,
+    "level_number": 3,
+    "id": "68b402e6-f87d-46a2-9c81-062d7e15bb85",
+    "level_id": "b825ad24-9d3e-47fc-844f-f1d6a995cdba",
+    "question_text": "What is 'Cut-through' switching?",
+    "option_a": "Deleting half the data for speed",
+    "option_b": "Forwarding a frame immediately after reading the destination MAC address, without waiting for the whole frame",
+    "option_c": "Stopping the switch manually",
+    "option_d": "A type of firewall bypass",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 40,
+    "explanation": "Cut-through is minimal latency but doesn't check for errors (FCS).",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:51.772564"
+  },
+  {
+    "subject_name": "Computer Networks (DCN)",
+    "order_index": 8,
+    "level_number": 3,
+    "id": "6cc7024a-501e-4e0d-a63d-0f2f810627f3",
+    "level_id": "b825ad24-9d3e-47fc-844f-f1d6a995cdba",
+    "question_text": "In SSL/TLS, what is the role of 'Handshake Protocol'?",
+    "option_a": "To transfer the encrypted data",
+    "option_b": "To negotiate encryption algorithms and share keys before data transmission begins",
+    "option_c": "To close the connection safely",
+    "option_d": "To check for viruses in the data",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 55,
+    "explanation": "The TLS handshake establishes a secure session using asymmetric cryptography (like RSA or Diffie-Hellman).",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:51.699906"
+  },
+  {
+    "subject_name": "Computer Networks (DCN)",
+    "order_index": 8,
+    "level_number": 3,
+    "id": "746dea59-7bd5-47eb-a592-8b9603659689",
+    "level_id": "b825ad24-9d3e-47fc-844f-f1d6a995cdba",
+    "question_text": "What is a 'MIB' in SNMP?",
+    "option_a": "Message Infrastructure Block",
+    "option_b": "Management Information Base",
+    "option_c": "Multi-Interface Bridge",
+    "option_d": "Maintenance Inspection Board",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 25,
+    "explanation": "The MIB is a database of objects that can be monitored or managed in a network device.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:51.759635"
+  },
+  {
+    "subject_name": "Computer Networks (DCN)",
+    "order_index": 8,
+    "level_number": 3,
+    "id": "75a71c76-6581-4c0b-a46a-290fdc1953ac",
+    "level_id": "b825ad24-9d3e-47fc-844f-f1d6a995cdba",
+    "question_text": "What is the primary function of the 'Slow Start' phase in TCP Congestion Control?",
+    "option_a": "To delay the connection setup",
+    "option_b": "To exponentially increase the congestion window (cwnd) until a threshold (ssthresh) is reached",
+    "option_c": "To reduce the speed of the sender during errors",
+    "option_d": "To wait for a slow receiver",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 45,
+    "explanation": "Slow start quickly discovers the available bandwidth by doubling the cwnd every RTT.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:51.677396"
+  },
+  {
+    "subject_name": "Computer Networks (DCN)",
+    "order_index": 8,
+    "level_number": 3,
+    "id": "814064f9-da88-4102-ab77-d22885ef1428",
+    "level_id": "b825ad24-9d3e-47fc-844f-f1d6a995cdba",
+    "question_text": "What is the 'Maximum Segment Size' (MSS) negotiation in TCP?",
+    "option_a": "The maximum size of a file that can be sent",
+    "option_b": "The maximum amount of data in a TCP segment that a host can receive, negotiated during the handshake",
+    "option_c": "The speed of the network",
+    "option_d": "The number of users on a port",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 45,
+    "explanation": "MSS helps avoid IP fragmentation by matching segment size to the network's MTU.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:51.736024"
+  },
+  {
+    "subject_name": "Computer Networks (DCN)",
+    "order_index": 8,
+    "level_number": 3,
+    "id": "86fc8f7b-09b8-4e9c-86a4-bb551ce6d28e",
+    "level_id": "b825ad24-9d3e-47fc-844f-f1d6a995cdba",
+    "question_text": "What is 'Head-of-Line' (HOL) blocking at the TCP level?",
+    "option_a": "Blocking the first person in the line",
+    "option_b": "When a single lost packet causes all subsequent received packets to be buffered, delaying delivery to the application until the missing one is retransmitted",
+    "option_c": "A security policy in firewalls",
+    "option_d": "None of the above",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 60,
+    "explanation": "TCP ensures in-order delivery; this property creates a bottleneck if a packet is lost in a multi-stream connection.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:51.762626"
+  },
+  {
+    "subject_name": "Computer Networks (DCN)",
+    "order_index": 8,
+    "level_number": 3,
+    "id": "8bcb7ec7-3642-4dbf-ade2-ffbb19650144",
+    "level_id": "b825ad24-9d3e-47fc-844f-f1d6a995cdba",
+    "question_text": "What is the primary used of 'NTP' (Network Time Protocol)?",
+    "option_a": "To measure internet speed",
+    "option_b": "To synchronize the clocks of computers on a network to a common reference time",
+    "option_c": "To set timers in a database",
+    "option_d": "To schedule social media posts",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 40,
+    "explanation": "NTP ensures consistent time stamps for logs, transactions, and security protocols.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:51.78328"
+  },
+  {
+    "subject_name": "Computer Networks (DCN)",
+    "order_index": 8,
+    "level_number": 3,
+    "id": "8f6d66cd-2210-4a4c-9931-2ff79585bf99",
+    "level_id": "b825ad24-9d3e-47fc-844f-f1d6a995cdba",
+    "question_text": "Which ICMP type code is used for 'Destination Unreachable - Port Unreachable'?",
+    "option_a": "Type 3, Code 0",
+    "option_b": "Type 3, Code 3",
+    "option_c": "Type 11, Code 0",
+    "option_d": "Type 8, Code 8",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 45,
+    "explanation": "ICMP Type 3 is Destination Unreachable; Code 3 specifically indicates the target port is closed.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:51.828635"
+  },
+  {
+    "subject_name": "Computer Networks (DCN)",
+    "order_index": 8,
+    "level_number": 3,
+    "id": "96746d82-b61b-496a-8857-9ba394eda534",
+    "level_id": "b825ad24-9d3e-47fc-844f-f1d6a995cdba",
+    "question_text": "What is 'Persistent HTTP' with pipelining?",
+    "option_a": "Keeping a connection open and sending multiple requests without waiting for individual responses",
+    "option_b": "Opening many connections at once",
+    "option_c": "Reusing the same IP twice",
+    "option_d": "Compressing the HTTP header",
+    "correct_options": [
+      "A"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 40,
+    "explanation": "Pipelining allows multiple HTTP requests to be sent on a single TCP connection without waiting for ACKs between them.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:51.696528"
+  },
+  {
+    "subject_name": "Computer Networks (DCN)",
+    "order_index": 8,
+    "level_number": 3,
+    "id": "a13c7090-9bba-449f-b5c8-907c1a72ec08",
+    "level_id": "b825ad24-9d3e-47fc-844f-f1d6a995cdba",
+    "question_text": "Which BGP message is used to advertise or withdraw routes to remote peers?",
+    "option_a": "Open",
+    "option_b": "Update",
+    "option_c": "Keepalive",
+    "option_d": "Notification",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 60,
+    "explanation": "The BGP Update message is the core mechanism for distributing routing changes across the internet.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:51.746176"
+  },
+  {
+    "subject_name": "Computer Networks (DCN)",
+    "order_index": 8,
+    "level_number": 3,
+    "id": "b2c12473-522a-45ce-b0ad-a7dacefca5c2",
+    "level_id": "b825ad24-9d3e-47fc-844f-f1d6a995cdba",
+    "question_text": "Which of these is NOT present in an IPv6 header compared to an IPv4 header?",
+    "option_a": "Source Address",
+    "option_b": "Header Checksum",
+    "option_c": "Payload Length",
+    "option_d": "Hop Limit",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 40,
+    "explanation": "IPv6 removed the header checksum to improve routing performance (Layer 2 and 4 already handle error checking).",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:51.685136"
+  },
+  {
+    "subject_name": "Computer Networks (DCN)",
+    "order_index": 8,
+    "level_number": 3,
+    "id": "bae92112-b1a6-4aff-b74a-9e6e218c9073",
+    "level_id": "b825ad24-9d3e-47fc-844f-f1d6a995cdba",
+    "question_text": "What is 'Virtual Circuit switching' vs 'Datagram switching'?",
+    "option_a": "One uses cables, the other doesn't",
+    "option_b": "Virtual circuits maintain state for a connection path; Datagrams are treated independently with no prior path setup",
+    "option_c": "Virtual circuit is always wireless",
+    "option_d": "Datagram is only for email",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 45,
+    "explanation": "The internet (IP) is a datagram network; traditional telephone networks use virtual circuits.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:51.809381"
+  },
+  {
+    "subject_name": "Computer Networks (DCN)",
+    "order_index": 8,
+    "level_number": 3,
+    "id": "bbf1511b-4f64-46af-b831-746e02bf7c4b",
+    "level_id": "b825ad24-9d3e-47fc-844f-f1d6a995cdba",
+    "question_text": "What is the 'Split Horizon' rule in distance-vector routing?",
+    "option_a": "Dividing the network into two halves",
+    "option_b": "A method to prevent loops by not sending routing information back out of the interface it was received on",
+    "option_c": "Splitting a packet into two",
+    "option_d": "Routing data in two directions",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 60,
+    "explanation": "Split Horizon is a critical loop-prevention mechanism for protocols like RIP.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:51.721685"
+  },
+  {
+    "subject_name": "Computer Networks (DCN)",
+    "order_index": 8,
+    "level_number": 3,
+    "id": "bcb70b04-8417-4c71-afa7-0d850ac4d05f",
+    "level_id": "b825ad24-9d3e-47fc-844f-f1d6a995cdba",
+    "question_text": "What is a 'DNS Recursive Resolver'?",
+    "option_a": "A server that tells you 'I don't know, ask someone else'",
+    "option_b": "A server that does all the work of finding the IP address by querying and following the DNS hierarchy on behalf of the client",
+    "option_c": "A server that only stores local names",
+    "option_d": "A type of firewall",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 40,
+    "explanation": "The resolver acts as the middleman between the user's computer and the global DNS servers.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:51.725372"
+  },
+  {
+    "subject_name": "Computer Networks (DCN)",
+    "order_index": 8,
+    "level_number": 3,
+    "id": "cc3da479-7d5e-491e-beec-036c67ef5c07",
+    "level_id": "b825ad24-9d3e-47fc-844f-f1d6a995cdba",
+    "question_text": "OSPF (Open Shortest Path First) uses which algorithm for route calculation?",
+    "option_a": "Bellman-Ford",
+    "option_b": "Dijkstra",
+    "option_c": "RIP",
+    "option_d": "Dual",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 50,
+    "explanation": "OSPF is a Link State protocol that uses the Shortest Path First (SPF/Dijkstra) algorithm.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:51.689118"
+  },
+  {
+    "subject_name": "Computer Networks (DCN)",
+    "order_index": 8,
+    "level_number": 3,
+    "id": "ce868149-f71b-4d75-be4d-8817733b4e55",
+    "level_id": "b825ad24-9d3e-47fc-844f-f1d6a995cdba",
+    "question_text": "What does ECN (Explicit Congestion Notification) allow a router to do?",
+    "option_a": "Drop more packets",
+    "option_b": "Mark a bit in the IP header to signal congestion to the sender without actually dropping the packet",
+    "option_c": "Encrypt the packet header",
+    "option_d": "Redirect packets to a faster link",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 45,
+    "explanation": "ECN helps reduce latency by informing senders of congestion early, avoiding destructive packet loss.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:51.840798"
+  },
+  {
+    "subject_name": "Computer Networks (DCN)",
+    "order_index": 8,
+    "level_number": 3,
+    "id": "d333e7dd-c611-47be-8cd1-787172fc1465",
+    "level_id": "b825ad24-9d3e-47fc-844f-f1d6a995cdba",
+    "question_text": "What is 'Nagel's Algorithm' used for in TCP?",
+    "option_a": "Speeding up video streams",
+    "option_b": "Reducing the number of small packets by delaying transmission until a full MTU can be sent",
+    "option_c": "Encrypting the server logs",
+    "option_d": "Managing user login sessions",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 45,
+    "explanation": "Nagle's algorithm improves efficiency for high-latency connections but can hurt real-time applications like gaming (where it is often disabled).",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:51.84446"
+  },
+  {
+    "subject_name": "Computer Networks (DCN)",
+    "order_index": 8,
+    "level_number": 3,
+    "id": "da3f6228-f7ae-4618-b56a-c60575f44028",
+    "level_id": "b825ad24-9d3e-47fc-844f-f1d6a995cdba",
+    "question_text": "What is 'Anycast' address in IPv6?",
+    "option_a": "An address for a single interface",
+    "option_b": "An address assigned to multiple interfaces, where packets are delivered to the 'nearest' one",
+    "option_c": "Sending data to everyone",
+    "option_d": "A random address",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 25,
+    "explanation": "Anycast is useful for load balancing and DNS infrastructure.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:51.794455"
+  },
+  {
+    "subject_name": "Computer Networks (DCN)",
+    "order_index": 8,
+    "level_number": 3,
+    "id": "db804ee4-e28d-4d5b-bf02-0767ab44e4ec",
+    "level_id": "b825ad24-9d3e-47fc-844f-f1d6a995cdba",
+    "question_text": "What is the 'DHCP Relay Agent' used for?",
+    "option_a": "To speed up internet speed",
+    "option_b": "To forward DHCP requests between clients and servers when they are on different IP subnets",
+    "option_c": "To assign a static IP to everyone",
+    "option_d": "To encrypt DHCP traffic",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 40,
+    "explanation": "Broadcast DHCP requests can't cross routers without a relay agent.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:51.752978"
+  },
+  {
+    "subject_name": "Computer Networks (DCN)",
+    "order_index": 8,
+    "level_number": 3,
+    "id": "de5d4428-c3fe-4d04-9b78-02e107f27eff",
+    "level_id": "b825ad24-9d3e-47fc-844f-f1d6a995cdba",
+    "question_text": "What is 'Bypass Mode' in a hardware firewall?",
+    "option_a": "Turning off the security",
+    "option_b": "A feature that allows traffic to flow even if the appliance hardware or software fails, ensuring it doesn't become a single point of failure",
+    "option_c": "A way to hack the firewall",
+    "option_d": "None of the above",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 45,
+    "explanation": "Bypass mode prioritizes connectivity over security during a hardware failure.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:51.817791"
+  },
+  {
+    "subject_name": "Computer Networks (DCN)",
+    "order_index": 8,
+    "level_number": 3,
+    "id": "e078e51a-e332-4972-9b28-d25175af1384",
+    "level_id": "b825ad24-9d3e-47fc-844f-f1d6a995cdba",
+    "question_text": "What is an 'Intrusion Prevention System' (IPS) compared to an IDS?",
+    "option_a": "IPS only watches; IDS stops attacks",
+    "option_b": "IPS actively stops detected attacks in real-time; IDS only monitors and alerts on suspicious activity",
+    "option_c": "IPS is for software only",
+    "option_d": "There is no difference",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 60,
+    "explanation": "Modern firewalls often integrate IPS functionality to drop malicious packets automatically.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:51.739366"
+  },
+  {
+    "subject_name": "Computer Networks (DCN)",
+    "order_index": 8,
+    "level_number": 3,
+    "id": "e22e528a-6ec4-4b63-8817-5f58401ead02",
+    "level_id": "b825ad24-9d3e-47fc-844f-f1d6a995cdba",
+    "question_text": "Which OSI layer is responsible for defining the mechanic, electrical, and procedural interface between the DTE and DCE?",
+    "option_a": "Physical Layer",
+    "option_b": "Data Link Layer",
+    "option_c": "Network Layer",
+    "option_d": "Application Layer",
+    "correct_options": [
+      "A"
+    ],
+    "question_type": "tricky",
+    "timer_seconds": 35,
+    "explanation": "Layer 1 defines all hardware-level specifications.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:51.742649"
+  },
+  {
+    "subject_name": "Computer Networks (DCN)",
+    "order_index": 8,
+    "level_number": 3,
+    "id": "e30a6ed5-d853-46d1-a980-1b7dfeb5c957",
+    "level_id": "b825ad24-9d3e-47fc-844f-f1d6a995cdba",
+    "question_text": "What is the 'Self-Signed Certificate' primary risk?",
+    "option_a": "It uses weak encryption",
+    "option_b": "It provides no proof of identity and is vulnerable to Man-in-the-Middle attacks",
+    "option_c": "It costs too much",
+    "option_d": "It doesn't work on mobile",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 45,
+    "explanation": "Anyone can create a self-signed cert; the security of SSL relies on trusted Certificate Authorities (CAs).",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:51.837233"
+  },
+  {
+    "subject_name": "Computer Networks (DCN)",
+    "order_index": 8,
+    "level_number": 3,
+    "id": "f271b9c6-96b2-4cbd-a479-919218125456",
+    "level_id": "b825ad24-9d3e-47fc-844f-f1d6a995cdba",
+    "question_text": "In IPv6, the first '64' bits of an address are usually:",
+    "option_a": "The Host ID",
+    "option_b": "The Network Prefix (Subnet)",
+    "option_c": "Reserved for future use",
+    "option_d": "Random bits",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 40,
+    "explanation": "IPv6 addresses are typically split into a 64-bit network prefix and a 64-bit interface identifier.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:51.82119"
+  },
+  {
+    "subject_name": "Computer Networks (DCN)",
+    "order_index": 8,
+    "level_number": 3,
+    "id": "f525a3ce-eb23-4d84-bc2f-f773a405c2d2",
+    "level_id": "b825ad24-9d3e-47fc-844f-f1d6a995cdba",
+    "question_text": "What is 'IP spoofing'?",
+    "option_a": "Changing the user's internet provider",
+    "option_b": "Modifying the source IP address in a packet's header to pretend it came from a trusted machine",
+    "option_c": "A way to get free internet",
+    "option_d": "A physical bug in cables",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 45,
+    "explanation": "IP spoofing is a common technique used in DDoS and man-in-the-middle attacks.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:51.849121"
+  },
+  {
+    "subject_name": "Computer Networks (DCN)",
+    "order_index": 8,
+    "level_number": 3,
+    "id": "f997175e-443f-4850-af0e-039788807f85",
+    "level_id": "b825ad24-9d3e-47fc-844f-f1d6a995cdba",
+    "question_text": "What does a 'Neighbor Discovery Protocol' (NDP) do in IPv6?",
+    "option_a": "Finds neighbors in a physical building",
+    "option_b": "Performs functions similar to ARP (address resolution) and ICMP Router Discovery",
+    "option_c": "Encrypts data for neighbors",
+    "option_d": "Calculates the distance between nodes",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 40,
+    "explanation": "NDP is the replacement for ARP and ICMP redirected messages in the IPv6 world.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:51.714763"
+  },
+  {
+    "subject_name": "Computer Networks (DCN)",
+    "order_index": 8,
+    "level_number": 3,
+    "id": "fa03a2dc-5b8d-4c72-95ae-0066613ac64e",
+    "level_id": "b825ad24-9d3e-47fc-844f-f1d6a995cdba",
+    "question_text": "What is 'Perfect Forward Secrecy' (PFS)?",
+    "option_a": "Future-proofing the network kabels",
+    "option_b": "A property of key-agreement protocols that ensures session keys are not compromised even if the private key of the server is stolen later",
+    "option_c": "Passwords that never expire",
+    "option_d": "A way to encrypt files forever",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 45,
+    "explanation": "PFS (usually using Diffie-Hellman) ensures that past traffic cannot be decrypted even if keys are leaked today.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:51.729004"
+  }
+]

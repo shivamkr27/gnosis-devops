@@ -1,0 +1,1 @@
+ALTER TABLE lesson_attempts ALTER COLUMN question_at DROP NOT NULL;

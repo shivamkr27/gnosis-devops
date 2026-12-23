@@ -1,0 +1,1003 @@
+[
+  {
+    "subject_name": "Microprocessors",
+    "order_index": 10,
+    "level_number": 2,
+    "id": "02f07264-e41b-4310-8fe8-3e78aca3b9b0",
+    "level_id": "abd0eac3-e718-4c01-b384-8635230cd589",
+    "question_text": "Instruction 'ORI 05H' performs which logic?",
+    "option_a": "AND Accumulator with 05H",
+    "option_b": "Inclusive OR Accumulator with 05H",
+    "option_c": "Exclusive OR Accumulator with 05H",
+    "option_d": "Move and OR",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 30,
+    "explanation": "ORI is OR Immediate.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:16.380345"
+  },
+  {
+    "subject_name": "Microprocessors",
+    "order_index": 10,
+    "level_number": 2,
+    "id": "06d60ca8-5152-46d3-a957-f1853b6ff5f2",
+    "level_id": "abd0eac3-e718-4c01-b384-8635230cd589",
+    "question_text": "Instruction 'ADD M' adds the content of which memory location to A?",
+    "option_a": "The one pointed to by HL pair",
+    "option_b": "The one pointed to by BC pair",
+    "option_c": "The one at address 00H",
+    "option_d": "Stack memory",
+    "correct_options": [
+      "A"
+    ],
+    "question_type": "easy",
+    "timer_seconds": 25,
+    "explanation": "M always refers to memory at [HL].",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:53.348973"
+  },
+  {
+    "subject_name": "Microprocessors",
+    "order_index": 10,
+    "level_number": 2,
+    "id": "0bd18417-8878-4b81-ae07-b803c28a4344",
+    "level_id": "abd0eac3-e718-4c01-b384-8635230cd589",
+    "question_text": "Instruction 'SHLD 2000H' stores:",
+    "option_a": "Register S at 2000H",
+    "option_b": "Register L at 2000H and H at 2001H",
+    "option_c": "H at 2000H and L at 2001H",
+    "option_d": "HL pair at address in register pair BC",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 30,
+    "explanation": "SHLD (Store HL Direct) stores the low byte (L) at the given address and the high byte (H) at the next address.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:53.309066"
+  },
+  {
+    "subject_name": "Microprocessors",
+    "order_index": 10,
+    "level_number": 2,
+    "id": "0dc32b6c-8485-4456-9641-2a49ffc3dd7a",
+    "level_id": "abd0eac3-e718-4c01-b384-8635230cd589",
+    "question_text": "Instruction 'LDAX B' uses which addressing mode?",
+    "option_a": "Register Addressing",
+    "option_b": "Direct Addressing",
+    "option_c": "Register Indirect Addressing",
+    "option_d": "Immediate Addressing",
+    "correct_options": [
+      "C"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 35,
+    "explanation": "LDAX B loads the Accumulator with the content of the memory address found in the BC register pair.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:16.328674"
+  },
+  {
+    "subject_name": "Microprocessors",
+    "order_index": 10,
+    "level_number": 2,
+    "id": "1600e202-6813-4d82-b6aa-ff021431cfa1",
+    "level_id": "abd0eac3-e718-4c01-b384-8635230cd589",
+    "question_text": "How many machine cycles are in the 'CALL' instruction?",
+    "option_a": "2",
+    "option_b": "3",
+    "option_c": "5",
+    "option_d": "1",
+    "correct_options": [
+      "C"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 35,
+    "explanation": "CALL involves Opcode Fetch, 2 Memory Reads (target address), and 2 Memory Writes (saving PC to stack).",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:16.345245"
+  },
+  {
+    "subject_name": "Microprocessors",
+    "order_index": 10,
+    "level_number": 2,
+    "id": "1857cf15-089a-4311-8093-2df22d9caadd",
+    "level_id": "abd0eac3-e718-4c01-b384-8635230cd589",
+    "question_text": "Instruction 'CPI 32H' performs which operation?",
+    "option_a": "Compares Accumulator with literal 32H",
+    "option_b": "Compares register C with literal 32H",
+    "option_c": "Complements Accumulator 32 times",
+    "option_d": "Clears Parity if it's 32H",
+    "correct_options": [
+      "A"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 30,
+    "explanation": "CPI is Compare Immediate.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:16.408967"
+  },
+  {
+    "subject_name": "Microprocessors",
+    "order_index": 10,
+    "level_number": 2,
+    "id": "1bb13e19-8be2-4cde-bacf-abbcba19dd9a",
+    "level_id": "abd0eac3-e718-4c01-b384-8635230cd589",
+    "question_text": "What instruction is used to read the current interrupt mask status?",
+    "option_a": "SIM",
+    "option_b": "RIM",
+    "option_c": "EI",
+    "option_d": "DI",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 40,
+    "explanation": "RIM (Read Interrupt Mask) loads the Accumulator with interrupt status and SID pin status.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:16.362037"
+  },
+  {
+    "subject_name": "Microprocessors",
+    "order_index": 10,
+    "level_number": 2,
+    "id": "3a5ec403-ed94-4022-be24-94544e06184b",
+    "level_id": "abd0eac3-e718-4c01-b384-8635230cd589",
+    "question_text": "In 'Register Indirect Addressing', where is the address of the operand stored?",
+    "option_a": "In the instruction itself",
+    "option_b": "In a register pair (like HL)",
+    "option_c": "In the program counter",
+    "option_d": "On the stack",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 30,
+    "explanation": "Example: MOV A, M. Here 'M' refers to the memory location pointed to by the HL register pair.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:16.314484"
+  },
+  {
+    "subject_name": "Microprocessors",
+    "order_index": 10,
+    "level_number": 2,
+    "id": "3afa4df6-d2d5-41cb-8464-ab8b14baded4",
+    "level_id": "abd0eac3-e718-4c01-b384-8635230cd589",
+    "question_text": "Instruction 'OUT 01H' moves data from:",
+    "option_a": "Accumulator to Port 01H",
+    "option_b": "Memory to Port 01H",
+    "option_c": "Port 01H to Accumulator",
+    "option_d": "Register B to Port 01H",
+    "correct_options": [
+      "A"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 30,
+    "explanation": "OUT is the standard way to send data from the Accumulator to an I/O device.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:53.380594"
+  },
+  {
+    "subject_name": "Microprocessors",
+    "order_index": 10,
+    "level_number": 2,
+    "id": "3ce96da6-2274-483a-bc9b-40995573d978",
+    "level_id": "abd0eac3-e718-4c01-b384-8635230cd589",
+    "question_text": "How many T-states are typically required for the 'Opcode Fetch' machine cycle in 8085?",
+    "option_a": "3",
+    "option_b": "4",
+    "option_c": "6",
+    "option_d": "10",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "tricky",
+    "timer_seconds": 35,
+    "explanation": "Standard opcode fetch takes 4 T-states (T1-T4). Some complex instructions might take 6.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:16.321646"
+  },
+  {
+    "subject_name": "Microprocessors",
+    "order_index": 10,
+    "level_number": 2,
+    "id": "43046d42-16eb-4ad7-8456-907738253812",
+    "level_id": "abd0eac3-e718-4c01-b384-8635230cd589",
+    "question_text": "What is the addressing mode of the instruction: MVI A, 05H?",
+    "option_a": "Register Addressing",
+    "option_b": "Direct Addressing",
+    "option_c": "Immediate Addressing",
+    "option_d": "Implicit Addressing",
+    "correct_options": [
+      "C"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 30,
+    "explanation": "In immediate addressing, the data (05H) is provided directly within the instruction.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:16.306619"
+  },
+  {
+    "subject_name": "Microprocessors",
+    "order_index": 10,
+    "level_number": 2,
+    "id": "489d56bb-f069-4e79-bb60-843bc3a8a3d7",
+    "level_id": "abd0eac3-e718-4c01-b384-8635230cd589",
+    "question_text": "What happens to the parity flag if the result of an operation has an even number of 1s?",
+    "option_a": "Set to 1",
+    "option_b": "Set to 0",
+    "option_c": "Cleared to NULL",
+    "option_d": "It remains unchanged",
+    "correct_options": [
+      "A"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 30,
+    "explanation": "P=1 for even parity, P=0 for odd parity.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:16.396612"
+  },
+  {
+    "subject_name": "Microprocessors",
+    "order_index": 10,
+    "level_number": 2,
+    "id": "499b116b-2d91-422b-a4e0-2a5a370ecc49",
+    "level_id": "abd0eac3-e718-4c01-b384-8635230cd589",
+    "question_text": "For LXI H, 1234H, memory address HL+1 will contain:",
+    "option_a": "12H",
+    "option_b": "34H",
+    "option_c": "00H",
+    "option_d": "FFH",
+    "correct_options": [
+      "A"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 30,
+    "explanation": "High byte 12H is stored in H, and L gets 34H (Little endian storage in memory if using SHLD, but register-wise H=High, L=Low).",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:53.368891"
+  },
+  {
+    "subject_name": "Microprocessors",
+    "order_index": 10,
+    "level_number": 2,
+    "id": "4dc24618-1218-41bd-9496-649daa116af9",
+    "level_id": "abd0eac3-e718-4c01-b384-8635230cd589",
+    "question_text": "What is the result of 'XRA A' followed by 'INR A'?",
+    "option_a": "00H",
+    "option_b": "01H",
+    "option_c": "FFH",
+    "option_d": "Carry Set",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 30,
+    "explanation": "XRA A clears A (A=0), and INR A increments it by 1.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:16.352299"
+  },
+  {
+    "subject_name": "Microprocessors",
+    "order_index": 10,
+    "level_number": 2,
+    "id": "5aeed9de-7025-414d-9c25-fe42c04fa07a",
+    "level_id": "abd0eac3-e718-4c01-b384-8635230cd589",
+    "question_text": "Which instruction adds the contents of a register pair to the HL register pair?",
+    "option_a": "ADD Rp",
+    "option_b": "DAD Rp",
+    "option_c": "ADC Rp",
+    "option_d": "INR Rp",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 30,
+    "explanation": "DAD (Double Add) performs 16-bit addition.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:16.365022"
+  },
+  {
+    "subject_name": "Microprocessors",
+    "order_index": 10,
+    "level_number": 2,
+    "id": "5bad8347-8685-47e1-bd0d-57374aa09b58",
+    "level_id": "abd0eac3-e718-4c01-b384-8635230cd589",
+    "question_text": "Which instruction is used at the end of a subroutine to return to the main program?",
+    "option_a": "JMP",
+    "option_b": "RET",
+    "option_c": "HLT",
+    "option_d": "END",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 30,
+    "explanation": "RET (Return) pops the address from the stack into the Program Counter.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:16.386346"
+  },
+  {
+    "subject_name": "Microprocessors",
+    "order_index": 10,
+    "level_number": 2,
+    "id": "5cf81d97-a7bb-4c43-9d26-e3b238f847fd",
+    "level_id": "abd0eac3-e718-4c01-b384-8635230cd589",
+    "question_text": "Which addressing mode uses the operand's address directly in the instruction?",
+    "option_a": "Register Addressing",
+    "option_b": "Direct Addressing",
+    "option_c": "Immediate Addressing",
+    "option_d": "Register Indirect",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 35,
+    "explanation": "Example: LDA 3000H.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:53.312489"
+  },
+  {
+    "subject_name": "Microprocessors",
+    "order_index": 10,
+    "level_number": 2,
+    "id": "5d4a8e56-8d61-449e-a58a-5af3656b4a05",
+    "level_id": "abd0eac3-e718-4c01-b384-8635230cd589",
+    "question_text": "For a 'Memory Write' operation, IO/M and WR should be:",
+    "option_a": "0 and 0",
+    "option_b": "0 and 1",
+    "option_c": "1 and 0",
+    "option_d": "1 and 1",
+    "correct_options": [
+      "A"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 35,
+    "explanation": "IO/M' = 0 (Memory), WR' = 0 (Write).",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:16.377337"
+  },
+  {
+    "subject_name": "Microprocessors",
+    "order_index": 10,
+    "level_number": 2,
+    "id": "63769b80-6c6e-4f91-bf0b-2c7a7e071c35",
+    "level_id": "abd0eac3-e718-4c01-b384-8635230cd589",
+    "question_text": "Wait states are used to allow usage of slow:",
+    "option_a": "CPUs",
+    "option_b": "Memory/I/O devices",
+    "option_c": "Cables",
+    "option_d": "Flags",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 30,
+    "explanation": "The READY line is used to delay the bus cycle.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:53.335627"
+  },
+  {
+    "subject_name": "Microprocessors",
+    "order_index": 10,
+    "level_number": 2,
+    "id": "6b6cd6ed-7d9d-4440-ad2f-8cff45afb216",
+    "level_id": "abd0eac3-e718-4c01-b384-8635230cd589",
+    "question_text": "The signal ALE is internally generated by the:",
+    "option_a": "ALU",
+    "option_b": "Interrupt controller",
+    "option_c": "Control Unit",
+    "option_d": "Bus interface",
+    "correct_options": [
+      "C"
+    ],
+    "question_type": "easy",
+    "timer_seconds": 25,
+    "explanation": "The control unit/timing unit produces ALE at the start of each machine cycle.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:53.305341"
+  },
+  {
+    "subject_name": "Microprocessors",
+    "order_index": 10,
+    "level_number": 2,
+    "id": "6bd3b8fc-c688-42db-b01d-c0b9c739d547",
+    "level_id": "abd0eac3-e718-4c01-b384-8635230cd589",
+    "question_text": "The 'PUSH B' instruction decrements the Stack Pointer (SP) by how many?",
+    "option_a": "1",
+    "option_b": "2",
+    "option_c": "4",
+    "option_d": "Depends on B",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 30,
+    "explanation": "PUSH saves a register pair (16 bits total), so SP is decremented twice.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:16.331952"
+  },
+  {
+    "subject_name": "Microprocessors",
+    "order_index": 10,
+    "level_number": 2,
+    "id": "7cf568ee-5bdc-4cbe-9620-fc18ee62597d",
+    "level_id": "abd0eac3-e718-4c01-b384-8635230cd589",
+    "question_text": "Which instruction is used to set the interrupt mask?",
+    "option_a": "RIM",
+    "option_b": "SIM",
+    "option_c": "EI",
+    "option_d": "DI",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 40,
+    "explanation": "SIM (Set Interrupt Mask) uses the Accumulator content to mask/unmask RST interrupts.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:53.324051"
+  },
+  {
+    "subject_name": "Microprocessors",
+    "order_index": 10,
+    "level_number": 2,
+    "id": "876f59de-1326-45a9-b836-1748736e1cfb",
+    "level_id": "abd0eac3-e718-4c01-b384-8635230cd589",
+    "question_text": "The hexadecimal value 0FH is equal to which binary?",
+    "option_a": "0000 1111",
+    "option_b": "1111 0000",
+    "option_c": "1010 1010",
+    "option_d": "1111 1111",
+    "correct_options": [
+      "A"
+    ],
+    "question_type": "easy",
+    "timer_seconds": 20,
+    "explanation": "F in hex is 15 dec, which is 1111 in binary.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:53.320365"
+  },
+  {
+    "subject_name": "Microprocessors",
+    "order_index": 10,
+    "level_number": 2,
+    "id": "92a9d35a-7521-4cf4-a64e-a32099a9d45a",
+    "level_id": "abd0eac3-e718-4c01-b384-8635230cd589",
+    "question_text": "What does the instruction 'XCHG' do in 8085?",
+    "option_a": "Exchange the contents of registers A and B",
+    "option_b": "Exchange the contents of HL pair with DE pair",
+    "option_c": "Exchange the contents of PC and SP",
+    "option_d": "XOR the Accumulator",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 35,
+    "explanation": "XCHG swaps the 16-bit contents of the H-L register pair with the D-E register pair.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:16.310696"
+  },
+  {
+    "subject_name": "Microprocessors",
+    "order_index": 10,
+    "level_number": 2,
+    "id": "970c7424-c0e5-40f6-bd6d-124d0e045a90",
+    "level_id": "abd0eac3-e718-4c01-b384-8635230cd589",
+    "question_text": "Instruction 'SPHL' moves the contents of which register pair into the Stack Pointer?",
+    "option_a": "BC",
+    "option_b": "DE",
+    "option_c": "HL",
+    "option_d": "PSW",
+    "correct_options": [
+      "C"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 25,
+    "explanation": "SPHL (Stack Pointer toward HL) sets SP = HL.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:16.402891"
+  },
+  {
+    "subject_name": "Microprocessors",
+    "order_index": 10,
+    "level_number": 2,
+    "id": "9884c951-e122-4fa5-b305-244e6f30a2a6",
+    "level_id": "abd0eac3-e718-4c01-b384-8635230cd589",
+    "question_text": "What is the result of 'A XOR A'?",
+    "option_a": "0",
+    "option_b": "A",
+    "option_c": "1",
+    "option_d": "FFH",
+    "correct_options": [
+      "A"
+    ],
+    "question_type": "easy",
+    "timer_seconds": 25,
+    "explanation": "Bits matched with themselves in XOR result in zero.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:53.365946"
+  },
+  {
+    "subject_name": "Microprocessors",
+    "order_index": 10,
+    "level_number": 2,
+    "id": "a00ab14c-f276-434a-8e4a-7fa5e2e552aa",
+    "level_id": "abd0eac3-e718-4c01-b384-8635230cd589",
+    "question_text": "What is the difference between JMP and CALL?",
+    "option_a": "JMP saves no address; CALL saves return address on stack",
+    "option_b": "JMP is faster",
+    "option_c": "CALL is for errors only",
+    "option_d": "They are exactly the same",
+    "correct_options": [
+      "A"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 30,
+    "explanation": "CALL is used for subroutines so that the program can return.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:53.362237"
+  },
+  {
+    "subject_name": "Microprocessors",
+    "order_index": 10,
+    "level_number": 2,
+    "id": "a0312af3-2c8e-4b78-b295-f8691b1745b8",
+    "level_id": "abd0eac3-e718-4c01-b384-8635230cd589",
+    "question_text": "Is the Stack Pointer initialized to a high address or low address usually?",
+    "option_a": "High address",
+    "option_b": "Low address",
+    "option_c": "0000H always",
+    "option_d": "Middle of RAM",
+    "correct_options": [
+      "A"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 30,
+    "explanation": "The stack grows downwards in memory from higher addresses to lower addresses.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:16.399746"
+  },
+  {
+    "subject_name": "Microprocessors",
+    "order_index": 10,
+    "level_number": 2,
+    "id": "a1c96178-eb88-4f87-94b9-23e7cc1726cb",
+    "level_id": "abd0eac3-e718-4c01-b384-8635230cd589",
+    "question_text": "Instruction 'CMP C' updates which flags?",
+    "option_a": "Only Z",
+    "option_b": "Only CY",
+    "option_c": "Z, CY, S, P, AC",
+    "option_d": "None",
+    "correct_options": [
+      "C"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 30,
+    "explanation": "Compare (CMP) is essentially a subtraction that doesn't store the result but sets all arithmetic flags.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:16.335094"
+  },
+  {
+    "subject_name": "Microprocessors",
+    "order_index": 10,
+    "level_number": 2,
+    "id": "a69e7c29-bb73-49de-b605-c1339313cd4a",
+    "level_id": "abd0eac3-e718-4c01-b384-8635230cd589",
+    "question_text": "Instruction 'RLC' performs rotate accumulator left. Where does the MSB go?",
+    "option_a": "To LSB only",
+    "option_b": "To Carry only",
+    "option_c": "To both LSB and Carry",
+    "option_d": "It is lost",
+    "correct_options": [
+      "C"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 35,
+    "explanation": "In RLC, the 7th bit shifts into the 0th bit position and also into the Carry flag.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:53.341231"
+  },
+  {
+    "subject_name": "Microprocessors",
+    "order_index": 10,
+    "level_number": 2,
+    "id": "ac57a95d-05ba-4021-8366-03143ec9547a",
+    "level_id": "abd0eac3-e718-4c01-b384-8635230cd589",
+    "question_text": "If Accumulator is 05H and 'CMP 05H' is executed, what happens to the Zero flag?",
+    "option_a": "Set (1)",
+    "option_b": "Reset (0)",
+    "option_c": "Invalidated",
+    "option_d": "Toggled",
+    "correct_options": [
+      "A"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 35,
+    "explanation": "05H - 05H results in 0, so the Zero flag becomes 1.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:16.338172"
+  },
+  {
+    "subject_name": "Microprocessors",
+    "order_index": 10,
+    "level_number": 2,
+    "id": "acebe894-5e00-4bab-a50a-ac3c7ecbd94f",
+    "level_id": "abd0eac3-e718-4c01-b384-8635230cd589",
+    "question_text": "Which machine cycle is always the first cycle for any 8085 instruction?",
+    "option_a": "Memory Read",
+    "option_b": "Opcode Fetch",
+    "option_c": "I/O Write",
+    "option_d": "Bus Idle",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 30,
+    "explanation": "The CPU must first fetch the opcode to know what to do.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:53.327535"
+  },
+  {
+    "subject_name": "Microprocessors",
+    "order_index": 10,
+    "level_number": 2,
+    "id": "b1f9c2c0-fd71-441e-b28a-5c90862a3e77",
+    "level_id": "abd0eac3-e718-4c01-b384-8635230cd589",
+    "question_text": "Which flag is set if an addition result is larger than 8 bits?",
+    "option_a": "Z",
+    "option_b": "CY",
+    "option_c": "S",
+    "option_d": "P",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 40,
+    "explanation": "The Carry (CY) flag captures the 9th bit overflow.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:53.372505"
+  },
+  {
+    "subject_name": "Microprocessors",
+    "order_index": 10,
+    "level_number": 2,
+    "id": "bdcacbcc-bd5b-4e79-a351-cec705db0b90",
+    "level_id": "abd0eac3-e718-4c01-b384-8635230cd589",
+    "question_text": "Which flag is toggled by the 'STC' instruction?",
+    "option_a": "Zero",
+    "option_b": "Carry",
+    "option_c": "Sign",
+    "option_d": "Parity",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 30,
+    "explanation": "STC (Set Carry) explicitly sets the Carry flag to 1.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:16.389974"
+  },
+  {
+    "subject_name": "Microprocessors",
+    "order_index": 10,
+    "level_number": 2,
+    "id": "bfc31abf-8211-49c1-8701-e7c069fc7cf4",
+    "level_id": "abd0eac3-e718-4c01-b384-8635230cd589",
+    "question_text": "What is the length of the 'LXI' instruction?",
+    "option_a": "1 byte",
+    "option_b": "2 bytes",
+    "option_c": "3 bytes",
+    "option_d": "4 bytes",
+    "correct_options": [
+      "C"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 30,
+    "explanation": "1 byte for opcode, 2 bytes for the 16-bit immediate data.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:16.371133"
+  },
+  {
+    "subject_name": "Microprocessors",
+    "order_index": 10,
+    "level_number": 2,
+    "id": "c1895115-bc2f-4d37-8196-7292df87ef8d",
+    "level_id": "abd0eac3-e718-4c01-b384-8635230cd589",
+    "question_text": "Which of these are valid 8085 instructions?",
+    "option_a": "ADD B",
+    "option_b": "MOV A, C",
+    "option_c": "SUB 25H",
+    "option_d": "MULT D",
+    "correct_options": [
+      "A",
+      "B"
+    ],
+    "question_type": "multi_correct",
+    "timer_seconds": 40,
+    "explanation": "8085 has ADD and SUB (SUB requires immediate or register), but it does NOT have a hardware multiplication (MULT) instruction.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:16.318123"
+  },
+  {
+    "subject_name": "Microprocessors",
+    "order_index": 10,
+    "level_number": 2,
+    "id": "cbe63a33-232d-4566-a164-ee7b8fb5aaad",
+    "level_id": "abd0eac3-e718-4c01-b384-8635230cd589",
+    "question_text": "Instruction 'RAL' shifts the accumulator contents which way?",
+    "option_a": "Right through carry",
+    "option_b": "Left through carry",
+    "option_c": "Circular right",
+    "option_d": "Circular left",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 30,
+    "explanation": "RAL (Rotate Accumulator Left through carry) moves the MSB to Carry and Carry to LSB.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:16.348394"
+  },
+  {
+    "subject_name": "Microprocessors",
+    "order_index": 10,
+    "level_number": 2,
+    "id": "cc9fff0a-3692-4964-929b-b495d486520a",
+    "level_id": "abd0eac3-e718-4c01-b384-8635230cd589",
+    "question_text": "Resetting the 8085 disables which interrupt mask?",
+    "option_a": "TRAP",
+    "option_b": "Only RST 7.5",
+    "option_c": "All maskable interrupts",
+    "option_d": "None",
+    "correct_options": [
+      "C"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 30,
+    "explanation": "Reset clears the interrupt enable flip-flops.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:53.376476"
+  },
+  {
+    "subject_name": "Microprocessors",
+    "order_index": 10,
+    "level_number": 2,
+    "id": "d1b1e43c-f784-46c4-8992-b1714f342e80",
+    "level_id": "abd0eac3-e718-4c01-b384-8635230cd589",
+    "question_text": "Which interrupt in 8085 is edge-triggered only?",
+    "option_a": "RST 5.5",
+    "option_b": "RST 7.5",
+    "option_c": "INTR",
+    "option_d": "RST 6.5",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 30,
+    "explanation": "RST 7.5 is positive-edge triggered.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:53.353077"
+  },
+  {
+    "subject_name": "Microprocessors",
+    "order_index": 10,
+    "level_number": 2,
+    "id": "d2c3278b-ab6b-42bb-bed3-553a16c6a8a8",
+    "level_id": "abd0eac3-e718-4c01-b384-8635230cd589",
+    "question_text": "In Memory-Mapped I/O, I/O devices are treated as:",
+    "option_a": "Separate ports",
+    "option_b": "Memory locations",
+    "option_c": "Interrupts",
+    "option_d": "Registers",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 30,
+    "explanation": "I/O devices share the same 64KB address space as memory chips.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:16.374278"
+  },
+  {
+    "subject_name": "Microprocessors",
+    "order_index": 10,
+    "level_number": 2,
+    "id": "d4b228a0-d094-4d35-92e3-76c939034022",
+    "level_id": "abd0eac3-e718-4c01-b384-8635230cd589",
+    "question_text": "How many T-states are required for the machine cycle: 'Memory Write'?",
+    "option_a": "3",
+    "option_b": "4",
+    "option_c": "6",
+    "option_d": "2",
+    "correct_options": [
+      "A"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 40,
+    "explanation": "Read/Write machine cycles take 3 T-states, while Opcode Fetch takes 4 (minimum).",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:53.358535"
+  },
+  {
+    "subject_name": "Microprocessors",
+    "order_index": 10,
+    "level_number": 2,
+    "id": "d6458b41-d8bd-45f4-86b0-621f881d334b",
+    "level_id": "abd0eac3-e718-4c01-b384-8635230cd589",
+    "question_text": "Instruction 'LXI H, 3000H' loads which values?",
+    "option_a": "H = 30H, L = 00H",
+    "option_b": "H = 00H, L = 30H",
+    "option_c": "H = 30H, A = 00H",
+    "option_d": "PC = 3000H",
+    "correct_options": [
+      "A"
+    ],
+    "question_type": "easy",
+    "timer_seconds": 25,
+    "explanation": "LXI (Load Register Pair Immediate) loads the 16-bit data into the pair.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:16.358773"
+  },
+  {
+    "subject_name": "Microprocessors",
+    "order_index": 10,
+    "level_number": 2,
+    "id": "d73de256-9d65-497d-a326-e34a9df97ced",
+    "level_id": "abd0eac3-e718-4c01-b384-8635230cd589",
+    "question_text": "How many machine cycles are in the 'INR M' instruction?",
+    "option_a": "1",
+    "option_b": "2",
+    "option_c": "3",
+    "option_d": "4",
+    "correct_options": [
+      "C"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 40,
+    "explanation": "Opcode Fetch, Memory Read (data from [HL]), and Memory Write (updated data back to [HL]).",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:16.406128"
+  },
+  {
+    "subject_name": "Microprocessors",
+    "order_index": 10,
+    "level_number": 2,
+    "id": "e1820261-0558-47db-b869-0621e7e6d43d",
+    "level_id": "abd0eac3-e718-4c01-b384-8635230cd589",
+    "question_text": "What does 'SUI 05H' do?",
+    "option_a": "Subtracts 05H from register B",
+    "option_b": "Subtracts 05H immediately from the Accumulator",
+    "option_c": "Subs the carry to 5",
+    "option_d": "Sets the stack pointer to 05H",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 30,
+    "explanation": "SUI (Subtract Immediate) subtracts the 8-bit data from the Accumulator.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:16.3253"
+  },
+  {
+    "subject_name": "Microprocessors",
+    "order_index": 10,
+    "level_number": 2,
+    "id": "e2f9cd6a-af47-4417-8acf-b43babf303cd",
+    "level_id": "abd0eac3-e718-4c01-b384-8635230cd589",
+    "question_text": "What happens to the carry flag after 'ANA B'?",
+    "option_a": "It is cleared (0)",
+    "option_b": "It is set (1)",
+    "option_c": "It is toggled",
+    "option_d": "It remains unchanged",
+    "correct_options": [
+      "A"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 30,
+    "explanation": "Logical AND/OR/XOR instructions in 8085 clear the Carry flag.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:53.316377"
+  },
+  {
+    "subject_name": "Microprocessors",
+    "order_index": 10,
+    "level_number": 2,
+    "id": "f0ff274b-fa56-4389-8c23-01135951470b",
+    "level_id": "abd0eac3-e718-4c01-b384-8635230cd589",
+    "question_text": "The instruction 'POP PSW' affects which registers?",
+    "option_a": "Accumulator and Flags",
+    "option_b": "Program Counter",
+    "option_c": "HL pair",
+    "option_d": "Accumulator only",
+    "correct_options": [
+      "A"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 40,
+    "explanation": "PSW (Program Status Word) consists of the Accumulator and the Flag Register.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:16.368095"
+  },
+  {
+    "subject_name": "Microprocessors",
+    "order_index": 10,
+    "level_number": 2,
+    "id": "f35615a1-b375-4653-bc42-55a3c1423ba7",
+    "level_id": "abd0eac3-e718-4c01-b384-8635230cd589",
+    "question_text": "The 'EI' instruction enables:",
+    "option_a": "Only TRAP",
+    "option_b": "Maskable interrupts",
+    "option_c": "Non-maskable interrupts",
+    "option_d": "DMA transfers",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 40,
+    "explanation": "EI (Enable Interrupts) sets the internal interrupt flip-flop for maskable interrupts (RST 5.5, 6.5, 7.5, INTR).",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:16.355597"
+  },
+  {
+    "subject_name": "Microprocessors",
+    "order_index": 10,
+    "level_number": 2,
+    "id": "f71c6023-7c88-4728-9957-cbb0983976bf",
+    "level_id": "abd0eac3-e718-4c01-b384-8635230cd589",
+    "question_text": "Which instruction performs a jump only if the Carry flag is 0?",
+    "option_a": "JC",
+    "option_b": "JNC",
+    "option_c": "JZ",
+    "option_d": "JNZ",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 30,
+    "explanation": "JNC stands for Jump on No Carry.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:16.341435"
+  },
+  {
+    "subject_name": "Microprocessors",
+    "order_index": 10,
+    "level_number": 2,
+    "id": "f94b798b-c185-41b6-85b5-e24f937eef10",
+    "level_id": "abd0eac3-e718-4c01-b384-8635230cd589",
+    "question_text": "How many T-states are required for the 'MOV A, B' instruction?",
+    "option_a": "3",
+    "option_b": "4",
+    "option_c": "6",
+    "option_d": "7",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 40,
+    "explanation": "It only requires an Opcode Fetch cycle (4 T-states) as it is a register-to-register move.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:16.383505"
+  },
+  {
+    "subject_name": "Microprocessors",
+    "order_index": 10,
+    "level_number": 2,
+    "id": "fe61d2b2-03a1-4bc8-afa7-1fbf6b9c5020",
+    "level_id": "abd0eac3-e718-4c01-b384-8635230cd589",
+    "question_text": "What is the priority of 'RST 7.5' relative to other maskable interrupts?",
+    "option_a": "Highest among maskable",
+    "option_b": "Lowest among maskable",
+    "option_c": "Same as TRAP",
+    "option_d": "Between RST 5.5 and RST 6.5",
+    "correct_options": [
+      "A"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 40,
+    "explanation": "Priorities: TRAP > RST 7.5 > RST 6.5 > RST 5.5 > INTR.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:16.393485"
+  }
+]

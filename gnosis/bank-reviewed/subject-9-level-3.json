@@ -1,0 +1,1002 @@
+[
+  {
+    "subject_name": "DevSecOps",
+    "order_index": 9,
+    "level_number": 3,
+    "id": "02b7b185-eb20-4192-9000-3a6b19f80fdb",
+    "level_id": "9e9cc864-1ee7-43ca-9882-1e5dae8653f3",
+    "question_text": "What is the risk of excessive 'Verbosity' in production error messages?",
+    "option_a": "It makes the logs too big",
+    "option_b": "It can reveal sensitive internal system details (like stack traces or DB structure) that help an attacker craft a more targeted exploit",
+    "option_c": "It's illegal",
+    "option_d": "none of the above",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 40,
+    "explanation": "Production apps should return generic error messages to users while logging detailed errors internally.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:52.648999"
+  },
+  {
+    "subject_name": "DevSecOps",
+    "order_index": 9,
+    "level_number": 3,
+    "id": "053617f5-51d0-43d9-bd3e-40f8b8d86849",
+    "level_id": "9e9cc864-1ee7-43ca-9882-1e5dae8653f3",
+    "question_text": "What characterizes 'SSRF' (Server-Side Request Forgery)?",
+    "option_a": "A ways to delete a server",
+    "option_b": "A vulnerability that allows an attacker to induce the server-side application to make HTTP requests to an arbitrary domain of the attacker's choosing",
+    "option_c": "A tool to name a user",
+    "option_d": "none of the above",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 50,
+    "explanation": "SSRF is often used to attack internal services that are not directly exposed to the internet, such as a cloud metadata service (169.254.169.254).",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:52.628326"
+  },
+  {
+    "subject_name": "DevSecOps",
+    "order_index": 9,
+    "level_number": 3,
+    "id": "07f29c90-f191-47f4-8bca-6a4f31e5da3c",
+    "level_id": "9e9cc864-1ee7-43ca-9882-1e5dae8653f3",
+    "question_text": "What is 'mTLS' (Mutual TLS)?",
+    "option_a": "A ways to speed up the internet",
+    "option_b": "A protocol where BOTH the client and server present certificates to verify each other's identity",
+    "option_c": "A ways to delete messages",
+    "option_d": "Naming the servers",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 45,
+    "explanation": "mTLS is commonly used in service meshes (like Istio) to provide zero-trust security between microservices.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:52.577387"
+  },
+  {
+    "subject_name": "DevSecOps",
+    "order_index": 9,
+    "level_number": 3,
+    "id": "0f850e97-19c7-4423-97b9-272af40f4a79",
+    "level_id": "9e9cc864-1ee7-43ca-9882-1e5dae8653f3",
+    "question_text": "What is 'Non-repudiation'?",
+    "option_a": "A ways to delete a user",
+    "option_b": "The assurance that someone cannot deny the validity of something (e.g. a signed transaction or log entry)",
+    "option_c": "A ways to name a user",
+    "option_d": "none of the above",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 45,
+    "explanation": "Digital signatures are the primary mechanism for ensuring non-repudiation in electronic transactions.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:52.702381"
+  },
+  {
+    "subject_name": "DevSecOps",
+    "order_index": 9,
+    "level_number": 3,
+    "id": "11a7e7ad-b78e-42f0-9d74-dd0f973f0d97",
+    "level_id": "9e9cc864-1ee7-43ca-9882-1e5dae8653f3",
+    "question_text": "What characterizes 'Zero Trust' architecture?",
+    "option_a": "Trusting everyone in the building",
+    "option_b": "Never trust, always verify: Assuming that the network is already compromised and requiring verification for every request",
+    "option_c": "Deleting the network",
+    "option_d": "Naming the users",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 60,
+    "explanation": "Zero Trust moves security from the perimeter (firewalls) to the individual resource and identity.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:52.599529"
+  },
+  {
+    "subject_name": "DevSecOps",
+    "order_index": 9,
+    "level_number": 3,
+    "id": "13a86068-3416-40b1-a871-61000a1cf802",
+    "level_id": "9e9cc864-1ee7-43ca-9882-1e5dae8653f3",
+    "question_text": "What characterizes 'Insecure Direct Object References' (IDOR)?",
+    "option_a": "A bug in the object orientation",
+    "option_b": "A type of access control vulnerability where an application uses user-supplied input to access objects directly (e.g. changing the `id` in the URL to see someone else's profile)",
+    "option_c": "Deleting the objects",
+    "option_d": "none of the above",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 45,
+    "explanation": "The fix for IDOR is checking authorization for every requested object, never trusting the ID provided by the user.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:52.691229"
+  },
+  {
+    "subject_name": "DevSecOps",
+    "order_index": 9,
+    "level_number": 3,
+    "id": "15d49081-21c1-4268-b540-85844b6b8c6e",
+    "level_id": "9e9cc864-1ee7-43ca-9882-1e5dae8653f3",
+    "question_text": "What is the purpose of 'Security Champions' in a DevSecOps model?",
+    "option_a": "To win security competitions",
+    "option_b": "To act as security advocates within development teams, bridging the gap between developers and the security department",
+    "option_c": "To delete old code",
+    "option_d": "Naming the files",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 40,
+    "explanation": "Security champions help scale security expertise by empowering developers to handle everyday security tasks.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:52.596026"
+  },
+  {
+    "subject_name": "DevSecOps",
+    "order_index": 9,
+    "level_number": 3,
+    "id": "168a0c02-f9c8-4b82-bc00-9cf5b2843bf8",
+    "level_id": "9e9cc864-1ee7-43ca-9882-1e5dae8653f3",
+    "question_text": "What is 'Forensic Data Capture'?",
+    "option_a": "Writing down what happened",
+    "option_b": "The act of preserving and collecting data (like RAM dumps or disk images) in a way that is admissible in court and ensures it hasn't been tampered with",
+    "option_c": "A ways to delete logs",
+    "option_d": "none of the above",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 45,
+    "explanation": "Proper forensics is vital for identifying the root cause of an attack and holding attackers accountable.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:52.681306"
+  },
+  {
+    "subject_name": "DevSecOps",
+    "order_index": 9,
+    "level_number": 3,
+    "id": "1b00ebec-a094-4af6-b13d-484d0a3c6911",
+    "level_id": "9e9cc864-1ee7-43ca-9882-1e5dae8653f3",
+    "question_text": "What is 'Dynamic Analysis Security Testing' (DAST) on APIs?",
+    "option_a": "Reading the API code",
+    "option_b": "Interacting with the running API by sending it various payloads (including malicious ones) to observe its response and identify runtime flaws",
+    "option_c": "A tool to delete the API",
+    "option_d": "none of the above",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 45,
+    "explanation": "DAST for APIs often requires a 'swaggar' or 'openapi' definition to know what endpoints to fuzz.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:52.708841"
+  },
+  {
+    "subject_name": "DevSecOps",
+    "order_index": 9,
+    "level_number": 3,
+    "id": "1bbcfa8d-538f-4377-ac31-5592adbc0fff",
+    "level_id": "9e9cc864-1ee7-43ca-9882-1e5dae8653f3",
+    "question_text": "What characterizes 'KMS' (Key Management Service) envelope encryption?",
+    "option_a": "Putting the keys in a paper envelope",
+    "option_b": "Using a master key (CMK) to encrypt data-encryption keys (DEKs) which are then used to encrypt the actual data",
+    "option_c": "Deleting old keys",
+    "option_d": "none of the above",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 50,
+    "explanation": "Envelope encryption allows you to encrypt large amounts of data without sending the actual data to the KMS service.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:52.684202"
+  },
+  {
+    "subject_name": "DevSecOps",
+    "order_index": 9,
+    "level_number": 3,
+    "id": "27352237-187e-41db-b91c-8f372dd8f65e",
+    "level_id": "9e9cc864-1ee7-43ca-9882-1e5dae8653f3",
+    "question_text": "What is the 'OWASP Top 10'?",
+    "option_a": "Top 10 developers",
+    "option_b": "A standard awareness document for developers and web application security, listing the most critical web security risks",
+    "option_c": "A list of 10 hackers",
+    "option_d": "A ways to delete code",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 45,
+    "explanation": "OWASP Top 10 includes risks like SQL Injection, Broken Access Control, and SSRF.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:52.569643"
+  },
+  {
+    "subject_name": "DevSecOps",
+    "order_index": 9,
+    "level_number": 3,
+    "id": "34f0fe4f-68c2-4823-bc51-59be2202fea9",
+    "level_id": "9e9cc864-1ee7-43ca-9882-1e5dae8653f3",
+    "question_text": "What is 'CVE'?",
+    "option_a": "Common Visibility Entry",
+    "option_b": "Common Vulnerabilities and Exposures: A list of publicly disclosed cybersecurity vulnerabilities",
+    "option_c": "Critical Vulnerability Engine",
+    "option_d": "None of the above",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 40,
+    "explanation": "CVE IDs (e.g. CVE-2021-44228) are used to uniquely identify and track specific security flaws.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:52.558948"
+  },
+  {
+    "subject_name": "DevSecOps",
+    "order_index": 9,
+    "level_number": 3,
+    "id": "39f34520-845e-46e0-bdb9-349e0900e869",
+    "level_id": "9e9cc864-1ee7-43ca-9882-1e5dae8653f3",
+    "question_text": "What is a 'SOC' (Security Operations Center)?",
+    "option_a": "A ways to name a user",
+    "option_b": "A centralized unit that deals with security issues on an organizational and technical level, containing people, processes, and technology",
+    "option_c": "A tool to delete old servers",
+    "option_d": "none of the above",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 45,
+    "explanation": "A SOC provides 24/7 monitoring and response to security threats.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:52.737082"
+  },
+  {
+    "subject_name": "DevSecOps",
+    "order_index": 9,
+    "level_number": 3,
+    "id": "3a53809e-fcf9-4f83-8fcb-66ef6b4f8080",
+    "level_id": "9e9cc864-1ee7-43ca-9882-1e5dae8653f3",
+    "question_text": "What is an 'SSID' vulnerability in the context of cloud IAM?",
+    "option_a": "A ways to name a user",
+    "option_b": "A vulnerability in cross-account role assumption (Confused Deputy problem in AWS)",
+    "option_c": "A wireless network flaw",
+    "option_d": "None of the above",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 45,
+    "explanation": "Securing cross-account resource access is a complex but vital part of cloud security.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:52.588548"
+  },
+  {
+    "subject_name": "DevSecOps",
+    "order_index": 9,
+    "level_number": 3,
+    "id": "3f7018ab-cb35-4a6b-9d46-614fc0097f88",
+    "level_id": "9e9cc864-1ee7-43ca-9882-1e5dae8653f3",
+    "question_text": "What is 'Dependency Confusion' (or Namespace Confusion)?",
+    "option_a": "Forgetting the name of a library",
+    "option_b": "An attack where a malicious package with the same name as an internal private package is published to a public repository (e.g. npm), tricking package managers into downloading the malicious version",
+    "option_c": "Deleting the dependencies",
+    "option_d": "none of the above",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 45,
+    "explanation": "This attack relies on how build tools prioritize public registries over private ones if not configured correctly.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:52.6602"
+  },
+  {
+    "subject_name": "DevSecOps",
+    "order_index": 9,
+    "level_number": 3,
+    "id": "4a875ded-5aa8-479a-9526-2d4ac7fb41e5",
+    "level_id": "9e9cc864-1ee7-43ca-9882-1e5dae8653f3",
+    "question_text": "What property distinguishes a sender-constrained access token from a plain bearer token?",
+    "option_a": "It replaces TLS",
+    "option_b": "Use requires proof of possession of a bound key",
+    "option_c": "It never expires",
+    "option_d": "Its payload must be public",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 45,
+    "explanation": "The presenter must prove possession of the associated key.",
+    "source": "original",
+    "created_at": "2026-05-27T10:21:52.705636"
+  },
+  {
+    "subject_name": "DevSecOps",
+    "order_index": 9,
+    "level_number": 3,
+    "id": "58249649-7227-49eb-98b3-e5374fb147c4",
+    "level_id": "9e9cc864-1ee7-43ca-9882-1e5dae8653f3",
+    "question_text": "What characterizes 'CSPM' (Cloud Security Posture Management)?",
+    "option_a": "A ways to name a cloud",
+    "option_b": "Automated tools that continuously monitor cloud environments for security misconfigurations and compliance violations (e.g. open S3 buckets)",
+    "option_c": "A tool to delete old clusters",
+    "option_d": "none of the above",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 45,
+    "explanation": "CSPMs help prevent 'accidental' exposure caused by complex cloud permission systems.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:52.652851"
+  },
+  {
+    "subject_name": "DevSecOps",
+    "order_index": 9,
+    "level_number": 3,
+    "id": "5b872f53-8d0a-4979-b9b2-4fe414aaaf7a",
+    "level_id": "9e9cc864-1ee7-43ca-9882-1e5dae8653f3",
+    "question_text": "What is 'OIDC' (OpenID Connect)?",
+    "option_a": "A protocol for connecting printers",
+    "option_b": "An identity layer on top of the OAuth 2.0 protocol that allows clients to verify the identity of the end-user based on the authentication performed by an Authorization Server",
+    "option_c": "A ways to delete old users",
+    "option_d": "none of the above",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 50,
+    "explanation": "While OAuth is for authorization (access), OIDC is for authentication (identity).",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:52.641917"
+  },
+  {
+    "subject_name": "DevSecOps",
+    "order_index": 9,
+    "level_number": 3,
+    "id": "6237c721-8cb4-45fc-baf6-e471f6a2240f",
+    "level_id": "9e9cc864-1ee7-43ca-9882-1e5dae8653f3",
+    "question_text": "What is 'Threat Modeling'?",
+    "option_a": "A ways to predict the weather",
+    "option_b": "A proactive process for identifying, quantifying, and addressing potential security threats to an application or system",
+    "option_c": "Deleting the code",
+    "option_d": "Naming the pods",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 60,
+    "explanation": "Threat modeling (e.g. using the STRIDE model) helps teams design more secure systems from the start.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:52.58119"
+  },
+  {
+    "subject_name": "DevSecOps",
+    "order_index": 9,
+    "level_number": 3,
+    "id": "6351a76d-4544-4496-9ba7-fbe78146e454",
+    "level_id": "9e9cc864-1ee7-43ca-9882-1e5dae8653f3",
+    "question_text": "What is an 'SBOM' (Software Bill of Materials)?",
+    "option_a": "A list of developers on a project",
+    "option_b": "A formal, structured record of all components, libraries, and dependencies used in building a piece of software",
+    "option_c": "A ways to name a user",
+    "option_d": "none of the above",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 45,
+    "explanation": "SBOMs are essential for tracking which applications are affected when a new vulnerability (like Log4Shell) is discovered in a common library.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:52.610463"
+  },
+  {
+    "subject_name": "DevSecOps",
+    "order_index": 9,
+    "level_number": 3,
+    "id": "69956a6b-037b-4e1c-b2d1-c7e0795bb61b",
+    "level_id": "9e9cc864-1ee7-43ca-9882-1e5dae8653f3",
+    "question_text": "What characterizes 'Polymorphic' malware?",
+    "option_a": "Malware that can delete itself",
+    "option_b": "Malware that constantly changes its identifiable features (e.g. its own code or encryption keys) to evade detection by signature-based anti-virus",
+    "option_c": "A ways to name a file",
+    "option_d": "none of the above",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 60,
+    "explanation": "Polymorphism makes malware very difficult to block using traditional static analysis tools.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:52.677801"
+  },
+  {
+    "subject_name": "DevSecOps",
+    "order_index": 9,
+    "level_number": 3,
+    "id": "699b2a1f-ddb9-48ad-87e1-3125b6541a2a",
+    "level_id": "9e9cc864-1ee7-43ca-9882-1e5dae8653f3",
+    "question_text": "In a DevSecOps pipeline, what is a 'Security Gate'?",
+    "option_a": "A literal gate",
+    "option_b": "An automated check (e.g. no High vulnerabilities allowed) that stops the pipeline if failed",
+    "option_c": "A ways to delete pods",
+    "option_d": "Naming the servers",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 45,
+    "explanation": "Security gates ensure that insecure code never reaches production.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:52.554707"
+  },
+  {
+    "subject_name": "DevSecOps",
+    "order_index": 9,
+    "level_number": 3,
+    "id": "6e3f3418-8ed8-4495-8c98-9686e226d2bd",
+    "level_id": "9e9cc864-1ee7-43ca-9882-1e5dae8653f3",
+    "question_text": "What is 'Container Escape'?",
+    "option_a": "When a container finishes its job",
+    "option_b": "A vulnerability that allows an attacker to break out of the container's isolation and gain access to the underlying host or other containers",
+    "option_c": "A ways to name a pod",
+    "option_d": "none of the above",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 45,
+    "explanation": "Running containers as non-root and using Seccomp/AppArmor are key ways to prevent container escapes.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:52.732761"
+  },
+  {
+    "subject_name": "DevSecOps",
+    "order_index": 9,
+    "level_number": 3,
+    "id": "7346f2e1-781a-41ac-9286-ab8fca2d5210",
+    "level_id": "9e9cc864-1ee7-43ca-9882-1e5dae8653f3",
+    "question_text": "What does the 'SLSA' (Supply-chain Levels for Software Artifacts) framework aim to prevent?",
+    "option_a": "Slow build times",
+    "option_b": "Tampering with software artifacts throughout the build and deployment process by providing a set of incremental security levels",
+    "option_c": "Deleting old code",
+    "option_d": "none of the above",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 50,
+    "explanation": "SLSA focuses on provenance and integrity of the build pipeline itself (e.g. preventing unauthenticated code from being injected).",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:52.614122"
+  },
+  {
+    "subject_name": "DevSecOps",
+    "order_index": 9,
+    "level_number": 3,
+    "id": "735f180e-7b6e-43c3-af65-3e5683e9c114",
+    "level_id": "9e9cc864-1ee7-43ca-9882-1e5dae8653f3",
+    "question_text": "What is 'Rego' in the context of security policy?",
+    "option_a": "A ways to name a user",
+    "option_b": "A query language used by Open Policy Agent (OPA) to write fine-grained, declarative policies for authorization",
+    "option_c": "A tool to delete old servers",
+    "option_d": "none of the above",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 45,
+    "explanation": "Rego allows you to express complex rules like 'Users can only delete pods in their own namespace if they have the developer role'.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:52.618151"
+  },
+  {
+    "subject_name": "DevSecOps",
+    "order_index": 9,
+    "level_number": 3,
+    "id": "74db0ecb-9651-4363-972d-66c114be47fe",
+    "level_id": "9e9cc864-1ee7-43ca-9882-1e5dae8653f3",
+    "question_text": "What is the purpose of 'Falco' in a DevSecOps environment?",
+    "option_a": "To speed up deployment",
+    "option_b": "An open-source runtime security tool that detects anomalous activity (like a shell being spawned in a container) by monitoring system calls",
+    "option_c": "A ways to name a server",
+    "option_d": "none of the above",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 45,
+    "explanation": "Falco provides real-time alerting for malicious behavior that occurs after a container has already been deployed.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:52.624851"
+  },
+  {
+    "subject_name": "DevSecOps",
+    "order_index": 9,
+    "level_number": 3,
+    "id": "74ff5a78-41f9-447e-be25-d41ad152fb81",
+    "level_id": "9e9cc864-1ee7-43ca-9882-1e5dae8653f3",
+    "question_text": "What characterizes 'Asymmetric Encryption' (Public Key Cryptography)?",
+    "option_a": "Using the same key for encryption and decryption",
+    "option_b": "Using a pair of keys (Public and Private); data encrypted with the public key can only be decrypted by the private key",
+    "option_c": "A ways to speed up encryption",
+    "option_d": "Deleting the keys",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 40,
+    "explanation": "Asymmetric encryption (e.g. RSA) allows for secure communication without needing to share a secret key beforehand.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:52.584831"
+  },
+  {
+    "subject_name": "DevSecOps",
+    "order_index": 9,
+    "level_number": 3,
+    "id": "76276fe9-a569-4988-a0fe-64932477d235",
+    "level_id": "9e9cc864-1ee7-43ca-9882-1e5dae8653f3",
+    "question_text": "What is the 'Shared Responsibility Model' in cloud computing?",
+    "option_a": "The cloud provider is responsible for everything",
+    "option_b": "Security 'of' the cloud is the provider's responsibility; security 'in' the cloud is the customer's responsibility",
+    "option_c": "The customer is responsible for everything",
+    "option_d": "Nobody is responsible",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 45,
+    "explanation": "Customers must still secure their data, apps, and OS even when using a managed cloud platform.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:52.562636"
+  },
+  {
+    "subject_name": "DevSecOps",
+    "order_index": 9,
+    "level_number": 3,
+    "id": "7d5d1094-afbf-49fe-ac1a-d501ac313e09",
+    "level_id": "9e9cc864-1ee7-43ca-9882-1e5dae8653f3",
+    "question_text": "What is 'Runtime Application Self-Protection' (RASP)?",
+    "option_a": "A ways to speed up the code",
+    "option_b": "Security technology that is built into an application (or its runtime) that can control application execution and detect and block real-time attacks",
+    "option_c": "A ways to name a user",
+    "option_d": "none of the above",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 45,
+    "explanation": "RASP can see the 'context' of an attack from inside the app, allowing for very low false-positive rates compared to a WAF.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:52.71862"
+  },
+  {
+    "subject_name": "DevSecOps",
+    "order_index": 9,
+    "level_number": 3,
+    "id": "88b97665-d081-40a5-9405-6f0864f8a953",
+    "level_id": "9e9cc864-1ee7-43ca-9882-1e5dae8653f3",
+    "question_text": "What is 'Golden Image' in the context of server deployment?",
+    "option_a": "An image made of gold",
+    "option_b": "A pre-configured, hardened, and tested server template used for deploying all new instances",
+    "option_c": "A ways to name a server",
+    "option_d": "A ways to delete a server",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 40,
+    "explanation": "Using golden images ensures consistency and security across the entire infrastructure fleet.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:52.573239"
+  },
+  {
+    "subject_name": "DevSecOps",
+    "order_index": 9,
+    "level_number": 3,
+    "id": "89d175b6-07fd-4393-90b2-303841388a84",
+    "level_id": "9e9cc864-1ee7-43ca-9882-1e5dae8653f3",
+    "question_text": "What is a 'Supply Chain Attack'?",
+    "option_a": "Hacking the trucks",
+    "option_b": "A cyberattack that targets less secure elements in the software development and distribution supply chain (e.g. build systems, updates, dependencies) to infect the final product",
+    "option_c": "Deleting the code",
+    "option_d": "none of the above",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 45,
+    "explanation": "The SolarWinds and Kaseya attacks are famous examples where a trusted update was used to distribute malware.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:52.673791"
+  },
+  {
+    "subject_name": "DevSecOps",
+    "order_index": 9,
+    "level_number": 3,
+    "id": "8af9e707-eb83-4afb-99e3-693881819a2e",
+    "level_id": "9e9cc864-1ee7-43ca-9882-1e5dae8653f3",
+    "question_text": "What is a 'Confused Deputy' attack?",
+    "option_a": "Tricking a manager",
+    "option_b": "A security issue where an entity that doesn't have permission to perform an action can coerce a more privileged entity (the deputy) to perform the action for it",
+    "option_c": "A ways to delete a user",
+    "option_d": "none of the above",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 50,
+    "explanation": "In AWS, the 'ExternalID' condition is used to prevent the confused deputy problem in cross-account service access.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:52.656439"
+  },
+  {
+    "subject_name": "DevSecOps",
+    "order_index": 9,
+    "level_number": 3,
+    "id": "9a1cd47b-4b32-4c03-8277-a1d4bc7109df",
+    "level_id": "9e9cc864-1ee7-43ca-9882-1e5dae8653f3",
+    "question_text": "What is a 'Dynamic Secret' in HashiCorp Vault?",
+    "option_a": "A secret that changes colors",
+    "option_b": "A secret generated on-demand that is unique to a client and has a specific lease duration, being automatically revoked when the lease expires",
+    "option_c": "A ways to name a user",
+    "option_d": "none of the above",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 45,
+    "explanation": "Dynamic secrets minimize the risk of leaked credentials because they don't exist until requested and are short-lived.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:52.63168"
+  },
+  {
+    "subject_name": "DevSecOps",
+    "order_index": 9,
+    "level_number": 3,
+    "id": "9aa431fb-4693-4aac-b2d2-128ffbfc4960",
+    "level_id": "9e9cc864-1ee7-43ca-9882-1e5dae8653f3",
+    "question_text": "Which operation can an additively homomorphic scheme support on encrypted inputs without revealing the operands?",
+    "option_a": "Removing authentication requirements",
+    "option_b": "Computing an encryption of their sum",
+    "option_c": "Reading their plaintexts",
+    "option_d": "Recovering private keys",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 45,
+    "explanation": "Additive homomorphism preserves the addition operation on underlying values.",
+    "source": "original",
+    "created_at": "2026-05-27T10:21:52.634944"
+  },
+  {
+    "subject_name": "DevSecOps",
+    "order_index": 9,
+    "level_number": 3,
+    "id": "9e976938-5030-406a-b6b8-1b480b065b82",
+    "level_id": "9e9cc864-1ee7-43ca-9882-1e5dae8653f3",
+    "question_text": "What is an 'Airdrop' attack in a secure environment?",
+    "option_a": "Dropping servers from a plane",
+    "option_b": "A wireless attack where a malicious actor sends unauthorized files or data to a device via local wireless sharing protocols (like AirDrop or Nearby Share)",
+    "option_c": "A ways to name a file",
+    "option_d": "none of the above",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 45,
+    "explanation": "Physical hardware proximity is a common vector for social engineering or malware injection in high-security zones.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:52.723592"
+  },
+  {
+    "subject_name": "DevSecOps",
+    "order_index": 9,
+    "level_number": 3,
+    "id": "a1561f13-6721-4b28-87af-1f20e96840ff",
+    "level_id": "9e9cc864-1ee7-43ca-9882-1e5dae8653f3",
+    "question_text": "How do 'Kubernetes NetworkPolicies' differ from standard Cloud Security Groups?",
+    "option_a": "NetworkPolicies are only for external traffic",
+    "option_b": "NetworkPolicies allow you to control traffic at the IP address or port level for pod-to-pod communication within the cluster",
+    "option_c": "Security groups are faster",
+    "option_d": "none of the above",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 40,
+    "explanation": "NetworkPolicies implement the 'micro-segmentation' layer inside a Kubernetes cluster to enforce least privilege for networking.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:52.621768"
+  },
+  {
+    "subject_name": "DevSecOps",
+    "order_index": 9,
+    "level_number": 3,
+    "id": "a24b616e-bbfa-475e-b0f1-c97e624ab5a5",
+    "level_id": "9e9cc864-1ee7-43ca-9882-1e5dae8653f3",
+    "question_text": "What is 'Secret Rotation'?",
+    "option_a": "Turning the server around",
+    "option_b": "The practice of periodically changing passwords and API keys to limit the amount of time an attacker can use a stolen secret",
+    "option_c": "Deleting the secrets",
+    "option_d": "None of the above",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 45,
+    "explanation": "Automation is key to frequent secret rotation without breaking applications.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:52.607278"
+  },
+  {
+    "subject_name": "DevSecOps",
+    "order_index": 9,
+    "level_number": 3,
+    "id": "acdb501d-883d-4678-b07c-072c201c49a6",
+    "level_id": "9e9cc864-1ee7-43ca-9882-1e5dae8653f3",
+    "question_text": "What characterizes 'Side-Channel' attacks?",
+    "option_a": "Attacking the side of the building",
+    "option_b": "An attack based on information gained from the implementation of a computer system, rather than weaknesses in the implemented algorithm itself (e.g. timing, power consumption, or electromagnetic leaks)",
+    "option_c": "A ways to name a user",
+    "option_d": "none of the above",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 45,
+    "explanation": "Spectre and Meltdown are famous examples of side-channel attacks targeting CPU performance optimizations.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:52.728607"
+  },
+  {
+    "subject_name": "DevSecOps",
+    "order_index": 9,
+    "level_number": 3,
+    "id": "acf802d0-6f74-477a-a49c-40a2103b444b",
+    "level_id": "9e9cc864-1ee7-43ca-9882-1e5dae8653f3",
+    "question_text": "What is 'DLP' (Data Loss Prevention)?",
+    "option_a": "A ways to name a user",
+    "option_b": "A set of tools and processes used to ensure that sensitive data is not lost, misused, or accessed by unauthorized users, particularly identifying data that might leave the corporate network",
+    "option_c": "A tool to delete logs",
+    "option_d": "none of the above",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 45,
+    "explanation": "DLP tools scan outgoing traffic (email, web, USB) for patterns like credit card numbers or internal watermarks.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:52.695337"
+  },
+  {
+    "subject_name": "DevSecOps",
+    "order_index": 9,
+    "level_number": 3,
+    "id": "ae8f436d-3b59-455f-90f7-0476397f9083",
+    "level_id": "9e9cc864-1ee7-43ca-9882-1e5dae8653f3",
+    "question_text": "What characterizes 'Immutable Infrastructure' from a security perspective?",
+    "option_a": "It cannot be hacked",
+    "option_b": "The practice of replacing old servers with new ones (from a fresh image) for every change, ensuring that unauthorized changes made by attackers are wiped out regularly",
+    "option_c": "Servers that have no storage",
+    "option_d": "none of the above",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 45,
+    "explanation": "Immutable infrastructure prevents 'configuration drift' and makes it harder for an attacker to maintain persistence on a machine.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:52.638218"
+  },
+  {
+    "subject_name": "DevSecOps",
+    "order_index": 9,
+    "level_number": 3,
+    "id": "b8c6ea52-1cfc-454c-bb64-22f2b02234b7",
+    "level_id": "9e9cc864-1ee7-43ca-9882-1e5dae8653f3",
+    "question_text": "What is 'SSTI' (Server-Side Template Injection)?",
+    "option_a": "A ways to name a user",
+    "option_b": "When an attacker is able to use native template syntax to inject a malicious payload into a template, which is then executed on the server",
+    "option_c": "A tool to delete old templates",
+    "option_d": "none of the above",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 45,
+    "explanation": "SSTI can lead to full remote code execution on the server by leveraging the template engine's power.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:52.687743"
+  },
+  {
+    "subject_name": "DevSecOps",
+    "order_index": 9,
+    "level_number": 3,
+    "id": "b9d6c849-74f7-4d81-a48c-bae73e6c485b",
+    "level_id": "9e9cc864-1ee7-43ca-9882-1e5dae8653f3",
+    "question_text": "What is 'Log Injection'?",
+    "option_a": "Writing more logs",
+    "option_b": "An attack where invalid or malicious data is inserted into logs to mislead investigators or corrupt log processing systems",
+    "option_c": "A ways to name a user",
+    "option_d": "none of the above",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 45,
+    "explanation": "Attackers can use log injection to hide their tracks or exploit vulnerabilities in log analysis software (like Log4Shell).",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:52.670076"
+  },
+  {
+    "subject_name": "DevSecOps",
+    "order_index": 9,
+    "level_number": 3,
+    "id": "c749c445-2dd7-4949-bc9e-16e780fa8222",
+    "level_id": "9e9cc864-1ee7-43ca-9882-1e5dae8653f3",
+    "question_text": "What is 'Clickjacking' (UI Redressing)?",
+    "option_a": "Stealing a mouse",
+    "option_b": "An attack that tricks a user into clicking something different from what the user perceives they are clicking, often using hidden layers or iframes",
+    "option_c": "A ways to delete code",
+    "option_d": "none of the above",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 45,
+    "explanation": "The 'X-Frame-Options' header and 'CSP frame-ancestors' are used to prevent clickjacking by restricting where a page can be iframed.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:52.666985"
+  },
+  {
+    "subject_name": "DevSecOps",
+    "order_index": 9,
+    "level_number": 3,
+    "id": "d5d4d04f-0b00-4a6d-8a15-079fc03d4543",
+    "level_id": "9e9cc864-1ee7-43ca-9882-1e5dae8653f3",
+    "question_text": "What is an 'Admission Controller' in Kubernetes?",
+    "option_a": "A ways to name a user",
+    "option_b": "A piece of code that intercepts requests to the Kubernetes API server prior to persistence of the object, potentially validating or mutating the request based on security policy",
+    "option_c": "A tool to delete old nodes",
+    "option_d": "none of the above",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 45,
+    "explanation": "Admission controllers (like PodSecurityPolicy successor or OPA Gatekeeper) are the ultimate gatekeepers for cluster security.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:52.64531"
+  },
+  {
+    "subject_name": "DevSecOps",
+    "order_index": 9,
+    "level_number": 3,
+    "id": "d94ccd8f-1d51-4807-8266-ffed1e6f0531",
+    "level_id": "9e9cc864-1ee7-43ca-9882-1e5dae8653f3",
+    "question_text": "What is an 'APT' (Advanced Persistent Threat)?",
+    "option_a": "A very fast virus",
+    "option_b": "A prolonged and targeted cyberattack where intruders gain access to a network and remain undetected for a long time",
+    "option_c": "Deleting the database",
+    "option_d": "Naming the pods",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 60,
+    "explanation": "APTs are often state-sponsored or highly organized groups looking for long-term data theft.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:52.603501"
+  },
+  {
+    "subject_name": "DevSecOps",
+    "order_index": 9,
+    "level_number": 3,
+    "id": "dc7766d0-6ada-4db2-a250-e277fa8184ad",
+    "level_id": "9e9cc864-1ee7-43ca-9882-1e5dae8653f3",
+    "question_text": "What policy best limits unnecessary east-west communication between workloads?",
+    "option_a": "Use a single flat trust zone",
+    "option_b": "Permit every internal connection",
+    "option_c": "Allow only required workload pairs and ports",
+    "option_d": "Allow the entire subnet",
+    "correct_options": [
+      "C"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 45,
+    "explanation": "Granular workload policies constrain lateral traffic.",
+    "source": "original",
+    "created_at": "2026-05-27T10:21:52.712608"
+  },
+  {
+    "subject_name": "DevSecOps",
+    "order_index": 9,
+    "level_number": 3,
+    "id": "e988ad70-4944-4e38-8dc2-e88b73da7ea3",
+    "level_id": "9e9cc864-1ee7-43ca-9882-1e5dae8653f3",
+    "question_text": "What is 'Identity Federation'?",
+    "option_a": "A ways to delete users",
+    "option_b": "Sharing identity information across multiple trust domains (e.g. logging into an app using a Google account)",
+    "option_c": "Naming the users",
+    "option_d": "None of the above",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 60,
+    "explanation": "Federation (using protocols like SAML or OIDC) simplifies access management across different systems.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:52.566162"
+  },
+  {
+    "subject_name": "DevSecOps",
+    "order_index": 9,
+    "level_number": 3,
+    "id": "eca9a45f-55ca-443a-8c84-cea0de477603",
+    "level_id": "9e9cc864-1ee7-43ca-9882-1e5dae8653f3",
+    "question_text": "What is an 'Evil Twin' attack?",
+    "option_a": "Tricking your sibling",
+    "option_b": "A fraudulent Wi-Fi access point that appears to be a legitimate one offered on the premises, but is set up to eavesdrop on wireless communications",
+    "option_c": "Deleting the router",
+    "option_d": "none of the above",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 45,
+    "explanation": "Evil twin attacks are a form of Man-in-the-Middle attack often found in public places like coffee shops.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:52.699042"
+  },
+  {
+    "subject_name": "DevSecOps",
+    "order_index": 9,
+    "level_number": 3,
+    "id": "eea40423-f718-4fc2-8f01-4eb3963c9835",
+    "level_id": "9e9cc864-1ee7-43ca-9882-1e5dae8653f3",
+    "question_text": "What is 'SIEM' (Security Information and Event Management)?",
+    "option_a": "A ways to speed up the logs",
+    "option_b": "A system that collects, correlates, and analyzes logs from many sources to detect security threats in real-time",
+    "option_c": "A tool to delete servers",
+    "option_d": "Naming the pods",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 35,
+    "explanation": "SIEM tools (like Splunk or ELK with security) help teams find needles in the haystack of log data.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:52.592398"
+  },
+  {
+    "subject_name": "DevSecOps",
+    "order_index": 9,
+    "level_number": 3,
+    "id": "f7ddc6df-56ed-41cc-b75c-ac9725e65d14",
+    "level_id": "9e9cc864-1ee7-43ca-9882-1e5dae8653f3",
+    "question_text": "What characterizes 'Insecure Deserialization'?",
+    "option_a": "Deleting the data",
+    "option_b": "When an application untrusted data and uses it to recreate an object, allowing an attacker to inject malicious code (RCE) or escalate privileges",
+    "option_c": "A ways to name a user",
+    "option_d": "none of the above",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 45,
+    "explanation": "Deserialization vulnerabilities are extremely dangerous and common in languages like Java, .NET, and Python.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:52.663559"
+  }
+]

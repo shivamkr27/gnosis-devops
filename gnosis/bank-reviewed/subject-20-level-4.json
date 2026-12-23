@@ -1,0 +1,1003 @@
+[
+  {
+    "subject_name": "Python Programming",
+    "order_index": 20,
+    "level_number": 4,
+    "id": "087d5610-06aa-4b6e-ba16-913a95523c02",
+    "level_id": "84e45a83-a961-45bc-9be7-b38a2578ccbf",
+    "question_text": "What is the primary difference between a Thread and a Process in Python?",
+    "option_a": "Threads share memory, Processes do not",
+    "option_b": "Threads are faster to create than processes",
+    "option_c": "Processes are managed by the GIL; threads are not",
+    "option_d": "All of the above",
+    "correct_options": [
+      "A"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 25,
+    "explanation": "Threads run in the same memory space. Processes have separate memory spaces and are not restricted by the GIL for CPU-bound tasks.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:02.271532"
+  },
+  {
+    "subject_name": "Python Programming",
+    "order_index": 20,
+    "level_number": 4,
+    "id": "0a031c64-f9ab-48e3-8a24-f3de157e92bd",
+    "level_id": "84e45a83-a961-45bc-9be7-b38a2578ccbf",
+    "question_text": "What does `__mro_entries__` do?",
+    "option_a": "Entries in a list",
+    "option_b": "An protocol used by some classes (like generics) to influence how they appear in the MRO of subclasses",
+    "option_c": "A ways to delete info",
+    "option_d": "none of the above",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 55,
+    "explanation": "It is part of PEP 560, allowing for more flexible generic types.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:02.452256"
+  },
+  {
+    "subject_name": "Python Programming",
+    "order_index": 20,
+    "level_number": 4,
+    "id": "0a15a8e5-919a-4de4-a223-9d31cfd45c59",
+    "level_id": "84e45a83-a961-45bc-9be7-b38a2578ccbf",
+    "question_text": "What is 'CPython-specific' behavior?",
+    "option_a": "Behavior found only in the CPython implementation, not guaranteed by the Python language spec",
+    "option_b": "Fast behavior",
+    "option_c": "A ways to delete info",
+    "option_d": "none of the above",
+    "correct_options": [
+      "A"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 55,
+    "explanation": "Wait time during GC or exact ref count timing can be implementation-defined.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:02.45952"
+  },
+  {
+    "subject_name": "Python Programming",
+    "order_index": 20,
+    "level_number": 4,
+    "id": "0ae05ed6-037e-4403-9118-aad8ea19f5c7",
+    "level_id": "84e45a83-a961-45bc-9be7-b38a2578ccbf",
+    "question_text": "What is 'interning' in Python?",
+    "option_a": "Hiring interns for coding",
+    "option_b": "A method of storing only one copy of each distinct string value, which must be immutable",
+    "option_c": "Deleting old memory blocks",
+    "option_d": "A ways to name variables",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 50,
+    "explanation": "Interning can save memory and speed up comparisons (string == string becomes address comparison).",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:02.311036"
+  },
+  {
+    "subject_name": "Python Programming",
+    "order_index": 20,
+    "level_number": 4,
+    "id": "1cb308aa-30bd-4e1e-8d56-550358ba1e85",
+    "level_id": "84e45a83-a961-45bc-9be7-b38a2578ccbf",
+    "question_text": "What is 'Task' in asyncio?",
+    "option_a": "A chore to do",
+    "option_b": "A subclass of Future that wraps a coroutine and participates in the event loop",
+    "option_c": "A ways to name variables",
+    "option_d": "none of the above",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 50,
+    "explanation": "Tasks are how coroutines are run concurrently.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:02.359235"
+  },
+  {
+    "subject_name": "Python Programming",
+    "order_index": 20,
+    "level_number": 4,
+    "id": "1f193b24-a951-476f-a849-b9b94157c3b3",
+    "level_id": "84e45a83-a961-45bc-9be7-b38a2578ccbf",
+    "question_text": "What is a 'Wheel' (.whl) file?",
+    "option_a": "A spare tire",
+    "option_b": "A built-package format that can be installed without running setup.py",
+    "option_c": "A ways to name chips",
+    "option_d": "none of the above",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 50,
+    "explanation": "Wheels provide faster installation because they don't require compilation at the user's end.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:02.323586"
+  },
+  {
+    "subject_name": "Python Programming",
+    "order_index": 20,
+    "level_number": 4,
+    "id": "224fccb3-f8fa-4ab1-ac01-1d78aef44081",
+    "level_id": "84e45a83-a961-45bc-9be7-b38a2578ccbf",
+    "question_text": "What is the purpose of 'Cython'?",
+    "option_a": "A version of Python for robots",
+    "option_b": "A superset of Python that compiles to C, providing near-C speeds for Python code",
+    "option_c": "A ways to name files",
+    "option_d": "A backup tool",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 50,
+    "explanation": "Cython allows for static type declarations to gain extreme performance boosts.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:02.349532"
+  },
+  {
+    "subject_name": "Python Programming",
+    "order_index": 20,
+    "level_number": 4,
+    "id": "2755bced-c3f1-47f2-9c7a-081d0e37b9c6",
+    "level_id": "84e45a83-a961-45bc-9be7-b38a2578ccbf",
+    "question_text": "Which module allows for low-level socket operations in Python?",
+    "option_a": "net",
+    "option_b": "socket",
+    "option_c": "tcp",
+    "option_d": "conn",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 50,
+    "explanation": "The socket module provides an interface to the Berkeley sockets API.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:02.369449"
+  },
+  {
+    "subject_name": "Python Programming",
+    "order_index": 20,
+    "level_number": 4,
+    "id": "2e41abcf-279e-4f32-9237-80841bc5064a",
+    "level_id": "84e45a83-a961-45bc-9be7-b38a2578ccbf",
+    "question_text": "Which module provides support for asynchronous programming in Python?",
+    "option_a": "async",
+    "option_b": "asyncio",
+    "option_c": "threading",
+    "option_d": "multiprocessing",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "easy",
+    "timer_seconds": 20,
+    "explanation": "The 'asyncio' module is the standard library for writing single-threaded concurrent code using coroutines.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:02.267925"
+  },
+  {
+    "subject_name": "Python Programming",
+    "order_index": 20,
+    "level_number": 4,
+    "id": "2f12cd40-1273-4daa-926a-d61f5c9514d9",
+    "level_id": "84e45a83-a961-45bc-9be7-b38a2578ccbf",
+    "question_text": "What is the 'Block' in CPython memory allocation?",
+    "option_a": "A unit of memory management (pool > block) that stores actual objects",
+    "option_b": "A ways to stop viruses",
+    "option_c": "A math function",
+    "option_d": "A training system",
+    "correct_options": [
+      "A"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 50,
+    "explanation": "CPython uses a custom allocator (PyMalloc) for small objects (< 512 bytes).",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:02.354183"
+  },
+  {
+    "subject_name": "Python Programming",
+    "order_index": 20,
+    "level_number": 4,
+    "id": "31f4ce4c-e763-48d6-990f-cdf1fa0bf285",
+    "level_id": "84e45a83-a961-45bc-9be7-b38a2578ccbf",
+    "question_text": "What is a 'Descriptive Descriptor'?",
+    "option_a": "Defining only __get__",
+    "option_b": "Defining both __get__ and __set__ (data descriptor)",
+    "option_c": "A ways to delete info",
+    "option_d": "A training session",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 55,
+    "explanation": "Data descriptors take precedence over an instance dictionary.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:02.364252"
+  },
+  {
+    "subject_name": "Python Programming",
+    "order_index": 20,
+    "level_number": 4,
+    "id": "36cfda91-51df-4f00-bc14-3495a96a111c",
+    "level_id": "84e45a83-a961-45bc-9be7-b38a2578ccbf",
+    "question_text": "What is 'Code Object'?",
+    "option_a": "A block of code",
+    "option_b": "A compiled representation of a piece of Python source code (bytecode + metadata)",
+    "option_c": "A ways to name a user",
+    "option_d": "A backup tool",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 50,
+    "explanation": "Code objects are immutable and used by the virtual machine.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:02.447254"
+  },
+  {
+    "subject_name": "Python Programming",
+    "order_index": 20,
+    "level_number": 4,
+    "id": "39e1c7b7-2604-489c-a673-ac095683b19f",
+    "level_id": "84e45a83-a961-45bc-9be7-b38a2578ccbf",
+    "question_text": "What is 'Hash Randomization' in Python?",
+    "option_a": "Random users",
+    "option_b": "A security feature that adds a random seed to string hashing to prevent Denial of Service (DoS) attacks",
+    "option_c": "A ways to delete registers",
+    "option_d": "A backup tool",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 50,
+    "explanation": "It helps prevent attackers from creating many strings with the same hash value.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:02.402683"
+  },
+  {
+    "subject_name": "Python Programming",
+    "order_index": 20,
+    "level_number": 4,
+    "id": "4396a2ef-ed2f-44bb-8b5f-e20aaba95705",
+    "level_id": "84e45a83-a961-45bc-9be7-b38a2578ccbf",
+    "question_text": "Which of these can bypass the GIL for performance?",
+    "option_a": "Multiprocessing module",
+    "option_b": "Native C extensions using threads",
+    "option_c": "Standard threading module",
+    "option_d": "AsyncIO",
+    "correct_options": [
+      "A",
+      "B"
+    ],
+    "question_type": "multi_correct",
+    "timer_seconds": 35,
+    "explanation": "Multiprocessing uses separate OS processes. C extensions can release the GIL manually. Standard threads and AsyncIO are bound by the GIL for bytecode execution.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:02.29028"
+  },
+  {
+    "subject_name": "Python Programming",
+    "order_index": 20,
+    "level_number": 4,
+    "id": "484191a8-d182-4b84-8229-e5bdcfd36674",
+    "level_id": "84e45a83-a961-45bc-9be7-b38a2578ccbf",
+    "question_text": "What is 'Constant Folding' in Python's compiler?",
+    "option_a": "Folding paper",
+    "option_b": "Evaluating constant expressions (e.g. 2 + 2) at compile time",
+    "option_c": "A ways to name users",
+    "option_d": "A training session",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 50,
+    "explanation": "The peer optimizer (peephole) performs this optimization.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:02.396006"
+  },
+  {
+    "subject_name": "Python Programming",
+    "order_index": 20,
+    "level_number": 4,
+    "id": "4a142e82-b0c3-4fe1-9aa3-32b5579f9baa",
+    "level_id": "84e45a83-a961-45bc-9be7-b38a2578ccbf",
+    "question_text": "What is the 'Buffer' in io module?",
+    "option_a": "A ways to manage internet speed",
+    "option_b": "An intermediate storage area for I/O operations (RawIOBase, BufferedIOBase, TextIOBase)",
+    "option_c": "A ways to delete files",
+    "option_d": "A backup tool",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 55,
+    "explanation": "Python's io module provides a class hierarchy for handling stream data.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:02.432618"
+  },
+  {
+    "subject_name": "Python Programming",
+    "order_index": 20,
+    "level_number": 4,
+    "id": "4df15861-f9a8-44c4-b70e-8185dfc51f67",
+    "level_id": "84e45a83-a961-45bc-9be7-b38a2578ccbf",
+    "question_text": "What is a 'Coroutines-based generator'?",
+    "option_a": "A generator that uses yield from",
+    "option_b": "An object that can be suspended and resumed, often used in async frameworks",
+    "option_c": "A ways to delete files",
+    "option_d": "A training session",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 55,
+    "explanation": "Prior to native async/await, generators were heavily used for coroutines.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:02.410837"
+  },
+  {
+    "subject_name": "Python Programming",
+    "order_index": 20,
+    "level_number": 4,
+    "id": "51b94e0a-07c6-4baa-b3ed-a606097b53e6",
+    "level_id": "84e45a83-a961-45bc-9be7-b38a2578ccbf",
+    "question_text": "What is the 'Reference Counting' mechanism in Python?",
+    "option_a": "Counting lines of code",
+    "option_b": "A memory management technique where objects are deleted when their reference count drops to zero",
+    "option_c": "A way to track variable names",
+    "option_d": "A debugging tool",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 30,
+    "explanation": "CPython uses reference counting as its primary garbage collection mechanism.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:02.283298"
+  },
+  {
+    "subject_name": "Python Programming",
+    "order_index": 20,
+    "level_number": 4,
+    "id": "51f3ca16-b85a-4394-a268-6897f856142b",
+    "level_id": "84e45a83-a961-45bc-9be7-b38a2578ccbf",
+    "question_text": "What is 'MRO' in Python?",
+    "option_a": "Memory Resource Optimization",
+    "option_b": "Method Resolution Order",
+    "option_c": "Multi-Run Operation",
+    "option_d": "Main Root Object",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "core_concept",
+    "timer_seconds": 30,
+    "explanation": "MRO is the order in which Python searches for a method or attribute in a class hierarchy, typically using the C3 Linearization algorithm.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:02.293904"
+  },
+  {
+    "subject_name": "Python Programming",
+    "order_index": 20,
+    "level_number": 4,
+    "id": "58e526b7-a0bc-46ef-8c07-f730c1480b32",
+    "level_id": "84e45a83-a961-45bc-9be7-b38a2578ccbf",
+    "question_text": "What is 'monkey patching' in Python?",
+    "option_a": "Writing untidy code",
+    "option_b": "Dynamic replacement of attributes or methods at runtime",
+    "option_c": "A standard way to update packages",
+    "option_d": "Testing code with random values",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "tricky",
+    "timer_seconds": 30,
+    "explanation": "Monkey patching involves modifying a module or class after it has already been imported, often used for testing or bug fixes in libraries.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:02.301299"
+  },
+  {
+    "subject_name": "Python Programming",
+    "order_index": 20,
+    "level_number": 4,
+    "id": "5b98efdb-5fa5-4862-883b-1eabb2d67e57",
+    "level_id": "84e45a83-a961-45bc-9be7-b38a2578ccbf",
+    "question_text": "What is 'Circular Reference'?",
+    "option_a": "A reference in a circle",
+    "option_b": "When two or more objects refer to each other, creating a cycle that reference counting cannot clear",
+    "option_c": "A software bug in RAM",
+    "option_d": "none of the above",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 55,
+    "explanation": "The garbage collector's cycle-detector handles these types of memory leaks.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:02.482663"
+  },
+  {
+    "subject_name": "Python Programming",
+    "order_index": 20,
+    "level_number": 4,
+    "id": "5dce69c8-7a73-410a-ac04-ca7eb82bb8ec",
+    "level_id": "84e45a83-a961-45bc-9be7-b38a2578ccbf",
+    "question_text": "What is 'ctypes' module used for?",
+    "option_a": "Typing letters",
+    "option_b": "Foreign function library for calling C functions in shared libraries/DLLs",
+    "option_c": "A ways to delete files",
+    "option_d": "A backup tool",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 50,
+    "explanation": "ctypes provides C compatible data types and allows calling functions in DLLs.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:02.38791"
+  },
+  {
+    "subject_name": "Python Programming",
+    "order_index": 20,
+    "level_number": 4,
+    "id": "69cf23df-8b2e-4c8c-9663-ae7d37746d93",
+    "level_id": "84e45a83-a961-45bc-9be7-b38a2578ccbf",
+    "question_text": "How do you achieve parallelism (true multi-core) in Python?",
+    "option_a": "Using threading",
+    "option_b": "Using the multiprocessing module to create separate processes (each with its own GIL)",
+    "option_c": "A ways to delete info",
+    "option_d": "A training system",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 55,
+    "explanation": "Multiprocessing bypasses the GIL by using separate memories and processes.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:02.474265"
+  },
+  {
+    "subject_name": "Python Programming",
+    "order_index": 20,
+    "level_number": 4,
+    "id": "6e3fdbc4-bc2a-4bc4-95b9-30d192c11369",
+    "level_id": "84e45a83-a961-45bc-9be7-b38a2578ccbf",
+    "question_text": "What characterises a 'Future' in asyncio?",
+    "option_a": "Wait for a long time",
+    "option_b": "An object that represents a result that is not yet available, usually the result of an asynchronous operation",
+    "option_c": "A ways to name events",
+    "option_d": "A backup tool",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 50,
+    "explanation": "Futures are low-level objects; most users interact with Task objects instead.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:02.314201"
+  },
+  {
+    "subject_name": "Python Programming",
+    "order_index": 20,
+    "level_number": 4,
+    "id": "78fbe772-4484-4468-bfd4-3cb46ec5785f",
+    "level_id": "84e45a83-a961-45bc-9be7-b38a2578ccbf",
+    "question_text": "Which module allows you to manipulate the CPython garbage collector directly?",
+    "option_a": "garbage",
+    "option_b": "gc",
+    "option_c": "collect",
+    "option_d": "system_gc",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 55,
+    "explanation": "The 'gc' module allows for manual control and monitoring of memory collection.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:02.463272"
+  },
+  {
+    "subject_name": "Python Programming",
+    "order_index": 20,
+    "level_number": 4,
+    "id": "7a2d6ba5-93b8-4af1-976f-8483ed5a4504",
+    "level_id": "84e45a83-a961-45bc-9be7-b38a2578ccbf",
+    "question_text": "What is 'Taint Analysis' in Python security?",
+    "option_a": "Cleaning air",
+    "option_b": "A security technique that tracks user input (taint) across the program to prevent vulnerabilities like SQL injection",
+    "option_c": "A ways to delete info",
+    "option_d": "A training session",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 55,
+    "explanation": "Some tools provide automated taint analysis for Python web frameworks.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:02.423817"
+  },
+  {
+    "subject_name": "Python Programming",
+    "order_index": 20,
+    "level_number": 4,
+    "id": "7b8fd1f4-fdb3-4c8d-8f48-1325d00e1561",
+    "level_id": "84e45a83-a961-45bc-9be7-b38a2578ccbf",
+    "question_text": "What is 'Frame' in a Python traceback?",
+    "option_a": "A picture frame",
+    "option_b": "A data structure containing information about a function call (local vars, PC, etc.)",
+    "option_c": "A ways to delete code",
+    "option_d": "none of the above",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 50,
+    "explanation": "Tracebacks navigate these frame objects to show the call history.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:02.443434"
+  },
+  {
+    "subject_name": "Python Programming",
+    "order_index": 20,
+    "level_number": 4,
+    "id": "84f8d607-447b-42ee-bdf2-5a0ca0f4fdc7",
+    "level_id": "84e45a83-a961-45bc-9be7-b38a2578ccbf",
+    "question_text": "How do you detect memory leaks in a Python program?",
+    "option_a": "Using a timer",
+    "option_b": "Using tools like objgraph, tracemalloc, or memory_profiler",
+    "option_c": "Deleting files",
+    "option_d": "A training session",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 55,
+    "explanation": "tracemalloc is a built-in module for tracking memory allocations.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:02.436659"
+  },
+  {
+    "subject_name": "Python Programming",
+    "order_index": 20,
+    "level_number": 4,
+    "id": "93c4172f-fafd-41ca-8a2e-ffb5af6715b7",
+    "level_id": "84e45a83-a961-45bc-9be7-b38a2578ccbf",
+    "question_text": "What is 'Small Integer Caching' in CPython?",
+    "option_a": "Deleting small numbers",
+    "option_b": "Caching integers between -5 and 256 to save memory and time",
+    "option_c": "A math library",
+    "option_d": "A training session",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 50,
+    "explanation": "Commonly used small integers are pre-allocated at startup.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:02.326869"
+  },
+  {
+    "subject_name": "Python Programming",
+    "order_index": 20,
+    "level_number": 4,
+    "id": "9ae4d8be-8a9e-4755-8891-7f482e424637",
+    "level_id": "84e45a83-a961-45bc-9be7-b38a2578ccbf",
+    "question_text": "What characterizes 'Weak references' to objects?",
+    "option_a": "None of these; Weak references are used to create caches of heavy objects without keeping them alive.",
+    "option_b": "A ways to delete info",
+    "option_c": "A backup tool",
+    "option_d": "none of the above",
+    "correct_options": [
+      "A"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 55,
+    "explanation": "Python's weakref module allows for this behavior.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:02.419567"
+  },
+  {
+    "subject_name": "Python Programming",
+    "order_index": 20,
+    "level_number": 4,
+    "id": "a15864de-4f12-4eee-9206-b1e98e32a09a",
+    "level_id": "84e45a83-a961-45bc-9be7-b38a2578ccbf",
+    "question_text": "What does `__debug__` resolve to by default in Python?",
+    "option_a": "True",
+    "option_b": "False",
+    "option_c": "None",
+    "option_d": "Error",
+    "correct_options": [
+      "A"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 50,
+    "explanation": "It is True unless Python is started with optimization flags (-O).",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:02.335765"
+  },
+  {
+    "subject_name": "Python Programming",
+    "order_index": 20,
+    "level_number": 4,
+    "id": "b0b56413-d478-4817-a2c6-5937e63e7c11",
+    "level_id": "84e45a83-a961-45bc-9be7-b38a2578ccbf",
+    "question_text": "What is a 'metaclass' in Python?",
+    "option_a": "A class for data storage",
+    "option_b": "A class that defines how other classes behave (a class of a class)",
+    "option_c": "A framework for machine learning",
+    "option_d": "A way to define abstract base classes",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 30,
+    "explanation": "Metaclasses determine how classes are created. 'type' is the default metaclass in Python.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:02.279676"
+  },
+  {
+    "subject_name": "Python Programming",
+    "order_index": 20,
+    "level_number": 4,
+    "id": "b2e55be8-7a5f-4694-8a62-32ffd4cbb6c3",
+    "level_id": "84e45a83-a961-45bc-9be7-b38a2578ccbf",
+    "question_text": "What is the purpose of `sys.setrecursionlimit()`?",
+    "option_a": "To speed up code",
+    "option_b": "To change the maximum depth of the Python interpreter stack",
+    "option_c": "To delete old code",
+    "option_d": "A backup tool",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 55,
+    "explanation": "It is useful for very deep recursive algorithms, but can cause crashes if set too high.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:02.415315"
+  },
+  {
+    "subject_name": "Python Programming",
+    "order_index": 20,
+    "level_number": 4,
+    "id": "b7a07f9e-21d2-4851-9420-3cb2b1ab444b",
+    "level_id": "84e45a83-a961-45bc-9be7-b38a2578ccbf",
+    "question_text": "What does `types.SimpleNamespace` do?",
+    "option_a": "A simple name",
+    "option_b": "A class that provides a simple object to which you can add attributes; similar to an empty class instance",
+    "option_c": "A ways to delete info",
+    "option_d": "none of the above",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 55,
+    "explanation": "It is often more convenient than creating a custom class just for storage.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:02.467304"
+  },
+  {
+    "subject_name": "Python Programming",
+    "order_index": 20,
+    "level_number": 4,
+    "id": "bef6a46d-8788-437d-8066-f2efd530cce0",
+    "level_id": "84e45a83-a961-45bc-9be7-b38a2578ccbf",
+    "question_text": "What is 'Buffer Protocol' in Python?",
+    "option_a": "Managing internet buffers",
+    "option_b": "A C-level API that allows objects to share raw memory directly with other objects",
+    "option_c": "A ways to delete info",
+    "option_d": "A training session",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 55,
+    "explanation": "The buffer protocol (memoryview) is essential for high-performance data transfer.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:02.375427"
+  },
+  {
+    "subject_name": "Python Programming",
+    "order_index": 20,
+    "level_number": 4,
+    "id": "bfc9e0c1-a7b0-4bb0-8a6b-9e7e7162670f",
+    "level_id": "84e45a83-a961-45bc-9be7-b38a2578ccbf",
+    "question_text": "What is 'Py_INCREF' used for in the C API?",
+    "option_a": "Increasing CPU speed",
+    "option_b": "Incrementing the reference count for a Python object",
+    "option_c": "A ways to name a variable in C",
+    "option_d": "A backup tool",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 50,
+    "explanation": "Properly managing reference counts is essential when writing C extensions for Python.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:02.307629"
+  },
+  {
+    "subject_name": "Python Programming",
+    "order_index": 20,
+    "level_number": 4,
+    "id": "c1277329-772c-44c5-9c61-7662a2153f0b",
+    "level_id": "84e45a83-a961-45bc-9be7-b38a2578ccbf",
+    "question_text": "What does `sys._getframe()` do?",
+    "option_a": "Takes a screenshot of the system",
+    "option_b": "Returns a frame object from the internal call stack",
+    "option_c": "Deletes the current execution context",
+    "option_d": "A ways to name a user",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 50,
+    "explanation": "It allows for deep introspection of the call stack, although its use is generally discouraged in production code.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:02.304645"
+  },
+  {
+    "subject_name": "Python Programming",
+    "order_index": 20,
+    "level_number": 4,
+    "id": "c36a53a3-5327-4bd5-aa03-8d952967344f",
+    "level_id": "84e45a83-a961-45bc-9be7-b38a2578ccbf",
+    "question_text": "What is the result of type(type)?",
+    "option_a": "None",
+    "option_b": "<class 'type'>",
+    "option_c": "<class 'object'>",
+    "option_d": "Error",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 55,
+    "explanation": "The type 'type' is its own type (metaclass).",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:02.317345"
+  },
+  {
+    "subject_name": "Python Programming",
+    "order_index": 20,
+    "level_number": 4,
+    "id": "c72c8eab-b9f6-487f-8f06-977a703a627e",
+    "level_id": "84e45a83-a961-45bc-9be7-b38a2578ccbf",
+    "question_text": "What is 'PyObject'?",
+    "option_a": "A base class in Python",
+    "option_b": "The base C structure used to represent all Python objects in CPython",
+    "option_c": "A ways to delete files",
+    "option_d": "management access",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 50,
+    "explanation": "Every object in CPython starts with the fields defined in PyObject (reference count and type pointer).",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:02.320458"
+  },
+  {
+    "subject_name": "Python Programming",
+    "order_index": 20,
+    "level_number": 4,
+    "id": "cb897eb7-40ff-4319-adc4-c253b7429856",
+    "level_id": "84e45a83-a961-45bc-9be7-b38a2578ccbf",
+    "question_text": "What characterizes 'Zero-copy' operations in Python?",
+    "option_a": "Copying zero files",
+    "option_b": "Operations that do not require copying data into another memory buffer (e.g. using sendfile or memoryview)",
+    "option_c": "A ways to delete registers",
+    "option_d": "A backup tool",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 55,
+    "explanation": "Zero-copy is essential for high-performance network programming.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:02.440094"
+  },
+  {
+    "subject_name": "Python Programming",
+    "order_index": 20,
+    "level_number": 4,
+    "id": "cf746487-c81b-4a1f-9781-e24edebd4b20",
+    "level_id": "84e45a83-a961-45bc-9be7-b38a2578ccbf",
+    "question_text": "What is 'Profile-guided optimization' (PGO) in CPython compilation?",
+    "option_a": "Optimizing user profiles",
+    "option_b": "A compiler technique that uses performance data gathered while running the program to optimize the final binary",
+    "option_c": "A ways to delete info",
+    "option_d": "A training session",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 55,
+    "explanation": "Compiling CPython with PGO can lead to significant speed improvements.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:02.332747"
+  },
+  {
+    "subject_name": "Python Programming",
+    "order_index": 20,
+    "level_number": 4,
+    "id": "d2365592-ea68-400b-b5aa-a4915964156c",
+    "level_id": "84e45a83-a961-45bc-9be7-b38a2578ccbf",
+    "question_text": "What is the purpose of `__slots__`?",
+    "option_a": "To save memory",
+    "option_b": "To speed up code",
+    "option_c": "To delete info",
+    "option_d": "none of the above",
+    "correct_options": [
+      "A"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 55,
+    "explanation": "Slots prevent the creation of a per-instance dictionary, which saves significant memory.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:02.486898"
+  },
+  {
+    "subject_name": "Python Programming",
+    "order_index": 20,
+    "level_number": 4,
+    "id": "d748bc40-1028-43b5-bb19-7d2316c6724f",
+    "level_id": "84e45a83-a961-45bc-9be7-b38a2578ccbf",
+    "question_text": "What is 'Abstract Base Class' (ABC)?",
+    "option_a": "A class with no methods",
+    "option_b": "A class that cannot be instantiated and is used to define a common interface for it's subclasses",
+    "option_c": "A basic class",
+    "option_d": "none of the above",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 55,
+    "explanation": "The 'abc' module provides infrastructure for defining abstract base classes.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:02.478175"
+  },
+  {
+    "subject_name": "Python Programming",
+    "order_index": 20,
+    "level_number": 4,
+    "id": "dd28c44a-d09a-43b5-8f25-181bc0f8f4e0",
+    "level_id": "84e45a83-a961-45bc-9be7-b38a2578ccbf",
+    "question_text": "What is the 'Borg' pattern in Python?",
+    "option_a": "A pattern for robots",
+    "option_b": "A way of creating objects that share the same state but are different instances (Monostate pattern)",
+    "option_c": "A ways to delete code",
+    "option_d": "none of the above",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 50,
+    "explanation": "It's an alternative to Singleton where state shared via the __dict__ attribute.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:02.427764"
+  },
+  {
+    "subject_name": "Python Programming",
+    "order_index": 20,
+    "level_number": 4,
+    "id": "de440ab7-8197-4830-981d-5e2466f665eb",
+    "level_id": "84e45a83-a961-45bc-9be7-b38a2578ccbf",
+    "question_text": "In `asyncio`, what does `await` do?",
+    "option_a": "Pauses execution of the coroutine until the awaited result is ready, yielding control to the event loop",
+    "option_b": "Stops the entire program for 1 second",
+    "option_c": "Forces a thread swap",
+    "option_d": "Runs the function in a background process",
+    "correct_options": [
+      "A"
+    ],
+    "question_type": "tricky",
+    "timer_seconds": 30,
+    "explanation": "Await signals to the event loop that the current coroutine is waiting for an I/O operation or another coroutine to finish.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:02.286813"
+  },
+  {
+    "subject_name": "Python Programming",
+    "order_index": 20,
+    "level_number": 4,
+    "id": "e8bb7f15-75c3-47ad-a4b9-773735f5395c",
+    "level_id": "84e45a83-a961-45bc-9be7-b38a2578ccbf",
+    "question_text": "What is 'PEP 8'?",
+    "option_a": "A type of soda",
+    "option_b": "The style guide for Python code",
+    "option_c": "A ways to delete code",
+    "option_d": "A training module",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 55,
+    "explanation": "Following PEP 8 ensures consistency and readability across Python projects.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:02.455664"
+  },
+  {
+    "subject_name": "Python Programming",
+    "order_index": 20,
+    "level_number": 4,
+    "id": "ea18c91d-b373-4376-825e-db6d8c6eae31",
+    "level_id": "84e45a83-a961-45bc-9be7-b38a2578ccbf",
+    "question_text": "What is a 'Context Manager' at the expert level?",
+    "option_a": "Any object that implements __enter__ and __exit__ methods",
+    "option_b": "A function that manages environment variables",
+    "option_c": "A way to handle GUI events",
+    "option_d": "A tool to track function calls",
+    "correct_options": [
+      "A"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 30,
+    "explanation": "Context managers allow precise setup and teardown logic using the 'with' statement.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:02.297678"
+  },
+  {
+    "subject_name": "Python Programming",
+    "order_index": 20,
+    "level_number": 4,
+    "id": "eb97d8d7-c232-49f7-b3bb-fd2b1841c4bb",
+    "level_id": "84e45a83-a961-45bc-9be7-b38a2578ccbf",
+    "question_text": "What does the `__new__` method do in a class?",
+    "option_a": "Initializes the instance",
+    "option_b": "Creates and returns the instance",
+    "option_c": "Destroys the instance",
+    "option_d": "Replaces the instance with a proxy",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 25,
+    "explanation": "__new__ is the actual constructor called before __init__. It is responsible for creating a new instance of the class.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:02.274703"
+  },
+  {
+    "subject_name": "Python Programming",
+    "order_index": 20,
+    "level_number": 4,
+    "id": "edcce55a-28f5-4ae4-903c-402ee225ddd1",
+    "level_id": "84e45a83-a961-45bc-9be7-b38a2578ccbf",
+    "question_text": "What is an 'Event Loop' in the context of asyncio?",
+    "option_a": "A rotating user base",
+    "option_b": "The central execution mechanism that manages and executes asynchronous tasks and callbacks",
+    "option_c": "A ways to delete loops",
+    "option_d": "A backup tool",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 50,
+    "explanation": "The event loop schedules tasks and handles the transmission of communication.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:02.329843"
+  },
+  {
+    "subject_name": "Python Programming",
+    "order_index": 20,
+    "level_number": 4,
+    "id": "f4fe4156-8b00-4e77-af28-154284ece46e",
+    "level_id": "84e45a83-a961-45bc-9be7-b38a2578ccbf",
+    "question_text": "What is 'Duck Typing' security risk?",
+    "option_a": "Typing errors",
+    "option_b": "Accepting any object that 'looks' right might lead to unexpected behavior if methods are subverted",
+    "option_c": "A ways to delete register",
+    "option_d": "none of the above",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 55,
+    "explanation": "Security-sensitive code should verify types or use protocols (ABCs) to ensure interface compliance.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:02.47078"
+  }
+]

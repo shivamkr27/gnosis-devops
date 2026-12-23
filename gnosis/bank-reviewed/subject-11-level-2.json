@@ -1,0 +1,1002 @@
+[
+  {
+    "subject_name": "Docker & Containers",
+    "order_index": 11,
+    "level_number": 2,
+    "id": "075dc2df-437e-4975-badb-03196f932201",
+    "level_id": "c8bd00ae-eeca-4248-b6fe-0582bedf162c",
+    "question_text": "How does Docker handle image layer caching?",
+    "option_a": "It rebuilds everything every time",
+    "option_b": "If an instruction and its files Haven't changed, Docker reuses the cached layer from a previous build to save time",
+    "option_c": "It only caches the first layer",
+    "option_d": "none of the above",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 45,
+    "explanation": "This is why you should put instructions that change frequently (like COPY code) at the end of the Dockerfile.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:54.077041"
+  },
+  {
+    "subject_name": "Docker & Containers",
+    "order_index": 11,
+    "level_number": 2,
+    "id": "0affabbd-442b-4c73-88e7-45b44d6f84b4",
+    "level_id": "c8bd00ae-eeca-4248-b6fe-0582bedf162c",
+    "question_text": "What does the 'macvlan' network driver allow you to do?",
+    "option_a": "Assign a MAC address to a container, making it appear as a physical device on your network",
+    "option_b": "Run Docker on a Mac",
+    "option_c": "Translate IP addresses to names",
+    "option_d": "none of the above",
+    "correct_options": [
+      "A"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 45,
+    "explanation": "Macvlan is helpful for legacy apps that expect to be on a specific physical subnet.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:54.17481"
+  },
+  {
+    "subject_name": "Docker & Containers",
+    "order_index": 11,
+    "level_number": 2,
+    "id": "0b972a2c-9c2c-4cc8-a0be-f6bc03453c8f",
+    "level_id": "c8bd00ae-eeca-4248-b6fe-0582bedf162c",
+    "question_text": "What is the difference between a 'Volume' and a 'Bind Mount' in terms of management?",
+    "option_a": "Bind mounts are managed by Docker; Volumes are managed by the user",
+    "option_b": "Volumes are managed by Docker; Bind mounts rely on the host's folder structure",
+    "option_c": "There is no difference",
+    "option_d": "none of the above",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 30,
+    "explanation": "Docker handles the backup, migration, and storage of volumes automatically.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:54.179469"
+  },
+  {
+    "subject_name": "Docker & Containers",
+    "order_index": 11,
+    "level_number": 2,
+    "id": "10779e97-3e47-4892-a6a5-546eca6115e7",
+    "level_id": "c8bd00ae-eeca-4248-b6fe-0582bedf162c",
+    "question_text": "What is an 'init' process inside a container?",
+    "option_a": "A process that initializes the RAM",
+    "option_b": "A small manager (like 'tini') that handles zombie processes and signals, often used as the entrypoint",
+    "option_c": "The first user that logs in",
+    "option_d": "none of the above",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 30,
+    "explanation": "Running with '--init' in Docker run helps solve the 'PID 1' zombie harvesting problem.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:54.16707"
+  },
+  {
+    "subject_name": "Docker & Containers",
+    "order_index": 11,
+    "level_number": 2,
+    "id": "11902a98-ffc7-4301-a531-19c1e6366f59",
+    "level_id": "c8bd00ae-eeca-4248-b6fe-0582bedf162c",
+    "question_text": "What happens if you define the same environment variable in both a Dockerfile and 'docker run'?",
+    "option_a": "The Dockerfile value wins",
+    "option_b": "The 'docker run' value overrides the Dockerfile value",
+    "option_c": "Both are ignored",
+    "option_d": "It causes a crash",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 25,
+    "explanation": "Runtime configuration always takes precedence over build-time defaults.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:54.186724"
+  },
+  {
+    "subject_name": "Docker & Containers",
+    "order_index": 11,
+    "level_number": 2,
+    "id": "1786f876-5fd7-4bf4-adc6-ee9c019ad051",
+    "level_id": "c8bd00ae-eeca-4248-b6fe-0582bedf162c",
+    "question_text": "Which command is used to copy files between a host and a running container?",
+    "option_a": "docker mv",
+    "option_b": "docker cp",
+    "option_c": "docker send",
+    "option_d": "none of the above",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 25,
+    "explanation": "Usage: docker cp [host_path] [container_id]:[path] or vice versa.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:54.107802"
+  },
+  {
+    "subject_name": "Docker & Containers",
+    "order_index": 11,
+    "level_number": 2,
+    "id": "1c020453-1d49-436e-880c-d27f20476438",
+    "level_id": "c8bd00ae-eeca-4248-b6fe-0582bedf162c",
+    "question_text": "How can you run a 'docker run' command as a specific user ID?",
+    "option_a": "--id 1000",
+    "option_b": "--user 1000",
+    "option_c": "-u root:new",
+    "option_d": "none of the above",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 40,
+    "explanation": "Passing -u (or --user) overrides the value set in the Dockerfile.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:54.214878"
+  },
+  {
+    "subject_name": "Docker & Containers",
+    "order_index": 11,
+    "level_number": 2,
+    "id": "1c9eba26-7089-4325-9356-3ad25f07d4b4",
+    "level_id": "c8bd00ae-eeca-4248-b6fe-0582bedf162c",
+    "question_text": "What is the default location for Docker Volumes on Linux?",
+    "option_a": "/etc/docker/volumes",
+    "option_b": "/var/lib/docker/volumes",
+    "option_c": "/home/user/volumes",
+    "option_d": "none of the above",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 30,
+    "explanation": "This is where Docker manages data for named volumes.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:54.118089"
+  },
+  {
+    "subject_name": "Docker & Containers",
+    "order_index": 11,
+    "level_number": 2,
+    "id": "381497e9-fdae-4ee2-8119-4173bc830c94",
+    "level_id": "c8bd00ae-eeca-4248-b6fe-0582bedf162c",
+    "question_text": "How do you view logs of a specific service in Docker Compose?",
+    "option_a": "docker logs [service_name]",
+    "option_b": "docker-compose logs -f [service_name]",
+    "option_c": "docker show logs [id]",
+    "option_d": "none of the above",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 30,
+    "explanation": "The -f flag follows the log stream live.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:54.226809"
+  },
+  {
+    "subject_name": "Docker & Containers",
+    "order_index": 11,
+    "level_number": 2,
+    "id": "39c919ec-44d5-4400-a558-839f11042b69",
+    "level_id": "c8bd00ae-eeca-4248-b6fe-0582bedf162c",
+    "question_text": "What is 'tmpfs' mount?",
+    "option_a": "A temporary mount in the cloud",
+    "option_b": "Mapping a container path to the host's system memory (RAM) instead of the disk",
+    "option_c": "A mount for text files only",
+    "option_d": "None of the above",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 30,
+    "explanation": "tmpfs is fast and secure as the data is wiped when the container stops.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:54.195761"
+  },
+  {
+    "subject_name": "Docker & Containers",
+    "order_index": 11,
+    "level_number": 2,
+    "id": "3b103bb1-8830-46aa-b6c3-ab9752ef312f",
+    "level_id": "c8bd00ae-eeca-4248-b6fe-0582bedf162c",
+    "question_text": "Which base image is most famous for being ultra-lightweight (approx 5MB)?",
+    "option_a": "Ubuntu",
+    "option_b": "Alpine Linux",
+    "option_c": "Debian",
+    "option_d": "CentOS",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 25,
+    "explanation": "Alpine is the gold standard for minimal, high-performance container images.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:54.211343"
+  },
+  {
+    "subject_name": "Docker & Containers",
+    "order_index": 11,
+    "level_number": 2,
+    "id": "3f3733cb-10b4-40d9-bb09-6a588e7ec301",
+    "level_id": "c8bd00ae-eeca-4248-b6fe-0582bedf162c",
+    "question_text": "Which command shows the history of an image's layers?",
+    "option_a": "docker layers [image]",
+    "option_b": "docker history [image]",
+    "option_c": "docker inspect --layers",
+    "option_d": "none of the above",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 30,
+    "explanation": "This is useful for debugging image size and seeing how an image was built.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:54.097885"
+  },
+  {
+    "subject_name": "Docker & Containers",
+    "order_index": 11,
+    "level_number": 2,
+    "id": "44d9130b-35bc-4861-b9b2-42d3541026fe",
+    "level_id": "c8bd00ae-eeca-4248-b6fe-0582bedf162c",
+    "question_text": "What is an 'Image Scan' in the context of security?",
+    "option_a": "Taking a picture of the image",
+    "option_b": "Analyzing the software packages inside an image for known security vulnerabilities (CVEs)",
+    "option_c": "Speeding up the image build",
+    "option_d": "none of the above",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 40,
+    "explanation": "Tools like Snyk or Trivy scan images for outdated and insecure libraries.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:54.138616"
+  },
+  {
+    "subject_name": "Docker & Containers",
+    "order_index": 11,
+    "level_number": 2,
+    "id": "4b4d63d2-95e9-4eb7-99e2-e4115fe11177",
+    "level_id": "c8bd00ae-eeca-4248-b6fe-0582bedf162c",
+    "question_text": "What does the 'STOPSIGNAL' instruction do?",
+    "option_a": "Stops the build if it fails",
+    "option_b": "Sets the system call signal that will be sent to the container to exit (default is SIGTERM)",
+    "option_c": "Tells the coder to stop",
+    "option_d": "none of the above",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 40,
+    "explanation": "Useful for apps that require a specific signal (like SIGUSR1) to shut down gracefully.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:54.114622"
+  },
+  {
+    "subject_name": "Docker & Containers",
+    "order_index": 11,
+    "level_number": 2,
+    "id": "4dd56230-456f-4277-86c4-fe3b54e43948",
+    "level_id": "c8bd00ae-eeca-4248-b6fe-0582bedf162c",
+    "question_text": "What is 'Memory Swappiness'?",
+    "option_a": "A high-speed RAM type",
+    "option_b": "A setting that controls how aggressively the kernel swaps container memory to disk",
+    "option_c": "Deleting the RAM",
+    "option_d": "none of the above",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 40,
+    "explanation": "Setting --memory-swappiness to 0 avoids swapping altogether.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:54.152259"
+  },
+  {
+    "subject_name": "Docker & Containers",
+    "order_index": 11,
+    "level_number": 2,
+    "id": "4eeedd00-1687-49df-b653-c0f9d6bbdf03",
+    "level_id": "c8bd00ae-eeca-4248-b6fe-0582bedf162c",
+    "question_text": "What is 'docker top' used for?",
+    "option_a": "Ranking images by popularity",
+    "option_b": "Displaying the running processes of a specific container",
+    "option_c": "Seeing the top users",
+    "option_d": "none of the above",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 40,
+    "explanation": "It helps you see what the entrypoint process is actually doing inside.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:54.19128"
+  },
+  {
+    "subject_name": "Docker & Containers",
+    "order_index": 11,
+    "level_number": 2,
+    "id": "5225c34b-8d08-49e0-8a0d-d5446287caad",
+    "level_id": "c8bd00ae-eeca-4248-b6fe-0582bedf162c",
+    "question_text": "How do you listen for real-time events (like container creation or death) from the Docker daemon?",
+    "option_a": "docker listen",
+    "option_b": "docker events",
+    "option_c": "docker watch",
+    "option_d": "none of the above",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 45,
+    "explanation": "Useful for auditing or building automation tools that react to container changes.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:54.148705"
+  },
+  {
+    "subject_name": "Docker & Containers",
+    "order_index": 11,
+    "level_number": 2,
+    "id": "5afe66a6-32df-4646-b091-caf5730b1ed9",
+    "level_id": "c8bd00ae-eeca-4248-b6fe-0582bedf162c",
+    "question_text": "Which command is used to start a Docker Compose project in the background?",
+    "option_a": "docker-compose start",
+    "option_b": "docker-compose up -d",
+    "option_c": "docker-compose run background",
+    "option_d": "none of the above",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 30,
+    "explanation": "'up' creates and starts the containers; '-d' detaches the session.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:54.088045"
+  },
+  {
+    "subject_name": "Docker & Containers",
+    "order_index": 11,
+    "level_number": 2,
+    "id": "5d979b19-7ddc-4a4b-b9a1-62c67c984aca",
+    "level_id": "c8bd00ae-eeca-4248-b6fe-0582bedf162c",
+    "question_text": "Which Docker network driver allows a container to share the host's IP address directly?",
+    "option_a": "bridge",
+    "option_b": "host",
+    "option_c": "overlay",
+    "option_d": "macvlan",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 30,
+    "explanation": "In 'host' mode, there is no isolation between host and container networking.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:54.025445"
+  },
+  {
+    "subject_name": "Docker & Containers",
+    "order_index": 11,
+    "level_number": 2,
+    "id": "61fc8ffa-1561-4173-aabb-98890ca760bb",
+    "level_id": "c8bd00ae-eeca-4248-b6fe-0582bedf162c",
+    "question_text": "What is 'Docker Save' and 'Docker Load' used for?",
+    "option_a": "Saving the logs",
+    "option_b": "Exporting an image to a tar archive for manual transfer to another machine without a registry",
+    "option_c": "Saving the state of the PC",
+    "option_d": "none of the above",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 40,
+    "explanation": "Useful for 'air-gapped' environments with no internet access.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:54.163408"
+  },
+  {
+    "subject_name": "Docker & Containers",
+    "order_index": 11,
+    "level_number": 2,
+    "id": "6450eb31-1411-4904-9fe6-12fa50ec1c4d",
+    "level_id": "c8bd00ae-eeca-4248-b6fe-0582bedf162c",
+    "question_text": "How do you run a local private Docker registry?",
+    "option_a": "By installing a special app on Windows",
+    "option_b": "By running the official 'registry' image as a container (docker run -p 5000:5000 registry:2)",
+    "option_c": "You cannot run a private registry locally",
+    "option_d": "none of the above",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 45,
+    "explanation": "Docker provides a simple image to self-host your own registry.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:54.091322"
+  },
+  {
+    "subject_name": "Docker & Containers",
+    "order_index": 11,
+    "level_number": 2,
+    "id": "6c68d8fc-eedf-4a6f-95db-811be4e1f737",
+    "level_id": "c8bd00ae-eeca-4248-b6fe-0582bedf162c",
+    "question_text": "What is the primary use of the 'overlay' network driver?",
+    "option_a": "To connect two containers on the same host",
+    "option_b": "To enable communication between containers on DIFFERENT Docker hosts (Swarm/K8s)",
+    "option_c": "To hide the container's IP",
+    "option_d": "None of the above",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 40,
+    "explanation": "Overlay networks create a distributed network across multiple nodes.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:54.030692"
+  },
+  {
+    "subject_name": "Docker & Containers",
+    "order_index": 11,
+    "level_number": 2,
+    "id": "6d0d17a6-89ca-45c6-a2b4-dcf6247f43c4",
+    "level_id": "c8bd00ae-eeca-4248-b6fe-0582bedf162c",
+    "question_text": "What does 'ONBUILD' instruction do?",
+    "option_a": "Starts building immediately",
+    "option_b": "Adds a trigger instruction to an image that will execute later when the image is used as the base for another build",
+    "option_c": "Stops the build",
+    "option_d": "none of the above",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 45,
+    "explanation": "Useful for creating 'template' images (like a boilerplate base image).",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:54.200068"
+  },
+  {
+    "subject_name": "Docker & Containers",
+    "order_index": 11,
+    "level_number": 2,
+    "id": "6d188d02-158e-46e7-8039-895814cffa85",
+    "level_id": "c8bd00ae-eeca-4248-b6fe-0582bedf162c",
+    "question_text": "What is 'Docker Content Trust' (DCT)?",
+    "option_a": "A physical lock for a server",
+    "option_b": "A feature that allows digital signing of images, proving their authenticity and integrity",
+    "option_c": "Trusting everyone on the network",
+    "option_d": "none of the above",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 45,
+    "explanation": "By enabling DCT, you ensure that you only pull images that have been signed by a trusted publisher.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:54.183037"
+  },
+  {
+    "subject_name": "Docker & Containers",
+    "order_index": 11,
+    "level_number": 2,
+    "id": "82bbfbd8-9535-4809-b7ca-7ee24373285f",
+    "level_id": "c8bd00ae-eeca-4248-b6fe-0582bedf162c",
+    "question_text": "What does 'unless-stopped' restart policy do?",
+    "option_a": "Restarts the container unless it was manually stopped by the user",
+    "option_b": "Stops the container after 1 hour",
+    "option_c": "Only restarts on severe errors",
+    "option_d": "none of the above",
+    "correct_options": [
+      "A"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 30,
+    "explanation": "Unlike 'always', 'unless-stopped' won't restart the container when the Docker daemon reboots if the container was already stopped.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:54.080427"
+  },
+  {
+    "subject_name": "Docker & Containers",
+    "order_index": 11,
+    "level_number": 2,
+    "id": "835677c1-0bb9-4b7b-bb33-8745aa3f32f9",
+    "level_id": "c8bd00ae-eeca-4248-b6fe-0582bedf162c",
+    "question_text": "What is the difference between '--cpus' and '--cpu-shares'?",
+    "option_a": "--cpus is for Intel, --cpu-shares is for AMD",
+    "option_b": "--cpus sets a hard limit on total CPU usage; --cpu-shares sets a relative weighting compared to other containers",
+    "option_c": "They are the same",
+    "option_d": "none of the above",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 40,
+    "explanation": "Shares use 1024 as the default base weight.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:54.094482"
+  },
+  {
+    "subject_name": "Docker & Containers",
+    "order_index": 11,
+    "level_number": 2,
+    "id": "8b6cc8c0-21f4-451e-ada4-0d125c7b733d",
+    "level_id": "c8bd00ae-eeca-4248-b6fe-0582bedf162c",
+    "question_text": "What is the use of 'VOLUME' instruction in a Dockerfile?",
+    "option_a": "To turn up the sound",
+    "option_b": "To inform Docker that a specific directory will be used for persistent data and should have its own mount",
+    "option_c": "To name the container",
+    "option_d": "none of the above",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 40,
+    "explanation": "Even if the user doesn't map a volume, Docker creates an anonymous volume for that path.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:54.244602"
+  },
+  {
+    "subject_name": "Docker & Containers",
+    "order_index": 11,
+    "level_number": 2,
+    "id": "8b96d4a6-cfae-41e0-8e2e-ec8eca7d36a5",
+    "level_id": "c8bd00ae-eeca-4248-b6fe-0582bedf162c",
+    "question_text": "Why is it a security risk to run Docker containers as 'root'?",
+    "option_a": "Root users use too much memory",
+    "option_b": "If an attacker breaks out of the container, they might gain root access to the host machine's kernel",
+    "option_c": "Root users cannot connect to the internet",
+    "option_d": "none of the above",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 40,
+    "explanation": "The 'Principle of Least Privilege' dictates running as a non-root user whenever possible.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:54.084106"
+  },
+  {
+    "subject_name": "Docker & Containers",
+    "order_index": 11,
+    "level_number": 2,
+    "id": "94402fb3-9551-464a-a310-517d42ffe7cf",
+    "level_id": "c8bd00ae-eeca-4248-b6fe-0582bedf162c",
+    "question_text": "Which command displays the system-wide disk usage of Docker (images, containers, volumes)?",
+    "option_a": "docker df",
+    "option_b": "docker system df",
+    "option_c": "docker usage",
+    "option_d": "none of the above",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 30,
+    "explanation": "It helps you identify where large amounts of space are being consumed.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:54.23735"
+  },
+  {
+    "subject_name": "Docker & Containers",
+    "order_index": 11,
+    "level_number": 2,
+    "id": "a3dc5429-70d9-4c95-a285-0384a7281f54",
+    "level_id": "c8bd00ae-eeca-4248-b6fe-0582bedf162c",
+    "question_text": "What is a 'Bind Mount'?",
+    "option_a": "A volume stored in Docker Hub",
+    "option_b": "Mapping a specific, absolute path on the host machine to a path in the container",
+    "option_c": "A type of network connection",
+    "option_d": "none of the above",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 30,
+    "explanation": "Bind mounts are useful for development, as changes on the host are instantly reflected in the container.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:54.039543"
+  },
+  {
+    "subject_name": "Docker & Containers",
+    "order_index": 11,
+    "level_number": 2,
+    "id": "ac70de8e-ff3d-4626-9bfc-b002aeff74f7",
+    "level_id": "c8bd00ae-eeca-4248-b6fe-0582bedf162c",
+    "question_text": "What is the 'OOM Killer'?",
+    "option_a": "A virus",
+    "option_b": "An OS feature that kills a container (or process) if it exceeds its allotted memory and impacts system stability",
+    "option_c": "A tool to delete logs",
+    "option_d": "none of the above",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 45,
+    "explanation": "You can use '--oom-kill-disable' but it's dangerous for host stability.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:54.230392"
+  },
+  {
+    "subject_name": "Docker & Containers",
+    "order_index": 11,
+    "level_number": 2,
+    "id": "afb081e1-d1b0-429f-b306-ad7ac766a907",
+    "level_id": "c8bd00ae-eeca-4248-b6fe-0582bedf162c",
+    "question_text": "What is a 'Base Image'?",
+    "option_a": "The first image you ever made",
+    "option_b": "The image used as the starting point for your Dockerfile (defined in FROM instruction)",
+    "option_c": "A black and white image",
+    "option_d": "none of the above",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 45,
+    "explanation": "Every Dockerfile build starts on top of a base image.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:54.240891"
+  },
+  {
+    "subject_name": "Docker & Containers",
+    "order_index": 11,
+    "level_number": 2,
+    "id": "c47587ff-97cc-46d0-83e0-b0048f04bf78",
+    "level_id": "c8bd00ae-eeca-4248-b6fe-0582bedf162c",
+    "question_text": "In Docker Compose, what is 'env_file' used for?",
+    "option_a": "Naming the file",
+    "option_b": "Loading many environment variables from a text file into the container at once",
+    "option_c": "Deleting environment variables",
+    "option_d": "none of the above",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 45,
+    "explanation": "This keeps secrets and config separate from your orchestration code.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:54.170539"
+  },
+  {
+    "subject_name": "Docker & Containers",
+    "order_index": 11,
+    "level_number": 2,
+    "id": "c4e73c86-444f-45d8-9b90-a2ceb38763e5",
+    "level_id": "c8bd00ae-eeca-4248-b6fe-0582bedf162c",
+    "question_text": "Which command allows you to see what has changed in a container's filesystem compared to its image?",
+    "option_a": "docker status",
+    "option_b": "docker diff",
+    "option_c": "docker inspect --fs",
+    "option_d": "none of the above",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 30,
+    "explanation": "It shows Added (A), Deleted (D), or Changed (C) files.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:54.121679"
+  },
+  {
+    "subject_name": "Docker & Containers",
+    "order_index": 11,
+    "level_number": 2,
+    "id": "c6d7d28d-9ea1-4719-a612-c373f8440fd1",
+    "level_id": "c8bd00ae-eeca-4248-b6fe-0582bedf162c",
+    "question_text": "Which command is used to rename an existing container?",
+    "option_a": "docker rename",
+    "option_b": "docker mv",
+    "option_c": "docker update --name",
+    "option_d": "none of the above",
+    "correct_options": [
+      "A"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 25,
+    "explanation": "Usage: docker rename [old_name] [new_name].",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:54.144657"
+  },
+  {
+    "subject_name": "Docker & Containers",
+    "order_index": 11,
+    "level_number": 2,
+    "id": "c86cf5dd-994b-4076-af1c-30de5243dda4",
+    "level_id": "c8bd00ae-eeca-4248-b6fe-0582bedf162c",
+    "question_text": "What is the purpose of 'SHELL' instruction in a Dockerfile?",
+    "option_a": "To name the container",
+    "option_b": "To override the default shell used for the shell form of inline commands (RUN, CMD, ENTRYPOINT)",
+    "option_c": "To enable SSH access",
+    "option_d": "none of the above",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 45,
+    "explanation": "Commonly used on Windows to switch from cmd to powershell.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:54.110939"
+  },
+  {
+    "subject_name": "Docker & Containers",
+    "order_index": 11,
+    "level_number": 2,
+    "id": "c8ee660f-8d2b-4e65-b21b-49189230cfbb",
+    "level_id": "c8bd00ae-eeca-4248-b6fe-0582bedf162c",
+    "question_text": "What is the difference between ARG and ENV in a Dockerfile?",
+    "option_a": "There is no difference",
+    "option_b": "ARG is for build-time only; ENV is available at both build-time and runtime inside the container",
+    "option_c": "ENV is for numbers only",
+    "option_d": "none of the above",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 40,
+    "explanation": "Use ARG for things like version numbers during build; use ENV for app configuration like DB_URL.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:54.073259"
+  },
+  {
+    "subject_name": "Docker & Containers",
+    "order_index": 11,
+    "level_number": 2,
+    "id": "ca3bdcb5-cff7-4d25-bcaf-929e21d101dc",
+    "level_id": "c8bd00ae-eeca-4248-b6fe-0582bedf162c",
+    "question_text": "What happens if you use 'COPY .' in a Dockerfile without a .dockerignore?",
+    "option_a": "It copies nothing",
+    "option_b": "It copies EVERYTHING in the current folder, including node_modules or large local binaries, making the image huge",
+    "option_c": "Docker asks you what to copy",
+    "option_d": "none of the above",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 45,
+    "explanation": "This can make builds extremely slow and images bloated.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:54.222856"
+  },
+  {
+    "subject_name": "Docker & Containers",
+    "order_index": 11,
+    "level_number": 2,
+    "id": "cd6f9357-d91d-4015-a679-403c9047d618",
+    "level_id": "c8bd00ae-eeca-4248-b6fe-0582bedf162c",
+    "question_text": "What is the benefit of a 'Multi-stage build' in a Dockerfile?",
+    "option_a": "It makes the build process slower",
+    "option_b": "It allows you to use one image for building and another for the final runtime, significantly reducing final image size",
+    "option_c": "It allows you to run multiple containers from one file",
+    "option_d": "none of the above",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 45,
+    "explanation": "Multi-stage builds allow you to leave build tools (like compilers) behind, keeping the final production image small.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:54.035442"
+  },
+  {
+    "subject_name": "Docker & Containers",
+    "order_index": 11,
+    "level_number": 2,
+    "id": "d71bd6e1-04e0-4894-a140-ebe3afad010e",
+    "level_id": "c8bd00ae-eeca-4248-b6fe-0582bedf162c",
+    "question_text": "How do you recreate all containers in a Compose project from scratch?",
+    "option_a": "docker-compose start --new",
+    "option_b": "docker-compose up --force-recreate",
+    "option_c": "docker-compose restart all",
+    "option_d": "none of the above",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 30,
+    "explanation": "This forces Compose to ignore existing containers even if the config hasn't changed.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:54.203716"
+  },
+  {
+    "subject_name": "Docker & Containers",
+    "order_index": 11,
+    "level_number": 2,
+    "id": "d84324be-29f0-41b3-8185-c0b5a15b4872",
+    "level_id": "c8bd00ae-eeca-4248-b6fe-0582bedf162c",
+    "question_text": "What does a 'Port Mapping' of 0.0.0.0:80:80 do?",
+    "option_a": "Nothing",
+    "option_b": "Binds port 80 of the container to port 80 of the host and makes it accessible from any network interface on the host",
+    "option_c": "Hides the port",
+    "option_d": "none of the above",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 45,
+    "explanation": "Using 127.0.0.1:80:80 would instead only make it accessible from the local host itself.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:54.233759"
+  },
+  {
+    "subject_name": "Docker & Containers",
+    "order_index": 11,
+    "level_number": 2,
+    "id": "dd20c04f-3279-4424-b508-c687e8bd3ee5",
+    "level_id": "c8bd00ae-eeca-4248-b6fe-0582bedf162c",
+    "question_text": "What are 'Dangling Images'?",
+    "option_a": "Images hanging in the cloud",
+    "option_b": "Unused images with no name/tag (often displayed as <none>:<none>)",
+    "option_c": "Images that have errors",
+    "option_d": "none of the above",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 30,
+    "explanation": "These are usually old layers left behind after building an image with the same name/tag.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:54.159324"
+  },
+  {
+    "subject_name": "Docker & Containers",
+    "order_index": 11,
+    "level_number": 2,
+    "id": "dd8a29d0-3787-46f0-acb4-36e3b3ad53c6",
+    "level_id": "c8bd00ae-eeca-4248-b6fe-0582bedf162c",
+    "question_text": "Why should you combine multiple RUN commands using '&&' into a single RUN instruction?",
+    "option_a": "To make the Dockerfile shorter",
+    "option_b": "To reduce the number of layers in the image, keeping it smaller and more efficient",
+    "option_c": "To bypass errors",
+    "option_d": "none of the above",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 45,
+    "explanation": "Every RUN instruction creates a new layer; combining them prevents 'dead' data from being saved in intermediate layers.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:54.125843"
+  },
+  {
+    "subject_name": "Docker & Containers",
+    "order_index": 11,
+    "level_number": 2,
+    "id": "e0b9c65d-47f9-47da-898e-42dafd93fbf4",
+    "level_id": "c8bd00ae-eeca-4248-b6fe-0582bedf162c",
+    "question_text": "What is 'docker wait' command used for?",
+    "option_a": "Pausing the container",
+    "option_b": "Blocking the terminal session until a container stops, and then printing its exit code",
+    "option_c": "Adding a delay to start",
+    "option_d": "none of the above",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 40,
+    "explanation": "Often used in CI/CD scripts to wait for a database to finish its migration or a test to finish.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:54.218649"
+  },
+  {
+    "subject_name": "Docker & Containers",
+    "order_index": 11,
+    "level_number": 2,
+    "id": "e2bdfb6c-e3b3-4029-8a4b-f4bf2b18a264",
+    "level_id": "c8bd00ae-eeca-4248-b6fe-0582bedf162c",
+    "question_text": "What does a 'HEALTHCHECK' instruction do in a Dockerfile?",
+    "option_a": "Provides medical advice for devs",
+    "option_b": "Tells Docker how to test if the container application is actually 'healthy' and functioning correctly",
+    "option_c": "Automatically fixes bugs",
+    "option_d": "none of the above",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 45,
+    "explanation": "If a health check fails repeatedly, the container is marked as unhealthy.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:54.155742"
+  },
+  {
+    "subject_name": "Docker & Containers",
+    "order_index": 11,
+    "level_number": 2,
+    "id": "e37a12bf-b360-44f2-a887-43982a5b4778",
+    "level_id": "c8bd00ae-eeca-4248-b6fe-0582bedf162c",
+    "question_text": "What is a 'User-defined bridge' better than the 'Default bridge' network?",
+    "option_a": "It is faster for users",
+    "option_b": "It provides automatic DNS resolution by container name and better isolation",
+    "option_c": "It is exactly the same",
+    "option_d": "none of the above",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 45,
+    "explanation": "The default bridge network requires messy '--link' commands for discovery.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:54.207826"
+  },
+  {
+    "subject_name": "Docker & Containers",
+    "order_index": 11,
+    "level_number": 2,
+    "id": "ede97bb2-b690-44f3-92e1-d8b59cb3d042",
+    "level_id": "c8bd00ae-eeca-4248-b6fe-0582bedf162c",
+    "question_text": "In a docker-compose.yml file, what does 'depends_on' do?",
+    "option_a": "It installs dependencies from npm",
+    "option_b": "It defines the startup order for services (e.g., start DB before App)",
+    "option_c": "It links the container to the internet",
+    "option_d": "none of the above",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 35,
+    "explanation": "Note: 'depends_on' doesn't wait for the app inside the container to be 'ready', just for the container to 'start'.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:54.04399"
+  },
+  {
+    "subject_name": "Docker & Containers",
+    "order_index": 11,
+    "level_number": 2,
+    "id": "f1591c60-2d44-4b6c-8c77-9c913b8d3ce1",
+    "level_id": "c8bd00ae-eeca-4248-b6fe-0582bedf162c",
+    "question_text": "What does 'docker commit' do?",
+    "option_a": "Saves your code to GitHub",
+    "option_b": "Creates a new image from the current state of a running or stopped container",
+    "option_c": "Updates the Docker engine",
+    "option_d": "none of the above",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 40,
+    "explanation": "While useful for debugging, it's generally better to use a Dockerfile for reproducibility.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:54.101098"
+  },
+  {
+    "subject_name": "Docker & Containers",
+    "order_index": 11,
+    "level_number": 2,
+    "id": "f4b0884c-c85c-46c7-b56c-3c6b62183ee9",
+    "level_id": "c8bd00ae-eeca-4248-b6fe-0582bedf162c",
+    "question_text": "Which command is used to pause all processes in a container?",
+    "option_a": "docker stop",
+    "option_b": "docker pause",
+    "option_c": "docker freeze",
+    "option_d": "none of the above",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 25,
+    "explanation": "It sends a SIGSTOP signal, freezing the container's state in memory.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:54.248444"
+  },
+  {
+    "subject_name": "Docker & Containers",
+    "order_index": 11,
+    "level_number": 2,
+    "id": "fb9f7009-281c-4857-88b9-839f00e7903f",
+    "level_id": "c8bd00ae-eeca-4248-b6fe-0582bedf162c",
+    "question_text": "In a bridge network, how can containers communicate with each other by name?",
+    "option_a": "They can't",
+    "option_b": "By using Docker's internal DNS (if they are on a custom-created network)",
+    "option_c": "By editing /etc/hosts manually",
+    "option_d": "none of the above",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 30,
+    "explanation": "Custom bridge networks provide automatic service discovery.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:54.104288"
+  }
+]

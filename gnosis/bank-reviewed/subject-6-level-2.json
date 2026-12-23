@@ -1,0 +1,1002 @@
+[
+  {
+    "subject_name": "Algorithms (DAA)",
+    "order_index": 6,
+    "level_number": 2,
+    "id": "00b5ccf9-da86-4b47-a2ad-29a91f98e86b",
+    "level_id": "3adf98a0-c163-47a0-8540-c8ccea308b8c",
+    "question_text": "Complexity used by an algorithm in addition to input and output space is called:",
+    "option_a": "Total Space",
+    "option_b": "Auxiliary Space",
+    "option_c": "Working Space",
+    "option_d": "Heap Space",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 25,
+    "explanation": "Auxiliary space is the extra space or temporary space used by an algorithm.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:49.970625"
+  },
+  {
+    "subject_name": "Algorithms (DAA)",
+    "order_index": 6,
+    "level_number": 2,
+    "id": "0140cf45-ee6c-4567-9e0d-08e3b033a3da",
+    "level_id": "3adf98a0-c163-47a0-8540-c8ccea308b8c",
+    "question_text": "What is the space complexity of Depth First Search (DFS)?",
+    "option_a": "O(V)",
+    "option_b": "O(E)",
+    "option_c": "O(V^2)",
+    "option_d": "O(1)",
+    "correct_options": [
+      "A"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 30,
+    "explanation": "In the worst case, the recursion stack can go as deep as the number of vertices.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:49.878031"
+  },
+  {
+    "subject_name": "Algorithms (DAA)",
+    "order_index": 6,
+    "level_number": 2,
+    "id": "0227e6b8-a6eb-46b5-9d90-e550a68be8d0",
+    "level_id": "3adf98a0-c163-47a0-8540-c8ccea308b8c",
+    "question_text": "Which sorting algorithm uses a divide and conquer approach and is NOT in-place?",
+    "option_a": "Quick Sort",
+    "option_b": "Merge Sort",
+    "option_c": "Selection Sort",
+    "option_d": "Insertion Sort",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 30,
+    "explanation": "Standard merge sort requires O(n) auxiliary space for merging.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:49.843653"
+  },
+  {
+    "subject_name": "Algorithms (DAA)",
+    "order_index": 6,
+    "level_number": 2,
+    "id": "06abb081-9c9a-42b1-bc49-4c04c3ed628f",
+    "level_id": "3adf98a0-c163-47a0-8540-c8ccea308b8c",
+    "question_text": "What is the result of applying Topological Sort on a graph with cycles?",
+    "option_a": "A correctly sorted list",
+    "option_b": "An error; topological sort is only for DAGs (Directed Acyclic Graphs)",
+    "option_c": "A random list",
+    "option_d": "A reversed list",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 45,
+    "explanation": "Topological sorting requires dependencies to be acyclic; cycles create contradictions.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:49.85608"
+  },
+  {
+    "subject_name": "Algorithms (DAA)",
+    "order_index": 6,
+    "level_number": 2,
+    "id": "102d683f-4a3a-4a1a-8bcb-aead377a576a",
+    "level_id": "3adf98a0-c163-47a0-8540-c8ccea308b8c",
+    "question_text": "Which greedy algorithm is used to find the shortest path from a single source in a graph with non-negative edges?",
+    "option_a": "Bellman-Ford",
+    "option_b": "Dijkstra's",
+    "option_c": "Floyd-Warshall",
+    "option_d": "Johnson's",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 45,
+    "explanation": "Dijkstra's is the standard greedy approach for this problem.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:49.990788"
+  },
+  {
+    "subject_name": "Algorithms (DAA)",
+    "order_index": 6,
+    "level_number": 2,
+    "id": "119c8416-01e5-4594-876c-74bd719c85f9",
+    "level_id": "3adf98a0-c163-47a0-8540-c8ccea308b8c",
+    "question_text": "A 'Recursive' algorithm is one that:",
+    "option_a": "Uses a loop",
+    "option_b": "Calls itself to solve smaller subproblems",
+    "option_c": "Runs in O(1) time",
+    "option_d": "Does not use a stack",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 25,
+    "explanation": "Recursion involves breaking a problem down until reaching a base case.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:50.002197"
+  },
+  {
+    "subject_name": "Algorithms (DAA)",
+    "order_index": 6,
+    "level_number": 2,
+    "id": "14c4e8f8-5cdb-4e15-813a-57be576443e4",
+    "level_id": "3adf98a0-c163-47a0-8540-c8ccea308b8c",
+    "question_text": "In the 0/1 Knapsack problem, what does '0/1' signify?",
+    "option_a": "The item must be weighted either 0 or 1",
+    "option_b": "An item cannot be split; it must be taken as a whole or left behind",
+    "option_c": "Binary code is used",
+    "option_d": "Only two items exist",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 45,
+    "explanation": "Unlike the fractional version, you can't take a piece of an item.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:49.974298"
+  },
+  {
+    "subject_name": "Algorithms (DAA)",
+    "order_index": 6,
+    "level_number": 2,
+    "id": "1677763c-823c-48c9-a32f-6a8d41179767",
+    "level_id": "3adf98a0-c163-47a0-8540-c8ccea308b8c",
+    "question_text": "Which tree is strictly balanced such that the height difference between any two sibling subtrees is at most 1?",
+    "option_a": "Binary Search Tree",
+    "option_b": "AVL Tree",
+    "option_c": "B-Tree",
+    "option_d": "Trie",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 35,
+    "explanation": "AVL trees perform rotations during insertion and deletion to maintain this balance.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:49.928733"
+  },
+  {
+    "subject_name": "Algorithms (DAA)",
+    "order_index": 6,
+    "level_number": 2,
+    "id": "186bb061-e05d-4fda-bad7-0d6417146038",
+    "level_id": "3adf98a0-c163-47a0-8540-c8ccea308b8c",
+    "question_text": "What is the time complexity of the Longest Common Subsequence (LCS) problem for two strings of length m and n?",
+    "option_a": "O(m+n)",
+    "option_b": "O(mn)",
+    "option_c": "O(2^(m+n))",
+    "option_d": "O(log(m+n))",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 45,
+    "explanation": "The DP table requires filling m * n cells.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:49.922536"
+  },
+  {
+    "subject_name": "Algorithms (DAA)",
+    "order_index": 6,
+    "level_number": 2,
+    "id": "23397407-bd53-49ca-9993-fecb579fa638",
+    "level_id": "3adf98a0-c163-47a0-8540-c8ccea308b8c",
+    "question_text": "In the Master Theorem, if T(n) = 2T(n/2) + O(n), what is the complexity?",
+    "option_a": "O(n)",
+    "option_b": "O(n log n)",
+    "option_c": "O(log n)",
+    "option_d": "O(n^2)",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 45,
+    "explanation": "This corresponds to the case where the divide-and-conquer work matches the work done at each level, specifically merge sort.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:49.785757"
+  },
+  {
+    "subject_name": "Algorithms (DAA)",
+    "order_index": 6,
+    "level_number": 2,
+    "id": "254e16da-2e27-4217-89f5-4366fcf45ec5",
+    "level_id": "3adf98a0-c163-47a0-8540-c8ccea308b8c",
+    "question_text": "Which algorithm should you use if your graph contains negative edge weights but no negative cycles?",
+    "option_a": "Dijkstra's",
+    "option_b": "Bellman-Ford",
+    "option_c": "BFS",
+    "option_d": "Kruskal's",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 45,
+    "explanation": "Bellman-Ford handles negative weights and can even detect negative cycles.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:49.959018"
+  },
+  {
+    "subject_name": "Algorithms (DAA)",
+    "order_index": 6,
+    "level_number": 2,
+    "id": "36da9b2d-c79d-4911-b8f6-9ede969682c0",
+    "level_id": "3adf98a0-c163-47a0-8540-c8ccea308b8c",
+    "question_text": "Which algorithm is used to find the maximum flow in a flow network?",
+    "option_a": "Dijkstra's Algorithm",
+    "option_b": "Ford-Fulkerson Algorithm",
+    "option_c": "Kruskal's Algorithm",
+    "option_d": "Bellman-Ford Algorithm",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 60,
+    "explanation": "The Ford-Fulkerson method (or Edmonds-Karp implementation) calculates max flow using augmenting paths.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:49.859977"
+  },
+  {
+    "subject_name": "Algorithms (DAA)",
+    "order_index": 6,
+    "level_number": 2,
+    "id": "373d3fd3-73ce-458c-8cc0-c6d0f4a03ea3",
+    "level_id": "3adf98a0-c163-47a0-8540-c8ccea308b8c",
+    "question_text": "In the 8-Queens problem, what does a 'Dead End' represent in the search tree?",
+    "option_a": "Finding a solution",
+    "option_b": "A state where no further queen can be placed without violating rules",
+    "option_c": "Completing the first row",
+    "option_d": "The end of the code",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 45,
+    "explanation": "When a dead end is reached, the algorithm must backtrack to the previous row and try a different column.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:49.947927"
+  },
+  {
+    "subject_name": "Algorithms (DAA)",
+    "order_index": 6,
+    "level_number": 2,
+    "id": "3aa237fb-9652-4d20-9a74-d33eb043f3b6",
+    "level_id": "3adf98a0-c163-47a0-8540-c8ccea308b8c",
+    "question_text": "What is the time complexity of Strassen's matrix multiplication?",
+    "option_a": "O(n^3)",
+    "option_b": "O(n^2.81)",
+    "option_c": "O(n^2)",
+    "option_d": "O(n log n)",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 45,
+    "explanation": "Strassen's algorithm reduces the number of multiplications required for 2x2 matrices from 8 to 7, bringing complexity down from O(n^3).",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:49.839101"
+  },
+  {
+    "subject_name": "Algorithms (DAA)",
+    "order_index": 6,
+    "level_number": 2,
+    "id": "3bbd38a7-49a8-430b-9cd9-9feae286dac3",
+    "level_id": "3adf98a0-c163-47a0-8540-c8ccea308b8c",
+    "question_text": "What is an 'Articulating Point' in a graph?",
+    "option_a": "An edge that connects two nodes",
+    "option_b": "A vertex which, if removed, increases the number of connected components",
+    "option_c": "A node with zero degree",
+    "option_d": "A node in a cycle",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 35,
+    "explanation": "Removing an articulation point splits the graph into multiple pieces.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:49.963145"
+  },
+  {
+    "subject_name": "Algorithms (DAA)",
+    "order_index": 6,
+    "level_number": 2,
+    "id": "401b7460-baef-4099-a4a2-7f19ea88106d",
+    "level_id": "3adf98a0-c163-47a0-8540-c8ccea308b8c",
+    "question_text": "What is the time complexity of Breadth First Search (BFS) given adjacent list representation?",
+    "option_a": "O(V)",
+    "option_b": "O(V + E)",
+    "option_c": "O(E^2)",
+    "option_d": "O(V log V)",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 35,
+    "explanation": "Every vertex and every edge is explored exactly once.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:49.903379"
+  },
+  {
+    "subject_name": "Algorithms (DAA)",
+    "order_index": 6,
+    "level_number": 2,
+    "id": "52a06a0b-a567-4744-9799-a4be8ef69335",
+    "level_id": "3adf98a0-c163-47a0-8540-c8ccea308b8c",
+    "question_text": "Which of these is TRUE about NP-Hard problems?",
+    "option_a": "They are all in P",
+    "option_b": "They are at least as hard as the hardest problems in NP",
+    "option_c": "They always have a solution in polynomial time",
+    "option_d": "They must be in NP",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 30,
+    "explanation": "NP-Hard problems don't necessarily have to be in NP themselves, but every problem in NP reduces to them.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:49.895"
+  },
+  {
+    "subject_name": "Algorithms (DAA)",
+    "order_index": 6,
+    "level_number": 2,
+    "id": "59be3253-2546-4c7b-ace2-eae8cd331179",
+    "level_id": "3adf98a0-c163-47a0-8540-c8ccea308b8c",
+    "question_text": "What is 'Double Hashing' used for?",
+    "option_a": "Encrypting data twice",
+    "option_b": "Resolving collisions in open-addressing hash tables",
+    "option_c": "Making the hash table larger",
+    "option_d": "Sorting the keys",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 35,
+    "explanation": "It uses a second hash function to calculate the offset for probing.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:49.886932"
+  },
+  {
+    "subject_name": "Algorithms (DAA)",
+    "order_index": 6,
+    "level_number": 2,
+    "id": "5fb47c90-66d3-4ab2-a562-f7f71bebc89b",
+    "level_id": "3adf98a0-c163-47a0-8540-c8ccea308b8c",
+    "question_text": "Which algorithm finds the strongly connected components (SCCs) of a directed graph?",
+    "option_a": "Dijkstra's",
+    "option_b": "Tarjan's Algorithm",
+    "option_c": "Prim's",
+    "option_d": "Boruvka's",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 45,
+    "explanation": "Tarjan's and Kosaraju's are the two most common algorithms for finding SCCs.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:49.91667"
+  },
+  {
+    "subject_name": "Algorithms (DAA)",
+    "order_index": 6,
+    "level_number": 2,
+    "id": "6109249e-b3ad-4c61-806f-24d13c63dddd",
+    "level_id": "3adf98a0-c163-47a0-8540-c8ccea308b8c",
+    "question_text": "The 'Bottom-Up' approach to Dynamic Programming is also known as:",
+    "option_a": "Memoization",
+    "option_b": "Tabulation",
+    "option_c": "Recursion",
+    "option_d": "Greedy strategy",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 35,
+    "explanation": "Tabulation systematically fills a table from the smallest subproblems up to the target problem.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:49.942577"
+  },
+  {
+    "subject_name": "Algorithms (DAA)",
+    "order_index": 6,
+    "level_number": 2,
+    "id": "688dc504-dca3-4bf3-a887-2f650f0ebef8",
+    "level_id": "3adf98a0-c163-47a0-8540-c8ccea308b8c",
+    "question_text": "Which sorting algorithm is 'stable' by default?",
+    "option_a": "Quick Sort",
+    "option_b": "Merge Sort",
+    "option_c": "Heap Sort",
+    "option_d": "Selection Sort",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 30,
+    "explanation": "Merge sort preserves the relative order of elements with equal values.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:49.775104"
+  },
+  {
+    "subject_name": "Algorithms (DAA)",
+    "order_index": 6,
+    "level_number": 2,
+    "id": "69e1ffc7-bea2-459c-8620-0c6c210f8acb",
+    "level_id": "3adf98a0-c163-47a0-8540-c8ccea308b8c",
+    "question_text": "In Huffman Coding, which characters get the shortest bit representation?",
+    "option_a": "Characters encountered first",
+    "option_b": "Most frequent characters",
+    "option_c": "Least frequent characters",
+    "option_d": "Vowels",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 35,
+    "explanation": "Huffman coding is a prefix coding system that assigns shorter codes to higher-frequency symbols.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:49.907141"
+  },
+  {
+    "subject_name": "Algorithms (DAA)",
+    "order_index": 6,
+    "level_number": 2,
+    "id": "6b79c93c-44b8-4bae-b3f8-54ac57dc29e2",
+    "level_id": "3adf98a0-c163-47a0-8540-c8ccea308b8c",
+    "question_text": "What is the amortized time complexity of an 'append' operation in a dynamic array (like std::vector in C++)?",
+    "option_a": "O(n)",
+    "option_b": "O(1)",
+    "option_c": "O(log n)",
+    "option_d": "O(n log n)",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 35,
+    "explanation": "Although some appends take O(n) due to resizing, the total work for n appends is O(n), so each is O(1) on average.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:49.851908"
+  },
+  {
+    "subject_name": "Algorithms (DAA)",
+    "order_index": 6,
+    "level_number": 2,
+    "id": "78cd8bcc-2221-4795-8a05-448f2d5cba44",
+    "level_id": "3adf98a0-c163-47a0-8540-c8ccea308b8c",
+    "question_text": "Which of these sorting algorithms is NOT a comparison-based sort?",
+    "option_a": "Radix Sort",
+    "option_b": "Quick Sort",
+    "option_c": "Merge Sort",
+    "option_d": "Heap Sort",
+    "correct_options": [
+      "A"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 40,
+    "explanation": "Radix sort sorts numbers digit by digit and doesn't directly compare elements as wholes.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:49.871173"
+  },
+  {
+    "subject_name": "Algorithms (DAA)",
+    "order_index": 6,
+    "level_number": 2,
+    "id": "79ed80d8-46bd-4bb3-a0f5-f90b87eb5f54",
+    "level_id": "3adf98a0-c163-47a0-8540-c8ccea308b8c",
+    "question_text": "What is the height of a Red-Black tree with n nodes?",
+    "option_a": "O(n)",
+    "option_b": "O(log n)",
+    "option_c": "O(sqrt(n))",
+    "option_d": "O(n log n)",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 40,
+    "explanation": "Red-Black trees are self-balancing binary search trees that guarantee logarithmic height.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:49.890864"
+  },
+  {
+    "subject_name": "Algorithms (DAA)",
+    "order_index": 6,
+    "level_number": 2,
+    "id": "80d32083-3c02-4f7e-8965-25ee073a8254",
+    "level_id": "3adf98a0-c163-47a0-8540-c8ccea308b8c",
+    "question_text": "Computing F(10) recursively caches every Fibonacci state from F(0) to F(10). How many distinct states are stored?",
+    "option_a": "10",
+    "option_b": "55",
+    "option_c": "89",
+    "option_d": "11",
+    "correct_options": [
+      "D"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 45,
+    "explanation": "The inclusive index range has eleven elements.",
+    "source": "original",
+    "created_at": "2026-05-27T10:21:49.803772"
+  },
+  {
+    "subject_name": "Algorithms (DAA)",
+    "order_index": 6,
+    "level_number": 2,
+    "id": "8a9c5893-e9a0-400c-8103-bf15a1aa73f7",
+    "level_id": "3adf98a0-c163-47a0-8540-c8ccea308b8c",
+    "question_text": "In a max-heap stored in an array, if a node is at index 'i', where is its left child located?",
+    "option_a": "i + 1",
+    "option_b": "2i",
+    "option_c": "2i + 1",
+    "option_d": "i/2",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 30,
+    "explanation": "Assuming 1-based indexing, the left child is at 2i. (For 0-based indexing, it is 2i + 1).",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:49.937411"
+  },
+  {
+    "subject_name": "Algorithms (DAA)",
+    "order_index": 6,
+    "level_number": 2,
+    "id": "8b9335f3-2d4d-4dd3-a67b-04e756d86fe7",
+    "level_id": "3adf98a0-c163-47a0-8540-c8ccea308b8c",
+    "question_text": "Which search strategy does Backtracking typically follow?",
+    "option_a": "Breadth-First Search",
+    "option_b": "Depth-First Search",
+    "option_c": "Best-First Search",
+    "option_d": "Random Search",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 35,
+    "explanation": "Backtracking explores paths deeply and retreats (backtracks) when it hits a dead end, which is DFS-like.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:49.798152"
+  },
+  {
+    "subject_name": "Algorithms (DAA)",
+    "order_index": 6,
+    "level_number": 2,
+    "id": "8e321240-2750-4033-aff5-fc4b6a11f1f6",
+    "level_id": "3adf98a0-c163-47a0-8540-c8ccea308b8c",
+    "question_text": "Which sorting algorithm is commonly used in practice as it is often faster than other O(n log n) sorting algorithms due to its low constant factors?",
+    "option_a": "Merge Sort",
+    "option_b": "Quick Sort",
+    "option_c": "Selection Sort",
+    "option_d": "Insertion Sort",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 35,
+    "explanation": "Quick Sort is typically very fast and is used as the default sort (often as Introsort) in many libraries.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:49.96655"
+  },
+  {
+    "subject_name": "Algorithms (DAA)",
+    "order_index": 6,
+    "level_number": 2,
+    "id": "8f8582e1-5d29-433d-9335-bd17087a00a2",
+    "level_id": "3adf98a0-c163-47a0-8540-c8ccea308b8c",
+    "question_text": "How many comparisons are made in Binary Search in the worst case for an array of size 1024?",
+    "option_a": "10",
+    "option_b": "11",
+    "option_c": "1024",
+    "option_d": "512",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 30,
+    "explanation": "log2(1024) = 10; including the final check, it's approximately 11 comparisons.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:49.986603"
+  },
+  {
+    "subject_name": "Algorithms (DAA)",
+    "order_index": 6,
+    "level_number": 2,
+    "id": "928dfbb7-178c-4736-8cab-889090398923",
+    "level_id": "3adf98a0-c163-47a0-8540-c8ccea308b8c",
+    "question_text": "Which algorithm is used to find all-pairs shortest paths in a weighted graph?",
+    "option_a": "Dijkstra's Algorithm",
+    "option_b": "Bellman-Ford Algorithm",
+    "option_c": "Floyd-Warshall Algorithm",
+    "option_d": "Prim's Algorithm",
+    "correct_options": [
+      "C"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 35,
+    "explanation": "Floyd-Warshall is a dynamic programming algorithm with O(V^3) complexity.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:49.86348"
+  },
+  {
+    "subject_name": "Algorithms (DAA)",
+    "order_index": 6,
+    "level_number": 2,
+    "id": "a12492d1-5058-4c91-b2e1-273ac7ea553f",
+    "level_id": "3adf98a0-c163-47a0-8540-c8ccea308b8c",
+    "question_text": "Which traversal of a Binary Search Tree (BST) visits nodes in ascending order?",
+    "option_a": "Pre-order",
+    "option_b": "In-order",
+    "option_c": "Post-order",
+    "option_d": "Level-order",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 30,
+    "explanation": "In-order traversal (Left, Root, Right) naturally sorts a BST.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:50.006178"
+  },
+  {
+    "subject_name": "Algorithms (DAA)",
+    "order_index": 6,
+    "level_number": 2,
+    "id": "a33c9c80-b602-46ee-9f6c-ccb06d07dbdb",
+    "level_id": "3adf98a0-c163-47a0-8540-c8ccea308b8c",
+    "question_text": "Which of the following problems can be solved optimally using a Greedy approach?",
+    "option_a": "0/1 Knapsack Problem",
+    "option_b": "Fractional Knapsack Problem",
+    "option_c": "Longest Common Subsequence",
+    "option_d": "Matrix Chain Multiplication",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 40,
+    "explanation": "Fractional Knapsack can be solved greedily by taking items with the highest value-to-weight ratio first.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:49.780557"
+  },
+  {
+    "subject_name": "Algorithms (DAA)",
+    "order_index": 6,
+    "level_number": 2,
+    "id": "ab3f4fe0-39ff-45b6-a971-67b62b660d64",
+    "level_id": "3adf98a0-c163-47a0-8540-c8ccea308b8c",
+    "question_text": "Branch and Bound is commonly used for what type of problems?",
+    "option_a": "Linear search",
+    "option_b": "Combinatorial optimization (e.g., TSP)",
+    "option_c": "Simple sorting",
+    "option_d": "Calculating square roots",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 45,
+    "explanation": "It systematically explores branches of a search space and prunes them using bounds.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:49.899412"
+  },
+  {
+    "subject_name": "Algorithms (DAA)",
+    "order_index": 6,
+    "level_number": 2,
+    "id": "b0701602-9fe9-4f70-8080-42541f1001ef",
+    "level_id": "3adf98a0-c163-47a0-8540-c8ccea308b8c",
+    "question_text": "What is the time complexity of Dijkstra's algorithm using a simple binary heap?",
+    "option_a": "O(V^2)",
+    "option_b": "O(E log V)",
+    "option_c": "O(V + E)",
+    "option_d": "O(E log E)",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 35,
+    "explanation": "With a priority queue (binary heap), each edge can trigger an update taking O(log V) time.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:49.808509"
+  },
+  {
+    "subject_name": "Algorithms (DAA)",
+    "order_index": 6,
+    "level_number": 2,
+    "id": "b53186cb-e0a0-4cb7-b16d-b0e4c04173f3",
+    "level_id": "3adf98a0-c163-47a0-8540-c8ccea308b8c",
+    "question_text": "What is the time complexity of the Matrix Chain Multiplication problem solved via DP?",
+    "option_a": "O(n^2)",
+    "option_b": "O(n^3)",
+    "option_c": "O(2^n)",
+    "option_d": "O(n log n)",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 45,
+    "explanation": "Calculating the minimum number of scalar multiplications for n matrices takes O(n^3) time.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:49.874454"
+  },
+  {
+    "subject_name": "Algorithms (DAA)",
+    "order_index": 6,
+    "level_number": 2,
+    "id": "b7e7ebca-5152-4f22-8e04-8e0512c15943",
+    "level_id": "3adf98a0-c163-47a0-8540-c8ccea308b8c",
+    "question_text": "Which sorting algorithm's average time complexity is O(n + k), where k is the range of input?",
+    "option_a": "Merge Sort",
+    "option_b": "Counting Sort",
+    "option_c": "Quick Sort",
+    "option_d": "Selection Sort",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 35,
+    "explanation": "Counting sort is extremely fast if the range of values is small.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:49.954921"
+  },
+  {
+    "subject_name": "Algorithms (DAA)",
+    "order_index": 6,
+    "level_number": 2,
+    "id": "bbb7e691-207e-4c10-8a30-2347f52f1783",
+    "level_id": "3adf98a0-c163-47a0-8540-c8ccea308b8c",
+    "question_text": "What is the time complexity of adding an element into a Heap of size n?",
+    "option_a": "O(1)",
+    "option_b": "O(log n)",
+    "option_c": "O(n)",
+    "option_d": "O(n log n)",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 30,
+    "explanation": "The element is added at the end and then 'bubbled up' (heapiy up), which takes time proportional to the height.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:49.951314"
+  },
+  {
+    "subject_name": "Algorithms (DAA)",
+    "order_index": 6,
+    "level_number": 2,
+    "id": "bfc214d5-ee9d-4a9f-a3e6-12624769f1ee",
+    "level_id": "3adf98a0-c163-47a0-8540-c8ccea308b8c",
+    "question_text": "Prim's algorithm starts from:",
+    "option_a": "The shortest edge in the entire graph",
+    "option_b": "Any starting vertex (root)",
+    "option_c": "The destination vertex",
+    "option_d": "A random edge",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 35,
+    "explanation": "Prim's grows the MST from a single starting node by picking the nearest neighbor.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:49.978559"
+  },
+  {
+    "subject_name": "Algorithms (DAA)",
+    "order_index": 6,
+    "level_number": 2,
+    "id": "c33c0884-2e55-4753-a924-8238ba10bd0a",
+    "level_id": "3adf98a0-c163-47a0-8540-c8ccea308b8c",
+    "question_text": "In Huffman coding, what type of tree is used to represent the codes?",
+    "option_a": "Binary Search Tree",
+    "option_b": "Binary Tree where characters are leaf nodes",
+    "option_c": "AVL Tree",
+    "option_d": "Heap",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 40,
+    "explanation": "Huffman coding uses a binary tree where frequently occurring characters stay closer to the root for shorter codes.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:49.847693"
+  },
+  {
+    "subject_name": "Algorithms (DAA)",
+    "order_index": 6,
+    "level_number": 2,
+    "id": "d8dcb4d1-4fae-43b8-8809-290e79095f24",
+    "level_id": "3adf98a0-c163-47a0-8540-c8ccea308b8c",
+    "question_text": "What is the time complexity to build a Max-Heap from an unsorted array of size n?",
+    "option_a": "O(n log n)",
+    "option_b": "O(n)",
+    "option_c": "O(1)",
+    "option_d": "O(log n)",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 30,
+    "explanation": "Although it seems like O(n log n), the mathematical evaluation of build-heap results in linear time complexity O(n).",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:49.790871"
+  },
+  {
+    "subject_name": "Algorithms (DAA)",
+    "order_index": 6,
+    "level_number": 2,
+    "id": "d8e75e5d-2eed-4479-b586-b96849bf59b9",
+    "level_id": "3adf98a0-c163-47a0-8540-c8ccea308b8c",
+    "question_text": "What is the time complexity of the most efficient algorithm to check if a number is prime (probabilistic)?",
+    "option_a": "O(n)",
+    "option_b": "O(k log^3 n)",
+    "option_c": "O(sqrt(n))",
+    "option_d": "O(n^2)",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 35,
+    "explanation": "The Miller-Rabin primality test is very efficient and runs in polynomial time relative to number of bits.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:49.998281"
+  },
+  {
+    "subject_name": "Algorithms (DAA)",
+    "order_index": 6,
+    "level_number": 2,
+    "id": "e3182f49-6601-40fe-861e-f39f1ec0ffc8",
+    "level_id": "3adf98a0-c163-47a0-8540-c8ccea308b8c",
+    "question_text": "What is the complexity of finding the Median of an unsorted array using the 'Median-of-Medians' algorithm?",
+    "option_a": "O(n log n)",
+    "option_b": "O(n)",
+    "option_c": "O(n^2)",
+    "option_d": "O(log n)",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 40,
+    "explanation": "It is a deterministic selection algorithm that finds the kth smallest element in linear time.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:49.910876"
+  },
+  {
+    "subject_name": "Algorithms (DAA)",
+    "order_index": 6,
+    "level_number": 2,
+    "id": "e3c9995c-34bb-45de-ac88-3e10863ddc9b",
+    "level_id": "3adf98a0-c163-47a0-8540-c8ccea308b8c",
+    "question_text": "Which property allows Dijkstra's algorithm to work?",
+    "option_a": "Optimal Substructure",
+    "option_b": "Overlapping Subproblems",
+    "option_c": "Greedy Choice Property",
+    "option_d": "None of the above",
+    "correct_options": [
+      "C"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 40,
+    "explanation": "Dijkstra's is a greedy algorithm that assumes locally optimal choices lead to globally optimal shortest paths.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:49.882085"
+  },
+  {
+    "subject_name": "Algorithms (DAA)",
+    "order_index": 6,
+    "level_number": 2,
+    "id": "e3fab5e4-be2f-4346-9570-0717e1606828",
+    "level_id": "3adf98a0-c163-47a0-8540-c8ccea308b8c",
+    "question_text": "The class 'P' in computational complexity refers to problems that can be solved in:",
+    "option_a": "Parallel time",
+    "option_b": "Polynomial time",
+    "option_c": "Probabilistic time",
+    "option_d": "Prime time",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 40,
+    "explanation": "P stands for Polynomial time solvable on a deterministic Turing machine.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:49.813222"
+  },
+  {
+    "subject_name": "Algorithms (DAA)",
+    "order_index": 6,
+    "level_number": 2,
+    "id": "e431f935-1e08-43ff-bfd1-7b89898723ca",
+    "level_id": "3adf98a0-c163-47a0-8540-c8ccea308b8c",
+    "question_text": "If f(n) = O(g(n)) and h(n) = O(i(n)), then f(n) * h(n) is:",
+    "option_a": "O(g(n) + i(n))",
+    "option_b": "O(g(n) * i(n))",
+    "option_c": "O(g(n))",
+    "option_d": "O(1)",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 30,
+    "explanation": "Standard property of asymptotic notations: complexities multiply when the operations multiply.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:50.009752"
+  },
+  {
+    "subject_name": "Algorithms (DAA)",
+    "order_index": 6,
+    "level_number": 2,
+    "id": "e5c2ddc8-bbbf-4699-98ed-ab5cde4a18d1",
+    "level_id": "3adf98a0-c163-47a0-8540-c8ccea308b8c",
+    "question_text": "What is the lower bound for comparison-based sorting algorithms?",
+    "option_a": "O(n)",
+    "option_b": "O(n log n)",
+    "option_c": "O(log n)",
+    "option_d": "O(n^2)",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 55,
+    "explanation": "It has been mathematically proven that any comparison sort requires Ω(n log n) operations.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:49.982469"
+  },
+  {
+    "subject_name": "Algorithms (DAA)",
+    "order_index": 6,
+    "level_number": 2,
+    "id": "ea9f5fa9-1a63-4d7b-8fdb-057ac521b4ca",
+    "level_id": "3adf98a0-c163-47a0-8540-c8ccea308b8c",
+    "question_text": "In backtracking, 'Pruning' refers to:",
+    "option_a": "Deleting the code",
+    "option_b": "Removing branches from the search space that are known not to contain a solution",
+    "option_c": "Sorting the input",
+    "option_d": "Adding more nodes",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 35,
+    "explanation": "Pruning increases efficiency by skipping unnecessary computations.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:49.994408"
+  },
+  {
+    "subject_name": "Algorithms (DAA)",
+    "order_index": 6,
+    "level_number": 2,
+    "id": "f46f34eb-547d-45e0-8b47-a8a513fb5809",
+    "level_id": "3adf98a0-c163-47a0-8540-c8ccea308b8c",
+    "question_text": "What is the time complexity of Kruskal's algorithm using the Union-Find data structure with path compression?",
+    "option_a": "O(E log V)",
+    "option_b": "O(V^2)",
+    "option_c": "O(E log E)",
+    "option_d": "O(V + E)",
+    "correct_options": [
+      "C"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 30,
+    "explanation": "The bottleneck is sorting the edges, which takes O(E log E) or O(E log V) time.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:49.866998"
+  },
+  {
+    "subject_name": "Algorithms (DAA)",
+    "order_index": 6,
+    "level_number": 2,
+    "id": "f75ecd7f-28b8-433b-9f55-4331d133903d",
+    "level_id": "3adf98a0-c163-47a0-8540-c8ccea308b8c",
+    "question_text": "If a problem is 'NP-Complete', what does it mean?",
+    "option_a": "It cannot be solved",
+    "option_b": "It is in NP and every problem in NP can be reduced to it in polynomial time",
+    "option_c": "It is solvable in constant time",
+    "option_d": "It has no solution",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 50,
+    "explanation": "NP-complete problems are the hardest problems in NP; if any one of them is solved in P, then P = NP.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:49.823537"
+  }
+]

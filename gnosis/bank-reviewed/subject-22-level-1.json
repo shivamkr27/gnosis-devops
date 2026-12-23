@@ -1,0 +1,1004 @@
+[
+  {
+    "subject_name": "Software Engineering",
+    "order_index": 22,
+    "level_number": 1,
+    "id": "10becee5-7fd0-45c6-9c8c-59f462e6b1f1",
+    "level_id": "24b8b234-9f3c-466f-9f20-2cbca8800db1",
+    "question_text": "What is the primary focus of the Spiral Model in each cycle?",
+    "option_a": "Speed of delivery",
+    "option_b": "Risk Analysis",
+    "option_c": "Documentation size",
+    "option_d": "Marketing",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 30,
+    "explanation": "The Spiral model is a risk-driven process model that combines elements of design and prototyping-in-stages.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:26.437459"
+  },
+  {
+    "subject_name": "Software Engineering",
+    "order_index": 22,
+    "level_number": 1,
+    "id": "14187196-02b9-4151-b013-bdc9deac1453",
+    "level_id": "24b8b234-9f3c-466f-9f20-2cbca8800db1",
+    "question_text": "In the V-Model, what is mapped against the 'Requirement Analysis' phase?",
+    "option_a": "Unit Testing",
+    "option_b": "User Acceptance Testing (UAT)",
+    "option_c": "Integration Testing",
+    "option_d": "Code Review",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 35,
+    "explanation": "The V-model links development phases to their corresponding testing phases.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:03.367951"
+  },
+  {
+    "subject_name": "Software Engineering",
+    "order_index": 22,
+    "level_number": 1,
+    "id": "174a60fa-bcbe-4203-8a3b-119867c1a3a5",
+    "level_id": "24b8b234-9f3c-466f-9f20-2cbca8800db1",
+    "question_text": "In modular design, what is 'Coupling'?",
+    "option_a": "The measure of internal strength inside a module",
+    "option_b": "The measure of interdependence between software modules",
+    "option_c": "The process of joining two programmers",
+    "option_d": "The length of the module",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 35,
+    "explanation": "Low coupling is desirable as it makes modules easier to change independently.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:26.475462"
+  },
+  {
+    "subject_name": "Software Engineering",
+    "order_index": 22,
+    "level_number": 1,
+    "id": "1cb6dfef-75b7-44e9-83d7-4911b6aa13e6",
+    "level_id": "24b8b234-9f3c-466f-9f20-2cbca8800db1",
+    "question_text": "What is the main benefit of modularity in software?",
+    "option_a": "Increases execution speed",
+    "option_b": "Makes the system easier to understand, develop, and maintain",
+    "option_c": "Reduces the number of lines of code",
+    "option_d": "Removes the need for testing",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 25,
+    "explanation": "Dividing a system into modules reduces complexity by creating smaller, more manageable units.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:03.364633"
+  },
+  {
+    "subject_name": "Software Engineering",
+    "order_index": 22,
+    "level_number": 1,
+    "id": "1f69ff5f-b149-4256-8ca7-365086c405f4",
+    "level_id": "24b8b234-9f3c-466f-9f20-2cbca8800db1",
+    "question_text": "What is the 'Full form' of SDD?",
+    "option_a": "Software Deployment Document",
+    "option_b": "Software Design Description",
+    "option_c": "System Data Diagram",
+    "option_d": "Software Development Details",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 40,
+    "explanation": "The SDD describes how the software system will be structured to satisfy requirements.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:03.455588"
+  },
+  {
+    "subject_name": "Software Engineering",
+    "order_index": 22,
+    "level_number": 1,
+    "id": "28928958-1671-4688-8b12-a77761cb6943",
+    "level_id": "24b8b234-9f3c-466f-9f20-2cbca8800db1",
+    "question_text": "What is the difference between QA (Quality Assurance) and QC (Quality Control)?",
+    "option_a": "There is no difference",
+    "option_b": "QA is process-oriented (preventing defects); QC is product-oriented (identifying defects)",
+    "option_c": "QA is done by clients; QC is done by developers",
+    "option_d": "QA is automated; QC is manual",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 40,
+    "explanation": "QA focuses on the process of building the product, while QC focuses on the final product.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:03.381361"
+  },
+  {
+    "subject_name": "Software Engineering",
+    "order_index": 22,
+    "level_number": 1,
+    "id": "28c81ddd-1d1e-4dd5-a8f0-9e62c9963520",
+    "level_id": "24b8b234-9f3c-466f-9f20-2cbca8800db1",
+    "question_text": "What does a bubble (circle) represent in a Data Flow Diagram (DFD)?",
+    "option_a": "Data store",
+    "option_b": "Process or Transformation",
+    "option_c": "External Entity",
+    "option_d": "Data Flow",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 30,
+    "explanation": "Circles represent functions or processes that transform input data into output.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:26.478713"
+  },
+  {
+    "subject_name": "Software Engineering",
+    "order_index": 22,
+    "level_number": 1,
+    "id": "2d5c9cb0-2a92-487b-983b-07e3c99c4d5a",
+    "level_id": "24b8b234-9f3c-466f-9f20-2cbca8800db1",
+    "question_text": "In top-down integration testing, what are 'Stubs'?",
+    "option_a": "Real modules",
+    "option_b": "Temporary dummy modules that simulate the behavior of lower-level components",
+    "option_c": "Broken pieces of code",
+    "option_d": "Test reports",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 35,
+    "explanation": "Stubs allow testing the high-level logic before low-level parts are ready.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:03.494767"
+  },
+  {
+    "subject_name": "Software Engineering",
+    "order_index": 22,
+    "level_number": 1,
+    "id": "30e8d611-2897-4b14-88d8-5342cbf46f64",
+    "level_id": "24b8b234-9f3c-466f-9f20-2cbca8800db1",
+    "question_text": "Which model is best suited for large, expensive, and complicated projects with high risk?",
+    "option_a": "Waterfall",
+    "option_b": "Spiral",
+    "option_c": "Prototyping",
+    "option_d": "Build and Fix",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 30,
+    "explanation": "The Spiral model's heavy focus on risk analysis makes it ideal for complex projects.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:03.377835"
+  },
+  {
+    "subject_name": "Software Engineering",
+    "order_index": 22,
+    "level_number": 1,
+    "id": "3139cfe4-ad34-4cfd-a23d-1de2c3292dd9",
+    "level_id": "24b8b234-9f3c-466f-9f20-2cbca8800db1",
+    "question_text": "What is the 'Waterfall' model's main weakness?",
+    "option_a": "It's too fast",
+    "option_b": "Difficult to accommodate changes late in the project",
+    "option_c": "Requires no documentation",
+    "option_d": "Only for small teams",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "easy",
+    "timer_seconds": 20,
+    "explanation": "Because it's linear, returning to a previous stage is very costly.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:03.502462"
+  },
+  {
+    "subject_name": "Software Engineering",
+    "order_index": 22,
+    "level_number": 1,
+    "id": "382861c9-3439-45b4-8022-a7a44d022fe6",
+    "level_id": "24b8b234-9f3c-466f-9f20-2cbca8800db1",
+    "question_text": "What is 'Beta Testing'?",
+    "option_a": "Testing done by internal employees",
+    "option_b": "Testing done by a select group of actual users in a 'real-world' environment",
+    "option_c": "Testing for performance only",
+    "option_d": "A second round of unit testing",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 30,
+    "explanation": "Beta testing gather feedback from real users before official release.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:03.485237"
+  },
+  {
+    "subject_name": "Software Engineering",
+    "order_index": 22,
+    "level_number": 1,
+    "id": "3cb89a92-e855-45aa-ac2d-a63176187f93",
+    "level_id": "24b8b234-9f3c-466f-9f20-2cbca8800db1",
+    "question_text": "Which SDLC model is characterized by a linear, sequential flow of phases?",
+    "option_a": "Agile",
+    "option_b": "Waterfall",
+    "option_c": "Spiral",
+    "option_d": "Scrum",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "easy",
+    "timer_seconds": 20,
+    "explanation": "In Waterfall, each phase must be completed before the next one begins (Reqs -> Design -> Implementation -> Test).",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:26.430118"
+  },
+  {
+    "subject_name": "Software Engineering",
+    "order_index": 22,
+    "level_number": 1,
+    "id": "3f5b38d1-8955-49dc-93c4-882e41a42d37",
+    "level_id": "24b8b234-9f3c-466f-9f20-2cbca8800db1",
+    "question_text": "What is 'Regression Testing'?",
+    "option_a": "Testing a new feature",
+    "option_b": "Re-running functional and non-functional tests to ensure that previously developed and tested software still performs after a change",
+    "option_c": "Testing the software with random inputs",
+    "option_d": "Testing the hardware compatibility",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 35,
+    "explanation": "It ensures that 'bug fixes' or 'updates' don't break existing functionality.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:03.385012"
+  },
+  {
+    "subject_name": "Software Engineering",
+    "order_index": 22,
+    "level_number": 1,
+    "id": "42f235db-666e-47b8-88ef-61bd596fa672",
+    "level_id": "24b8b234-9f3c-466f-9f20-2cbca8800db1",
+    "question_text": "In Scrum, what is the 'Sprint'?",
+    "option_a": "A meeting to discuss bugs",
+    "option_b": "A fixed-time period (typically 2-4 weeks) in which a specific set of work is completed",
+    "option_c": "A person who writes code very fast",
+    "option_d": "A document describing all features",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 25,
+    "explanation": "The Sprint is the heart of Scrum, focusing the team on delivering a 'done' increment of the product.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:26.43386"
+  },
+  {
+    "subject_name": "Software Engineering",
+    "order_index": 22,
+    "level_number": 1,
+    "id": "43eeeac0-0414-4c9e-b3e2-f6644319a69b",
+    "level_id": "24b8b234-9f3c-466f-9f20-2cbca8800db1",
+    "question_text": "What does MTBF stand for?",
+    "option_a": "Mean Time Between Failures",
+    "option_b": "Maximum Time Before Fix",
+    "option_c": "Maintainability Testing Base Frequency",
+    "option_d": "Measured Total Bug Factor",
+    "correct_options": [
+      "A"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 40,
+    "explanation": "MTBF is a statistical measure of how reliable a system is.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:03.489973"
+  },
+  {
+    "subject_name": "Software Engineering",
+    "order_index": 22,
+    "level_number": 1,
+    "id": "459b21ea-836d-4a45-ab72-d8f162ace4bf",
+    "level_id": "24b8b234-9f3c-466f-9f20-2cbca8800db1",
+    "question_text": "What is 'White Box Testing'?",
+    "option_a": "Testing the UI colors",
+    "option_b": "Testing with knowledge of the internal logic and code structure",
+    "option_c": "Testing done by users",
+    "option_d": "Testing with empty files",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 30,
+    "explanation": "White box testing (or clear box) involves checking the code paths and internal logic.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:03.396311"
+  },
+  {
+    "subject_name": "Software Engineering",
+    "order_index": 22,
+    "level_number": 1,
+    "id": "51336be8-59dd-4fc5-a283-d843c16a6550",
+    "level_id": "24b8b234-9f3c-466f-9f20-2cbca8800db1",
+    "question_text": "What is the difference between Verification and Validation?",
+    "option_a": "There is no difference",
+    "option_b": "Verification is 'Are we building the product right?'; Validation is 'Are we building the right product?'",
+    "option_c": "Verification is automated; Validation is manual",
+    "option_d": "Verification happens at the end; Validation happens at the start",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 35,
+    "explanation": "Verification ensures the product matches designs/specs. Validation ensures it meets user needs.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:03.357076"
+  },
+  {
+    "subject_name": "Software Engineering",
+    "order_index": 22,
+    "level_number": 1,
+    "id": "53f6bb62-a6c2-4ce6-bed9-8565ece1a25f",
+    "level_id": "24b8b234-9f3c-466f-9f20-2cbca8800db1",
+    "question_text": "What does UML stand for?",
+    "option_a": "Universal Model Language",
+    "option_b": "Unified Modeling Language",
+    "option_c": "Unit Management Level",
+    "option_d": "User Map Logic",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "easy",
+    "timer_seconds": 20,
+    "explanation": "UML is a standardized way to visualize system architecture and design.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:03.428513"
+  },
+  {
+    "subject_name": "Software Engineering",
+    "order_index": 22,
+    "level_number": 1,
+    "id": "585a734f-1219-4bfc-8828-cc4e30c849d2",
+    "level_id": "24b8b234-9f3c-466f-9f20-2cbca8800db1",
+    "question_text": "Which of these are typical phases in a software development lifecycle?",
+    "option_a": "Requirement Gathering",
+    "option_b": "Deployment",
+    "option_c": "Hardware Manufacturing",
+    "option_d": "Maintenance",
+    "correct_options": [
+      "A",
+      "B",
+      "D"
+    ],
+    "question_type": "multi_correct",
+    "timer_seconds": 35,
+    "explanation": "Requirements, Analysis, Design, Implementation, Testing, Deployment, and Maintenance are standard SDLC phases.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:26.443912"
+  },
+  {
+    "subject_name": "Software Engineering",
+    "order_index": 22,
+    "level_number": 1,
+    "id": "5985c2d4-bfdb-4e31-b038-059c2aed8e05",
+    "level_id": "24b8b234-9f3c-466f-9f20-2cbca8800db1",
+    "question_text": "What is the purpose of the Daily Stand-up meeting?",
+    "option_a": "To report progress to management",
+    "option_b": "To synchronize activities and identify blockers",
+    "option_c": "To perform code reviews",
+    "option_d": "To plan the next sprint",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 25,
+    "explanation": "It's a short synchronization meeting for the development team.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:03.353655"
+  },
+  {
+    "subject_name": "Software Engineering",
+    "order_index": 22,
+    "level_number": 1,
+    "id": "64055707-570b-401b-a425-5db13ad09a7b",
+    "level_id": "24b8b234-9f3c-466f-9f20-2cbca8800db1",
+    "question_text": "What is 'Alpha Testing'?",
+    "option_a": "Testing in a real environment",
+    "option_b": "Testing by the internal development team inside the organization",
+    "option_c": "Testing on mobile devices",
+    "option_d": "The first test ever done",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 30,
+    "explanation": "Alpha testing is 'internal' acceptance testing.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:03.480708"
+  },
+  {
+    "subject_name": "Software Engineering",
+    "order_index": 22,
+    "level_number": 1,
+    "id": "64578788-41b1-43fd-be22-e2e964685119",
+    "level_id": "24b8b234-9f3c-466f-9f20-2cbca8800db1",
+    "question_text": "What is 'Scope Creep'?",
+    "option_a": "When the project finishes early",
+    "option_b": "The uncontrolled growth or continuous change in a project's scope",
+    "option_c": "A type of software bug",
+    "option_d": "Moving the project to a new server",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 40,
+    "explanation": "Scope creep typically happens when requirements are not clearly defined or managed.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:03.399976"
+  },
+  {
+    "subject_name": "Software Engineering",
+    "order_index": 22,
+    "level_number": 1,
+    "id": "65fa5528-e51b-40ee-8621-de00f7ba8c01",
+    "level_id": "24b8b234-9f3c-466f-9f20-2cbca8800db1",
+    "question_text": "What is the primary goal of software testing?",
+    "option_a": "To fix all bugs",
+    "option_b": "To find bugs and ensure quality",
+    "option_c": "To write documentation",
+    "option_d": "To sell the software",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "easy",
+    "timer_seconds": 20,
+    "explanation": "Testing aims to uncover defects and verify that requirements are met.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:26.447487"
+  },
+  {
+    "subject_name": "Software Engineering",
+    "order_index": 22,
+    "level_number": 1,
+    "id": "6b64dded-32fe-4981-9eea-f8493979ac7d",
+    "level_id": "24b8b234-9f3c-466f-9f20-2cbca8800db1",
+    "question_text": "Which chart is commonly used to show project schedules and task durations?",
+    "option_a": "Pie Chart",
+    "option_b": "Gantt Chart",
+    "option_c": "Scatter Plot",
+    "option_d": "Flowchart",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 30,
+    "explanation": "Gantt charts visualize the start and finish dates of the terminal elements and summary elements of a project.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:03.36084"
+  },
+  {
+    "subject_name": "Software Engineering",
+    "order_index": 22,
+    "level_number": 1,
+    "id": "75b633a6-0b92-4ab0-a7d0-08d1a1456784",
+    "level_id": "24b8b234-9f3c-466f-9f20-2cbca8800db1",
+    "question_text": "What is 'Software'?",
+    "option_a": "The physical parts of a computer",
+    "option_b": "A collection of programs, documentation, and configuration data",
+    "option_c": "The internet",
+    "option_d": "A type of hardware",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "easy",
+    "timer_seconds": 20,
+    "explanation": "Software is more than just code; it includes everything that makes the code usable.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:03.443566"
+  },
+  {
+    "subject_name": "Software Engineering",
+    "order_index": 22,
+    "level_number": 1,
+    "id": "7fd01a79-d1d1-4fa4-9d57-f4ccb8147a0f",
+    "level_id": "24b8b234-9f3c-466f-9f20-2cbca8800db1",
+    "question_text": "What is a 'User Story'?",
+    "option_a": "A bug report",
+    "option_b": "An informal, natural language description of one or more features from an end-user perspective",
+    "option_c": "A biography of the founder",
+    "option_d": "A training manual",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 25,
+    "explanation": "User stories are a primary way requirements are captured in Agile.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:03.371313"
+  },
+  {
+    "subject_name": "Software Engineering",
+    "order_index": 22,
+    "level_number": 1,
+    "id": "85920909-863a-482d-9fd4-4a98215d6926",
+    "level_id": "24b8b234-9f3c-466f-9f20-2cbca8800db1",
+    "question_text": "What is the difference between Functional and Non-functional requirements?",
+    "option_a": "Functional requirements are for users, non-functional are for machines",
+    "option_b": "Functional defines 'what' the system does; Non-functional defines 'how' the system performs (quality attributes)",
+    "option_c": "Functional requirements are code; non-functional are tests",
+    "option_d": "There is no difference",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 35,
+    "explanation": "Functional: 'User can login'. Non-functional: 'Response time must be < 1s'.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:26.440602"
+  },
+  {
+    "subject_name": "Software Engineering",
+    "order_index": 22,
+    "level_number": 1,
+    "id": "8645d52a-83fe-47d5-a0de-c646f7a6aeb7",
+    "level_id": "24b8b234-9f3c-466f-9f20-2cbca8800db1",
+    "question_text": "What is the 'Critical Path' in a project schedule?",
+    "option_a": "The easiest way to finish",
+    "option_b": "The sequence of tasks that determines the shortest time possible to complete the project",
+    "option_c": "A list of dangerous bugs",
+    "option_d": "The path to the server",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "tricky",
+    "timer_seconds": 40,
+    "explanation": "Any delay in the critical path tasks results in a delay of the entire project.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:03.467406"
+  },
+  {
+    "subject_name": "Software Engineering",
+    "order_index": 22,
+    "level_number": 1,
+    "id": "898715cc-2316-4ea2-b8e4-6c5d2dfc07b5",
+    "level_id": "24b8b234-9f3c-466f-9f20-2cbca8800db1",
+    "question_text": "What is 'Refactoring' in software development?",
+    "option_a": "Adding new features",
+    "option_b": "Restructuring existing code without changing its external behavior",
+    "option_c": "Deleting the entire project",
+    "option_d": "Writing the documentation",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 30,
+    "explanation": "Refactoring improves code readability, maintainability, and complexity.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:03.420473"
+  },
+  {
+    "subject_name": "Software Engineering",
+    "order_index": 22,
+    "level_number": 1,
+    "id": "89c96bca-26ec-484b-b3d1-b15793c92110",
+    "level_id": "24b8b234-9f3c-466f-9f20-2cbca8800db1",
+    "question_text": "Which type of maintenance is performed to update software to work in a new environment (e.g., new OS)?",
+    "option_a": "Corrective",
+    "option_b": "Adaptive",
+    "option_c": "Perfective",
+    "option_d": "Preventive",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 35,
+    "explanation": "Adaptive maintenance is about staying compatible with external changes.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:26.462966"
+  },
+  {
+    "subject_name": "Software Engineering",
+    "order_index": 22,
+    "level_number": 1,
+    "id": "8aeeeffe-ab36-488c-b6ab-c276983c1837",
+    "level_id": "24b8b234-9f3c-466f-9f20-2cbca8800db1",
+    "question_text": "Software Engineering is often described as:",
+    "option_a": "Art and Magic",
+    "option_b": "The application of engineering principles to software development",
+    "option_c": "Hackathon culture",
+    "option_d": "A way to avoid hardware books",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 25,
+    "explanation": "It emphasizes discipline, professional processes, and measurable quality.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:03.506066"
+  },
+  {
+    "subject_name": "Software Engineering",
+    "order_index": 22,
+    "level_number": 1,
+    "id": "8b1041f0-a1ac-4308-be99-628d94992b1b",
+    "level_id": "24b8b234-9f3c-466f-9f20-2cbca8800db1",
+    "question_text": "Which type of maintenance is performed to fix bugs discovered after release?",
+    "option_a": "Adaptive Maintenance",
+    "option_b": "Corrective Maintenance",
+    "option_c": "Perfective Maintenance",
+    "option_d": "Preventive Maintenance",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 35,
+    "explanation": "Corrective maintenance addresses actual faults in the system.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:26.459901"
+  },
+  {
+    "subject_name": "Software Engineering",
+    "order_index": 22,
+    "level_number": 1,
+    "id": "8b9352e0-3dd5-4e24-8e91-1ad425302149",
+    "level_id": "24b8b234-9f3c-466f-9f20-2cbca8800db1",
+    "question_text": "In bottom-up integration testing, what are 'Drivers'?",
+    "option_a": "The actual hardware drivers",
+    "option_b": "Special modules that trigger or 'drive' the test on lower-level components",
+    "option_c": "Testers who drive to the office",
+    "option_d": "Documentation tools",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 35,
+    "explanation": "Drivers substitute for high-level logic to test utility modules.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:03.49884"
+  },
+  {
+    "subject_name": "Software Engineering",
+    "order_index": 22,
+    "level_number": 1,
+    "id": "95226847-c7ae-42c9-839b-0158bd668931",
+    "level_id": "24b8b234-9f3c-466f-9f20-2cbca8800db1",
+    "question_text": "What is 'Software Portability'?",
+    "option_a": "The speed of the software",
+    "option_b": "The ease with which software can be moved from one environment to another",
+    "option_c": "The size of the installer",
+    "option_d": "The number of users supported",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 25,
+    "explanation": "Portability is a key non-functional requirement for cross-platform apps.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:26.466186"
+  },
+  {
+    "subject_name": "Software Engineering",
+    "order_index": 22,
+    "level_number": 1,
+    "id": "9d68e02e-e4cc-46f7-9988-bbc2aa8a6838",
+    "level_id": "24b8b234-9f3c-466f-9f20-2cbca8800db1",
+    "question_text": "What does SRS stand for?",
+    "option_a": "Software Review System",
+    "option_b": "Software Requirements Specification",
+    "option_c": "System Requirement Spreadsheet",
+    "option_d": "Standardized Review Set",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 30,
+    "explanation": "The SRS is the foundational document that describes what the software should do.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:26.481904"
+  },
+  {
+    "subject_name": "Software Engineering",
+    "order_index": 22,
+    "level_number": 1,
+    "id": "b3081ba7-8149-4a4d-ba0e-00852315f9ec",
+    "level_id": "24b8b234-9f3c-466f-9f20-2cbca8800db1",
+    "question_text": "Which document lists all the desired features of a product in Scrum?",
+    "option_a": "Project Plan",
+    "option_b": "Product Backlog",
+    "option_c": "Requirement Spec",
+    "option_d": "Design Document",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "easy",
+    "timer_seconds": 20,
+    "explanation": "The Product Backlog is a dynamic list of everything that might be needed in the product.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:26.456632"
+  },
+  {
+    "subject_name": "Software Engineering",
+    "order_index": 22,
+    "level_number": 1,
+    "id": "b8827fc7-082b-4464-b329-33ac2eb90b15",
+    "level_id": "24b8b234-9f3c-466f-9f20-2cbca8800db1",
+    "question_text": "Who is responsible for representing the interests of the customer in Scrum?",
+    "option_a": "Scrum Master",
+    "option_b": "Product Owner",
+    "option_c": "Developer",
+    "option_d": "Project Manager",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 30,
+    "explanation": "The Product Owner prioritizes the backlog based on business value.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:03.424639"
+  },
+  {
+    "subject_name": "Software Engineering",
+    "order_index": 22,
+    "level_number": 1,
+    "id": "b9c3db5b-c04e-455a-8256-8f4f34a471d1",
+    "level_id": "24b8b234-9f3c-466f-9f20-2cbca8800db1",
+    "question_text": "What is the primary purpose of a software prototype?",
+    "option_a": "To be the final product",
+    "option_b": "To help users understand and clarify requirements",
+    "option_c": "To test the hardware",
+    "option_d": "To train the developers",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 30,
+    "explanation": "Prototypes are mock-ups used to gather feedback early in the design phase.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:26.469312"
+  },
+  {
+    "subject_name": "Software Engineering",
+    "order_index": 22,
+    "level_number": 1,
+    "id": "bf9dea16-8a71-4b75-92f0-d9b5948c6f63",
+    "level_id": "24b8b234-9f3c-466f-9f20-2cbca8800db1",
+    "question_text": "Acceptance testing is typically performed by:",
+    "option_a": "Developers",
+    "option_b": "End-users or Clients",
+    "option_c": "Project Managers",
+    "option_d": "Hardware Engineers",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 25,
+    "explanation": "It's the final stage before 'Go Live' to ensure the product satisfies business requirements.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:03.473662"
+  },
+  {
+    "subject_name": "Software Engineering",
+    "order_index": 22,
+    "level_number": 1,
+    "id": "c0dbd115-a6ff-4793-b153-e3158fbb3b27",
+    "level_id": "24b8b234-9f3c-466f-9f20-2cbca8800db1",
+    "question_text": "In modular design, what is 'Cohesion'?",
+    "option_a": "The degree of dependency between two modules",
+    "option_b": "The degree to which elements within a module belong together",
+    "option_c": "The speed of module execution",
+    "option_d": "The number of lines in a module",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 35,
+    "explanation": "High cohesion is desirable as it indicates a module has a single, well-defined purpose.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:26.472309"
+  },
+  {
+    "subject_name": "Software Engineering",
+    "order_index": 22,
+    "level_number": 1,
+    "id": "c4921b61-991c-4623-9ead-d6b51a570318",
+    "level_id": "24b8b234-9f3c-466f-9f20-2cbca8800db1",
+    "question_text": "Which SDLC model involves building a simplified version of the system first?",
+    "option_a": "Waterfall",
+    "option_b": "Prototyping Model",
+    "option_c": "Iterative Model",
+    "option_d": "Big Bang Model",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 30,
+    "explanation": "Prototyping helps in early validation with users.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:03.46256"
+  },
+  {
+    "subject_name": "Software Engineering",
+    "order_index": 22,
+    "level_number": 1,
+    "id": "da920555-b0d4-49a1-b109-efab65d2d53e",
+    "level_id": "24b8b234-9f3c-466f-9f20-2cbca8800db1",
+    "question_text": "What is the primary purpose of version control software (e.g., Git)?",
+    "option_a": "To write code automatically",
+    "option_b": "To manage changes to source code over time and allow collaboration",
+    "option_c": "To encrypt the final product",
+    "option_d": "To host the marketing website",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 25,
+    "explanation": "Version control allows tracking history, branching, and merging collaborative work.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:03.404459"
+  },
+  {
+    "subject_name": "Software Engineering",
+    "order_index": 22,
+    "level_number": 1,
+    "id": "e1a0dcf1-bcba-4548-92aa-4a3d8af846cb",
+    "level_id": "24b8b234-9f3c-466f-9f20-2cbca8800db1",
+    "question_text": "What is a 'Peer Review' in software engineering?",
+    "option_a": "Users testing the app",
+    "option_b": "A process where developers check each others' work for errors or quality issues",
+    "option_c": "Managers checking the progress",
+    "option_d": "Comparing with competitors",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 30,
+    "explanation": "Code reviews are a critical part of maintaining a high-quality codebase.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:03.432372"
+  },
+  {
+    "subject_name": "Software Engineering",
+    "order_index": 22,
+    "level_number": 1,
+    "id": "e1bea785-24c8-4207-a160-9ad31e449c79",
+    "level_id": "24b8b234-9f3c-466f-9f20-2cbca8800db1",
+    "question_text": "What does the 'A' stand for in the SMART criteria for requirements?",
+    "option_a": "Actionable",
+    "option_b": "Achievable",
+    "option_c": "Accurate",
+    "option_d": "Automated",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 30,
+    "explanation": "SMART stands for Specific, Measurable, Achievable, Relevant, and Time-bound.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:26.453697"
+  },
+  {
+    "subject_name": "Software Engineering",
+    "order_index": 22,
+    "level_number": 1,
+    "id": "e92ff5ba-6f96-4e2d-9d97-5dc4a61c96ab",
+    "level_id": "24b8b234-9f3c-466f-9f20-2cbca8800db1",
+    "question_text": "Which characteristic refers to the degree to which a software system can be easily modified?",
+    "option_a": "Efficiency",
+    "option_b": "Maintainability",
+    "option_c": "Reliability",
+    "option_d": "Usability",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 30,
+    "explanation": "Maintainability covers testability, modifiability, and reusability.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:03.448917"
+  },
+  {
+    "subject_name": "Software Engineering",
+    "order_index": 22,
+    "level_number": 1,
+    "id": "f4cbff6d-3e65-4f1f-843c-8d7b4436f016",
+    "level_id": "24b8b234-9f3c-466f-9f20-2cbca8800db1",
+    "question_text": "Which type of testing focuses on individual components or modules of the software?",
+    "option_a": "Integration Testing",
+    "option_b": "System Testing",
+    "option_c": "Unit Testing",
+    "option_d": "Acceptance Testing",
+    "correct_options": [
+      "C"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 25,
+    "explanation": "Unit testing is performed by developers to verify the logic of a single function or class.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:26.450577"
+  },
+  {
+    "subject_name": "Software Engineering",
+    "order_index": 22,
+    "level_number": 1,
+    "id": "f7784308-0c86-4b05-951c-31d39482a4f6",
+    "level_id": "24b8b234-9f3c-466f-9f20-2cbca8800db1",
+    "question_text": "What does COCOMO stand for in project estimation?",
+    "option_a": "Common Cost Model",
+    "option_b": "Constructive Cost Model",
+    "option_c": "Computerized Cost Model",
+    "option_d": "Complex Coding Model",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 35,
+    "explanation": "COCOMO is an algorithmic software cost estimation model.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:03.374673"
+  },
+  {
+    "subject_name": "Software Engineering",
+    "order_index": 22,
+    "level_number": 1,
+    "id": "f78f3cd5-c5e1-45be-a1ac-30447d03256b",
+    "level_id": "24b8b234-9f3c-466f-9f20-2cbca8800db1",
+    "question_text": "What does 'Cyclomatic Complexity' measure?",
+    "option_a": "The number of lines of code",
+    "option_b": "The number of independent paths through a program's source code",
+    "option_c": "The amount of memory used",
+    "option_d": "The number of users",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 40,
+    "explanation": "It helps in determining the number of test cases needed to cover every logic path.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:03.412871"
+  },
+  {
+    "subject_name": "Software Engineering",
+    "order_index": 22,
+    "level_number": 1,
+    "id": "fa99de43-9239-4eea-bc57-6f657f0ab8c7",
+    "level_id": "24b8b234-9f3c-466f-9f20-2cbca8800db1",
+    "question_text": "What is 'Black Box Testing'?",
+    "option_a": "Testing without knowledge of the internal code structure",
+    "option_b": "Testing with full access to the source code",
+    "option_c": "Testing the physical hardware",
+    "option_d": "Testing in the dark",
+    "correct_options": [
+      "A"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 30,
+    "explanation": "Black box testing focuses on functional requirements (input vs output).",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:03.392489"
+  },
+  {
+    "subject_name": "Software Engineering",
+    "order_index": 22,
+    "level_number": 1,
+    "id": "fcfaa527-46e3-42c5-a90c-a361a3c044b3",
+    "level_id": "24b8b234-9f3c-466f-9f20-2cbca8800db1",
+    "question_text": "Which of these is a top-down design strategy?",
+    "option_a": "Starting with fine details and building up",
+    "option_b": "Starting with the overall system view and breaking it into sub-systems",
+    "option_c": "Focusing only on the UI",
+    "option_d": "Focusing only on the database",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 30,
+    "explanation": "Top-down decomposition handles complexity by refining a high-level view into detailed parts.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:03.388394"
+  }
+]

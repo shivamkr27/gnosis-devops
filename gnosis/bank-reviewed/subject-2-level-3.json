@@ -1,0 +1,1002 @@
+[
+  {
+    "subject_name": "CI/CD & GitOps",
+    "order_index": 2,
+    "level_number": 3,
+    "id": "01808882-c4f6-4430-bbf6-7de0d79fcb04",
+    "level_id": "d9e4f7fe-2c78-4e0f-89c3-d861a0eefee9",
+    "question_text": "What is 'Vulnerability Scanning' at the Registry level?",
+    "option_a": "Watching the registry for new users",
+    "option_b": "Automatically scanning container images for known security vulnerabilities (CVEs) as soon as they are pushed to the registry",
+    "option_c": "Deleting images that have no tags",
+    "option_d": "none of the above",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 40,
+    "explanation": "Registry-side scanning provides a final safety check before an image can be pulled into production.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:46.632427"
+  },
+  {
+    "subject_name": "CI/CD & GitOps",
+    "order_index": 2,
+    "level_number": 3,
+    "id": "08077181-31ff-4607-b189-89d2bc463a5c",
+    "level_id": "d9e4f7fe-2c78-4e0f-89c3-d861a0eefee9",
+    "question_text": "What is 'Mutable' vs 'Immutable' Infrastructure?",
+    "option_a": "Mutable is for users, Immutable is for robots",
+    "option_b": "Mutable infrastructure is updated in-place; Immutable infrastructure is replaced entirely with a new version for every change",
+    "option_c": "There is no difference",
+    "option_d": "Immutable is slow",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 35,
+    "explanation": "Immutable infrastructure (e.g., cattle, not pets) reduces configuration drift and improves reliability.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:46.547022"
+  },
+  {
+    "subject_name": "CI/CD & GitOps",
+    "order_index": 2,
+    "level_number": 3,
+    "id": "09e27aa6-b8b1-496e-a93f-56c4d72cd2ee",
+    "level_id": "d9e4f7fe-2c78-4e0f-89c3-d861a0eefee9",
+    "question_text": "How does 'Sealed Secrets' (Bitnami) help in a GitOps workflow?",
+    "option_a": "It encrypts the whole Git repo",
+    "option_b": "It allows you to safely store 'encrypted' secrets in Git which can only be decrypted by the controller running inside your Kubernetes cluster",
+    "option_c": "It deletes secrets after use",
+    "option_d": "none of the above",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 45,
+    "explanation": "Sealed Secrets solves the problem of 'secrets in Git' by ensuring only the cluster has the private key to read them.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:46.594465"
+  },
+  {
+    "subject_name": "CI/CD & GitOps",
+    "order_index": 2,
+    "level_number": 3,
+    "id": "09ff4424-bc60-4b83-ac7c-f82da1c9333a",
+    "level_id": "d9e4f7fe-2c78-4e0f-89c3-d861a0eefee9",
+    "question_text": "What characterizes 'ChatOps'?",
+    "option_a": "Talking while coding",
+    "option_b": "Interacting with infrastructure and pipelines directly through chat tools (like Slack/Teams) using bots that execute commands and output results for the team to see",
+    "option_c": "Deleting the chat history",
+    "option_d": "none of the above",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 45,
+    "explanation": "ChatOps brings visibility to operations by making actions and results public and collaborative.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:46.667374"
+  },
+  {
+    "subject_name": "CI/CD & GitOps",
+    "order_index": 2,
+    "level_number": 3,
+    "id": "0ddd0162-d81a-47af-9a17-69ea5e32c9de",
+    "level_id": "d9e4f7fe-2c78-4e0f-89c3-d861a0eefee9",
+    "question_text": "What is 'Hydration' in the context of GitOps (e.g. directory hydration)?",
+    "option_a": "Drinking water during deployment",
+    "option_b": "The process of taking abstract configurations (templates/overlays) and expanding them into the final, concrete YAML files that the cluster understands",
+    "option_c": "A ways to clean the cluster",
+    "option_d": "none of the above",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 45,
+    "explanation": "Hydration is the final step before the 'diff/sync' part of the GitOps loop.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:46.674042"
+  },
+  {
+    "subject_name": "CI/CD & GitOps",
+    "order_index": 2,
+    "level_number": 3,
+    "id": "1083699d-f256-4c8e-9591-2e3ff6cf93b0",
+    "level_id": "d9e4f7fe-2c78-4e0f-89c3-d861a0eefee9",
+    "question_text": "What is a 'Quality Gate' in a pipeline?",
+    "option_a": "A literal gate at the office",
+    "option_b": "A threshold (e.g. at least 80% test coverage) that code must meet to proceed through the pipeline",
+    "option_c": "A ways to name a test",
+    "option_d": "A backup server",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 40,
+    "explanation": "Quality gates ensure that only code meeting the organization's standards can reach production.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:46.554102"
+  },
+  {
+    "subject_name": "CI/CD & GitOps",
+    "order_index": 2,
+    "level_number": 3,
+    "id": "113a3a56-4048-4729-8013-70cb3da535c6",
+    "level_id": "d9e4f7fe-2c78-4e0f-89c3-d861a0eefee9",
+    "question_text": "What is a 'Lockable Resource' in Jenkins?",
+    "option_a": "A password-protected folder",
+    "option_b": "A feature that prevents multiple pipelines from accessing the same physical or virtual resource (like a specific hardware device or a database) at once",
+    "option_c": "Deleting the resource",
+    "option_d": "none of the above",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 45,
+    "explanation": "Lockable resources prevent race conditions in pipelines that have to share non-scalable external components.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:46.677982"
+  },
+  {
+    "subject_name": "CI/CD & GitOps",
+    "order_index": 2,
+    "level_number": 3,
+    "id": "11d84171-861a-408c-a392-218a5aad70ce",
+    "level_id": "d9e4f7fe-2c78-4e0f-89c3-d861a0eefee9",
+    "question_text": "What is 'Mutation Testing'?",
+    "option_a": "Changing the user interface",
+    "option_b": "A technique where the testing tool modifies the source code (mutates it) and checks if the existing test suite fails (if it doesn't fail, the test coverage is weak)",
+    "option_c": "Deleting the code",
+    "option_d": "none of the above",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 50,
+    "explanation": "Mutation testing evaluates the 'quality' of your tests, not just the 'quantity' (coverage).",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:46.652743"
+  },
+  {
+    "subject_name": "CI/CD & GitOps",
+    "order_index": 2,
+    "level_number": 3,
+    "id": "16eff1de-3dd0-4713-b00c-171a1e05fc4c",
+    "level_id": "d9e4f7fe-2c78-4e0f-89c3-d861a0eefee9",
+    "question_text": "What is 'Software Supply Chain Security'?",
+    "option_a": "Building computers",
+    "option_b": "The practice of securing all code, dependencies, and tools used in the software development life cycle",
+    "option_c": "Only for hardware",
+    "option_d": "None of the above",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 50,
+    "explanation": "Supply chain security involves things like code signing, vulnerability scanning, and SBOM (Software Bill of Materials).",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:46.527856"
+  },
+  {
+    "subject_name": "CI/CD & GitOps",
+    "order_index": 2,
+    "level_number": 3,
+    "id": "174d286b-a589-457d-904e-7037074174bc",
+    "level_id": "d9e4f7fe-2c78-4e0f-89c3-d861a0eefee9",
+    "question_text": "How does a Service Mesh (like Istio) help with Canary deployments?",
+    "option_a": "It deletes old pods",
+    "option_b": "It provides fine-grained traffic routing to send a specific percentage of requests to the new version",
+    "option_c": "It writes the tests",
+    "option_d": "It manages the database",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 45,
+    "explanation": "Service meshes allow you to shift traffic based on headers, weights, or user IDs without changing app code.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:46.542092"
+  },
+  {
+    "subject_name": "CI/CD & GitOps",
+    "order_index": 2,
+    "level_number": 3,
+    "id": "182f8951-61c7-4285-aa55-00f61a007c18",
+    "level_id": "d9e4f7fe-2c78-4e0f-89c3-d861a0eefee9",
+    "question_text": "What characterizes 'Trunk-Based Development' compared to 'Gitflow'?",
+    "option_a": "It has more branches",
+    "option_b": "It eliminates long-lived feature branches, favoring short-lived branches and frequent merges to the main 'trunk' to enable continuous integration",
+    "option_c": "It is only for small teams",
+    "option_d": "none of the above",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 45,
+    "explanation": "Trunk-based development is a prerequisite for reaching elite DevOps performance (DORA metrics).",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:46.625879"
+  },
+  {
+    "subject_name": "CI/CD & GitOps",
+    "order_index": 2,
+    "level_number": 3,
+    "id": "2019e643-8421-4f77-8639-1be6d8a40d56",
+    "level_id": "d9e4f7fe-2c78-4e0f-89c3-d861a0eefee9",
+    "question_text": "What does 'MTTR' stand for and why is it important?",
+    "option_a": "Mean Time To Recover: measuring how quickly you can restore service after a failure",
+    "option_b": "Maximum Time To Release",
+    "option_c": "Mean Time To Rename",
+    "option_d": "none of the above",
+    "correct_options": [
+      "A"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 40,
+    "explanation": "MTTR is a key DORA metric reflecting the team's ability to diagnose and fix production issues efficiently.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:46.639415"
+  },
+  {
+    "subject_name": "CI/CD & GitOps",
+    "order_index": 2,
+    "level_number": 3,
+    "id": "21dcbd69-099e-4c02-b09b-45a70fd56d16",
+    "level_id": "d9e4f7fe-2c78-4e0f-89c3-d861a0eefee9",
+    "question_text": "What is 'Incremental Building' in a CI system?",
+    "option_a": "Building the app slowly",
+    "option_b": "A technique where only the parts of the application that have changed since the last build are recompiled, significantly reducing build times",
+    "option_c": "Deleting the app building",
+    "option_d": "none of the above",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 45,
+    "explanation": "Tools like Bazel or Nx specialize in incremental builds for massive monorepos.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:46.607822"
+  },
+  {
+    "subject_name": "CI/CD & GitOps",
+    "order_index": 2,
+    "level_number": 3,
+    "id": "251daf36-42a6-4b4b-821a-0ce1187ecc6a",
+    "level_id": "d9e4f7fe-2c78-4e0f-89c3-d861a0eefee9",
+    "question_text": "What is 'Auditability' in a CI/CD environment?",
+    "option_a": "The ability to run the pipeline",
+    "option_b": "The ability to trace every production change back to a specific person, a specific ticket, and a specific commit in version control",
+    "option_c": "A ways to see the user list",
+    "option_d": "none of the above",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 45,
+    "explanation": "Audit trails are critical for compliance (SOC2) and security forensics.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:46.656184"
+  },
+  {
+    "subject_name": "CI/CD & GitOps",
+    "order_index": 2,
+    "level_number": 3,
+    "id": "275e109a-1d32-4f1e-893d-9fde3a1164ff",
+    "level_id": "d9e4f7fe-2c78-4e0f-89c3-d861a0eefee9",
+    "question_text": "What characterizes 'A/B Testing' through a pipeline?",
+    "option_a": "Testing two versions of the name",
+    "option_b": "Deploying two different feature variants and using metrics to see which one performs better for business goals (e.g. conversion rate)",
+    "option_c": "Deleting either A or B",
+    "option_d": "none of the above",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 40,
+    "explanation": "A/B testing allows data-driven decision making about which features are actually valuable to users.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:46.659441"
+  },
+  {
+    "subject_name": "CI/CD & GitOps",
+    "order_index": 2,
+    "level_number": 3,
+    "id": "2d2d9975-a3a2-48fa-8c08-e475bae8422e",
+    "level_id": "d9e4f7fe-2c78-4e0f-89c3-d861a0eefee9",
+    "question_text": "What characterizes 'Reusable Workflows' in GitHub Actions?",
+    "option_a": "Copying and pasting YAML",
+    "option_b": "Calling an entire workflow from another workflow, passing inputs and secrets, which allows for centralizing standard deployment logic across teams",
+    "option_c": "Deleting old workflows",
+    "option_d": "none of the above",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 45,
+    "explanation": "Reusable workflows are the 'functions' of the GitHub Actions ecosystem, ensuring consistency across many repositories.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:46.645867"
+  },
+  {
+    "subject_name": "CI/CD & GitOps",
+    "order_index": 2,
+    "level_number": 3,
+    "id": "2da6767f-8143-4ef4-9645-17c1f4f4e3ab",
+    "level_id": "d9e4f7fe-2c78-4e0f-89c3-d861a0eefee9",
+    "question_text": "What is the primary difference between 'Helm' and 'Kustomize' for Kubernetes management?",
+    "option_a": "Helm is faster",
+    "option_b": "Helm uses templates (YAML with placeholders); Kustomize uses 'overlays' to modify base YAML files without templates",
+    "option_c": "Kustomize is only for small apps",
+    "option_d": "none of the above",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 40,
+    "explanation": "Helm is better for packaging complex apps for others, while Kustomize is often preferred for in-house GitOps workflows due to its 'template-less' approach.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:46.587803"
+  },
+  {
+    "subject_name": "CI/CD & GitOps",
+    "order_index": 2,
+    "level_number": 3,
+    "id": "39ccfa51-71da-4272-9856-04a5a5753201",
+    "level_id": "d9e4f7fe-2c78-4e0f-89c3-d861a0eefee9",
+    "question_text": "What is a 'Composite Action' in GitHub Actions?",
+    "option_a": "A ways to combine files",
+    "option_b": "An action that allows you to combine multiple workflow steps (scripts or other actions) into a single reusable action within one file",
+    "option_c": "A ways to delete actions",
+    "option_d": "none of the above",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 50,
+    "explanation": "Composite actions are perfect for packaging common multi-step sequences (like setup + build + test) to simplify workflows.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:46.642599"
+  },
+  {
+    "subject_name": "CI/CD & GitOps",
+    "order_index": 2,
+    "level_number": 3,
+    "id": "3b3827c7-799c-4bf3-8628-c82fe1fee7f9",
+    "level_id": "d9e4f7fe-2c78-4e0f-89c3-d861a0eefee9",
+    "question_text": "How is an 'Error Budget' typically calculated?",
+    "option_a": "Counting bugs in Jira",
+    "option_b": "100% minus the SLO percentage (e.g. a 99.9% availability SLO gives a 0.1% error budget)",
+    "option_c": "Subtracting salary from revenue",
+    "option_d": "none of the above",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 50,
+    "explanation": "The error budget determines how much 'instability' is allowed before feature work must stop in favor of stability work.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:46.615095"
+  },
+  {
+    "subject_name": "CI/CD & GitOps",
+    "order_index": 2,
+    "level_number": 3,
+    "id": "3e9647b6-c5e0-43d0-8fd0-f99d48559494",
+    "level_id": "d9e4f7fe-2c78-4e0f-89c3-d861a0eefee9",
+    "question_text": "What is 'Squash and Merge'?",
+    "option_a": "Combining all commits from a feature branch into a single clean commit before merging into the main branch",
+    "option_b": "Deleting the history",
+    "option_c": "Scaling the code",
+    "option_d": "none of the above",
+    "correct_options": [
+      "A"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 40,
+    "explanation": "Squashing keeps the main branch history clean and easy to read by hiding the individual 'work-in-progress' commits.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:46.695349"
+  },
+  {
+    "subject_name": "CI/CD & GitOps",
+    "order_index": 2,
+    "level_number": 3,
+    "id": "4af3131d-70d7-4f4b-973c-848aa0c312b0",
+    "level_id": "d9e4f7fe-2c78-4e0f-89c3-d861a0eefee9",
+    "question_text": "What is 'Artifact Attestation'?",
+    "option_a": "Naming the build",
+    "option_b": "A cryptographically signed statement about where and how an artifact was built, providing verifiable proof of its integrity",
+    "option_c": "A list of build steps",
+    "option_d": "none of the above",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 40,
+    "explanation": "Attestations (using tools like Cosign) are a core part of Level 3/4 SLSA compliance.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:46.601311"
+  },
+  {
+    "subject_name": "CI/CD & GitOps",
+    "order_index": 2,
+    "level_number": 3,
+    "id": "4c429f87-4379-4a56-9369-cb428595a34a",
+    "level_id": "d9e4f7fe-2c78-4e0f-89c3-d861a0eefee9",
+    "question_text": "What makes a failing randomized parser test reproducible?",
+    "option_a": "Keep only the failure count",
+    "option_b": "Discard the seed and input",
+    "option_c": "Record only elapsed time",
+    "option_d": "Save the exact input and build version",
+    "correct_options": [
+      "D"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 45,
+    "explanation": "The same artifact and input permit a controlled rerun.",
+    "source": "original",
+    "created_at": "2026-05-27T10:21:46.686711"
+  },
+  {
+    "subject_name": "CI/CD & GitOps",
+    "order_index": 2,
+    "level_number": 3,
+    "id": "4d077762-4aac-4302-9a62-dbbab2e5cc95",
+    "level_id": "d9e4f7fe-2c78-4e0f-89c3-d861a0eefee9",
+    "question_text": "What is 'Image Signing' (e.g. Notary/Cosign)?",
+    "option_a": "Writing your name on an image",
+    "option_b": "Using cryptographic keys to 'sign' an image, allowing the deployment target to verify that the image hasn't been tampered with since it was built",
+    "option_c": "A ways to delete images",
+    "option_d": "none of the above",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 45,
+    "explanation": "Signing ensures that you only run the exact code that was produced by your trusted CI pipeline.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:46.670662"
+  },
+  {
+    "subject_name": "CI/CD & GitOps",
+    "order_index": 2,
+    "level_number": 3,
+    "id": "541465ba-ca48-48db-beef-dde648467856",
+    "level_id": "d9e4f7fe-2c78-4e0f-89c3-d861a0eefee9",
+    "question_text": "What is 'Rego' in the context of pipelines?",
+    "option_a": "A programming language for the web",
+    "option_b": "The declarative policy language used by OPA (Open Policy Agent) to define 'Policy as Code' (e.g. 'images must come from our registry')",
+    "option_c": "A tool to delete logs",
+    "option_d": "none of the above",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 45,
+    "explanation": "Rego allows you to write fine-grained security policies that can be enforced at the API, container, or network levels.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:46.705999"
+  },
+  {
+    "subject_name": "CI/CD & GitOps",
+    "order_index": 2,
+    "level_number": 3,
+    "id": "59cb96ac-1425-45a1-9ce3-cfcff93cd013",
+    "level_id": "d9e4f7fe-2c78-4e0f-89c3-d861a0eefee9",
+    "question_text": "What is 'Ingress Controllers' role in a pipeline?",
+    "option_a": "Controlling the gate at the office",
+    "option_b": "Managing external access to services within the cluster, often providing load balancing, SSL termination, and name-based virtual hosting",
+    "option_c": "Deleting the network",
+    "option_d": "none of the above",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 40,
+    "explanation": "Ingress controllers are the entry point for users into your cluster-hosted applications.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:46.682831"
+  },
+  {
+    "subject_name": "CI/CD & GitOps",
+    "order_index": 2,
+    "level_number": 3,
+    "id": "66b60a9d-2df2-49c3-a8cb-8d28cb3d0f74",
+    "level_id": "d9e4f7fe-2c78-4e0f-89c3-d861a0eefee9",
+    "question_text": "What is a 'Pre-commit' hook used for?",
+    "option_a": "To delete code",
+    "option_b": "To run checks (like linting or formatting) locally before a commit is even created",
+    "option_c": "To push code to remote",
+    "option_d": "To rename a file",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 30,
+    "explanation": "Pre-commit hooks catch simple errors early, before they reach the central repository.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:46.558142"
+  },
+  {
+    "subject_name": "CI/CD & GitOps",
+    "order_index": 2,
+    "level_number": 3,
+    "id": "6ef2a6c2-d49f-44c2-992a-8d4777d34173",
+    "level_id": "d9e4f7fe-2c78-4e0f-89c3-d861a0eefee9",
+    "question_text": "In GitOps, what is a 'Reconciliation Loop'?",
+    "option_a": "A ways to delete a loop",
+    "option_b": "The continuous process where the operator compares the Git state (desired) to the Cluster state (actual) and applies changes to fix any 'drift'",
+    "option_c": "A ways to rename a cluster",
+    "option_d": "none of the above",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 45,
+    "explanation": "Reconciliation ensures the environment is always self-healing back to the state defined in version control.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:46.5911"
+  },
+  {
+    "subject_name": "CI/CD & GitOps",
+    "order_index": 2,
+    "level_number": 3,
+    "id": "6fc4cc82-8315-4b8d-9b37-44b90fd5d91d",
+    "level_id": "d9e4f7fe-2c78-4e0f-89c3-d861a0eefee9",
+    "question_text": "Which tool uses a 'pull-based' synchronization model for Kubernetes clusters?",
+    "option_a": "Jenkins",
+    "option_b": "ArgoCD",
+    "option_c": "GitLab CI (Standard)",
+    "option_d": "Azure DevOps (Standard)",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 40,
+    "explanation": "In a pull model, the operator inside the cluster pulls configuration from Git, which is more secure than pushing from an external CI server.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:46.580729"
+  },
+  {
+    "subject_name": "CI/CD & GitOps",
+    "order_index": 2,
+    "level_number": 3,
+    "id": "737e76bc-be78-48aa-b09a-2ede0e14aae4",
+    "level_id": "d9e4f7fe-2c78-4e0f-89c3-d861a0eefee9",
+    "question_text": "What is 'Contract Testing'?",
+    "option_a": "Testing the legal department",
+    "option_b": "Testing the interactions between services to ensure following a shared agreement without needing to spin up the whole system",
+    "option_c": "Deleting the code",
+    "option_d": "Only for frontend",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 40,
+    "explanation": "Contract testing (like Pact) is essential for microservices to ensure that changes in one service don't break others.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:46.532573"
+  },
+  {
+    "subject_name": "CI/CD & GitOps",
+    "order_index": 2,
+    "level_number": 3,
+    "id": "79f3f1ea-923e-48b2-909c-b7b702dfd0bf",
+    "level_id": "d9e4f7fe-2c78-4e0f-89c3-d861a0eefee9",
+    "question_text": "What is the purpose of 'Gating' in a deployment pipeline?",
+    "option_a": "Closing the office",
+    "option_b": "Using automated checks (e.g. error rate < 1%) or manual approvals to prevent code from automatically progressing to the next environment",
+    "option_c": "A ways to name a user",
+    "option_d": "none of the above",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 45,
+    "explanation": "Gating provides safety barriers that prevent broad user impact from failed releases.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:46.622433"
+  },
+  {
+    "subject_name": "CI/CD & GitOps",
+    "order_index": 2,
+    "level_number": 3,
+    "id": "81463f20-0eaa-4aaa-8539-2fa3de700323",
+    "level_id": "d9e4f7fe-2c78-4e0f-89c3-d861a0eefee9",
+    "question_text": "What is 'DAST'?",
+    "option_a": "Detailed Automated System Tracking",
+    "option_b": "Dynamic Application Security Testing: Testing the application while it is running from the outside (like a hacker)",
+    "option_c": "Data Analysis and Source Testing",
+    "option_d": "None of the above",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 50,
+    "explanation": "DAST probes running applications to find vulnerabilities like SQL injection or Z-day exploits.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:46.56641"
+  },
+  {
+    "subject_name": "CI/CD & GitOps",
+    "order_index": 2,
+    "level_number": 3,
+    "id": "93a095ee-ce0e-4806-a596-0450b5553943",
+    "level_id": "d9e4f7fe-2c78-4e0f-89c3-d861a0eefee9",
+    "question_text": "What is 'Kaniko' used for in a Kubernetes-based CI pipeline?",
+    "option_a": "Running tests",
+    "option_b": "Building Docker images from a Dockerfile inside a container or cluster without needing privileged access to the host Docker daemon",
+    "option_c": "Deleting old images",
+    "option_d": "none of the above",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 45,
+    "explanation": "Kaniko is vital for security because it avoids the 'Docker-in-Docker' (DinD) requirement which needs hazardous elevated privileges.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:46.604408"
+  },
+  {
+    "subject_name": "CI/CD & GitOps",
+    "order_index": 2,
+    "level_number": 3,
+    "id": "94879546-488c-478e-a062-2576c43c9553",
+    "level_id": "d9e4f7fe-2c78-4e0f-89c3-d861a0eefee9",
+    "question_text": "What is the 'Three Pillars of Observability'?",
+    "option_a": "CPU, RAM, Disk",
+    "option_b": "Logs, Metrics, Traces",
+    "option_c": "Users, Apps, Servers",
+    "option_d": "Code, Test, Deplay",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 30,
+    "explanation": "Logs (detailed events), Metrics (aggregated numbers), and Traces (request flow) provide a complete view of system health.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:46.537059"
+  },
+  {
+    "subject_name": "CI/CD & GitOps",
+    "order_index": 2,
+    "level_number": 3,
+    "id": "9b7ec313-08a1-4e7c-a61a-a9a62eb939a2",
+    "level_id": "d9e4f7fe-2c78-4e0f-89c3-d861a0eefee9",
+    "question_text": "What is a 'Jenkins Shared Library'?",
+    "option_a": "A ways to swap code with other companies",
+    "option_b": "A separate Git repository containing Groovy code that can be imported into multiple Jenkinsfiles to avoid code duplication and standardize pipeline logic",
+    "option_c": "A ways to delete old jobs",
+    "option_d": "none of the above",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 45,
+    "explanation": "Shared libraries allow platform teams to manage 'Pipeline as Code' at scale across an entire organization.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:46.618791"
+  },
+  {
+    "subject_name": "CI/CD & GitOps",
+    "order_index": 2,
+    "level_number": 3,
+    "id": "a2c5d855-7562-4716-adcd-9b773ebbceb8",
+    "level_id": "d9e4f7fe-2c78-4e0f-89c3-d861a0eefee9",
+    "question_text": "What is 'Configuration Drift' and how do GitOps tools address it?",
+    "option_a": "When a cloud provider moves a server",
+    "option_b": "When the live environment is changed manually (via CLI or UI); GitOps tools detect this diff and automatically revert the change to match the state in Git",
+    "option_c": "A ways to rename files",
+    "option_d": "none of the above",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 40,
+    "explanation": "Self-healing reconciliation is the primary defense against 'sneaky' manual changes that make environments inconsistent.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:46.649342"
+  },
+  {
+    "subject_name": "CI/CD & GitOps",
+    "order_index": 2,
+    "level_number": 3,
+    "id": "a6532d6d-2cfb-4b3f-bae6-fdd7ac314ffc",
+    "level_id": "d9e4f7fe-2c78-4e0f-89c3-d861a0eefee9",
+    "question_text": "What is a 'Shadow Deployment' (Traffic Mirroring)?",
+    "option_a": "A deployment with no light",
+    "option_b": "Sending a copy of real production traffic to a new version of the app without the users seeing the response, allowing for risk-free performance testing",
+    "option_c": "A way to hide code",
+    "option_d": "none of the above",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 50,
+    "explanation": "Shadow deployments allow you to see how a new version handles real-world load without any risk to actual users.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:46.598285"
+  },
+  {
+    "subject_name": "CI/CD & GitOps",
+    "order_index": 2,
+    "level_number": 3,
+    "id": "a949a914-7c52-4ad8-af5c-029682e2e3b8",
+    "level_id": "d9e4f7fe-2c78-4e0f-89c3-d861a0eefee9",
+    "question_text": "What is the purpose of 'Git Submodules'?",
+    "option_a": "To name the files",
+    "option_b": "To keep a Git repository as a subdirectory of another Git repository, maintaining its own history",
+    "option_c": "To delete history",
+    "option_d": "To speed up Git",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 45,
+    "explanation": "Submodules allow you to include external libraries while tracking specific versions.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:46.562475"
+  },
+  {
+    "subject_name": "CI/CD & GitOps",
+    "order_index": 2,
+    "level_number": 3,
+    "id": "afdbabcc-8f75-4063-9848-3b8c46fe309e",
+    "level_id": "d9e4f7fe-2c78-4e0f-89c3-d861a0eefee9",
+    "question_text": "What is 'Toil' in SRE terminology?",
+    "option_a": "Hard work",
+    "option_b": "The kind of work that is manual, repetitive, automatable, tactical, and scales linearly as the system grows",
+    "option_c": "Deleting the code",
+    "option_d": "none of the above",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 45,
+    "explanation": "SREs aim to minimize toil (usually to <50% of their time) to focus on engineering and long-term improvements.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:46.690214"
+  },
+  {
+    "subject_name": "CI/CD & GitOps",
+    "order_index": 2,
+    "level_number": 3,
+    "id": "b8a9f4a0-f33a-4ee3-a5e6-e855d4c403a2",
+    "level_id": "d9e4f7fe-2c78-4e0f-89c3-d861a0eefee9",
+    "question_text": "What is 'Self-Healing' in a CI/CD context?",
+    "option_a": "The computer fixing itself",
+    "option_b": "The ability of the system to automatically detect and correct failures (e.g. restarting a crashed pod) without human intervention",
+    "option_c": "Deleting the server",
+    "option_d": "Naming the pods",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 45,
+    "explanation": "Platforms like Kubernetes provide native self-healing capabilities through control loops.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:46.573694"
+  },
+  {
+    "subject_name": "CI/CD & GitOps",
+    "order_index": 2,
+    "level_number": 3,
+    "id": "bebdb13e-c066-4653-91b2-86897a828ac8",
+    "level_id": "d9e4f7fe-2c78-4e0f-89c3-d861a0eefee9",
+    "question_text": "What does 'Shield Left' mean in DevSecOps?",
+    "option_a": "Moving security tasks earlier in the software development lifecycle",
+    "option_b": "Buying more shields",
+    "option_c": "Deleting the database",
+    "option_d": "Deploying only on the left side of the data center",
+    "correct_options": [
+      "A"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 40,
+    "explanation": "Shifting left means integrating security checks during the design and coding stages, not just at the end.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:46.570065"
+  },
+  {
+    "subject_name": "CI/CD & GitOps",
+    "order_index": 2,
+    "level_number": 3,
+    "id": "c7e852dc-ffcc-4684-9781-21c8674640e6",
+    "level_id": "d9e4f7fe-2c78-4e0f-89c3-d861a0eefee9",
+    "question_text": "For a stable public API at 2.4.7, what is the next conventional version for a backward-incompatible API change?",
+    "option_a": "3.0.0",
+    "option_b": "2.5.0",
+    "option_c": "2.4.8",
+    "option_d": "2.4.7",
+    "correct_options": [
+      "A"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 45,
+    "explanation": "A breaking change increments the major version and resets minor and patch.",
+    "source": "original",
+    "created_at": "2026-05-27T10:21:46.577505"
+  },
+  {
+    "subject_name": "CI/CD & GitOps",
+    "order_index": 2,
+    "level_number": 3,
+    "id": "ccf0b6c1-9f30-4242-87fe-43af1cb7105b",
+    "level_id": "d9e4f7fe-2c78-4e0f-89c3-d861a0eefee9",
+    "question_text": "What characterizes a 'Server-side Git Hook' (e.g. pre-receive)?",
+    "option_a": "It runs on the developer's laptop",
+    "option_b": "It is enforced on the remote Git server and can reject pushes that violate organizational policy (e.g. no secrets or linting errors)",
+    "option_c": "It deletes the repository",
+    "option_d": "none of the above",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 45,
+    "explanation": "Server-side hooks are the most secure way to enforce standards because they cannot be bypassed by the developer.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:46.583976"
+  },
+  {
+    "subject_name": "CI/CD & GitOps",
+    "order_index": 2,
+    "level_number": 3,
+    "id": "cfc52f28-a04d-4495-ac0d-3da94b833c1a",
+    "level_id": "d9e4f7fe-2c78-4e0f-89c3-d861a0eefee9",
+    "question_text": "What is 'Build Matrix' in CI systems?",
+    "option_a": "A list of developers",
+    "option_b": "A feature that allows running the same job across many different configurations (e.g. different OS, different Node.js versions) simultaneously",
+    "option_c": "A ways to delete a server",
+    "option_d": "none of the above",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 40,
+    "explanation": "Build matrices are essential for testing cross-platform compatibility without writing repetitive YAML.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:46.700663"
+  },
+  {
+    "subject_name": "CI/CD & GitOps",
+    "order_index": 2,
+    "level_number": 3,
+    "id": "d2e0d5bd-f90f-4dcb-ba27-21602f08263d",
+    "level_id": "d9e4f7fe-2c78-4e0f-89c3-d861a0eefee9",
+    "question_text": "What is 'Feature Toggling' (Feature Flags)?",
+    "option_a": "A ways to name a branch",
+    "option_b": "A technique to decouple code deployment from feature release, allowing features to be turned on/off dynamically",
+    "option_c": "Deleting old features",
+    "option_d": "None of the above",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 30,
+    "explanation": "Feature flags allow teams to merge code into the main branch even if it's not finished, hiding it behind a toggle.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:46.550673"
+  },
+  {
+    "subject_name": "CI/CD & GitOps",
+    "order_index": 2,
+    "level_number": 3,
+    "id": "d3dc92f9-48c9-4fa6-b907-f9a9f83184de",
+    "level_id": "d9e4f7fe-2c78-4e0f-89c3-d861a0eefee9",
+    "question_text": "What is an 'Exponential Backoff' strategy for retries?",
+    "option_a": "Pushing the code harder",
+    "option_b": "A technique where the time between retry attempts increases exponentially (e.g. 1s, 2s, 4s...) to avoid overloading a struggling system",
+    "option_c": "Deleting the request",
+    "option_d": "none of the above",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 45,
+    "explanation": "Exponential backoff is a core principle for building resilient distributed systems that don't cause 'thundering herd' problems.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:46.635825"
+  },
+  {
+    "subject_name": "CI/CD & GitOps",
+    "order_index": 2,
+    "level_number": 3,
+    "id": "d6266d56-908a-4d6b-901b-4890b6f319ad",
+    "level_id": "d9e4f7fe-2c78-4e0f-89c3-d861a0eefee9",
+    "question_text": "What characterizes 'Distributed Tracing' (e.g. Jaeger)?",
+    "option_a": "Tracing the user's location",
+    "option_b": "Tracking a single request as it flows through multiple microservices, showing exactly where time was spent and where errors occurred",
+    "option_c": "Counting the logs line by line",
+    "option_d": "none of the above",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 40,
+    "explanation": "Tracing is essential for debugging performance bottlenecks in complex cloud-native architectures.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:46.611047"
+  },
+  {
+    "subject_name": "CI/CD & GitOps",
+    "order_index": 2,
+    "level_number": 3,
+    "id": "d7b3f67a-9bc9-46bd-8ec8-503d2f14915d",
+    "level_id": "d9e4f7fe-2c78-4e0f-89c3-d861a0eefee9",
+    "question_text": "What is a 'Runners' security risk in shared CI environments?",
+    "option_a": "Running too fast",
+    "option_b": "Potential for code from one project to access data or environments of another project if the runner isn't properly isolated (e.g. multi-tenant security)",
+    "option_c": "A ways to see the logs",
+    "option_d": "none of the above",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 45,
+    "explanation": "Using ephemeral, isolated runners (like per-job VMs or containers) is the best practice to prevent cross-contamination.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:46.62913"
+  },
+  {
+    "subject_name": "CI/CD & GitOps",
+    "order_index": 2,
+    "level_number": 3,
+    "id": "df247a0c-97b2-4675-8375-d639dd513465",
+    "level_id": "d9e4f7fe-2c78-4e0f-89c3-d861a0eefee9",
+    "question_text": "What is a 'Circuit Breaker' pattern?",
+    "option_a": "A fuse in the server room",
+    "option_b": "A mechanism that detects when a service is failing and automatically 'trips' to stop requests to that service, allowing it to recover and preventing a cascade of failures",
+    "option_c": "Deleting the connection",
+    "option_d": "none of the above",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 45,
+    "explanation": "Circuit breakers protect the overall system health by 'failing fast' when a dependency is down.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:46.663394"
+  },
+  {
+    "subject_name": "CI/CD & GitOps",
+    "order_index": 2,
+    "level_number": 3,
+    "id": "e380deaf-bd75-4e74-a51a-f6b36225a639",
+    "level_id": "d9e4f7fe-2c78-4e0f-89c3-d861a0eefee9",
+    "question_text": "What is the role of an 'Operator' (e.g. ArgoCD, Flux) in GitOps?",
+    "option_a": "To download code",
+    "option_b": "To continuously monitor the Git repository and ensure the cluster state matches the desired state defined in Git",
+    "option_c": "To delete pods",
+    "option_d": "To write code",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 45,
+    "explanation": "GitOps operators like ArgoCD automate the synchronization between Git (the source) and Kubernetes (the target).",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:46.52208"
+  },
+  {
+    "subject_name": "CI/CD & GitOps",
+    "order_index": 2,
+    "level_number": 3,
+    "id": "fea06c5a-64b0-4750-8f7f-86c92dde97c3",
+    "level_id": "d9e4f7fe-2c78-4e0f-89c3-d861a0eefee9",
+    "question_text": "What is 'Multi-cluster GitOps'?",
+    "option_a": "Managing many clusters separately",
+    "option_b": "A pattern where a single Git repository defines high-level configurations that are automatically 'fanned out' to many clusters across regions",
+    "option_c": "Deleting all clusters at once",
+    "option_d": "none of the above",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 50,
+    "explanation": "Multi-cluster management is the ultimate goal of GitOps for large, global organizations.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:46.712733"
+  }
+]

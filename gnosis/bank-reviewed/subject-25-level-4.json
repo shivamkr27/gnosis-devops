@@ -1,0 +1,1004 @@
+[
+  {
+    "subject_name": "TOC",
+    "order_index": 25,
+    "level_number": 4,
+    "id": "0f5b68f9-e1a4-4a62-9f7b-0787d9b0c79f",
+    "level_id": "2132655b-83c5-419a-81cf-7760711123bc",
+    "question_text": "For L={a^i b^j c^k : i=j or j=k}, which description is correct?",
+    "option_a": "Regular",
+    "option_b": "Context-free and inherently ambiguous",
+    "option_c": "Not context-free",
+    "option_d": "Deterministic context-free",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 100,
+    "explanation": "This is the classical inherently ambiguous union of two equality languages. Inherent ambiguity is a theorem about this language, not a consequence of a single ambiguous grammar.",
+    "source": "original",
+    "created_at": "2026-12-22T20:34:25.607196"
+  },
+  {
+    "subject_name": "TOC",
+    "order_index": 25,
+    "level_number": 4,
+    "id": "10366fdc-d880-42cf-be47-7cb09d36dc55",
+    "level_id": "2132655b-83c5-419a-81cf-7760711123bc",
+    "question_text": "Which was the first problem proven to be NP-Complete (Cook-Levin Theorem)?",
+    "option_a": "Traveling Salesperson Problem",
+    "option_b": "Boolean Satisfiability Problem (SAT)",
+    "option_c": "Vertex Cover",
+    "option_d": "Knapsack Problem",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 45,
+    "explanation": "Stephen Cook and Leonid Levin independently proved that SAT is NP-complete by showing every NP problem reduces to it.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:06.569103"
+  },
+  {
+    "subject_name": "TOC",
+    "order_index": 25,
+    "level_number": 4,
+    "id": "124229f5-5349-493e-ae97-dba8d085b980",
+    "level_id": "2132655b-83c5-419a-81cf-7760711123bc",
+    "question_text": "A 'Self-Reduction' property of NP-Complete problems means:",
+    "option_a": "They can reduce to themselves",
+    "option_b": "If you can solve the decision version, you can efficiently construct the actual solution",
+    "option_c": "They are recursive",
+    "option_d": "They have small certificates",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 50,
+    "explanation": "For example, if you can check IF a path exists, you can find the path by checking if removing an edge still leaves a path.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:06.692238"
+  },
+  {
+    "subject_name": "TOC",
+    "order_index": 25,
+    "level_number": 4,
+    "id": "12745cfc-5fa0-4e82-8098-21dbfcbcd4a0",
+    "level_id": "2132655b-83c5-419a-81cf-7760711123bc",
+    "question_text": "Does P = NP imply that encryption is impossible?",
+    "option_a": "No, but it makes it much harder to design and many current methods would fail",
+    "option_b": "Yes, completely",
+    "option_c": "No, it makes encryption stronger",
+    "option_d": "It only affects hashing",
+    "correct_options": [
+      "A"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 25,
+    "explanation": "Encryption relies on certain one-way mathematical properties that might vanish if P = NP.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:06.679962"
+  },
+  {
+    "subject_name": "TOC",
+    "order_index": 25,
+    "level_number": 4,
+    "id": "19be0483-4923-4892-bd5d-a82027c224a3",
+    "level_id": "2132655b-83c5-419a-81cf-7760711123bc",
+    "question_text": "What is the 'Halting Problem'?",
+    "option_a": "The problem of determining if a computer is fast enough",
+    "option_b": "The problem of determining whether a given Turing machine will eventually stop (halt) on a given input",
+    "option_c": "The problem of finding the exit in a maze",
+    "option_d": "A bug in the Windows operating system",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 40,
+    "explanation": "Alan Turing proved that no general algorithm exists that can solve the Halting Problem for all possible program-input pairs.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:06.543876"
+  },
+  {
+    "subject_name": "TOC",
+    "order_index": 25,
+    "level_number": 4,
+    "id": "27988a6d-cff5-42c9-9315-a8d7ae339d2c",
+    "level_id": "2132655b-83c5-419a-81cf-7760711123bc",
+    "question_text": "The complexity class 'L' (Logarithmic Space) corresponds to:",
+    "option_a": "Problems solvable using a stack",
+    "option_b": "Problems solvable in O(log n) read-write space on a Turing machine",
+    "option_c": "Problems solvable in O(n log n) time",
+    "option_d": "Regular languages only",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 45,
+    "explanation": "Log-space is a very restricted class, often used to define reductions.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:06.615397"
+  },
+  {
+    "subject_name": "TOC",
+    "order_index": 25,
+    "level_number": 4,
+    "id": "290f628c-ce3f-4816-80f1-d0d726d8948b",
+    "level_id": "2132655b-83c5-419a-81cf-7760711123bc",
+    "question_text": "For the regular expression (0 or 10)*, how many binary words of length 8 are accepted?",
+    "option_a": "21",
+    "option_b": "34",
+    "option_c": "55",
+    "option_d": "89",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 100,
+    "explanation": "The first token has length one or two and is uniquely determined. Thus N(n)=N(n−1)+N(n−2) with N(0)=N(1)=1, giving 34.",
+    "source": "original",
+    "created_at": "2026-12-22T20:34:25.607196"
+  },
+  {
+    "subject_name": "TOC",
+    "order_index": 25,
+    "level_number": 4,
+    "id": "2be3e893-4f98-449e-b010-4d3b112fe199",
+    "level_id": "2132655b-83c5-419a-81cf-7760711123bc",
+    "question_text": "Which class is the most likely to represent 'Intractable' but solvable problems?",
+    "option_a": "P",
+    "option_b": "NP-Complete (assuming P != NP)",
+    "option_c": "Regular",
+    "option_d": "Undecidable",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 40,
+    "explanation": "NP-complete problems likely require super-polynomial (e.g. exponential) time.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:06.697205"
+  },
+  {
+    "subject_name": "TOC",
+    "order_index": 25,
+    "level_number": 4,
+    "id": "2e80ed0b-e77e-43b2-845d-42317ca6d707",
+    "level_id": "2132655b-83c5-419a-81cf-7760711123bc",
+    "question_text": "For a binary alphabet, how many states are necessary and sufficient in a minimal DFA for strings whose fourth symbol from the right is 1?",
+    "option_a": "5",
+    "option_b": "8",
+    "option_c": "15",
+    "option_d": "16",
+    "correct_options": [
+      "D"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 100,
+    "explanation": "Store four bits padded on the left with zeros. Distinct four-bit histories differ at a position that can be shifted into the tested position by appending up to three zeros.",
+    "source": "original",
+    "created_at": "2026-12-22T20:34:25.607196"
+  },
+  {
+    "subject_name": "TOC",
+    "order_index": 25,
+    "level_number": 4,
+    "id": "31f29556-5398-4c4e-b623-0f58c7da2d22",
+    "level_id": "2132655b-83c5-419a-81cf-7760711123bc",
+    "question_text": "A problem is in the 'NP' (Non-deterministic Polynomial time) class if:",
+    "option_a": "It can be solved in polynomial time by a standard computer",
+    "option_b": "A proposed solution can be verified in polynomial time by a deterministic Turing Machine",
+    "option_c": "It cannot be solved by any computer",
+    "option_d": "It takes exponential time to verify",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 45,
+    "explanation": "Problems in NP might be hard to solve, but the answer is easy to check if it's provided to you.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:06.548835"
+  },
+  {
+    "subject_name": "TOC",
+    "order_index": 25,
+    "level_number": 4,
+    "id": "3485f74c-1996-4bb3-b6b2-5c2712403c22",
+    "level_id": "2132655b-83c5-419a-81cf-7760711123bc",
+    "question_text": "A binary DFA has 8 reachable states. Refinement of its accepting/rejecting partition gives 4, 6, 6 blocks on successive complete rounds. What is its minimal size?",
+    "option_a": "4",
+    "option_b": "6",
+    "option_c": "7",
+    "option_d": "8",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 100,
+    "explanation": "Refinement never merges blocks. The unchanged count proves stability and reachability rules out inaccessible classes.",
+    "source": "original",
+    "created_at": "2026-12-22T20:34:25.607196"
+  },
+  {
+    "subject_name": "TOC",
+    "order_index": 25,
+    "level_number": 4,
+    "id": "35f13e51-7ed6-4dec-8dd5-d161dd89c718",
+    "level_id": "2132655b-83c5-419a-81cf-7760711123bc",
+    "question_text": "The 'Time Hierarchy Theorem' proves that:",
+    "option_a": "Computers get faster over time",
+    "option_b": "More time allows a Turing machine to solve strictly more problems",
+    "option_c": "P = NP",
+    "option_d": "NP = PSPACE",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 50,
+    "explanation": "Specifically, it shows that for any 'reasonable' time function t(n), there are problems solvable in slightly more time that aren't solvable in t(n) time.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:06.628422"
+  },
+  {
+    "subject_name": "TOC",
+    "order_index": 25,
+    "level_number": 4,
+    "id": "3bdfdb68-12cc-4257-8fed-bf7748b08888",
+    "level_id": "2132655b-83c5-419a-81cf-7760711123bc",
+    "question_text": "What is the complexity of Integer Factoring?",
+    "option_a": "Known to be in P",
+    "option_b": "Known to be NP-Complete",
+    "option_c": "In NP, but not known if P or NP-Complete (NP-Intermediate candidates)",
+    "option_d": "Not in NP",
+    "correct_options": [
+      "C"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 45,
+    "explanation": "Factoring is 'suspected' to be outside P on classical computers, which is the basis of RSA security.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:06.649157"
+  },
+  {
+    "subject_name": "TOC",
+    "order_index": 25,
+    "level_number": 4,
+    "id": "41779969-da2f-4a19-b102-fd8eafe0aa1b",
+    "level_id": "2132655b-83c5-419a-81cf-7760711123bc",
+    "question_text": "What does a 'Polynomial Time Reduction' imply about the complexity of the two problems?",
+    "option_a": "The target problem is at least as hard as the source problem",
+    "option_b": "The source problem is harder",
+    "option_c": "They are both in P",
+    "option_d": "They are both undecidable",
+    "correct_options": [
+      "A"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 35,
+    "explanation": "If A <=p B, and we can solve B fast, we can solve A fast. Thus, B is an upper bound on A's difficulty.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:06.586417"
+  },
+  {
+    "subject_name": "TOC",
+    "order_index": 25,
+    "level_number": 4,
+    "id": "459c5907-e66b-40ef-a37a-159bd23bc81d",
+    "level_id": "2132655b-83c5-419a-81cf-7760711123bc",
+    "question_text": "Is PSPACE closed under complement?",
+    "option_a": "Yes",
+    "option_b": "No",
+    "option_c": "Unknown",
+    "option_d": "Only if P = NP",
+    "correct_options": [
+      "A"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 40,
+    "explanation": "PSPACE = co-PSPACE (follows from Savitch's theorem).",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:06.688222"
+  },
+  {
+    "subject_name": "TOC",
+    "order_index": 25,
+    "level_number": 4,
+    "id": "47ce5cec-5514-4977-bbad-cd76576c932f",
+    "level_id": "2132655b-83c5-419a-81cf-7760711123bc",
+    "question_text": "Which problem is undecidable for arbitrary context-free grammars over a fixed binary alphabet?",
+    "option_a": "Emptiness",
+    "option_b": "Membership of 010",
+    "option_c": "Equivalence of two grammars",
+    "option_d": "Finiteness",
+    "correct_options": [
+      "C"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 100,
+    "explanation": "Equivalence would decide CFG universality by comparison with a grammar for all binary words. The other tests have grammar algorithms.",
+    "source": "original",
+    "created_at": "2026-12-22T20:34:25.607196"
+  },
+  {
+    "subject_name": "TOC",
+    "order_index": 25,
+    "level_number": 4,
+    "id": "48fbc321-ccf9-4207-bf2f-b3481c3cc9dc",
+    "level_id": "2132655b-83c5-419a-81cf-7760711123bc",
+    "question_text": "What is an 'Approximation Algorithm' for an NP-Hard problem?",
+    "option_a": "An algorithm that guesses the answer",
+    "option_b": "An algorithm that finds a solution within a guaranteed factor of the optimum in polynomial time",
+    "option_c": "A slow but exact algorithm",
+    "option_d": "A regular expression",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 40,
+    "explanation": "Approximation is a practical way to deal with NP-hard optimization problems.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:06.645524"
+  },
+  {
+    "subject_name": "TOC",
+    "order_index": 25,
+    "level_number": 4,
+    "id": "56ff5acb-17ea-4267-afca-d26f61107de0",
+    "level_id": "2132655b-83c5-419a-81cf-7760711123bc",
+    "question_text": "Has it been proven that P != NP?",
+    "option_a": "Yes",
+    "option_b": "No, it is an open millennium prize problem",
+    "option_c": "Yes, in 2021",
+    "option_d": "It depends on the programming language",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "easy",
+    "timer_seconds": 20,
+    "explanation": "This remains the most famous unsolved problem in computer science.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:06.660074"
+  },
+  {
+    "subject_name": "TOC",
+    "order_index": 25,
+    "level_number": 4,
+    "id": "5bed6ff5-9ac6-4be2-abb6-c6e28e1ba9b0",
+    "level_id": "2132655b-83c5-419a-81cf-7760711123bc",
+    "question_text": "The class 'co-NP' consists of problems whose:",
+    "option_a": "Compliment is in NP",
+    "option_b": "Compliment is in P",
+    "option_c": "Solutions are verified in exponential time",
+    "option_d": "Machines have 2 tapes",
+    "correct_options": [
+      "A"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 40,
+    "explanation": "If a problem is in co-NP, then a 'No' instance can be verified efficiently given a certificate.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:06.581425"
+  },
+  {
+    "subject_name": "TOC",
+    "order_index": 25,
+    "level_number": 4,
+    "id": "7e221441-6165-4535-af2d-fd3b82af2c68",
+    "level_id": "2132655b-83c5-419a-81cf-7760711123bc",
+    "question_text": "L and its complement are both Turing-recognizable. What follows for every such L?",
+    "option_a": "L is regular",
+    "option_b": "L is decidable",
+    "option_c": "L is infinite",
+    "option_d": "L is context-free",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 100,
+    "explanation": "Dovetail the two recognizers on the input. Exactly one eventually accepts, deciding membership.",
+    "source": "original",
+    "created_at": "2026-12-22T20:34:25.607196"
+  },
+  {
+    "subject_name": "TOC",
+    "order_index": 25,
+    "level_number": 4,
+    "id": "7fea7e52-6310-4fe9-99ba-bf773e8e4421",
+    "level_id": "2132655b-83c5-419a-81cf-7760711123bc",
+    "question_text": "Richard Karp's 1972 paper was famous for:",
+    "option_a": "Inventing the Turing machine",
+    "option_b": "Proving 21 major problems are NP-Complete",
+    "option_c": "Designing the first compiler",
+    "option_d": "Solving the Halting problem",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 40,
+    "explanation": "This paper established the importance of NP-Completeness in real-world algorithms.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:06.664096"
+  },
+  {
+    "subject_name": "TOC",
+    "order_index": 25,
+    "level_number": 4,
+    "id": "84202167-8d10-4476-bf71-6b46818db661",
+    "level_id": "2132655b-83c5-419a-81cf-7760711123bc",
+    "question_text": "An 'NP-Hard' problem is:",
+    "option_a": "Always in NP",
+    "option_b": "At least as hard as the hardest problems in NP, but not necessarily in NP itself",
+    "option_c": "A problem with no known solution",
+    "option_d": "A regular language",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 40,
+    "explanation": "NP-hard problems include all NP-complete problems and even harder problems (like the Halting problem).",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:06.592232"
+  },
+  {
+    "subject_name": "TOC",
+    "order_index": 25,
+    "level_number": 4,
+    "id": "87df206e-857e-4906-8230-7b8a2dd115cf",
+    "level_id": "2132655b-83c5-419a-81cf-7760711123bc",
+    "question_text": "Which of the following problems are known to be Undecidable?",
+    "option_a": "The Halting Problem",
+    "option_b": "Post Correspondence Problem (PCP)",
+    "option_c": "Determining if a CFG is ambiguous",
+    "option_d": "Determining if a DFA accepts an empty string",
+    "correct_options": [
+      "A",
+      "B",
+      "C"
+    ],
+    "question_type": "multi_correct",
+    "timer_seconds": 45,
+    "explanation": "Determining if a DFA accepts empty is decidable (easy check). The others are mathematically proven to be undecidable.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:06.556746"
+  },
+  {
+    "subject_name": "TOC",
+    "order_index": 25,
+    "level_number": 4,
+    "id": "895a8ffe-965b-49ce-acc4-79949a6a0879",
+    "level_id": "2132655b-83c5-419a-81cf-7760711123bc",
+    "question_text": "The 'Busy Beaver' function is:",
+    "option_a": "A measure of CPU efficiency",
+    "option_b": "A non-computable function describing the max steps a TM can take before halting",
+    "option_c": "Used in game development",
+    "option_d": "A regular grammar",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 45,
+    "explanation": "Busy Beaver grows faster than any computable function (recursive hierarchy).",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:06.676053"
+  },
+  {
+    "subject_name": "TOC",
+    "order_index": 25,
+    "level_number": 4,
+    "id": "8d35d66d-576e-40bd-8cd8-31fa10049349",
+    "level_id": "2132655b-83c5-419a-81cf-7760711123bc",
+    "question_text": "According to Rice's Theorem, which of these properties of RE languages is decidable?",
+    "option_a": "L starts with 'a'",
+    "option_b": "L is empty",
+    "option_c": "L contains all strings",
+    "option_d": "None of the above",
+    "correct_options": [
+      "D"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 40,
+    "explanation": "All listed properties are non-trivial properties of the recognized language, hence undecidable.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:06.610047"
+  },
+  {
+    "subject_name": "TOC",
+    "order_index": 25,
+    "level_number": 4,
+    "id": "96df7b78-47cd-486c-aa15-eccc385c1bc2",
+    "level_id": "2132655b-83c5-419a-81cf-7760711123bc",
+    "question_text": "Which pair of languages must have a decidable intersection emptiness problem when supplied in the indicated forms?",
+    "option_a": "Two CFGs",
+    "option_b": "Two Turing recognizers",
+    "option_c": "One CFG and one DFA",
+    "option_d": "Two Turing deciders",
+    "correct_options": [
+      "C"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 100,
+    "explanation": "Combine the PDA with the DFA then test CFG emptiness. Two CFGs already admit a reduction from Post correspondence, and deciders can encode the same intersection.",
+    "source": "original",
+    "created_at": "2026-12-22T20:34:25.607196"
+  },
+  {
+    "subject_name": "TOC",
+    "order_index": 25,
+    "level_number": 4,
+    "id": "97316c9c-e37d-411b-94a3-63dcf989b4be",
+    "level_id": "2132655b-83c5-419a-81cf-7760711123bc",
+    "question_text": "To prove that a new problem B is NP-Complete, you must show:",
+    "option_a": "B is in NP",
+    "option_b": "A known NP-Complete problem A reduces to B in polynomial time",
+    "option_c": "B is decidable",
+    "option_d": "Both A and B",
+    "correct_options": [
+      "D"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 40,
+    "explanation": "NP-completeness requires both membership in NP and NP-hardness.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:06.573229"
+  },
+  {
+    "subject_name": "TOC",
+    "order_index": 25,
+    "level_number": 4,
+    "id": "9a0e89a3-de59-480b-b345-d41c4514fa94",
+    "level_id": "2132655b-83c5-419a-81cf-7760711123bc",
+    "question_text": "What is meant by an 'NP-Complete' problem?",
+    "option_a": "A problem that is in NP and every other problem in NP can be reduced to it in polynomial time",
+    "option_b": "A problem that has been completely solved",
+    "option_c": "A problem that is neither in P nor in NP",
+    "option_d": "A problem with only two possible answers",
+    "correct_options": [
+      "A"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 45,
+    "explanation": "NP-Complete problems are the 'hardest' problems in NP. If any NP-Complete problem is found to be in P, then P = NP.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:06.552767"
+  },
+  {
+    "subject_name": "TOC",
+    "order_index": 25,
+    "level_number": 4,
+    "id": "9ff871c6-7549-41da-85d8-9aff4b909544",
+    "level_id": "2132655b-83c5-419a-81cf-7760711123bc",
+    "question_text": "A PDA accepts by final state. Which conversion preserves its language for an arbitrary nondeterministic PDA?",
+    "option_a": "Simply erase all final-state marks",
+    "option_b": "Require both an empty stack and an old final state without changes",
+    "option_c": "Add a protected bottom marker and permit a drain state from old finals for empty-stack acceptance",
+    "option_d": "Accept whenever the initial stack symbol is seen",
+    "correct_options": [
+      "C"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 100,
+    "explanation": "The new marker prevents premature emptying. A nondeterministic drain can succeed only after all input is consumed.",
+    "source": "original",
+    "created_at": "2026-12-22T20:34:25.607196"
+  },
+  {
+    "subject_name": "TOC",
+    "order_index": 25,
+    "level_number": 4,
+    "id": "a2082178-9dc6-4526-a10e-6a0cdd19d6ca",
+    "level_id": "2132655b-83c5-419a-81cf-7760711123bc",
+    "question_text": "What is the minimum DFA size over {a} for lengths divisible by 4 or by 6, counting zero?",
+    "option_a": "6",
+    "option_b": "8",
+    "option_c": "10",
+    "option_d": "12",
+    "correct_options": [
+      "D"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 100,
+    "explanation": "Modulo 12 the accepting residues are 0,4,6,8. No proper divisor of 12 is a period of this set, so all twelve cyclic shifts differ.",
+    "source": "original",
+    "created_at": "2026-12-22T20:34:25.607196"
+  },
+  {
+    "subject_name": "TOC",
+    "order_index": 25,
+    "level_number": 4,
+    "id": "a52204ff-3747-4212-9f22-369440bbc7d5",
+    "level_id": "2132655b-83c5-419a-81cf-7760711123bc",
+    "question_text": "Is P closed under complement?",
+    "option_a": "Yes",
+    "option_b": "No",
+    "option_c": "Unknown",
+    "option_d": "Only for finite sets",
+    "correct_options": [
+      "A"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 30,
+    "explanation": "If an algorithm solves a problem in polynomial time, just flip the 'Accept' and 'Reject' answers to solve the complement.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:06.652765"
+  },
+  {
+    "subject_name": "TOC",
+    "order_index": 25,
+    "level_number": 4,
+    "id": "a6e449e0-3364-4743-bb55-f2f48db861ea",
+    "level_id": "2132655b-83c5-419a-81cf-7760711123bc",
+    "question_text": "Which of the following describes the correctly established inclusion hierarchy?",
+    "option_a": "P ⊆ NP ⊆ PSPACE ⊆ EXPTIME",
+    "option_b": "NP ⊆ P ⊆ PSPACE",
+    "option_c": "PSPACE ⊆ NP ⊆ P",
+    "option_d": "EXPTIME ⊆ PSPACE ⊆ P",
+    "correct_options": [
+      "A"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 40,
+    "explanation": "This is the standard hierarchy of time and space complexity classes.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:06.565589"
+  },
+  {
+    "subject_name": "TOC",
+    "order_index": 25,
+    "level_number": 4,
+    "id": "b894bb51-f0c4-44c8-9065-cf2d414b6a64",
+    "level_id": "2132655b-83c5-419a-81cf-7760711123bc",
+    "question_text": "Is NP closed under complement?",
+    "option_a": "Yes",
+    "option_b": "No",
+    "option_c": "Unknown (Equivalent to NP vs co-NP question)",
+    "option_d": "Only for regular languages",
+    "correct_options": [
+      "C"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 40,
+    "explanation": "Whether NP = co-NP is a major open problem in computer science.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:06.656324"
+  },
+  {
+    "subject_name": "TOC",
+    "order_index": 25,
+    "level_number": 4,
+    "id": "bd976324-9b90-4e2a-b3a2-de71b7d864d2",
+    "level_id": "2132655b-83c5-419a-81cf-7760711123bc",
+    "question_text": "Is the 'Validity Problem' for first-order logic (checking if a formula is true in all models) decidable?",
+    "option_a": "Yes",
+    "option_b": "No, it is semi-decidable (RE)",
+    "option_c": "No, it's not even RE",
+    "option_d": "Only for propositional logic",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 45,
+    "explanation": "Church and Turing independently proved that FO logic is undecidable via reduction from the Halting problem.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:06.605876"
+  },
+  {
+    "subject_name": "TOC",
+    "order_index": 25,
+    "level_number": 4,
+    "id": "c5810294-c6bb-48d6-9e0b-0dc7d69ecec5",
+    "level_id": "2132655b-83c5-419a-81cf-7760711123bc",
+    "question_text": "If P = NP, then every NP-Complete problem is:",
+    "option_a": "Undecidable",
+    "option_b": "Solvable in polynomial time",
+    "option_c": "Exponential",
+    "option_d": "Regular",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 35,
+    "explanation": "This would mean the entire NP class collapses into P.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:06.624171"
+  },
+  {
+    "subject_name": "TOC",
+    "order_index": 25,
+    "level_number": 4,
+    "id": "c7d145e6-1bb0-4849-8104-b93be0fe5d97",
+    "level_id": "2132655b-83c5-419a-81cf-7760711123bc",
+    "question_text": "Which variant of SAT is in P?",
+    "option_a": "3-SAT",
+    "option_b": "2-SAT",
+    "option_c": "MAX-SAT",
+    "option_d": "All SAT problems are in P",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 30,
+    "explanation": "2-SAT is solvable in linear time using graph-based algorithms.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:06.635995"
+  },
+  {
+    "subject_name": "TOC",
+    "order_index": 25,
+    "level_number": 4,
+    "id": "c9c23a28-3f17-47db-a429-09e32a53417e",
+    "level_id": "2132655b-83c5-419a-81cf-7760711123bc",
+    "question_text": "For a total computable function f reducing A to B by x in A iff f(x) in B, which implication holds?",
+    "option_a": "A decidable implies B decidable",
+    "option_b": "B undecidable implies A undecidable",
+    "option_c": "B recognizable implies A recognizable",
+    "option_d": "A regular implies B regular",
+    "correct_options": [
+      "C"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 100,
+    "explanation": "Compute f then simulate a recognizer for B. A reduction only constrains B on the image of f.",
+    "source": "original",
+    "created_at": "2026-12-22T20:34:25.607196"
+  },
+  {
+    "subject_name": "TOC",
+    "order_index": 25,
+    "level_number": 4,
+    "id": "cab73ee4-3cb7-4d88-8959-838899d7e53e",
+    "level_id": "2132655b-83c5-419a-81cf-7760711123bc",
+    "question_text": "What is the relationship between PSPACE and NPSPACE (Savitch's Theorem)?",
+    "option_a": "PSPACE is strictly smaller than NPSPACE",
+    "option_b": "PSPACE = NPSPACE",
+    "option_c": "NPSPACE is strictly smaller than PSPACE",
+    "option_d": "They are unrelated",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 45,
+    "explanation": "Savitch's Theorem states that any non-deterministic space complexity class can be simulated by a deterministic one with at most a quadratic increase in space.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:06.577263"
+  },
+  {
+    "subject_name": "TOC",
+    "order_index": 25,
+    "level_number": 4,
+    "id": "cd1f64d0-716b-4f99-9bc0-fe92f2d53ec6",
+    "level_id": "2132655b-83c5-419a-81cf-7760711123bc",
+    "question_text": "3-SAT is proven to be NP-Complete.",
+    "option_a": "True",
+    "option_b": "False",
+    "option_c": "Only for clauses > 100",
+    "option_d": "Only if P = NP",
+    "correct_options": [
+      "A"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 35,
+    "explanation": "SAT reduces to 3-SAT in polynomial time.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:06.641664"
+  },
+  {
+    "subject_name": "TOC",
+    "order_index": 25,
+    "level_number": 4,
+    "id": "cf3848b1-33b2-4914-b6cf-49de6cec00d9",
+    "level_id": "2132655b-83c5-419a-81cf-7760711123bc",
+    "question_text": "Playing games like Chess or Go on an N x N board is generally:",
+    "option_a": "In P",
+    "option_b": "In NP",
+    "option_c": "PSPACE-Complete or EXPTIME-Complete",
+    "option_d": "Regular",
+    "correct_options": [
+      "C"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 40,
+    "explanation": "The massive state space of board games typically leads to very high complexity classes.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:06.668159"
+  },
+  {
+    "subject_name": "TOC",
+    "order_index": 25,
+    "level_number": 4,
+    "id": "cf99788c-6e5e-4818-9a76-27b15644bc20",
+    "level_id": "2132655b-83c5-419a-81cf-7760711123bc",
+    "question_text": "A Turing machine that always halts in O(N^k) steps for some constant k is a member of:",
+    "option_a": "Class P",
+    "option_b": "Class NP",
+    "option_c": "Class EXPTIME",
+    "option_d": "Class PSPACE",
+    "correct_options": [
+      "A"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 30,
+    "explanation": "Polynomial time (P) is the class of 'efficiently' solvable problems.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:06.597308"
+  },
+  {
+    "subject_name": "TOC",
+    "order_index": 25,
+    "level_number": 4,
+    "id": "d68ec4ef-ad17-40c9-beb9-b917d5708915",
+    "level_id": "2132655b-83c5-419a-81cf-7760711123bc",
+    "question_text": "Is the 'Tautology Problem' in propositional logic (is a formula always true) decidable?",
+    "option_a": "Yes, but likely hard (co-NP-Complete)",
+    "option_b": "No",
+    "option_c": "In linear time",
+    "option_d": "Only for horn clauses",
+    "correct_options": [
+      "A"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 30,
+    "explanation": "We can build a truth table, but it grows exponentially.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:06.672301"
+  },
+  {
+    "subject_name": "TOC",
+    "order_index": 25,
+    "level_number": 4,
+    "id": "d6f0bf2c-166c-4ec0-ab32-7f55a3a90887",
+    "level_id": "2132655b-83c5-419a-81cf-7760711123bc",
+    "question_text": "Which language is recognized by a DFA whose states are remainders modulo 5, initial and sole accepting state 0, and transition on bit b from r to (2r+b) mod 5?",
+    "option_a": "Binary values divisible by 5 including the empty word as zero",
+    "option_b": "Words with a multiple of five ones",
+    "option_c": "Words of length divisible by five",
+    "option_d": "Binary values congruent to 2 modulo 5",
+    "correct_options": [
+      "A"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 100,
+    "explanation": "Appending a bit doubles the current value and adds that bit. Inductively the state equals the numeric remainder.",
+    "source": "original",
+    "created_at": "2026-12-22T20:34:25.607196"
+  },
+  {
+    "subject_name": "TOC",
+    "order_index": 25,
+    "level_number": 4,
+    "id": "e47fcf7a-dee6-48fa-9077-708d1d3d2c52",
+    "level_id": "2132655b-83c5-419a-81cf-7760711123bc",
+    "question_text": "If P = NP were proven true, what would be the impact on modern cryptography (like RSA)?",
+    "option_a": "It would become even more secure",
+    "option_b": "It would likely be broken, as finding factors of large numbers would be efficiently solvable",
+    "option_c": "It would have no impact",
+    "option_d": "Computers would become slower",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 35,
+    "explanation": "Many cryptographic systems rely on the assumption that certain problems (like factoring) are hard to solve but easy to verify (P != NP).",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:06.561706"
+  },
+  {
+    "subject_name": "TOC",
+    "order_index": 25,
+    "level_number": 4,
+    "id": "e6059926-85a6-4702-95a9-386ff5f6597b",
+    "level_id": "2132655b-83c5-419a-81cf-7760711123bc",
+    "question_text": "Which property of the language recognized by an arbitrary Turing machine is undecidable by Rice’s theorem?",
+    "option_a": "Its transition table contains 12 rules",
+    "option_b": "It has a designated reject state",
+    "option_c": "Its language contains exactly two strings",
+    "option_d": "Its tape alphabet has size three",
+    "correct_options": [
+      "C"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 100,
+    "explanation": "Having cardinality two is a nontrivial semantic property of recognizable languages. The remaining options inspect finite machine descriptions.",
+    "source": "original",
+    "created_at": "2026-12-22T20:34:25.607196"
+  },
+  {
+    "subject_name": "TOC",
+    "order_index": 25,
+    "level_number": 4,
+    "id": "eaccf479-e9fc-4202-8f7a-5af504ef117b",
+    "level_id": "2132655b-83c5-419a-81cf-7760711123bc",
+    "question_text": "What does 'PSPACE' stand for?",
+    "option_a": "Polynomial Space",
+    "option_b": "Power Space",
+    "option_c": "Partial Space",
+    "option_d": "Parallel Space",
+    "correct_options": [
+      "A"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 30,
+    "explanation": "PSPACE is the set of problems solvable using a polynomial amount of memory (space).",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:06.68406"
+  },
+  {
+    "subject_name": "TOC",
+    "order_index": 25,
+    "level_number": 4,
+    "id": "f4a106b9-2dcc-4435-97da-02b4852333ce",
+    "level_id": "2132655b-83c5-419a-81cf-7760711123bc",
+    "question_text": "An 'Oracle Turing Machine' is a TM that:",
+    "option_a": "Predicts the future",
+    "option_b": "Can solve a specific decision problem (the oracle) in a single step",
+    "option_c": "Has infinite states",
+    "option_d": "Uses quantum superposition",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 40,
+    "explanation": "Oracles are used to study relative computability and hierarchy structures.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:06.631959"
+  },
+  {
+    "subject_name": "TOC",
+    "order_index": 25,
+    "level_number": 4,
+    "id": "f796dc51-35da-4681-96b2-ace62c6bf3d0",
+    "level_id": "2132655b-83c5-419a-81cf-7760711123bc",
+    "question_text": "Which of these is a likely member of P?",
+    "option_a": "Sudoku (N x N)",
+    "option_b": "Finding the GCD of two numbers",
+    "option_c": "Hamming Circuit",
+    "option_d": "Graph Coloring",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 30,
+    "explanation": "GCD (Euclidean algorithm) is extremely efficient.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:06.619901"
+  },
+  {
+    "subject_name": "TOC",
+    "order_index": 25,
+    "level_number": 4,
+    "id": "fbcd1c06-d737-45e6-87f5-5ef3f3f8baeb",
+    "level_id": "2132655b-83c5-419a-81cf-7760711123bc",
+    "question_text": "Let L={ww : w in {0,1}*}. Which is the smallest listed class containing L?",
+    "option_a": "Regular",
+    "option_b": "Context-free",
+    "option_c": "Context-sensitive",
+    "option_d": "Undecidable languages",
+    "correct_options": [
+      "C"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 100,
+    "explanation": "A linear bounded machine marks and compares halves. Intersecting with 0+1+0+1+ forces a repeated pair of blocks, which fails the CFL pumping lemma.",
+    "source": "original",
+    "created_at": "2026-12-22T20:34:25.607196"
+  },
+  {
+    "subject_name": "TOC",
+    "order_index": 25,
+    "level_number": 4,
+    "id": "fd86ed98-b53c-4bf2-afa0-3f90bd734b5e",
+    "level_id": "2132655b-83c5-419a-81cf-7760711123bc",
+    "question_text": "Which of these is a classic NP-Complete problem?",
+    "option_a": "Shortest Path (Dijkstra)",
+    "option_b": "Traveling Salesperson Problem (TSP)",
+    "option_c": "Sorting a list",
+    "option_d": "Matrix Multiplication",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 30,
+    "explanation": "TSP (the decision version) is one of Karp's 21 NP-complete problems.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:06.601784"
+  }
+]

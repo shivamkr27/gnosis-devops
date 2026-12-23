@@ -1,0 +1,981 @@
+{
+  "subjects": [
+    {
+      "id": "e2a4cb93-dace-4ff5-b400-fe2f06ad63d8",
+      "name": "AWS Cloud Mastery",
+      "description": "Description for AWS Cloud Mastery",
+      "order_index": 1,
+      "created_at": "2026-05-27T10:02:18.604657"
+    },
+    {
+      "id": "a5f64936-e752-4c94-8d34-5e9b0b09e889",
+      "name": "CI/CD & GitOps",
+      "description": "Description for CI/CD & GitOps",
+      "order_index": 2,
+      "created_at": "2026-05-27T10:02:18.604657"
+    },
+    {
+      "id": "223cc044-516b-4866-9a5c-3f1f7ad7fe3a",
+      "name": "COA",
+      "description": "Description for COA",
+      "order_index": 3,
+      "created_at": "2026-05-27T10:02:18.604657"
+    },
+    {
+      "id": "81f5d0ee-1910-4796-96d8-3dfa73c0fade",
+      "name": "Cryptography (Ciphers & Numericals)",
+      "description": "Description for Cryptography (Ciphers & Numericals)",
+      "order_index": 4,
+      "created_at": "2026-05-27T10:02:18.604657"
+    },
+    {
+      "id": "62bc409d-89ad-4eb0-8221-7780b8f6676f",
+      "name": "C Programming",
+      "description": "Description for C Programming",
+      "order_index": 5,
+      "created_at": "2026-05-27T10:02:18.604657"
+    },
+    {
+      "id": "217917a4-74fa-4db8-aed8-f457038ff17a",
+      "name": "Algorithms (DAA)",
+      "description": "Description for Algorithms (DAA)",
+      "order_index": 6,
+      "created_at": "2026-05-27T10:02:18.604657"
+    },
+    {
+      "id": "6e1c2723-30a8-404f-8c12-282cb18136a2",
+      "name": "DBMS",
+      "description": "Description for DBMS",
+      "order_index": 7,
+      "created_at": "2026-05-27T10:02:18.604657"
+    },
+    {
+      "id": "749e8c6c-1ea4-468d-935d-c81c0ab68844",
+      "name": "Computer Networks (DCN)",
+      "description": "Description for Computer Networks (DCN)",
+      "order_index": 8,
+      "created_at": "2026-05-27T10:02:18.604657"
+    },
+    {
+      "id": "84c18fc0-2065-4174-97fa-3c5d52c75983",
+      "name": "DevSecOps",
+      "description": "Description for DevSecOps",
+      "order_index": 9,
+      "created_at": "2026-05-27T10:02:18.604657"
+    },
+    {
+      "id": "0c272a8a-5f86-40e8-a361-2e1db34b2d71",
+      "name": "Microprocessors",
+      "description": "Description for Microprocessors",
+      "order_index": 10,
+      "created_at": "2026-05-27T10:02:18.604657"
+    },
+    {
+      "id": "a93a2954-3b2c-44d3-bd1d-9ee0fadc595b",
+      "name": "Docker & Containers",
+      "description": "Description for Docker & Containers",
+      "order_index": 11,
+      "created_at": "2026-05-27T10:02:18.604657"
+    },
+    {
+      "id": "1c4fac0a-80e8-4012-a6da-0ae688fc65de",
+      "name": "Data Structures",
+      "description": "Description for Data Structures",
+      "order_index": 12,
+      "created_at": "2026-05-27T10:02:18.604657"
+    },
+    {
+      "id": "23d99769-4d5b-41a4-8a46-8907978f8547",
+      "name": "Discrete Mathematics",
+      "description": "Description for Discrete Mathematics",
+      "order_index": 13,
+      "created_at": "2026-05-27T10:02:18.604657"
+    },
+    {
+      "id": "c03f9541-1adb-43fc-8b0d-9daf92e417a0",
+      "name": "Java Development",
+      "description": "Description for Java Development",
+      "order_index": 14,
+      "created_at": "2026-05-27T10:02:18.604657"
+    },
+    {
+      "id": "d3a7ea90-102d-4a41-a4f7-3f374ba676fd",
+      "name": "Kubernetes (K8s)",
+      "description": "Description for Kubernetes (K8s)",
+      "order_index": 15,
+      "created_at": "2026-05-27T10:02:18.604657"
+    },
+    {
+      "id": "9d6a65e2-4e78-45cd-bd2a-cf17991c3d14",
+      "name": "Linux",
+      "description": "Description for Linux",
+      "order_index": 16,
+      "created_at": "2026-05-27T10:02:18.604657"
+    },
+    {
+      "id": "d4092198-c055-4560-b3a7-54ad17bdaf72",
+      "name": "Logical Reasoning",
+      "description": "Description for Logical Reasoning",
+      "order_index": 17,
+      "created_at": "2026-05-27T10:02:18.604657"
+    },
+    {
+      "id": "45c4cf4a-201b-4770-8593-327a8413b974",
+      "name": "Object Oriented Design (OOAD)",
+      "description": "Description for Object Oriented Design (OOAD)",
+      "order_index": 18,
+      "created_at": "2026-05-27T10:02:18.604657"
+    },
+    {
+      "id": "ad6ef3c5-bdf2-4d92-8cef-e6cd2c77cba5",
+      "name": "Operating Systems (OS)",
+      "description": "Description for Operating Systems (OS)",
+      "order_index": 19,
+      "created_at": "2026-05-27T10:02:18.604657"
+    },
+    {
+      "id": "f6a5add1-4257-4e19-9de0-430b9e1567ec",
+      "name": "Python Programming",
+      "description": "Description for Python Programming",
+      "order_index": 20,
+      "created_at": "2026-05-27T10:02:18.604657"
+    },
+    {
+      "id": "cf7b6e77-6f56-4658-84b7-e3918c4a4860",
+      "name": "Quantitative Ability",
+      "description": "Description for Quantitative Ability",
+      "order_index": 21,
+      "created_at": "2026-05-27T10:02:18.604657"
+    },
+    {
+      "id": "2b6a55b9-c2d7-4371-bdfa-ce5461e08adb",
+      "name": "Software Engineering",
+      "description": "Description for Software Engineering",
+      "order_index": 22,
+      "created_at": "2026-05-27T10:02:18.604657"
+    },
+    {
+      "id": "11e9c78c-20e2-4482-b3ab-43b7bbdf25ad",
+      "name": "System Design",
+      "description": "Description for System Design",
+      "order_index": 23,
+      "created_at": "2026-05-27T10:02:18.604657"
+    },
+    {
+      "id": "23b29b6c-6f2c-468a-a0f4-da96b9acd7de",
+      "name": "Terraform (IaC)",
+      "description": "Description for Terraform (IaC)",
+      "order_index": 24,
+      "created_at": "2026-05-27T10:02:18.604657"
+    },
+    {
+      "id": "9bd07d03-9bd7-44ae-8f1f-0fcd3dec02f6",
+      "name": "TOC",
+      "description": "Description for TOC",
+      "order_index": 25,
+      "created_at": "2026-05-27T10:02:18.604657"
+    }
+  ],
+  "levels": [
+    {
+      "id": "38b329dd-fd94-4735-9fe7-8de7f4031a5c",
+      "subject_id": "0c272a8a-5f86-40e8-a361-2e1db34b2d71",
+      "level_number": 1,
+      "topic": "8085 Architecture",
+      "xp_reward": 100,
+      "created_at": "2026-05-27T10:02:18.613578"
+    },
+    {
+      "id": "abd0eac3-e718-4c01-b384-8635230cd589",
+      "subject_id": "0c272a8a-5f86-40e8-a361-2e1db34b2d71",
+      "level_number": 2,
+      "topic": "Addressing Modes",
+      "xp_reward": 150,
+      "created_at": "2026-05-27T10:02:18.613578"
+    },
+    {
+      "id": "12ba3772-8cdf-4a15-83d4-9ad9941bea0d",
+      "subject_id": "0c272a8a-5f86-40e8-a361-2e1db34b2d71",
+      "level_number": 3,
+      "topic": "Interrupts",
+      "xp_reward": 200,
+      "created_at": "2026-05-27T10:02:18.613578"
+    },
+    {
+      "id": "54e127f4-11a2-49af-a256-1423b27df0d9",
+      "subject_id": "0c272a8a-5f86-40e8-a361-2e1db34b2d71",
+      "level_number": 4,
+      "topic": "8086 Architecture",
+      "xp_reward": 250,
+      "created_at": "2026-05-27T10:02:18.613578"
+    },
+    {
+      "id": "3d6e30d4-7ebd-48e2-a428-dbdddef77eb2",
+      "subject_id": "11e9c78c-20e2-4482-b3ab-43b7bbdf25ad",
+      "level_number": 1,
+      "topic": "Vertical Scaling",
+      "xp_reward": 100,
+      "created_at": "2026-05-27T10:02:18.613578"
+    },
+    {
+      "id": "fa7ba738-f0ab-4d01-93d5-4439dce91638",
+      "subject_id": "11e9c78c-20e2-4482-b3ab-43b7bbdf25ad",
+      "level_number": 2,
+      "topic": "CAP Theorem",
+      "xp_reward": 150,
+      "created_at": "2026-05-27T10:02:18.613578"
+    },
+    {
+      "id": "4c9cc61c-25e5-4163-a7fd-0aa60731f708",
+      "subject_id": "11e9c78c-20e2-4482-b3ab-43b7bbdf25ad",
+      "level_number": 3,
+      "topic": "Distributed Consensus",
+      "xp_reward": 200,
+      "created_at": "2026-05-27T10:02:18.613578"
+    },
+    {
+      "id": "ae2a9e33-4c6d-435a-b42a-d4433ff43f59",
+      "subject_id": "11e9c78c-20e2-4482-b3ab-43b7bbdf25ad",
+      "level_number": 4,
+      "topic": "Architecture at Scale",
+      "xp_reward": 250,
+      "created_at": "2026-05-27T10:02:18.613578"
+    },
+    {
+      "id": "4b02a5e7-f057-4fc0-a00d-a4edb8668c1e",
+      "subject_id": "1c4fac0a-80e8-4012-a6da-0ae688fc65de",
+      "level_number": 1,
+      "topic": "Basics & Big-O",
+      "xp_reward": 100,
+      "created_at": "2026-05-27T10:02:18.613578"
+    },
+    {
+      "id": "6605bcaf-135d-4bd3-8629-ecfb92dde20d",
+      "subject_id": "1c4fac0a-80e8-4012-a6da-0ae688fc65de",
+      "level_number": 2,
+      "topic": "Trees, Heaps & Hashing",
+      "xp_reward": 150,
+      "created_at": "2026-05-27T10:02:18.613578"
+    },
+    {
+      "id": "364340cd-0147-4a17-8f13-406d31afcc71",
+      "subject_id": "1c4fac0a-80e8-4012-a6da-0ae688fc65de",
+      "level_number": 3,
+      "topic": "Dynamic Programming & Graphs",
+      "xp_reward": 200,
+      "created_at": "2026-05-27T10:02:18.613578"
+    },
+    {
+      "id": "e9eb7eff-45df-4ab3-b65d-dd598955cbcc",
+      "subject_id": "1c4fac0a-80e8-4012-a6da-0ae688fc65de",
+      "level_number": 4,
+      "topic": "Expert Algorithms & String Theory",
+      "xp_reward": 250,
+      "created_at": "2026-05-27T10:02:18.613578"
+    },
+    {
+      "id": "e6ae578b-ceb9-490c-9f87-0170c0c2080f",
+      "subject_id": "217917a4-74fa-4db8-aed8-f457038ff17a",
+      "level_number": 1,
+      "topic": "Big O Notation",
+      "xp_reward": 100,
+      "created_at": "2026-05-27T10:02:18.613578"
+    },
+    {
+      "id": "3adf98a0-c163-47a0-8540-c8ccea308b8c",
+      "subject_id": "217917a4-74fa-4db8-aed8-f457038ff17a",
+      "level_number": 2,
+      "topic": "Sorting Patterns",
+      "xp_reward": 150,
+      "created_at": "2026-05-27T10:02:18.613578"
+    },
+    {
+      "id": "6f15d144-7469-4d0b-b2b3-6ad47ae1f809",
+      "subject_id": "217917a4-74fa-4db8-aed8-f457038ff17a",
+      "level_number": 3,
+      "topic": "Advanced DP",
+      "xp_reward": 200,
+      "created_at": "2026-05-27T10:02:18.613578"
+    },
+    {
+      "id": "48ea8825-ac7f-4fbc-b5f6-3a9eb5ededa7",
+      "subject_id": "217917a4-74fa-4db8-aed8-f457038ff17a",
+      "level_number": 4,
+      "topic": "P vs NP",
+      "xp_reward": 250,
+      "created_at": "2026-05-27T10:02:18.613578"
+    },
+    {
+      "id": "5ed6277e-7537-4509-9264-6b0d6d9b4c0e",
+      "subject_id": "223cc044-516b-4866-9a5c-3f1f7ad7fe3a",
+      "level_number": 1,
+      "topic": "Digital Logic",
+      "xp_reward": 100,
+      "created_at": "2026-05-27T10:02:18.613578"
+    },
+    {
+      "id": "036ab2db-bcc6-48b8-a88d-d6d0b7f102bb",
+      "subject_id": "223cc044-516b-4866-9a5c-3f1f7ad7fe3a",
+      "level_number": 2,
+      "topic": "Memory Hierarchy",
+      "xp_reward": 150,
+      "created_at": "2026-05-27T10:02:18.613578"
+    },
+    {
+      "id": "20c99b0c-507a-49d4-a86d-260702988ff3",
+      "subject_id": "223cc044-516b-4866-9a5c-3f1f7ad7fe3a",
+      "level_number": 3,
+      "topic": "CPU Components",
+      "xp_reward": 200,
+      "created_at": "2026-05-27T10:02:18.613578"
+    },
+    {
+      "id": "ccaac669-0e98-4f87-a29d-3b1e6ec1b2e7",
+      "subject_id": "223cc044-516b-4866-9a5c-3f1f7ad7fe3a",
+      "level_number": 4,
+      "topic": "I/O Organization",
+      "xp_reward": 250,
+      "created_at": "2026-05-27T10:02:18.613578"
+    },
+    {
+      "id": "802dfbde-7e5a-4687-95c8-8bc85f417b01",
+      "subject_id": "23b29b6c-6f2c-468a-a0f4-da96b9acd7de",
+      "level_number": 1,
+      "topic": "Topic 1",
+      "xp_reward": 100,
+      "created_at": "2026-05-27T10:02:18.613578"
+    },
+    {
+      "id": "e16215ab-63ff-4925-80b8-35fbe703aa4d",
+      "subject_id": "23b29b6c-6f2c-468a-a0f4-da96b9acd7de",
+      "level_number": 2,
+      "topic": "Topic 1",
+      "xp_reward": 150,
+      "created_at": "2026-05-27T10:02:18.613578"
+    },
+    {
+      "id": "e4effcad-3333-4e85-8ac1-cc25a0bb671d",
+      "subject_id": "23b29b6c-6f2c-468a-a0f4-da96b9acd7de",
+      "level_number": 3,
+      "topic": "Topic 1",
+      "xp_reward": 200,
+      "created_at": "2026-05-27T10:02:18.613578"
+    },
+    {
+      "id": "4bc99f02-1480-4c26-84e9-4a024549a0ed",
+      "subject_id": "23b29b6c-6f2c-468a-a0f4-da96b9acd7de",
+      "level_number": 4,
+      "topic": "Topic 1",
+      "xp_reward": 250,
+      "created_at": "2026-05-27T10:02:18.613578"
+    },
+    {
+      "id": "ef8e83db-4314-4648-ab32-9a5c645a4c03",
+      "subject_id": "23d99769-4d5b-41a4-8a46-8907978f8547",
+      "level_number": 1,
+      "topic": "Set Theory",
+      "xp_reward": 100,
+      "created_at": "2026-05-27T10:02:18.613578"
+    },
+    {
+      "id": "ee19d15b-abf6-4635-80df-9171e35b5717",
+      "subject_id": "23d99769-4d5b-41a4-8a46-8907978f8547",
+      "level_number": 2,
+      "topic": "Combinatorics",
+      "xp_reward": 150,
+      "created_at": "2026-05-27T10:02:18.613578"
+    },
+    {
+      "id": "b8bba7c8-0b8e-48af-90fd-e95c9d7dfb9f",
+      "subject_id": "23d99769-4d5b-41a4-8a46-8907978f8547",
+      "level_number": 3,
+      "topic": "Graph Theory",
+      "xp_reward": 200,
+      "created_at": "2026-05-27T10:02:18.613578"
+    },
+    {
+      "id": "8ba8afac-0b1b-4477-beb9-54040ea37487",
+      "subject_id": "23d99769-4d5b-41a4-8a46-8907978f8547",
+      "level_number": 4,
+      "topic": "Recurrence Relations",
+      "xp_reward": 250,
+      "created_at": "2026-05-27T10:02:18.613578"
+    },
+    {
+      "id": "24b8b234-9f3c-466f-9f20-2cbca8800db1",
+      "subject_id": "2b6a55b9-c2d7-4371-bdfa-ce5461e08adb",
+      "level_number": 1,
+      "topic": "SDLC Models",
+      "xp_reward": 100,
+      "created_at": "2026-05-27T10:02:18.613578"
+    },
+    {
+      "id": "bba76a44-b730-47b8-ab47-f8ccb1d4009b",
+      "subject_id": "2b6a55b9-c2d7-4371-bdfa-ce5461e08adb",
+      "level_number": 2,
+      "topic": "Testing Levels",
+      "xp_reward": 150,
+      "created_at": "2026-05-27T10:02:18.613578"
+    },
+    {
+      "id": "ae3963f3-5c4f-48d6-8d58-f3ae872afb9d",
+      "subject_id": "2b6a55b9-c2d7-4371-bdfa-ce5461e08adb",
+      "level_number": 3,
+      "topic": "Design Patterns",
+      "xp_reward": 200,
+      "created_at": "2026-05-27T10:02:18.613578"
+    },
+    {
+      "id": "540ba5ec-3404-4d89-b816-909db6a046af",
+      "subject_id": "2b6a55b9-c2d7-4371-bdfa-ce5461e08adb",
+      "level_number": 4,
+      "topic": "Software Metrics",
+      "xp_reward": 250,
+      "created_at": "2026-05-27T10:02:18.613578"
+    },
+    {
+      "id": "7e5e8b1f-1829-4482-9a4c-7f6da9036426",
+      "subject_id": "45c4cf4a-201b-4770-8593-327a8413b974",
+      "level_number": 1,
+      "topic": "SOLID Principles",
+      "xp_reward": 100,
+      "created_at": "2026-05-27T10:02:18.613578"
+    },
+    {
+      "id": "db0583e2-d2e3-4195-a2f5-00d5e9886765",
+      "subject_id": "45c4cf4a-201b-4770-8593-327a8413b974",
+      "level_number": 2,
+      "topic": "Topic 1",
+      "xp_reward": 150,
+      "created_at": "2026-05-27T10:02:18.613578"
+    },
+    {
+      "id": "13833fa4-70e9-426a-9b89-8cdb683b7092",
+      "subject_id": "45c4cf4a-201b-4770-8593-327a8413b974",
+      "level_number": 3,
+      "topic": "Topic 1",
+      "xp_reward": 200,
+      "created_at": "2026-05-27T10:02:18.613578"
+    },
+    {
+      "id": "6a77a2bb-8812-4edd-a175-c516f59597e3",
+      "subject_id": "45c4cf4a-201b-4770-8593-327a8413b974",
+      "level_number": 4,
+      "topic": "Topic 1",
+      "xp_reward": 250,
+      "created_at": "2026-05-27T10:02:18.613578"
+    },
+    {
+      "id": "a370fd07-8493-4fc2-b4d8-d570ea3a3ead",
+      "subject_id": "62bc409d-89ad-4eb0-8221-7780b8f6676f",
+      "level_number": 1,
+      "topic": "Memory Layout, Storage Classes, Operator Precedence",
+      "xp_reward": 100,
+      "created_at": "2026-05-27T10:02:18.613578"
+    },
+    {
+      "id": "e2b21b48-de5c-4eb5-bd73-9fadb32c730d",
+      "subject_id": "62bc409d-89ad-4eb0-8221-7780b8f6676f",
+      "level_number": 2,
+      "topic": "Pointer Arithmetic, Array-Pointer duality, Function Pointers",
+      "xp_reward": 150,
+      "created_at": "2026-05-27T10:02:18.613578"
+    },
+    {
+      "id": "7b314e59-6148-4cd9-8759-f45b4bd6d575",
+      "subject_id": "62bc409d-89ad-4eb0-8221-7780b8f6676f",
+      "level_number": 3,
+      "topic": "Dynamic Memory Allocation, File I/O",
+      "xp_reward": 200,
+      "created_at": "2026-05-27T10:02:18.613578"
+    },
+    {
+      "id": "a201a6b4-a61e-4463-9fdd-b56911ff471c",
+      "subject_id": "62bc409d-89ad-4eb0-8221-7780b8f6676f",
+      "level_number": 4,
+      "topic": "Structures, Unions, Bit-fields, Hardware Interfacing",
+      "xp_reward": 250,
+      "created_at": "2026-05-27T10:02:18.613578"
+    },
+    {
+      "id": "ba7d66af-196a-4f95-90ec-98e9bb92e65e",
+      "subject_id": "6e1c2723-30a8-404f-8c12-282cb18136a2",
+      "level_number": 1,
+      "topic": "ER Modeling",
+      "xp_reward": 100,
+      "created_at": "2026-05-27T10:02:18.613578"
+    },
+    {
+      "id": "3d34acb3-56aa-4ee7-a0cb-45dc02dd20c4",
+      "subject_id": "6e1c2723-30a8-404f-8c12-282cb18136a2",
+      "level_number": 2,
+      "topic": "Normalization",
+      "xp_reward": 150,
+      "created_at": "2026-05-27T10:02:18.613578"
+    },
+    {
+      "id": "e294b5a4-7f4c-484d-a14b-cdf07264238b",
+      "subject_id": "6e1c2723-30a8-404f-8c12-282cb18136a2",
+      "level_number": 3,
+      "topic": "Indexing",
+      "xp_reward": 200,
+      "created_at": "2026-05-27T10:02:18.613578"
+    },
+    {
+      "id": "69e9579b-7875-4352-b33b-c20aea6c6c30",
+      "subject_id": "6e1c2723-30a8-404f-8c12-282cb18136a2",
+      "level_number": 4,
+      "topic": "Distributed Databases",
+      "xp_reward": 250,
+      "created_at": "2026-05-27T10:02:18.613578"
+    },
+    {
+      "id": "fff9560e-7443-4bb1-9c58-6dfbf9d3d554",
+      "subject_id": "749e8c6c-1ea4-468d-935d-c81c0ab68844",
+      "level_number": 1,
+      "topic": "OSI Model",
+      "xp_reward": 100,
+      "created_at": "2026-05-27T10:02:18.613578"
+    },
+    {
+      "id": "773c4fd3-95f1-4cc8-b596-4fc96e005d36",
+      "subject_id": "749e8c6c-1ea4-468d-935d-c81c0ab68844",
+      "level_number": 2,
+      "topic": "Data Link Layer",
+      "xp_reward": 150,
+      "created_at": "2026-05-27T10:02:18.613578"
+    },
+    {
+      "id": "b825ad24-9d3e-47fc-844f-f1d6a995cdba",
+      "subject_id": "749e8c6c-1ea4-468d-935d-c81c0ab68844",
+      "level_number": 3,
+      "topic": "TCP Congestion Control",
+      "xp_reward": 200,
+      "created_at": "2026-05-27T10:02:18.613578"
+    },
+    {
+      "id": "5d3736de-d8e7-4002-831f-65a42c62a9c9",
+      "subject_id": "749e8c6c-1ea4-468d-935d-c81c0ab68844",
+      "level_number": 4,
+      "topic": "Advanced TCP",
+      "xp_reward": 250,
+      "created_at": "2026-05-27T10:02:18.613578"
+    },
+    {
+      "id": "c4891829-0001-4aa5-9c1f-1183f5956a52",
+      "subject_id": "81f5d0ee-1910-4796-96d8-3dfa73c0fade",
+      "level_number": 1,
+      "topic": "Topic 1",
+      "xp_reward": 100,
+      "created_at": "2026-05-27T10:02:18.613578"
+    },
+    {
+      "id": "fdaed608-9934-4abc-b3ec-ef6397691c4b",
+      "subject_id": "81f5d0ee-1910-4796-96d8-3dfa73c0fade",
+      "level_number": 2,
+      "topic": "Topic 1",
+      "xp_reward": 150,
+      "created_at": "2026-05-27T10:02:18.613578"
+    },
+    {
+      "id": "2d439bc7-0baa-4132-b2f6-baf0d359cbb0",
+      "subject_id": "81f5d0ee-1910-4796-96d8-3dfa73c0fade",
+      "level_number": 3,
+      "topic": "Topic 1",
+      "xp_reward": 200,
+      "created_at": "2026-05-27T10:02:18.613578"
+    },
+    {
+      "id": "5ce9c96e-9872-491c-8739-81b0d3c7da12",
+      "subject_id": "81f5d0ee-1910-4796-96d8-3dfa73c0fade",
+      "level_number": 4,
+      "topic": "Topic 1",
+      "xp_reward": 250,
+      "created_at": "2026-05-27T10:02:18.613578"
+    },
+    {
+      "id": "6acfb9ed-75e1-4ef0-8cb4-2324ff4f106f",
+      "subject_id": "84c18fc0-2065-4174-97fa-3c5d52c75983",
+      "level_number": 1,
+      "topic": "Security Basics",
+      "xp_reward": 100,
+      "created_at": "2026-05-27T10:02:18.613578"
+    },
+    {
+      "id": "afe6b668-1944-443c-b44b-87cfdad9ff2b",
+      "subject_id": "84c18fc0-2065-4174-97fa-3c5d52c75983",
+      "level_number": 2,
+      "topic": "Security Scanning",
+      "xp_reward": 150,
+      "created_at": "2026-05-27T10:02:18.613578"
+    },
+    {
+      "id": "9e9cc864-1ee7-43ca-9882-1e5dae8653f3",
+      "subject_id": "84c18fc0-2065-4174-97fa-3c5d52c75983",
+      "level_number": 3,
+      "topic": "Security in Pipelines",
+      "xp_reward": 200,
+      "created_at": "2026-05-27T10:02:18.613578"
+    },
+    {
+      "id": "60065046-168f-42cc-8300-63989d0b4c61",
+      "subject_id": "84c18fc0-2065-4174-97fa-3c5d52c75983",
+      "level_number": 4,
+      "topic": "Advanced Application Security",
+      "xp_reward": 250,
+      "created_at": "2026-05-27T10:02:18.613578"
+    },
+    {
+      "id": "394230e8-0560-4e48-bbc4-64db32a5bb89",
+      "subject_id": "9bd07d03-9bd7-44ae-8f1f-0fcd3dec02f6",
+      "level_number": 1,
+      "topic": "Finite Automata",
+      "xp_reward": 100,
+      "created_at": "2026-05-27T10:02:18.613578"
+    },
+    {
+      "id": "40f8ec8f-2f7e-4373-8a7d-47e011d2f684",
+      "subject_id": "9bd07d03-9bd7-44ae-8f1f-0fcd3dec02f6",
+      "level_number": 2,
+      "topic": "Context-Free Languages",
+      "xp_reward": 150,
+      "created_at": "2026-05-27T10:02:18.613578"
+    },
+    {
+      "id": "5adf8bf5-cb2e-4ec3-9e23-37a893d252ab",
+      "subject_id": "9bd07d03-9bd7-44ae-8f1f-0fcd3dec02f6",
+      "level_number": 3,
+      "topic": "Turing Machines",
+      "xp_reward": 200,
+      "created_at": "2026-05-27T10:02:18.613578"
+    },
+    {
+      "id": "2132655b-83c5-419a-81cf-7760711123bc",
+      "subject_id": "9bd07d03-9bd7-44ae-8f1f-0fcd3dec02f6",
+      "level_number": 4,
+      "topic": "Undecidability",
+      "xp_reward": 250,
+      "created_at": "2026-05-27T10:02:18.613578"
+    },
+    {
+      "id": "d45bd642-445b-49b2-be28-7590e2847a58",
+      "subject_id": "9d6a65e2-4e78-45cd-bd2a-cf17991c3d14",
+      "level_number": 1,
+      "topic": "Basic Commands",
+      "xp_reward": 100,
+      "created_at": "2026-05-27T10:02:18.613578"
+    },
+    {
+      "id": "ea5e2c1b-032d-4b1b-971c-0f53be4a4a01",
+      "subject_id": "9d6a65e2-4e78-45cd-bd2a-cf17991c3d14",
+      "level_number": 2,
+      "topic": "Redirection",
+      "xp_reward": 150,
+      "created_at": "2026-05-27T10:02:18.613578"
+    },
+    {
+      "id": "7b8fa55f-021f-417f-8ff8-e0ef326bdfd1",
+      "subject_id": "9d6a65e2-4e78-45cd-bd2a-cf17991c3d14",
+      "level_number": 3,
+      "topic": "Shell Scripting",
+      "xp_reward": 200,
+      "created_at": "2026-05-27T10:02:18.613578"
+    },
+    {
+      "id": "0938736d-80e5-4dc5-966e-4c895db79a2a",
+      "subject_id": "9d6a65e2-4e78-45cd-bd2a-cf17991c3d14",
+      "level_number": 4,
+      "topic": "Process Management",
+      "xp_reward": 250,
+      "created_at": "2026-05-27T10:02:18.613578"
+    },
+    {
+      "id": "4dc3acfe-a14e-4f5b-8ff2-5d2a347f7f06",
+      "subject_id": "a5f64936-e752-4c94-8d34-5e9b0b09e889",
+      "level_number": 1,
+      "topic": "Pipelines",
+      "xp_reward": 100,
+      "created_at": "2026-05-27T10:02:18.613578"
+    },
+    {
+      "id": "ef04dca5-ff84-4b53-834f-692307b099c8",
+      "subject_id": "a5f64936-e752-4c94-8d34-5e9b0b09e889",
+      "level_number": 2,
+      "topic": "Git Branching Strategies",
+      "xp_reward": 150,
+      "created_at": "2026-05-27T10:02:18.613578"
+    },
+    {
+      "id": "d9e4f7fe-2c78-4e0f-89c3-d861a0eefee9",
+      "subject_id": "a5f64936-e752-4c94-8d34-5e9b0b09e889",
+      "level_number": 3,
+      "topic": "Advanced GitOps",
+      "xp_reward": 200,
+      "created_at": "2026-05-27T10:02:18.613578"
+    },
+    {
+      "id": "bc15519a-a893-4375-bab2-7a56f1e707ac",
+      "subject_id": "a5f64936-e752-4c94-8d34-5e9b0b09e889",
+      "level_number": 4,
+      "topic": "Chaos Engineering",
+      "xp_reward": 250,
+      "created_at": "2026-05-27T10:02:18.613578"
+    },
+    {
+      "id": "456d52db-9647-43ec-a1cc-399f45464aba",
+      "subject_id": "a93a2954-3b2c-44d3-bd1d-9ee0fadc595b",
+      "level_number": 1,
+      "topic": "Docker Basics",
+      "xp_reward": 100,
+      "created_at": "2026-05-27T10:02:18.613578"
+    },
+    {
+      "id": "c8bd00ae-eeca-4248-b6fe-0582bedf162c",
+      "subject_id": "a93a2954-3b2c-44d3-bd1d-9ee0fadc595b",
+      "level_number": 2,
+      "topic": "Networking",
+      "xp_reward": 150,
+      "created_at": "2026-05-27T10:02:18.613578"
+    },
+    {
+      "id": "588545d1-4793-437b-9289-afac793cbc04",
+      "subject_id": "a93a2954-3b2c-44d3-bd1d-9ee0fadc595b",
+      "level_number": 3,
+      "topic": "Docker Swarm",
+      "xp_reward": 200,
+      "created_at": "2026-05-27T10:02:18.613578"
+    },
+    {
+      "id": "23fca916-e438-4c72-b3e7-dda4b174dd08",
+      "subject_id": "a93a2954-3b2c-44d3-bd1d-9ee0fadc595b",
+      "level_number": 4,
+      "topic": "Architecture",
+      "xp_reward": 250,
+      "created_at": "2026-05-27T10:02:18.613578"
+    },
+    {
+      "id": "51dfeab3-2b7f-4d0d-8771-b9c256b1a7e8",
+      "subject_id": "ad6ef3c5-bdf2-4d92-8cef-e6cd2c77cba5",
+      "level_number": 1,
+      "topic": "OS Basics",
+      "xp_reward": 100,
+      "created_at": "2026-05-27T10:02:18.613578"
+    },
+    {
+      "id": "ee5b3b06-5aea-44b0-ae56-a5d3f68e20a5",
+      "subject_id": "ad6ef3c5-bdf2-4d92-8cef-e6cd2c77cba5",
+      "level_number": 2,
+      "topic": "Scheduling Algorithms",
+      "xp_reward": 150,
+      "created_at": "2026-05-27T10:02:18.613578"
+    },
+    {
+      "id": "cd9e2928-686f-4ffa-ab30-c2272cf83d47",
+      "subject_id": "ad6ef3c5-bdf2-4d92-8cef-e6cd2c77cba5",
+      "level_number": 3,
+      "topic": "Paging",
+      "xp_reward": 200,
+      "created_at": "2026-05-27T10:02:18.613578"
+    },
+    {
+      "id": "ad289718-5cc4-4761-abeb-462ec9a4aa8d",
+      "subject_id": "ad6ef3c5-bdf2-4d92-8cef-e6cd2c77cba5",
+      "level_number": 4,
+      "topic": "Advanced Scheduling",
+      "xp_reward": 250,
+      "created_at": "2026-05-27T10:02:18.613578"
+    },
+    {
+      "id": "5f046fa9-19af-47d4-9a3d-51ed7887f43e",
+      "subject_id": "c03f9541-1adb-43fc-8b0d-9daf92e417a0",
+      "level_number": 1,
+      "topic": "JVM Architecture, Bytecode, Wrapper Classes",
+      "xp_reward": 100,
+      "created_at": "2026-05-27T10:02:18.613578"
+    },
+    {
+      "id": "37f1f1e7-b936-4885-9f7e-a8f4c7a65d7d",
+      "subject_id": "c03f9541-1adb-43fc-8b0d-9daf92e417a0",
+      "level_number": 2,
+      "topic": "OOPs (Inheritance, Polymorphism, Abstraction, Interfaces), Exception Handling",
+      "xp_reward": 150,
+      "created_at": "2026-05-27T10:02:18.613578"
+    },
+    {
+      "id": "828c9603-a790-4679-afd9-c97ba74cee31",
+      "subject_id": "c03f9541-1adb-43fc-8b0d-9daf92e417a0",
+      "level_number": 3,
+      "topic": "Collections Framework (List, Set, Map, Queue), Generics",
+      "xp_reward": 200,
+      "created_at": "2026-05-27T10:02:18.613578"
+    },
+    {
+      "id": "85d69874-575e-436f-8786-e5bbb924f083",
+      "subject_id": "c03f9541-1adb-43fc-8b0d-9daf92e417a0",
+      "level_number": 4,
+      "topic": "Multithreading, Java 8 Features (Lambda, Streams, Optional), File I/O (NIO.2)",
+      "xp_reward": 250,
+      "created_at": "2026-05-27T10:02:18.613578"
+    },
+    {
+      "id": "86f76cf0-67fd-451a-8da9-eda6ff541052",
+      "subject_id": "cf7b6e77-6f56-4658-84b7-e3918c4a4860",
+      "level_number": 1,
+      "topic": "Numbers",
+      "xp_reward": 100,
+      "created_at": "2026-05-27T10:02:18.613578"
+    },
+    {
+      "id": "98f57331-1cc1-4d77-8405-079b86ce0190",
+      "subject_id": "cf7b6e77-6f56-4658-84b7-e3918c4a4860",
+      "level_number": 2,
+      "topic": "Topic 1",
+      "xp_reward": 150,
+      "created_at": "2026-05-27T10:02:18.613578"
+    },
+    {
+      "id": "d47cdb40-efb5-4716-80f6-14b55711951a",
+      "subject_id": "cf7b6e77-6f56-4658-84b7-e3918c4a4860",
+      "level_number": 3,
+      "topic": "Topic 1",
+      "xp_reward": 200,
+      "created_at": "2026-05-27T10:02:18.613578"
+    },
+    {
+      "id": "8fff20d1-7163-4068-8397-77748263ef41",
+      "subject_id": "cf7b6e77-6f56-4658-84b7-e3918c4a4860",
+      "level_number": 4,
+      "topic": "Topic 1",
+      "xp_reward": 250,
+      "created_at": "2026-05-27T10:02:18.613578"
+    },
+    {
+      "id": "3135893a-3651-4224-8bde-943236b9f8f3",
+      "subject_id": "d3a7ea90-102d-4a41-a4f7-3f374ba676fd",
+      "level_number": 1,
+      "topic": "K8s Architecture",
+      "xp_reward": 100,
+      "created_at": "2026-05-27T10:02:18.613578"
+    },
+    {
+      "id": "0d68a58a-911c-4907-9b24-2cb03dc890f2",
+      "subject_id": "d3a7ea90-102d-4a41-a4f7-3f374ba676fd",
+      "level_number": 2,
+      "topic": "Pod Lifecycle",
+      "xp_reward": 150,
+      "created_at": "2026-05-27T10:02:18.613578"
+    },
+    {
+      "id": "c6565b6b-e6a1-42b4-9cd3-5157a35acd06",
+      "subject_id": "d3a7ea90-102d-4a41-a4f7-3f374ba676fd",
+      "level_number": 3,
+      "topic": "Advanced Scheduling",
+      "xp_reward": 200,
+      "created_at": "2026-05-27T10:02:18.613578"
+    },
+    {
+      "id": "fc742135-e5d2-4dd1-8e5e-5a25ef80bc73",
+      "subject_id": "d3a7ea90-102d-4a41-a4f7-3f374ba676fd",
+      "level_number": 4,
+      "topic": "Advanced Architecture",
+      "xp_reward": 250,
+      "created_at": "2026-05-27T10:02:18.613578"
+    },
+    {
+      "id": "b119e496-c8f0-441a-a343-987a06d6fa23",
+      "subject_id": "d4092198-c055-4560-b3a7-54ad17bdaf72",
+      "level_number": 1,
+      "topic": "Series",
+      "xp_reward": 100,
+      "created_at": "2026-05-27T10:02:18.613578"
+    },
+    {
+      "id": "16d32e88-9ee6-40e7-9d4f-668f86162345",
+      "subject_id": "d4092198-c055-4560-b3a7-54ad17bdaf72",
+      "level_number": 2,
+      "topic": "Topic 1",
+      "xp_reward": 150,
+      "created_at": "2026-05-27T10:02:18.613578"
+    },
+    {
+      "id": "67a0fd33-14c7-420f-8c1c-b7105616f93d",
+      "subject_id": "d4092198-c055-4560-b3a7-54ad17bdaf72",
+      "level_number": 3,
+      "topic": "Topic 1",
+      "xp_reward": 200,
+      "created_at": "2026-05-27T10:02:18.613578"
+    },
+    {
+      "id": "660431f3-9e54-405c-a13a-5cbc4a855859",
+      "subject_id": "d4092198-c055-4560-b3a7-54ad17bdaf72",
+      "level_number": 4,
+      "topic": "Topic 1",
+      "xp_reward": 250,
+      "created_at": "2026-05-27T10:02:18.613578"
+    },
+    {
+      "id": "d0fd9a9d-6856-4e6e-919b-5de4f9fcfaf5",
+      "subject_id": "e2a4cb93-dace-4ff5-b400-fe2f06ad63d8",
+      "level_number": 1,
+      "topic": "Intro to AWS",
+      "xp_reward": 100,
+      "created_at": "2026-05-27T10:02:18.613578"
+    },
+    {
+      "id": "fbdafa1f-e3ff-493f-8486-1605d042f2a7",
+      "subject_id": "e2a4cb93-dace-4ff5-b400-fe2f06ad63d8",
+      "level_number": 2,
+      "topic": "IAM Policies",
+      "xp_reward": 150,
+      "created_at": "2026-05-27T10:02:18.613578"
+    },
+    {
+      "id": "e19e002d-bafb-4454-a09c-5124125e80c3",
+      "subject_id": "e2a4cb93-dace-4ff5-b400-fe2f06ad63d8",
+      "level_number": 3,
+      "topic": "VPC Networking",
+      "xp_reward": 200,
+      "created_at": "2026-05-27T10:02:18.613578"
+    },
+    {
+      "id": "9d4c3417-9c6a-42a5-b2d1-3944565d88cc",
+      "subject_id": "e2a4cb93-dace-4ff5-b400-fe2f06ad63d8",
+      "level_number": 4,
+      "topic": "Advanced VPC Architecture",
+      "xp_reward": 250,
+      "created_at": "2026-05-27T10:02:18.613578"
+    },
+    {
+      "id": "3f522516-a909-4be9-b297-b55060e62b39",
+      "subject_id": "f6a5add1-4257-4e19-9de0-430b9e1567ec",
+      "level_number": 1,
+      "topic": "Basics & Data Types",
+      "xp_reward": 100,
+      "created_at": "2026-05-27T10:02:18.613578"
+    },
+    {
+      "id": "fc8724aa-1ba5-4789-bde7-bb6097c8e4e0",
+      "subject_id": "f6a5add1-4257-4e19-9de0-430b9e1567ec",
+      "level_number": 2,
+      "topic": "Intermediate Concepts",
+      "xp_reward": 150,
+      "created_at": "2026-05-27T10:02:18.613578"
+    },
+    {
+      "id": "85e302c4-841b-4ad0-8022-0db2fe468e8a",
+      "subject_id": "f6a5add1-4257-4e19-9de0-430b9e1567ec",
+      "level_number": 3,
+      "topic": "OOP & Advanced Structures",
+      "xp_reward": 200,
+      "created_at": "2026-05-27T10:02:18.613578"
+    },
+    {
+      "id": "84e45a83-a961-45bc-9be7-b38a2578ccbf",
+      "subject_id": "f6a5add1-4257-4e19-9de0-430b9e1567ec",
+      "level_number": 4,
+      "topic": "Expert Internals & Async",
+      "xp_reward": 250,
+      "created_at": "2026-05-27T10:02:18.613578"
+    }
+  ]
+}

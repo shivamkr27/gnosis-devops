@@ -1,0 +1,1002 @@
+[
+  {
+    "subject_name": "Quantitative Ability",
+    "order_index": 21,
+    "level_number": 4,
+    "id": "0f3ba73d-a62f-47c5-b4f8-03c618f34b3c",
+    "level_id": "8fff20d1-7163-4068-8397-77748263ef41",
+    "question_text": "A machine makes 72 parts per hour for 7 hours. Exactly 6 parts fail inspection. How many pass?",
+    "option_a": "498",
+    "option_b": "499",
+    "option_c": "501",
+    "option_d": "497",
+    "correct_options": [
+      "A"
+    ],
+    "question_type": "tricky",
+    "timer_seconds": 70,
+    "explanation": "Subtract failures from total production. The result is 498.",
+    "source": "original",
+    "created_at": "2026-05-27T10:22:26.336037"
+  },
+  {
+    "subject_name": "Quantitative Ability",
+    "order_index": 21,
+    "level_number": 4,
+    "id": "1452bd11-d5f4-4d54-b04d-ed4f4a2d55f8",
+    "level_id": "8fff20d1-7163-4068-8397-77748263ef41",
+    "question_text": "A price of 8300 increases by 4 percent. What is the new price?",
+    "option_a": "8631",
+    "option_b": "8632",
+    "option_c": "8633",
+    "option_d": "8635",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "tricky",
+    "timer_seconds": 70,
+    "explanation": "Multiply the original price by (100+rate)/100. The result is 8632.",
+    "source": "original",
+    "created_at": "2026-05-27T10:22:26.400379"
+  },
+  {
+    "subject_name": "Quantitative Ability",
+    "order_index": 21,
+    "level_number": 4,
+    "id": "15cf995d-7b2e-4bd4-82bf-df5784e9ad05",
+    "level_id": "8fff20d1-7163-4068-8397-77748263ef41",
+    "question_text": "How many unordered pairs can be selected from 69 distinct items?",
+    "option_a": "2347",
+    "option_b": "2349",
+    "option_c": "2345",
+    "option_d": "2346",
+    "correct_options": [
+      "D"
+    ],
+    "question_type": "tricky",
+    "timer_seconds": 70,
+    "explanation": "There are n(n−1) ordered pairs. Divide by two. The result is 2346.",
+    "source": "original",
+    "created_at": "2026-05-27T10:22:26.323056"
+  },
+  {
+    "subject_name": "Quantitative Ability",
+    "order_index": 21,
+    "level_number": 4,
+    "id": "1e2f7f3f-3390-4f23-b51f-2edb549293e1",
+    "level_id": "8fff20d1-7163-4068-8397-77748263ef41",
+    "question_text": "A machine makes 62 parts per hour for 4 hours. Exactly 6 parts fail inspection. How many pass?",
+    "option_a": "245",
+    "option_b": "241",
+    "option_c": "242",
+    "option_d": "243",
+    "correct_options": [
+      "C"
+    ],
+    "question_type": "tricky",
+    "timer_seconds": 70,
+    "explanation": "Subtract failures from total production. The result is 242.",
+    "source": "original",
+    "created_at": "2026-05-27T10:22:26.290382"
+  },
+  {
+    "subject_name": "Quantitative Ability",
+    "order_index": 21,
+    "level_number": 4,
+    "id": "1fa81088-4215-4c88-85b5-d7aac2bef413",
+    "level_id": "8fff20d1-7163-4068-8397-77748263ef41",
+    "question_text": "How many unordered pairs can be selected from 74 distinct items?",
+    "option_a": "2704",
+    "option_b": "2700",
+    "option_c": "2701",
+    "option_d": "2702",
+    "correct_options": [
+      "C"
+    ],
+    "question_type": "tricky",
+    "timer_seconds": 70,
+    "explanation": "There are n(n−1) ordered pairs. Divide by two. The result is 2701.",
+    "source": "original",
+    "created_at": "2026-05-27T10:22:26.354169"
+  },
+  {
+    "subject_name": "Quantitative Ability",
+    "order_index": 21,
+    "level_number": 4,
+    "id": "263d5e75-6c55-475d-886b-624dac7696ec",
+    "level_id": "8fff20d1-7163-4068-8397-77748263ef41",
+    "question_text": "A machine makes 42 parts per hour for 5 hours. Exactly 6 parts fail inspection. How many pass?",
+    "option_a": "207",
+    "option_b": "203",
+    "option_c": "204",
+    "option_d": "205",
+    "correct_options": [
+      "C"
+    ],
+    "question_type": "tricky",
+    "timer_seconds": 70,
+    "explanation": "Subtract failures from total production. The result is 204.",
+    "source": "original",
+    "created_at": "2026-05-27T10:22:03.085137"
+  },
+  {
+    "subject_name": "Quantitative Ability",
+    "order_index": 21,
+    "level_number": 4,
+    "id": "27261263-8375-4100-b925-2af194dd7166",
+    "level_id": "8fff20d1-7163-4068-8397-77748263ef41",
+    "question_text": "The mean of 56 observations is 5. What is their sum?",
+    "option_a": "280",
+    "option_b": "281",
+    "option_c": "283",
+    "option_d": "279",
+    "correct_options": [
+      "A"
+    ],
+    "question_type": "tricky",
+    "timer_seconds": 70,
+    "explanation": "Multiply the mean by the count. The result is 280.",
+    "source": "original",
+    "created_at": "2026-05-27T10:22:03.131884"
+  },
+  {
+    "subject_name": "Quantitative Ability",
+    "order_index": 21,
+    "level_number": 4,
+    "id": "275b1dfe-8e43-4a2b-9c8a-93565889e18a",
+    "level_id": "8fff20d1-7163-4068-8397-77748263ef41",
+    "question_text": "How many unordered pairs can be selected from 44 distinct items?",
+    "option_a": "946",
+    "option_b": "947",
+    "option_c": "949",
+    "option_d": "945",
+    "correct_options": [
+      "A"
+    ],
+    "question_type": "tricky",
+    "timer_seconds": 70,
+    "explanation": "There are n(n−1) ordered pairs. Divide by two. The result is 946.",
+    "source": "original",
+    "created_at": "2026-05-27T10:22:03.091892"
+  },
+  {
+    "subject_name": "Quantitative Ability",
+    "order_index": 21,
+    "level_number": 4,
+    "id": "27a99516-3373-4715-a2eb-95071b1faf7f",
+    "level_id": "8fff20d1-7163-4068-8397-77748263ef41",
+    "question_text": "A machine makes 57 parts per hour for 6 hours. Exactly 6 parts fail inspection. How many pass?",
+    "option_a": "337",
+    "option_b": "339",
+    "option_c": "335",
+    "option_d": "336",
+    "correct_options": [
+      "D"
+    ],
+    "question_type": "tricky",
+    "timer_seconds": 70,
+    "explanation": "Subtract failures from total production. The result is 336.",
+    "source": "original",
+    "created_at": "2026-05-27T10:22:03.135465"
+  },
+  {
+    "subject_name": "Quantitative Ability",
+    "order_index": 21,
+    "level_number": 4,
+    "id": "2bab2aed-a07b-4b7e-864c-52ab2b5877e0",
+    "level_id": "8fff20d1-7163-4068-8397-77748263ef41",
+    "question_text": "How many unordered pairs can be selected from 64 distinct items?",
+    "option_a": "2016",
+    "option_b": "2017",
+    "option_c": "2019",
+    "option_d": "2015",
+    "correct_options": [
+      "A"
+    ],
+    "question_type": "tricky",
+    "timer_seconds": 70,
+    "explanation": "There are n(n−1) ordered pairs. Divide by two. The result is 2016.",
+    "source": "original",
+    "created_at": "2026-05-27T10:22:26.296573"
+  },
+  {
+    "subject_name": "Quantitative Ability",
+    "order_index": 21,
+    "level_number": 4,
+    "id": "2e82d38c-ef82-4373-9a9f-3ec3874b6af7",
+    "level_id": "8fff20d1-7163-4068-8397-77748263ef41",
+    "question_text": "A vehicle travels 640 km at 8 km/h then 480 km at 6 km/h. How many hours does it travel?",
+    "option_a": "160",
+    "option_b": "161",
+    "option_c": "163",
+    "option_d": "159",
+    "correct_options": [
+      "A"
+    ],
+    "question_type": "tricky",
+    "timer_seconds": 70,
+    "explanation": "Divide distance by speed separately on each leg, then add. The result is 160.",
+    "source": "original",
+    "created_at": "2026-05-27T10:22:26.389517"
+  },
+  {
+    "subject_name": "Quantitative Ability",
+    "order_index": 21,
+    "level_number": 4,
+    "id": "370f2cae-de99-47ef-b18c-704bf0c94cf7",
+    "level_id": "8fff20d1-7163-4068-8397-77748263ef41",
+    "question_text": "A price of 6300 increases by 5 percent. What is the new price?",
+    "option_a": "6614",
+    "option_b": "6615",
+    "option_c": "6616",
+    "option_d": "6618",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "tricky",
+    "timer_seconds": 70,
+    "explanation": "Multiply the original price by (100+rate)/100. The result is 6615.",
+    "source": "original",
+    "created_at": "2026-05-27T10:22:26.293521"
+  },
+  {
+    "subject_name": "Quantitative Ability",
+    "order_index": 21,
+    "level_number": 4,
+    "id": "39711fda-1305-4af6-a5f4-59e064815745",
+    "level_id": "8fff20d1-7163-4068-8397-77748263ef41",
+    "question_text": "The mean of 71 observations is 6. What is their sum?",
+    "option_a": "425",
+    "option_b": "426",
+    "option_c": "427",
+    "option_d": "429",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "tricky",
+    "timer_seconds": 70,
+    "explanation": "Multiply the mean by the count. The result is 426.",
+    "source": "original",
+    "created_at": "2026-05-27T10:22:26.331772"
+  },
+  {
+    "subject_name": "Quantitative Ability",
+    "order_index": 21,
+    "level_number": 4,
+    "id": "3c643314-da75-4fed-90a6-f261fa0b1c4e",
+    "level_id": "8fff20d1-7163-4068-8397-77748263ef41",
+    "question_text": "A price of 6800 increases by 3 percent. What is the new price?",
+    "option_a": "7004",
+    "option_b": "7005",
+    "option_c": "7007",
+    "option_d": "7003",
+    "correct_options": [
+      "A"
+    ],
+    "question_type": "tricky",
+    "timer_seconds": 70,
+    "explanation": "Multiply the original price by (100+rate)/100. The result is 7004.",
+    "source": "original",
+    "created_at": "2026-05-27T10:22:26.311392"
+  },
+  {
+    "subject_name": "Quantitative Ability",
+    "order_index": 21,
+    "level_number": 4,
+    "id": "40c90f46-28e2-4556-b262-ee3e235fcaf0",
+    "level_id": "8fff20d1-7163-4068-8397-77748263ef41",
+    "question_text": "How many unordered pairs can be selected from 84 distinct items?",
+    "option_a": "3486",
+    "option_b": "3487",
+    "option_c": "3489",
+    "option_d": "3485",
+    "correct_options": [
+      "A"
+    ],
+    "question_type": "tricky",
+    "timer_seconds": 70,
+    "explanation": "There are n(n−1) ordered pairs. Divide by two. The result is 3486.",
+    "source": "original",
+    "created_at": "2026-05-27T10:22:26.4043"
+  },
+  {
+    "subject_name": "Quantitative Ability",
+    "order_index": 21,
+    "level_number": 4,
+    "id": "41050331-8653-4b17-8501-9b0807afc7c1",
+    "level_id": "8fff20d1-7163-4068-8397-77748263ef41",
+    "question_text": "The mean of 76 observations is 4. What is their sum?",
+    "option_a": "304",
+    "option_b": "305",
+    "option_c": "307",
+    "option_d": "303",
+    "correct_options": [
+      "A"
+    ],
+    "question_type": "tricky",
+    "timer_seconds": 70,
+    "explanation": "Multiply the mean by the count. The result is 304.",
+    "source": "original",
+    "created_at": "2026-05-27T10:22:26.365719"
+  },
+  {
+    "subject_name": "Quantitative Ability",
+    "order_index": 21,
+    "level_number": 4,
+    "id": "4753d51f-c8ec-43e9-9b25-50d4a1a45eed",
+    "level_id": "8fff20d1-7163-4068-8397-77748263ef41",
+    "question_text": "The mean of 61 observations is 3. What is their sum?",
+    "option_a": "184",
+    "option_b": "186",
+    "option_c": "182",
+    "option_d": "183",
+    "correct_options": [
+      "D"
+    ],
+    "question_type": "tricky",
+    "timer_seconds": 70,
+    "explanation": "Multiply the mean by the count. The result is 183.",
+    "source": "original",
+    "created_at": "2026-05-27T10:22:26.287264"
+  },
+  {
+    "subject_name": "Quantitative Ability",
+    "order_index": 21,
+    "level_number": 4,
+    "id": "4ae4361a-de85-4173-baec-1ef3bfe64d6d",
+    "level_id": "8fff20d1-7163-4068-8397-77748263ef41",
+    "question_text": "A price of 4800 increases by 4 percent. What is the new price?",
+    "option_a": "4992",
+    "option_b": "4993",
+    "option_c": "4995",
+    "option_d": "4991",
+    "correct_options": [
+      "A"
+    ],
+    "question_type": "tricky",
+    "timer_seconds": 70,
+    "explanation": "Multiply the original price by (100+rate)/100. The result is 4992.",
+    "source": "original",
+    "created_at": "2026-05-27T10:22:03.106099"
+  },
+  {
+    "subject_name": "Quantitative Ability",
+    "order_index": 21,
+    "level_number": 4,
+    "id": "57cf4b29-f4ed-4bae-b7b9-f64c5fea1ef6",
+    "level_id": "8fff20d1-7163-4068-8397-77748263ef41",
+    "question_text": "A vehicle travels 510 km at 6 km/h then 510 km at 6 km/h. How many hours does it travel?",
+    "option_a": "171",
+    "option_b": "173",
+    "option_c": "169",
+    "option_d": "170",
+    "correct_options": [
+      "D"
+    ],
+    "question_type": "tricky",
+    "timer_seconds": 70,
+    "explanation": "Divide distance by speed separately on each leg, then add. The result is 170.",
+    "source": "original",
+    "created_at": "2026-05-27T10:22:26.407515"
+  },
+  {
+    "subject_name": "Quantitative Ability",
+    "order_index": 21,
+    "level_number": 4,
+    "id": "5d0cf841-c1c0-454c-ac33-1f25b3b63d79",
+    "level_id": "8fff20d1-7163-4068-8397-77748263ef41",
+    "question_text": "A machine makes 67 parts per hour for 9 hours. Exactly 6 parts fail inspection. How many pass?",
+    "option_a": "596",
+    "option_b": "597",
+    "option_c": "598",
+    "option_d": "600",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "tricky",
+    "timer_seconds": 70,
+    "explanation": "Subtract failures from total production. The result is 597.",
+    "source": "original",
+    "created_at": "2026-05-27T10:22:26.306065"
+  },
+  {
+    "subject_name": "Quantitative Ability",
+    "order_index": 21,
+    "level_number": 4,
+    "id": "5dfb1312-c93c-4f3b-b483-f5d46ec7da4d",
+    "level_id": "8fff20d1-7163-4068-8397-77748263ef41",
+    "question_text": "The mean of 46 observations is 9. What is their sum?",
+    "option_a": "417",
+    "option_b": "413",
+    "option_c": "414",
+    "option_d": "415",
+    "correct_options": [
+      "C"
+    ],
+    "question_type": "tricky",
+    "timer_seconds": 70,
+    "explanation": "Multiply the mean by the count. The result is 414.",
+    "source": "original",
+    "created_at": "2026-05-27T10:22:03.098894"
+  },
+  {
+    "subject_name": "Quantitative Ability",
+    "order_index": 21,
+    "level_number": 4,
+    "id": "608e3bff-52b8-46ef-ac60-cd3d3653044c",
+    "level_id": "8fff20d1-7163-4068-8397-77748263ef41",
+    "question_text": "The mean of 81 observations is 9. What is their sum?",
+    "option_a": "730",
+    "option_b": "732",
+    "option_c": "728",
+    "option_d": "729",
+    "correct_options": [
+      "D"
+    ],
+    "question_type": "tricky",
+    "timer_seconds": 70,
+    "explanation": "Multiply the mean by the count. The result is 729.",
+    "source": "original",
+    "created_at": "2026-05-27T10:22:26.392985"
+  },
+  {
+    "subject_name": "Quantitative Ability",
+    "order_index": 21,
+    "level_number": 4,
+    "id": "62eebdfd-9886-479d-af07-e0450407ce12",
+    "level_id": "8fff20d1-7163-4068-8397-77748263ef41",
+    "question_text": "A price of 7300 increases by 8 percent. What is the new price?",
+    "option_a": "7885",
+    "option_b": "7887",
+    "option_c": "7883",
+    "option_d": "7884",
+    "correct_options": [
+      "D"
+    ],
+    "question_type": "tricky",
+    "timer_seconds": 70,
+    "explanation": "Multiply the original price by (100+rate)/100. The result is 7884.",
+    "source": "original",
+    "created_at": "2026-05-27T10:22:26.349365"
+  },
+  {
+    "subject_name": "Quantitative Ability",
+    "order_index": 21,
+    "level_number": 4,
+    "id": "62fb97c5-cf20-4a95-b6c9-57d9958bf278",
+    "level_id": "8fff20d1-7163-4068-8397-77748263ef41",
+    "question_text": "A vehicle travels 350 km at 5 km/h then 420 km at 6 km/h. How many hours does it travel?",
+    "option_a": "143",
+    "option_b": "139",
+    "option_c": "140",
+    "option_d": "141",
+    "correct_options": [
+      "C"
+    ],
+    "question_type": "tricky",
+    "timer_seconds": 70,
+    "explanation": "Divide distance by speed separately on each leg, then add. The result is 140.",
+    "source": "original",
+    "created_at": "2026-05-27T10:22:26.327317"
+  },
+  {
+    "subject_name": "Quantitative Ability",
+    "order_index": 21,
+    "level_number": 4,
+    "id": "66246e5f-ff03-47a6-a219-2f212d19b21c",
+    "level_id": "8fff20d1-7163-4068-8397-77748263ef41",
+    "question_text": "A machine makes 82 parts per hour for 3 hours. Exactly 6 parts fail inspection. How many pass?",
+    "option_a": "243",
+    "option_b": "239",
+    "option_c": "240",
+    "option_d": "241",
+    "correct_options": [
+      "C"
+    ],
+    "question_type": "tricky",
+    "timer_seconds": 70,
+    "explanation": "Subtract failures from total production. The result is 240.",
+    "source": "original",
+    "created_at": "2026-05-27T10:22:26.396842"
+  },
+  {
+    "subject_name": "Quantitative Ability",
+    "order_index": 21,
+    "level_number": 4,
+    "id": "6c4c12ac-e3a6-495d-a103-234844449325",
+    "level_id": "8fff20d1-7163-4068-8397-77748263ef41",
+    "question_text": "A vehicle travels 360 km at 4 km/h then 540 km at 6 km/h. How many hours does it travel?",
+    "option_a": "183",
+    "option_b": "179",
+    "option_c": "180",
+    "option_d": "181",
+    "correct_options": [
+      "C"
+    ],
+    "question_type": "tricky",
+    "timer_seconds": 70,
+    "explanation": "Divide distance by speed separately on each leg, then add. The result is 180.",
+    "source": "original",
+    "created_at": "2026-05-27T10:22:26.425063"
+  },
+  {
+    "subject_name": "Quantitative Ability",
+    "order_index": 21,
+    "level_number": 4,
+    "id": "78ac05f5-5851-4c8c-a807-11fa8d9a9c9b",
+    "level_id": "8fff20d1-7163-4068-8397-77748263ef41",
+    "question_text": "The mean of 86 observations is 7. What is their sum?",
+    "option_a": "605",
+    "option_b": "601",
+    "option_c": "602",
+    "option_d": "603",
+    "correct_options": [
+      "C"
+    ],
+    "question_type": "tricky",
+    "timer_seconds": 70,
+    "explanation": "Multiply the mean by the count. The result is 602.",
+    "source": "original",
+    "created_at": "2026-05-27T10:22:26.411196"
+  },
+  {
+    "subject_name": "Quantitative Ability",
+    "order_index": 21,
+    "level_number": 4,
+    "id": "815a2db2-f2cd-440f-a5b4-947e0d64f9e3",
+    "level_id": "8fff20d1-7163-4068-8397-77748263ef41",
+    "question_text": "How many unordered pairs can be selected from 89 distinct items?",
+    "option_a": "3917",
+    "option_b": "3919",
+    "option_c": "3915",
+    "option_d": "3916",
+    "correct_options": [
+      "D"
+    ],
+    "question_type": "tricky",
+    "timer_seconds": 70,
+    "explanation": "There are n(n−1) ordered pairs. Divide by two. The result is 3916.",
+    "source": "original",
+    "created_at": "2026-05-27T10:22:26.421445"
+  },
+  {
+    "subject_name": "Quantitative Ability",
+    "order_index": 21,
+    "level_number": 4,
+    "id": "8d81a6a8-3c20-4d9c-9154-90887bc6bd41",
+    "level_id": "8fff20d1-7163-4068-8397-77748263ef41",
+    "question_text": "A vehicle travels 220 km at 4 km/h then 330 km at 6 km/h. How many hours does it travel?",
+    "option_a": "109",
+    "option_b": "110",
+    "option_c": "111",
+    "option_d": "113",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "tricky",
+    "timer_seconds": 70,
+    "explanation": "Divide distance by speed separately on each leg, then add. The result is 110.",
+    "source": "original",
+    "created_at": "2026-05-27T10:22:03.129027"
+  },
+  {
+    "subject_name": "Quantitative Ability",
+    "order_index": 21,
+    "level_number": 4,
+    "id": "92555b48-7d4a-404f-a440-ff2446ee9657",
+    "level_id": "8fff20d1-7163-4068-8397-77748263ef41",
+    "question_text": "A price of 5800 increases by 7 percent. What is the new price?",
+    "option_a": "6209",
+    "option_b": "6205",
+    "option_c": "6206",
+    "option_d": "6207",
+    "correct_options": [
+      "C"
+    ],
+    "question_type": "tricky",
+    "timer_seconds": 70,
+    "explanation": "Multiply the original price by (100+rate)/100. The result is 6206.",
+    "source": "original",
+    "created_at": "2026-05-27T10:22:03.138656"
+  },
+  {
+    "subject_name": "Quantitative Ability",
+    "order_index": 21,
+    "level_number": 4,
+    "id": "92ee2145-db9e-4298-ae01-dac57157cb8c",
+    "level_id": "8fff20d1-7163-4068-8397-77748263ef41",
+    "question_text": "A machine makes 52 parts per hour for 8 hours. Exactly 6 parts fail inspection. How many pass?",
+    "option_a": "410",
+    "option_b": "411",
+    "option_c": "413",
+    "option_d": "409",
+    "correct_options": [
+      "A"
+    ],
+    "question_type": "tricky",
+    "timer_seconds": 70,
+    "explanation": "Subtract failures from total production. The result is 410.",
+    "source": "original",
+    "created_at": "2026-05-27T10:22:03.119277"
+  },
+  {
+    "subject_name": "Quantitative Ability",
+    "order_index": 21,
+    "level_number": 4,
+    "id": "94a98495-52b7-4f81-8166-5feee9662db8",
+    "level_id": "8fff20d1-7163-4068-8397-77748263ef41",
+    "question_text": "A machine makes 47 parts per hour for 3 hours. Exactly 6 parts fail inspection. How many pass?",
+    "option_a": "134",
+    "option_b": "135",
+    "option_c": "136",
+    "option_d": "138",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "tricky",
+    "timer_seconds": 70,
+    "explanation": "Subtract failures from total production. The result is 135.",
+    "source": "original",
+    "created_at": "2026-05-27T10:22:03.102773"
+  },
+  {
+    "subject_name": "Quantitative Ability",
+    "order_index": 21,
+    "level_number": 4,
+    "id": "9ac5668c-a14d-4215-b56d-ae4140dd1a56",
+    "level_id": "8fff20d1-7163-4068-8397-77748263ef41",
+    "question_text": "How many unordered pairs can be selected from 54 distinct items?",
+    "option_a": "1434",
+    "option_b": "1430",
+    "option_c": "1431",
+    "option_d": "1432",
+    "correct_options": [
+      "C"
+    ],
+    "question_type": "tricky",
+    "timer_seconds": 70,
+    "explanation": "There are n(n−1) ordered pairs. Divide by two. The result is 1431.",
+    "source": "original",
+    "created_at": "2026-05-27T10:22:03.125819"
+  },
+  {
+    "subject_name": "Quantitative Ability",
+    "order_index": 21,
+    "level_number": 4,
+    "id": "9c3d6b93-e586-41e2-a26b-7a19ee273b9d",
+    "level_id": "8fff20d1-7163-4068-8397-77748263ef41",
+    "question_text": "A vehicle travels 300 km at 6 km/h then 300 km at 6 km/h. How many hours does it travel?",
+    "option_a": "103",
+    "option_b": "99",
+    "option_c": "100",
+    "option_d": "101",
+    "correct_options": [
+      "C"
+    ],
+    "question_type": "tricky",
+    "timer_seconds": 70,
+    "explanation": "Divide distance by speed separately on each leg, then add. The result is 100.",
+    "source": "original",
+    "created_at": "2026-05-27T10:22:03.112936"
+  },
+  {
+    "subject_name": "Quantitative Ability",
+    "order_index": 21,
+    "level_number": 4,
+    "id": "a30d7988-52c2-4f43-a89d-4fddc2f474ed",
+    "level_id": "8fff20d1-7163-4068-8397-77748263ef41",
+    "question_text": "A price of 8800 increases by 9 percent. What is the new price?",
+    "option_a": "9592",
+    "option_b": "9593",
+    "option_c": "9595",
+    "option_d": "9591",
+    "correct_options": [
+      "A"
+    ],
+    "question_type": "tricky",
+    "timer_seconds": 70,
+    "explanation": "Multiply the original price by (100+rate)/100. The result is 9592.",
+    "source": "original",
+    "created_at": "2026-05-27T10:22:26.418218"
+  },
+  {
+    "subject_name": "Quantitative Ability",
+    "order_index": 21,
+    "level_number": 4,
+    "id": "abb4a778-bf1e-49b7-8726-d48843cb835a",
+    "level_id": "8fff20d1-7163-4068-8397-77748263ef41",
+    "question_text": "How many unordered pairs can be selected from 49 distinct items?",
+    "option_a": "1177",
+    "option_b": "1179",
+    "option_c": "1175",
+    "option_d": "1176",
+    "correct_options": [
+      "D"
+    ],
+    "question_type": "tricky",
+    "timer_seconds": 70,
+    "explanation": "There are n(n−1) ordered pairs. Divide by two. The result is 1176.",
+    "source": "original",
+    "created_at": "2026-05-27T10:22:03.109623"
+  },
+  {
+    "subject_name": "Quantitative Ability",
+    "order_index": 21,
+    "level_number": 4,
+    "id": "afd10927-344d-4711-9ee9-62c448e5cc0a",
+    "level_id": "8fff20d1-7163-4068-8397-77748263ef41",
+    "question_text": "A price of 4300 increases by 6 percent. What is the new price?",
+    "option_a": "4557",
+    "option_b": "4558",
+    "option_c": "4559",
+    "option_d": "4561",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "tricky",
+    "timer_seconds": 70,
+    "explanation": "Multiply the original price by (100+rate)/100. The result is 4558.",
+    "source": "original",
+    "created_at": "2026-05-27T10:22:03.088531"
+  },
+  {
+    "subject_name": "Quantitative Ability",
+    "order_index": 21,
+    "level_number": 4,
+    "id": "b4888d37-4407-4375-bcc7-37cd90500291",
+    "level_id": "8fff20d1-7163-4068-8397-77748263ef41",
+    "question_text": "A price of 7800 increases by 6 percent. What is the new price?",
+    "option_a": "8271",
+    "option_b": "8267",
+    "option_c": "8268",
+    "option_d": "8269",
+    "correct_options": [
+      "C"
+    ],
+    "question_type": "tricky",
+    "timer_seconds": 70,
+    "explanation": "Multiply the original price by (100+rate)/100. The result is 8268.",
+    "source": "original",
+    "created_at": "2026-05-27T10:22:26.382496"
+  },
+  {
+    "subject_name": "Quantitative Ability",
+    "order_index": 21,
+    "level_number": 4,
+    "id": "bb56fc2b-bff1-4898-a01b-98f8a202ef42",
+    "level_id": "8fff20d1-7163-4068-8397-77748263ef41",
+    "question_text": "A vehicle travels 360 km at 8 km/h then 270 km at 6 km/h. How many hours does it travel?",
+    "option_a": "91",
+    "option_b": "93",
+    "option_c": "89",
+    "option_d": "90",
+    "correct_options": [
+      "D"
+    ],
+    "question_type": "tricky",
+    "timer_seconds": 70,
+    "explanation": "Divide distance by speed separately on each leg, then add. The result is 90.",
+    "source": "original",
+    "created_at": "2026-05-27T10:22:03.095353"
+  },
+  {
+    "subject_name": "Quantitative Ability",
+    "order_index": 21,
+    "level_number": 4,
+    "id": "c4d5b30d-d4ea-4abe-9598-edf7f99e73bc",
+    "level_id": "8fff20d1-7163-4068-8397-77748263ef41",
+    "question_text": "A vehicle travels 540 km at 9 km/h then 360 km at 6 km/h. How many hours does it travel?",
+    "option_a": "120",
+    "option_b": "121",
+    "option_c": "123",
+    "option_d": "119",
+    "correct_options": [
+      "A"
+    ],
+    "question_type": "tricky",
+    "timer_seconds": 70,
+    "explanation": "Divide distance by speed separately on each leg, then add. The result is 120.",
+    "source": "original",
+    "created_at": "2026-05-27T10:22:26.284106"
+  },
+  {
+    "subject_name": "Quantitative Ability",
+    "order_index": 21,
+    "level_number": 4,
+    "id": "c5ba926f-2055-4087-a3a1-1b13c3f34f33",
+    "level_id": "8fff20d1-7163-4068-8397-77748263ef41",
+    "question_text": "The mean of 41 observations is 4. What is their sum?",
+    "option_a": "165",
+    "option_b": "167",
+    "option_c": "163",
+    "option_d": "164",
+    "correct_options": [
+      "D"
+    ],
+    "question_type": "tricky",
+    "timer_seconds": 70,
+    "explanation": "Multiply the mean by the count. The result is 164.",
+    "source": "original",
+    "created_at": "2026-05-27T10:22:03.080929"
+  },
+  {
+    "subject_name": "Quantitative Ability",
+    "order_index": 21,
+    "level_number": 4,
+    "id": "c98182db-b00d-408b-9adc-3bc202e763e2",
+    "level_id": "8fff20d1-7163-4068-8397-77748263ef41",
+    "question_text": "How many unordered pairs can be selected from 79 distinct items?",
+    "option_a": "3080",
+    "option_b": "3081",
+    "option_c": "3082",
+    "option_d": "3084",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "tricky",
+    "timer_seconds": 70,
+    "explanation": "There are n(n−1) ordered pairs. Divide by two. The result is 3081.",
+    "source": "original",
+    "created_at": "2026-05-27T10:22:26.385863"
+  },
+  {
+    "subject_name": "Quantitative Ability",
+    "order_index": 21,
+    "level_number": 4,
+    "id": "d3df4a7a-e81c-414e-aaa6-b02d6f3577b6",
+    "level_id": "8fff20d1-7163-4068-8397-77748263ef41",
+    "question_text": "A price of 5300 increases by 9 percent. What is the new price?",
+    "option_a": "5778",
+    "option_b": "5780",
+    "option_c": "5776",
+    "option_d": "5777",
+    "correct_options": [
+      "D"
+    ],
+    "question_type": "tricky",
+    "timer_seconds": 70,
+    "explanation": "Multiply the original price by (100+rate)/100. The result is 5777.",
+    "source": "original",
+    "created_at": "2026-05-27T10:22:03.122442"
+  },
+  {
+    "subject_name": "Quantitative Ability",
+    "order_index": 21,
+    "level_number": 4,
+    "id": "d87a94a1-4346-4e14-a802-01082d6beb14",
+    "level_id": "8fff20d1-7163-4068-8397-77748263ef41",
+    "question_text": "The mean of 66 observations is 8. What is their sum?",
+    "option_a": "531",
+    "option_b": "527",
+    "option_c": "528",
+    "option_d": "529",
+    "correct_options": [
+      "C"
+    ],
+    "question_type": "tricky",
+    "timer_seconds": 70,
+    "explanation": "Multiply the mean by the count. The result is 528.",
+    "source": "original",
+    "created_at": "2026-05-27T10:22:26.302456"
+  },
+  {
+    "subject_name": "Quantitative Ability",
+    "order_index": 21,
+    "level_number": 4,
+    "id": "d8d211b5-afd4-4fb1-8715-7e20379a81b6",
+    "level_id": "8fff20d1-7163-4068-8397-77748263ef41",
+    "question_text": "How many unordered pairs can be selected from 59 distinct items?",
+    "option_a": "1710",
+    "option_b": "1711",
+    "option_c": "1712",
+    "option_d": "1714",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "tricky",
+    "timer_seconds": 70,
+    "explanation": "There are n(n−1) ordered pairs. Divide by two. The result is 1711.",
+    "source": "original",
+    "created_at": "2026-05-27T10:22:26.280484"
+  },
+  {
+    "subject_name": "Quantitative Ability",
+    "order_index": 21,
+    "level_number": 4,
+    "id": "e84111fb-56bc-43a3-ab9e-469ef74b720f",
+    "level_id": "8fff20d1-7163-4068-8397-77748263ef41",
+    "question_text": "A vehicle travels 455 km at 7 km/h then 390 km at 6 km/h. How many hours does it travel?",
+    "option_a": "131",
+    "option_b": "133",
+    "option_c": "129",
+    "option_d": "130",
+    "correct_options": [
+      "D"
+    ],
+    "question_type": "tricky",
+    "timer_seconds": 70,
+    "explanation": "Divide distance by speed separately on each leg, then add. The result is 130.",
+    "source": "original",
+    "created_at": "2026-05-27T10:22:26.299512"
+  },
+  {
+    "subject_name": "Quantitative Ability",
+    "order_index": 21,
+    "level_number": 4,
+    "id": "e9735288-ded4-406a-b157-240c16ae11aa",
+    "level_id": "8fff20d1-7163-4068-8397-77748263ef41",
+    "question_text": "The mean of 51 observations is 7. What is their sum?",
+    "option_a": "356",
+    "option_b": "357",
+    "option_c": "358",
+    "option_d": "360",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "tricky",
+    "timer_seconds": 70,
+    "explanation": "Multiply the mean by the count. The result is 357.",
+    "source": "original",
+    "created_at": "2026-05-27T10:22:03.116211"
+  },
+  {
+    "subject_name": "Quantitative Ability",
+    "order_index": 21,
+    "level_number": 4,
+    "id": "edd3d627-903d-4116-87e2-d5d8b253bcc9",
+    "level_id": "8fff20d1-7163-4068-8397-77748263ef41",
+    "question_text": "A machine makes 87 parts per hour for 8 hours. Exactly 6 parts fail inspection. How many pass?",
+    "option_a": "689",
+    "option_b": "690",
+    "option_c": "691",
+    "option_d": "693",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "tricky",
+    "timer_seconds": 70,
+    "explanation": "Subtract failures from total production. The result is 690.",
+    "source": "original",
+    "created_at": "2026-05-27T10:22:26.414678"
+  },
+  {
+    "subject_name": "Quantitative Ability",
+    "order_index": 21,
+    "level_number": 4,
+    "id": "f06855b6-dd25-438b-9ccf-51a879c1c92c",
+    "level_id": "8fff20d1-7163-4068-8397-77748263ef41",
+    "question_text": "A vehicle travels 225 km at 3 km/h then 450 km at 6 km/h. How many hours does it travel?",
+    "option_a": "149",
+    "option_b": "150",
+    "option_c": "151",
+    "option_d": "153",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "tricky",
+    "timer_seconds": 70,
+    "explanation": "Divide distance by speed separately on each leg, then add. The result is 150.",
+    "source": "original",
+    "created_at": "2026-05-27T10:22:26.362026"
+  },
+  {
+    "subject_name": "Quantitative Ability",
+    "order_index": 21,
+    "level_number": 4,
+    "id": "f953d75c-dac9-43fd-829c-9168762301fc",
+    "level_id": "8fff20d1-7163-4068-8397-77748263ef41",
+    "question_text": "A machine makes 77 parts per hour for 5 hours. Exactly 6 parts fail inspection. How many pass?",
+    "option_a": "380",
+    "option_b": "382",
+    "option_c": "378",
+    "option_d": "379",
+    "correct_options": [
+      "D"
+    ],
+    "question_type": "tricky",
+    "timer_seconds": 70,
+    "explanation": "Subtract failures from total production. The result is 379.",
+    "source": "original",
+    "created_at": "2026-05-27T10:22:26.377168"
+  }
+]
