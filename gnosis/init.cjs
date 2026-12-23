@@ -4,8 +4,18 @@ process.chdir(__dirname)
 const test=process.argv.includes('--test'),project=test?'gnosis5test':process.argv.includes('--checkout')?'gnosis51verify':'gnosis5clean',db=test?'sandbox':'gnosis'
 assert(!(test && process.argv.includes('--checkout')))
 const file=f=>fs.readFileSync(f,'utf8').replace(/^\uFEFF/,'')
-const env=Object.fromEntries(file(test?'.env.test':'.env').trim().split(/\r?\n/).map(l=>{const k=l.indexOf('=');return [l.slice(0,k),l.slice(k+1)]}))
+const local=process.argv.includes('--k3s')?require('./kube-local.cjs'):null
+if(local){
+ assert(!test&&!process.argv.includes('--checkout'))
+ local.guard()
+}
+const env=local?Object.fromEntries(Object.entries(JSON.parse(local.kube(['get','secret','gnosis-runtime','-o','json'])).data).map(([k,v])=>[k,Buffer.from(v,'base64').toString()])):Object.fromEntries(file(test?'.env.test':'.env').trim().split(/\r?\n/).map(l=>{const k=l.indexOf('=');return [l.slice(0,k),l.slice(k+1)]}))
 function guard(service,volume){
+ if(local){
+  const spec=JSON.parse(local.kube(['get','deployment',service,'-o','json'])).spec.template.spec
+  assert.equal(spec.volumes[0].persistentVolumeClaim.claimName,service+'-data')
+  return 'deployment/'+service
+ }
  const name=project+'-'+service+'-1',c=JSON.parse(docker(['inspect',name]))[0]
  assert.equal(c.Config.Labels['com.docker.compose.project'],project)
  assert.equal(c.Mounts.length,1);assert.equal(c.Mounts[0].Name,project+'_'+volume)
@@ -13,7 +23,7 @@ function guard(service,volume){
  return name
 }
 const pg=guard('postgres','pg_fresh'),redis=guard('redis','redis_fresh')
-const sql=q=>docker(['exec','-i',pg,'psql','-XqAt','-U','postgres','-d',db,'-v','ON_ERROR_STOP=1'],q)
+const sql=q=>(local?local.kube:docker)(['exec','-i',pg,...(local?['--']:[]),'psql','-XqAt','-U','postgres','-d',db,'-v','ON_ERROR_STOP=1'],q)
 function verifyBank(dir){
  const files=fs.readdirSync(dir).filter(f=>f.endsWith('.json')).sort(),manifest=JSON.parse(file(dir+'.sha256.json'))
  assert.deepEqual(files,Object.keys(manifest));assert.equal(files.length,100)
@@ -51,12 +61,12 @@ if(!process.argv.includes('--check')){
  q.push("DO $check5$ BEGIN IF EXISTS (SELECT * FROM "+source+" EXCEPT SELECT * FROM "+table+") OR (SELECT count(*) FROM "+table+")<>"+rows.length+" THEN RAISE EXCEPTION 'Catalog mismatch'; END IF; END $check5$;")
  }
  sql(q.join('\n')+'\nCOMMIT;')
- console.log(project,ready?'repeat seed, exact rows verified':'fresh initialization',digest)
+ console.log(local?'k3d-gnosis':project,ready?'repeat seed, exact rows verified':'fresh initialization',digest)
 }
 const counts={}
 for(const t of ['subjects','levels','questions','users','security_questions','xp_ledger','user_progress','daily_activity','friendships','battle_history','reviews','lesson_attempts','credit_receipts','match_state'])counts[t]=Number(sql('select count(*) from '+t))
 assert.deepEqual(Object.values(counts).slice(0,3),[25,100,5000])
-const keys=Number(docker(['exec',redis,'redis-cli','dbsize']))
-console.log(project,JSON.stringify(counts),'Redis keys',keys)
+const keys=Number((local?local.kube:docker)(['exec',redis,...(local?['--']:[]),'redis-cli','dbsize']))
+console.log(local?'k3d-gnosis':project,JSON.stringify(counts),'Redis keys',keys)
 if(process.argv.includes('--empty')){assert(Object.values(counts).slice(3).every(v=>v===0));assert.equal(keys,0)}
 

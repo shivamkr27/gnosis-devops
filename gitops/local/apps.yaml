@@ -1,0 +1,1449 @@
+{
+  "apiVersion": "v1",
+  "kind": "List",
+  "items": [
+    {
+      "apiVersion": "v1",
+      "kind": "Service",
+      "metadata": {
+        "namespace": "gnosis",
+        "name": "api-gateway"
+      },
+      "spec": {
+        "selector": {
+          "app": "api-gateway"
+        },
+        "ports": [
+          {
+            "name": "http",
+            "port": 3000,
+            "targetPort": 3000
+          }
+        ]
+      }
+    },
+    {
+      "apiVersion": "apps/v1",
+      "kind": "Deployment",
+      "metadata": {
+        "namespace": "gnosis",
+        "name": "api-gateway"
+      },
+      "spec": {
+        "replicas": 1,
+        "selector": {
+          "matchLabels": {
+            "app": "api-gateway"
+          }
+        },
+        "template": {
+          "metadata": {
+            "labels": {
+              "app": "api-gateway"
+            }
+          },
+          "spec": {
+            "automountServiceAccountToken": false,
+            "enableServiceLinks": false,
+            "securityContext": {
+              "seccompProfile": {
+                "type": "RuntimeDefault"
+              }
+            },
+            "containers": [
+              {
+                "name": "api-gateway",
+                "image": "gnosis5clean-api-gateway:latest",
+                "imagePullPolicy": "IfNotPresent",
+                "ports": [
+                  {
+                    "containerPort": 3000
+                  }
+                ],
+                "env": [
+                  {
+                    "name": "PORT",
+                    "value": "3000"
+                  },
+                  {
+                    "name": "ALLOWED_ORIGINS",
+                    "value": "http://127.0.0.1:18088"
+                  },
+                  {
+                    "name": "AUTH_SERVICE",
+                    "value": "http://auth-service:3001"
+                  },
+                  {
+                    "name": "CONTENT_SERVICE",
+                    "value": "http://content-service:3002"
+                  },
+                  {
+                    "name": "PROGRESS_SERVICE",
+                    "value": "http://progress-service:3003"
+                  },
+                  {
+                    "name": "XP_SERVICE",
+                    "value": "http://xp-service:3004"
+                  },
+                  {
+                    "name": "BATTLE_SERVICE",
+                    "value": "http://battle-service:3005"
+                  },
+                  {
+                    "name": "NOTIFICATION_SERVICE",
+                    "value": "http://notification-service:3006"
+                  },
+                  {
+                    "name": "GW_auth",
+                    "valueFrom": {
+                      "secretKeyRef": {
+                        "name": "gnosis-runtime",
+                        "key": "GW_auth"
+                      }
+                    }
+                  },
+                  {
+                    "name": "GW_content",
+                    "valueFrom": {
+                      "secretKeyRef": {
+                        "name": "gnosis-runtime",
+                        "key": "GW_content"
+                      }
+                    }
+                  },
+                  {
+                    "name": "GW_progress",
+                    "valueFrom": {
+                      "secretKeyRef": {
+                        "name": "gnosis-runtime",
+                        "key": "GW_progress"
+                      }
+                    }
+                  },
+                  {
+                    "name": "GW_xp",
+                    "valueFrom": {
+                      "secretKeyRef": {
+                        "name": "gnosis-runtime",
+                        "key": "GW_xp"
+                      }
+                    }
+                  },
+                  {
+                    "name": "GW_battle",
+                    "valueFrom": {
+                      "secretKeyRef": {
+                        "name": "gnosis-runtime",
+                        "key": "GW_battle"
+                      }
+                    }
+                  },
+                  {
+                    "name": "JWT_VERIFY_KEY",
+                    "valueFrom": {
+                      "secretKeyRef": {
+                        "name": "gnosis-runtime",
+                        "key": "JWT_VERIFY_KEY"
+                      }
+                    }
+                  },
+                  {
+                    "name": "NODE_ENV",
+                    "value": "development"
+                  }
+                ],
+                "resources": {
+                  "requests": {
+                    "cpu": "50m",
+                    "memory": "48Mi"
+                  },
+                  "limits": {
+                    "cpu": "500m",
+                    "memory": "256Mi"
+                  }
+                },
+                "securityContext": {
+                  "allowPrivilegeEscalation": false,
+                  "capabilities": {
+                    "drop": [
+                      "ALL"
+                    ]
+                  }
+                },
+                "readinessProbe": {
+                  "httpGet": {
+                    "port": 3000,
+                    "path": "/health"
+                  },
+                  "periodSeconds": 5,
+                  "timeoutSeconds": 3
+                },
+                "startupProbe": {
+                  "httpGet": {
+                    "port": 3000,
+                    "path": "/health"
+                  },
+                  "periodSeconds": 4,
+                  "failureThreshold": 40,
+                  "timeoutSeconds": 3
+                },
+                "livenessProbe": {
+                  "tcpSocket": {
+                    "port": 3000
+                  },
+                  "periodSeconds": 15,
+                  "failureThreshold": 4
+                }
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "apiVersion": "autoscaling/v2",
+      "kind": "HorizontalPodAutoscaler",
+      "metadata": {
+        "namespace": "gnosis",
+        "name": "api-gateway"
+      },
+      "spec": {
+        "scaleTargetRef": {
+          "apiVersion": "apps/v1",
+          "kind": "Deployment",
+          "name": "api-gateway"
+        },
+        "minReplicas": 1,
+        "maxReplicas": 3,
+        "metrics": [
+          {
+            "type": "Resource",
+            "resource": {
+              "name": "cpu",
+              "target": {
+                "type": "Utilization",
+                "averageUtilization": 70
+              }
+            }
+          }
+        ],
+        "behavior": {
+          "scaleDown": {
+            "stabilizationWindowSeconds": 90
+          }
+        }
+      }
+    },
+    {
+      "apiVersion": "v1",
+      "kind": "Service",
+      "metadata": {
+        "namespace": "gnosis",
+        "name": "auth-service"
+      },
+      "spec": {
+        "selector": {
+          "app": "auth-service"
+        },
+        "ports": [
+          {
+            "name": "http",
+            "port": 3001,
+            "targetPort": 3001
+          }
+        ]
+      }
+    },
+    {
+      "apiVersion": "apps/v1",
+      "kind": "Deployment",
+      "metadata": {
+        "namespace": "gnosis",
+        "name": "auth-service"
+      },
+      "spec": {
+        "replicas": 1,
+        "selector": {
+          "matchLabels": {
+            "app": "auth-service"
+          }
+        },
+        "template": {
+          "metadata": {
+            "labels": {
+              "app": "auth-service"
+            }
+          },
+          "spec": {
+            "automountServiceAccountToken": false,
+            "enableServiceLinks": false,
+            "securityContext": {
+              "seccompProfile": {
+                "type": "RuntimeDefault"
+              }
+            },
+            "containers": [
+              {
+                "name": "auth-service",
+                "image": "gnosis5clean-auth-service:latest",
+                "imagePullPolicy": "IfNotPresent",
+                "ports": [
+                  {
+                    "containerPort": 3001
+                  }
+                ],
+                "env": [
+                  {
+                    "name": "PORT",
+                    "value": "3001"
+                  },
+                  {
+                    "name": "ALLOWED_ORIGINS",
+                    "value": "http://127.0.0.1:18088"
+                  },
+                  {
+                    "name": "DB_HOST",
+                    "value": "postgres"
+                  },
+                  {
+                    "name": "DB_USER",
+                    "value": "rc_auth"
+                  },
+                  {
+                    "name": "DB_PORT",
+                    "value": "5432"
+                  },
+                  {
+                    "name": "DB_NAME",
+                    "value": "gnosis"
+                  },
+                  {
+                    "name": "DB_PASSWORD",
+                    "valueFrom": {
+                      "secretKeyRef": {
+                        "name": "gnosis-runtime",
+                        "key": "DB_auth"
+                      }
+                    }
+                  },
+                  {
+                    "name": "PROGRESS_SERVICE_URL",
+                    "value": "http://progress-service:3003"
+                  },
+                  {
+                    "name": "INTERNAL_GATEWAY_SECRET",
+                    "valueFrom": {
+                      "secretKeyRef": {
+                        "name": "gnosis-runtime",
+                        "key": "GW_auth"
+                      }
+                    }
+                  },
+                  {
+                    "name": "JWT_VERIFY_KEY",
+                    "valueFrom": {
+                      "secretKeyRef": {
+                        "name": "gnosis-runtime",
+                        "key": "JWT_VERIFY_KEY"
+                      }
+                    }
+                  },
+                  {
+                    "name": "JWT_SIGN_KEY",
+                    "valueFrom": {
+                      "secretKeyRef": {
+                        "name": "gnosis-runtime",
+                        "key": "JWT_SIGN_KEY"
+                      }
+                    }
+                  },
+                  {
+                    "name": "NODE_ENV",
+                    "value": "development"
+                  }
+                ],
+                "resources": {
+                  "requests": {
+                    "cpu": "50m",
+                    "memory": "48Mi"
+                  },
+                  "limits": {
+                    "cpu": "500m",
+                    "memory": "256Mi"
+                  }
+                },
+                "securityContext": {
+                  "allowPrivilegeEscalation": false,
+                  "capabilities": {
+                    "drop": [
+                      "ALL"
+                    ]
+                  }
+                },
+                "readinessProbe": {
+                  "httpGet": {
+                    "port": 3001,
+                    "path": "/health"
+                  },
+                  "periodSeconds": 5,
+                  "timeoutSeconds": 3
+                },
+                "startupProbe": {
+                  "httpGet": {
+                    "port": 3001,
+                    "path": "/health"
+                  },
+                  "periodSeconds": 4,
+                  "failureThreshold": 40,
+                  "timeoutSeconds": 3
+                },
+                "livenessProbe": {
+                  "tcpSocket": {
+                    "port": 3001
+                  },
+                  "periodSeconds": 15,
+                  "failureThreshold": 4
+                }
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "apiVersion": "v1",
+      "kind": "Service",
+      "metadata": {
+        "namespace": "gnosis",
+        "name": "content-service"
+      },
+      "spec": {
+        "selector": {
+          "app": "content-service"
+        },
+        "ports": [
+          {
+            "name": "http",
+            "port": 3002,
+            "targetPort": 3002
+          }
+        ]
+      }
+    },
+    {
+      "apiVersion": "apps/v1",
+      "kind": "Deployment",
+      "metadata": {
+        "namespace": "gnosis",
+        "name": "content-service"
+      },
+      "spec": {
+        "replicas": 1,
+        "selector": {
+          "matchLabels": {
+            "app": "content-service"
+          }
+        },
+        "template": {
+          "metadata": {
+            "labels": {
+              "app": "content-service"
+            }
+          },
+          "spec": {
+            "automountServiceAccountToken": false,
+            "enableServiceLinks": false,
+            "securityContext": {
+              "seccompProfile": {
+                "type": "RuntimeDefault"
+              }
+            },
+            "containers": [
+              {
+                "name": "content-service",
+                "image": "gnosis5clean-content-service:latest",
+                "imagePullPolicy": "IfNotPresent",
+                "ports": [
+                  {
+                    "containerPort": 3002
+                  }
+                ],
+                "env": [
+                  {
+                    "name": "PORT",
+                    "value": "3002"
+                  },
+                  {
+                    "name": "ALLOWED_ORIGINS",
+                    "value": "http://127.0.0.1:18088"
+                  },
+                  {
+                    "name": "DB_HOST",
+                    "value": "postgres"
+                  },
+                  {
+                    "name": "DB_USER",
+                    "value": "rc_content"
+                  },
+                  {
+                    "name": "DB_PORT",
+                    "value": "5432"
+                  },
+                  {
+                    "name": "DB_NAME",
+                    "value": "gnosis"
+                  },
+                  {
+                    "name": "DB_PASSWORD",
+                    "valueFrom": {
+                      "secretKeyRef": {
+                        "name": "gnosis-runtime",
+                        "key": "DB_content"
+                      }
+                    }
+                  },
+                  {
+                    "name": "INTERNAL_SERVICE_SECRET",
+                    "valueFrom": {
+                      "secretKeyRef": {
+                        "name": "gnosis-runtime",
+                        "key": "INTERNAL_SERVICE_SECRET"
+                      }
+                    }
+                  },
+                  {
+                    "name": "SITE_URL",
+                    "value": "http://127.0.0.1:18088"
+                  },
+                  {
+                    "name": "INTERNAL_GATEWAY_SECRET",
+                    "valueFrom": {
+                      "secretKeyRef": {
+                        "name": "gnosis-runtime",
+                        "key": "GW_content"
+                      }
+                    }
+                  },
+                  {
+                    "name": "JWT_VERIFY_KEY",
+                    "valueFrom": {
+                      "secretKeyRef": {
+                        "name": "gnosis-runtime",
+                        "key": "JWT_VERIFY_KEY"
+                      }
+                    }
+                  },
+                  {
+                    "name": "NODE_ENV",
+                    "value": "development"
+                  }
+                ],
+                "resources": {
+                  "requests": {
+                    "cpu": "50m",
+                    "memory": "48Mi"
+                  },
+                  "limits": {
+                    "cpu": "500m",
+                    "memory": "256Mi"
+                  }
+                },
+                "securityContext": {
+                  "allowPrivilegeEscalation": false,
+                  "capabilities": {
+                    "drop": [
+                      "ALL"
+                    ]
+                  }
+                },
+                "readinessProbe": {
+                  "httpGet": {
+                    "port": 3002,
+                    "path": "/health"
+                  },
+                  "periodSeconds": 5,
+                  "timeoutSeconds": 3
+                },
+                "startupProbe": {
+                  "httpGet": {
+                    "port": 3002,
+                    "path": "/health"
+                  },
+                  "periodSeconds": 4,
+                  "failureThreshold": 40,
+                  "timeoutSeconds": 3
+                },
+                "livenessProbe": {
+                  "tcpSocket": {
+                    "port": 3002
+                  },
+                  "periodSeconds": 15,
+                  "failureThreshold": 4
+                }
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "apiVersion": "autoscaling/v2",
+      "kind": "HorizontalPodAutoscaler",
+      "metadata": {
+        "namespace": "gnosis",
+        "name": "content-service"
+      },
+      "spec": {
+        "scaleTargetRef": {
+          "apiVersion": "apps/v1",
+          "kind": "Deployment",
+          "name": "content-service"
+        },
+        "minReplicas": 1,
+        "maxReplicas": 3,
+        "metrics": [
+          {
+            "type": "Resource",
+            "resource": {
+              "name": "cpu",
+              "target": {
+                "type": "Utilization",
+                "averageUtilization": 70
+              }
+            }
+          }
+        ],
+        "behavior": {
+          "scaleDown": {
+            "stabilizationWindowSeconds": 90
+          }
+        }
+      }
+    },
+    {
+      "apiVersion": "v1",
+      "kind": "Service",
+      "metadata": {
+        "namespace": "gnosis",
+        "name": "progress-service"
+      },
+      "spec": {
+        "selector": {
+          "app": "progress-service"
+        },
+        "ports": [
+          {
+            "name": "http",
+            "port": 3003,
+            "targetPort": 3003
+          }
+        ]
+      }
+    },
+    {
+      "apiVersion": "apps/v1",
+      "kind": "Deployment",
+      "metadata": {
+        "namespace": "gnosis",
+        "name": "progress-service"
+      },
+      "spec": {
+        "replicas": 1,
+        "selector": {
+          "matchLabels": {
+            "app": "progress-service"
+          }
+        },
+        "template": {
+          "metadata": {
+            "labels": {
+              "app": "progress-service"
+            }
+          },
+          "spec": {
+            "automountServiceAccountToken": false,
+            "enableServiceLinks": false,
+            "securityContext": {
+              "seccompProfile": {
+                "type": "RuntimeDefault"
+              }
+            },
+            "containers": [
+              {
+                "name": "progress-service",
+                "image": "gnosis5clean-progress-service:latest",
+                "imagePullPolicy": "IfNotPresent",
+                "ports": [
+                  {
+                    "containerPort": 3003
+                  }
+                ],
+                "env": [
+                  {
+                    "name": "PORT",
+                    "value": "3003"
+                  },
+                  {
+                    "name": "ALLOWED_ORIGINS",
+                    "value": "http://127.0.0.1:18088"
+                  },
+                  {
+                    "name": "DB_HOST",
+                    "value": "postgres"
+                  },
+                  {
+                    "name": "DB_USER",
+                    "value": "rc_progress"
+                  },
+                  {
+                    "name": "DB_PORT",
+                    "value": "5432"
+                  },
+                  {
+                    "name": "DB_NAME",
+                    "value": "gnosis"
+                  },
+                  {
+                    "name": "DB_PASSWORD",
+                    "valueFrom": {
+                      "secretKeyRef": {
+                        "name": "gnosis-runtime",
+                        "key": "DB_progress"
+                      }
+                    }
+                  },
+                  {
+                    "name": "INTERNAL_GATEWAY_SECRET",
+                    "valueFrom": {
+                      "secretKeyRef": {
+                        "name": "gnosis-runtime",
+                        "key": "GW_progress"
+                      }
+                    }
+                  },
+                  {
+                    "name": "CONTENT_SERVICE_URL",
+                    "value": "http://content-service:3002"
+                  },
+                  {
+                    "name": "NODE_ENV",
+                    "value": "development"
+                  }
+                ],
+                "resources": {
+                  "requests": {
+                    "cpu": "50m",
+                    "memory": "48Mi"
+                  },
+                  "limits": {
+                    "cpu": "500m",
+                    "memory": "256Mi"
+                  }
+                },
+                "securityContext": {
+                  "allowPrivilegeEscalation": false,
+                  "capabilities": {
+                    "drop": [
+                      "ALL"
+                    ]
+                  }
+                },
+                "readinessProbe": {
+                  "httpGet": {
+                    "port": 3003,
+                    "path": "/health"
+                  },
+                  "periodSeconds": 5,
+                  "timeoutSeconds": 3
+                },
+                "startupProbe": {
+                  "httpGet": {
+                    "port": 3003,
+                    "path": "/health"
+                  },
+                  "periodSeconds": 4,
+                  "failureThreshold": 40,
+                  "timeoutSeconds": 3
+                },
+                "livenessProbe": {
+                  "tcpSocket": {
+                    "port": 3003
+                  },
+                  "periodSeconds": 15,
+                  "failureThreshold": 4
+                }
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "apiVersion": "v1",
+      "kind": "Service",
+      "metadata": {
+        "namespace": "gnosis",
+        "name": "xp-service"
+      },
+      "spec": {
+        "selector": {
+          "app": "xp-service"
+        },
+        "ports": [
+          {
+            "name": "http",
+            "port": 3004,
+            "targetPort": 3004
+          }
+        ]
+      }
+    },
+    {
+      "apiVersion": "apps/v1",
+      "kind": "Deployment",
+      "metadata": {
+        "namespace": "gnosis",
+        "name": "xp-service"
+      },
+      "spec": {
+        "replicas": 1,
+        "selector": {
+          "matchLabels": {
+            "app": "xp-service"
+          }
+        },
+        "template": {
+          "metadata": {
+            "labels": {
+              "app": "xp-service"
+            }
+          },
+          "spec": {
+            "automountServiceAccountToken": false,
+            "enableServiceLinks": false,
+            "securityContext": {
+              "seccompProfile": {
+                "type": "RuntimeDefault"
+              }
+            },
+            "containers": [
+              {
+                "name": "xp-service",
+                "image": "gnosis5clean-xp-service:latest",
+                "imagePullPolicy": "IfNotPresent",
+                "ports": [
+                  {
+                    "containerPort": 3004
+                  }
+                ],
+                "env": [
+                  {
+                    "name": "PORT",
+                    "value": "3004"
+                  },
+                  {
+                    "name": "ALLOWED_ORIGINS",
+                    "value": "http://127.0.0.1:18088"
+                  },
+                  {
+                    "name": "DB_HOST",
+                    "value": "postgres"
+                  },
+                  {
+                    "name": "DB_USER",
+                    "value": "rc_xp"
+                  },
+                  {
+                    "name": "DB_PORT",
+                    "value": "5432"
+                  },
+                  {
+                    "name": "DB_NAME",
+                    "value": "gnosis"
+                  },
+                  {
+                    "name": "DB_PASSWORD",
+                    "valueFrom": {
+                      "secretKeyRef": {
+                        "name": "gnosis-runtime",
+                        "key": "DB_xp"
+                      }
+                    }
+                  },
+                  {
+                    "name": "REDIS_URL",
+                    "value": "redis://redis:6379"
+                  },
+                  {
+                    "name": "REDIS_HOST",
+                    "value": "redis"
+                  },
+                  {
+                    "name": "REDIS_PORT",
+                    "value": "6379"
+                  },
+                  {
+                    "name": "INTERNAL_GATEWAY_SECRET",
+                    "valueFrom": {
+                      "secretKeyRef": {
+                        "name": "gnosis-runtime",
+                        "key": "GW_xp"
+                      }
+                    }
+                  },
+                  {
+                    "name": "NODE_ENV",
+                    "value": "development"
+                  }
+                ],
+                "resources": {
+                  "requests": {
+                    "cpu": "50m",
+                    "memory": "48Mi"
+                  },
+                  "limits": {
+                    "cpu": "500m",
+                    "memory": "256Mi"
+                  }
+                },
+                "securityContext": {
+                  "allowPrivilegeEscalation": false,
+                  "capabilities": {
+                    "drop": [
+                      "ALL"
+                    ]
+                  }
+                },
+                "readinessProbe": {
+                  "httpGet": {
+                    "port": 3004,
+                    "path": "/health"
+                  },
+                  "periodSeconds": 5,
+                  "timeoutSeconds": 3
+                },
+                "startupProbe": {
+                  "httpGet": {
+                    "port": 3004,
+                    "path": "/health"
+                  },
+                  "periodSeconds": 4,
+                  "failureThreshold": 40,
+                  "timeoutSeconds": 3
+                },
+                "livenessProbe": {
+                  "tcpSocket": {
+                    "port": 3004
+                  },
+                  "periodSeconds": 15,
+                  "failureThreshold": 4
+                }
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "apiVersion": "v1",
+      "kind": "Service",
+      "metadata": {
+        "namespace": "gnosis",
+        "name": "battle-service"
+      },
+      "spec": {
+        "selector": {
+          "app": "battle-service"
+        },
+        "ports": [
+          {
+            "name": "http",
+            "port": 3005,
+            "targetPort": 3005
+          }
+        ]
+      }
+    },
+    {
+      "apiVersion": "apps/v1",
+      "kind": "Deployment",
+      "metadata": {
+        "namespace": "gnosis",
+        "name": "battle-service"
+      },
+      "spec": {
+        "replicas": 2,
+        "selector": {
+          "matchLabels": {
+            "app": "battle-service"
+          }
+        },
+        "template": {
+          "metadata": {
+            "labels": {
+              "app": "battle-service"
+            }
+          },
+          "spec": {
+            "automountServiceAccountToken": false,
+            "enableServiceLinks": false,
+            "securityContext": {
+              "seccompProfile": {
+                "type": "RuntimeDefault"
+              }
+            },
+            "containers": [
+              {
+                "name": "battle-service",
+                "image": "gnosis5clean-battle-service:latest",
+                "imagePullPolicy": "IfNotPresent",
+                "ports": [
+                  {
+                    "containerPort": 3005
+                  }
+                ],
+                "env": [
+                  {
+                    "name": "PORT",
+                    "value": "3005"
+                  },
+                  {
+                    "name": "ALLOWED_ORIGINS",
+                    "value": "http://127.0.0.1:18088"
+                  },
+                  {
+                    "name": "DB_HOST",
+                    "value": "postgres"
+                  },
+                  {
+                    "name": "DB_USER",
+                    "value": "rc_battle"
+                  },
+                  {
+                    "name": "DB_PORT",
+                    "value": "5432"
+                  },
+                  {
+                    "name": "DB_NAME",
+                    "value": "gnosis"
+                  },
+                  {
+                    "name": "DB_PASSWORD",
+                    "valueFrom": {
+                      "secretKeyRef": {
+                        "name": "gnosis-runtime",
+                        "key": "DB_battle"
+                      }
+                    }
+                  },
+                  {
+                    "name": "REDIS_URL",
+                    "value": "redis://redis:6379"
+                  },
+                  {
+                    "name": "REDIS_HOST",
+                    "value": "redis"
+                  },
+                  {
+                    "name": "REDIS_PORT",
+                    "value": "6379"
+                  },
+                  {
+                    "name": "INTERNAL_GATEWAY_SECRET",
+                    "valueFrom": {
+                      "secretKeyRef": {
+                        "name": "gnosis-runtime",
+                        "key": "GW_battle"
+                      }
+                    }
+                  },
+                  {
+                    "name": "INTERNAL_SERVICE_SECRET",
+                    "valueFrom": {
+                      "secretKeyRef": {
+                        "name": "gnosis-runtime",
+                        "key": "INTERNAL_SERVICE_SECRET"
+                      }
+                    }
+                  },
+                  {
+                    "name": "CONTENT_SERVICE_URL",
+                    "value": "http://content-service:3002"
+                  },
+                  {
+                    "name": "JWT_VERIFY_KEY",
+                    "valueFrom": {
+                      "secretKeyRef": {
+                        "name": "gnosis-runtime",
+                        "key": "JWT_VERIFY_KEY"
+                      }
+                    }
+                  },
+                  {
+                    "name": "NODE_ENV",
+                    "value": "development"
+                  }
+                ],
+                "resources": {
+                  "requests": {
+                    "cpu": "50m",
+                    "memory": "48Mi"
+                  },
+                  "limits": {
+                    "cpu": "500m",
+                    "memory": "256Mi"
+                  }
+                },
+                "securityContext": {
+                  "allowPrivilegeEscalation": false,
+                  "capabilities": {
+                    "drop": [
+                      "ALL"
+                    ]
+                  }
+                },
+                "readinessProbe": {
+                  "httpGet": {
+                    "port": 3005,
+                    "path": "/health"
+                  },
+                  "periodSeconds": 5,
+                  "timeoutSeconds": 3
+                },
+                "startupProbe": {
+                  "httpGet": {
+                    "port": 3005,
+                    "path": "/health"
+                  },
+                  "periodSeconds": 4,
+                  "failureThreshold": 40,
+                  "timeoutSeconds": 3
+                },
+                "livenessProbe": {
+                  "tcpSocket": {
+                    "port": 3005
+                  },
+                  "periodSeconds": 15,
+                  "failureThreshold": 4
+                }
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "apiVersion": "autoscaling/v2",
+      "kind": "HorizontalPodAutoscaler",
+      "metadata": {
+        "namespace": "gnosis",
+        "name": "battle-service"
+      },
+      "spec": {
+        "scaleTargetRef": {
+          "apiVersion": "apps/v1",
+          "kind": "Deployment",
+          "name": "battle-service"
+        },
+        "minReplicas": 2,
+        "maxReplicas": 4,
+        "metrics": [
+          {
+            "type": "Resource",
+            "resource": {
+              "name": "cpu",
+              "target": {
+                "type": "Utilization",
+                "averageUtilization": 70
+              }
+            }
+          }
+        ],
+        "behavior": {
+          "scaleDown": {
+            "stabilizationWindowSeconds": 90
+          }
+        }
+      }
+    },
+    {
+      "apiVersion": "v1",
+      "kind": "Service",
+      "metadata": {
+        "namespace": "gnosis",
+        "name": "notification-service"
+      },
+      "spec": {
+        "selector": {
+          "app": "notification-service"
+        },
+        "ports": [
+          {
+            "name": "http",
+            "port": 3006,
+            "targetPort": 3006
+          }
+        ]
+      }
+    },
+    {
+      "apiVersion": "apps/v1",
+      "kind": "Deployment",
+      "metadata": {
+        "namespace": "gnosis",
+        "name": "notification-service"
+      },
+      "spec": {
+        "replicas": 1,
+        "selector": {
+          "matchLabels": {
+            "app": "notification-service"
+          }
+        },
+        "template": {
+          "metadata": {
+            "labels": {
+              "app": "notification-service"
+            }
+          },
+          "spec": {
+            "automountServiceAccountToken": false,
+            "enableServiceLinks": false,
+            "securityContext": {
+              "seccompProfile": {
+                "type": "RuntimeDefault"
+              }
+            },
+            "containers": [
+              {
+                "name": "notification-service",
+                "image": "gnosis5clean-notification-service:latest",
+                "imagePullPolicy": "IfNotPresent",
+                "ports": [
+                  {
+                    "containerPort": 3006
+                  }
+                ],
+                "env": [
+                  {
+                    "name": "PORT",
+                    "value": "3006"
+                  },
+                  {
+                    "name": "ALLOWED_ORIGINS",
+                    "value": "http://127.0.0.1:18088"
+                  },
+                  {
+                    "name": "REDIS_URL",
+                    "value": "redis://redis:6379"
+                  },
+                  {
+                    "name": "REDIS_HOST",
+                    "value": "redis"
+                  },
+                  {
+                    "name": "REDIS_PORT",
+                    "value": "6379"
+                  },
+                  {
+                    "name": "JWT_VERIFY_KEY",
+                    "valueFrom": {
+                      "secretKeyRef": {
+                        "name": "gnosis-runtime",
+                        "key": "JWT_VERIFY_KEY"
+                      }
+                    }
+                  },
+                  {
+                    "name": "NODE_ENV",
+                    "value": "development"
+                  }
+                ],
+                "resources": {
+                  "requests": {
+                    "cpu": "50m",
+                    "memory": "48Mi"
+                  },
+                  "limits": {
+                    "cpu": "500m",
+                    "memory": "256Mi"
+                  }
+                },
+                "securityContext": {
+                  "allowPrivilegeEscalation": false,
+                  "capabilities": {
+                    "drop": [
+                      "ALL"
+                    ]
+                  }
+                },
+                "readinessProbe": {
+                  "httpGet": {
+                    "port": 3006,
+                    "path": "/health"
+                  },
+                  "periodSeconds": 5,
+                  "timeoutSeconds": 3
+                },
+                "startupProbe": {
+                  "httpGet": {
+                    "port": 3006,
+                    "path": "/health"
+                  },
+                  "periodSeconds": 4,
+                  "failureThreshold": 40,
+                  "timeoutSeconds": 3
+                },
+                "livenessProbe": {
+                  "tcpSocket": {
+                    "port": 3006
+                  },
+                  "periodSeconds": 15,
+                  "failureThreshold": 4
+                }
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "apiVersion": "v1",
+      "kind": "Service",
+      "metadata": {
+        "namespace": "gnosis",
+        "name": "frontend"
+      },
+      "spec": {
+        "selector": {
+          "app": "frontend"
+        },
+        "ports": [
+          {
+            "name": "http",
+            "port": 8080,
+            "targetPort": 8080
+          }
+        ]
+      }
+    },
+    {
+      "apiVersion": "apps/v1",
+      "kind": "Deployment",
+      "metadata": {
+        "namespace": "gnosis",
+        "name": "frontend"
+      },
+      "spec": {
+        "replicas": 1,
+        "selector": {
+          "matchLabels": {
+            "app": "frontend"
+          }
+        },
+        "template": {
+          "metadata": {
+            "labels": {
+              "app": "frontend"
+            }
+          },
+          "spec": {
+            "automountServiceAccountToken": false,
+            "enableServiceLinks": false,
+            "securityContext": {
+              "seccompProfile": {
+                "type": "RuntimeDefault"
+              }
+            },
+            "containers": [
+              {
+                "name": "frontend",
+                "image": "gnosis5clean-frontend:latest",
+                "imagePullPolicy": "IfNotPresent",
+                "ports": [
+                  {
+                    "containerPort": 8080
+                  }
+                ],
+                "env": [],
+                "resources": {
+                  "requests": {
+                    "cpu": "50m",
+                    "memory": "48Mi"
+                  },
+                  "limits": {
+                    "cpu": "500m",
+                    "memory": "96Mi"
+                  }
+                },
+                "securityContext": {
+                  "allowPrivilegeEscalation": false,
+                  "capabilities": {
+                    "drop": [
+                      "ALL"
+                    ]
+                  }
+                },
+                "readinessProbe": {
+                  "httpGet": {
+                    "port": 8080,
+                    "path": "/"
+                  },
+                  "periodSeconds": 5,
+                  "timeoutSeconds": 3
+                },
+                "startupProbe": {
+                  "httpGet": {
+                    "port": 8080,
+                    "path": "/"
+                  },
+                  "periodSeconds": 4,
+                  "failureThreshold": 40,
+                  "timeoutSeconds": 3
+                },
+                "livenessProbe": {
+                  "tcpSocket": {
+                    "port": 8080
+                  },
+                  "periodSeconds": 15,
+                  "failureThreshold": 4
+                }
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "apiVersion": "networking.k8s.io/v1",
+      "kind": "Ingress",
+      "metadata": {
+        "namespace": "gnosis",
+        "name": "gnosis"
+      },
+      "spec": {
+        "ingressClassName": "traefik",
+        "rules": [
+          {
+            "http": {
+              "paths": [
+                {
+                  "path": "/",
+                  "pathType": "Prefix",
+                  "backend": {
+                    "service": {
+                      "name": "frontend",
+                      "port": {
+                        "number": 8080
+                      }
+                    }
+                  }
+                }
+              ]
+            }
+          }
+        ]
+      }
+    }
+  ]
+}

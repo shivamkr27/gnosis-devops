@@ -1,0 +1,38 @@
+name: Gnosis local release verification
+on: workflow_dispatch
+permissions:
+  contents: read
+concurrency:
+  group: gnosis-local-release
+  cancel-in-progress: false
+jobs:
+  release:
+    if: github.repository == 'shivamkr27/gnosis-devops' && github.ref == 'refs/heads/main'
+    runs-on: [self-hosted, linux, x64, gnosis-isolated]
+    timeout-minutes: 90
+    permissions:
+      contents: read
+      id-token: write
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - name: Validate catalog and generated manifests
+        run: |
+          node gnosis/validate.cjs
+          node gnosis/render-k3s.cjs --check
+          kubectl kustomize gitops/local > /dev/null
+      - name: Build both architectures, scan and generate SPDX
+        shell: bash
+        run: bash gnosis/release-local.sh
+      - name: Sign release checksums and verify GitHub identity
+        shell: bash
+        run: |
+          set -euo pipefail
+          cd "$GNOSIS_RELEASE"
+          sha256sum --check SHA256SUMS
+          cosign sign-blob --yes --bundle checksums.sigstore.json SHA256SUMS
+          cosign verify-blob --bundle checksums.sigstore.json \
+            --certificate-identity "https://github.com/$GITHUB_WORKFLOW_REF" \
+            --certificate-oidc-issuer https://token.actions.githubusercontent.com SHA256SUMS
+          echo "Verified local release $GITHUB_SHA. Manual promotion required." >> "$GITHUB_STEP_SUMMARY"

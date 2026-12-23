@@ -1,7 +1,7 @@
 """
 Kira v2 — Gnosis AIOps Assistant
 ─────────────────────────────────────────────────────────────────────
-Powered by: Google Gemini Flash (free tier)
+Local rule-based diagnostics by default. External diagnosis requires explicit opt-in.
 Cluster access: kubernetes Python client (in-cluster + kubeconfig)
 Observability: Prometheus HTTP API (direct queries)
 
@@ -18,7 +18,7 @@ Run locally:
     GEMINI_API_KEY=xxx PROMETHEUS_URL=http://localhost:9090 streamlit run kira.py
 
 Run in-cluster (K8s pod):
-    Set GEMINI_API_KEY as a K8s secret, PROMETHEUS_URL as env var.
+    Set PROMETHEUS_URL. Keep KIRA_OFFLINE=1 for the local cluster.
     KIRA will auto-detect in-cluster config.
 """
 
@@ -33,8 +33,10 @@ import streamlit as st
 import requests
 import pandas as pd
 import plotly.graph_objects as go
-from google import genai
-from google.genai import errors, types
+OFFLINE = os.getenv("KIRA_OFFLINE", "1") != "0"
+if not OFFLINE:
+    from google import genai
+    from google.genai import errors, types
 
 # kubernetes client — works both locally and in-cluster
 try:
@@ -89,7 +91,7 @@ st.markdown("""
 
 # ─── Config ──────────────────────────────────────────────────────────
 PROMETHEUS_URL = os.getenv("PROMETHEUS_URL", "http://prometheus-kube-prometheus-prometheus.monitoring.svc.cluster.local:9090")
-GEMINI_API_KEY = os.getenv("GEMINI_API_KEY", "")
+GEMINI_API_KEY = "" if OFFLINE else os.getenv("GEMINI_API_KEY", "")
 NAMESPACE = os.getenv("GNOSIS_NAMESPACE", "gnosis")
 AUTO_SCAN_INTERVAL = int(os.getenv("AUTO_SCAN_INTERVAL", "30"))  # seconds
 GEMINI_MODEL_CANDIDATES = ("gemini-2.5-flash", "gemini-2.0-flash")
@@ -207,6 +209,8 @@ def get_pod_health() -> list[dict]:
                 elif c.state.terminated:
                     state = "Terminated"
                     reason = c.state.terminated.reason or ""
+                elif c.last_state and c.last_state.terminated:
+                    reason = c.last_state.terminated.reason or ""
 
             summary.append({
                 "name": pod.metadata.name,
@@ -331,19 +335,19 @@ def detect_anomalies(pods: list, metrics: dict) -> list[dict]:
                 alerts.append({
                     "severity": "critical",
                     "service": pod["name"],
-                    "message": f"CrashLoopBackOff risk — {pod['restarts']} restarts in last hour",
+                    "message": f"CrashLoopBackOff risk — {pod['restarts']} lifetime restarts",
                 })
             elif pod.get("restarts", 0) > 2:
                 alerts.append({
                     "severity": "warning",
                     "service": pod["name"],
-                    "message": f"Elevated restarts — {pod['restarts']} in last hour",
+                    "message": f"Elevated lifetime restarts — {pod['restarts']}",
                 })
-            if not pod.get("ready") and pod.get("phase") == "Running":
+            if not pod.get("ready") and pod.get("phase") in ("Running", "Pending", "Failed"):
                 alerts.append({
                     "severity": "critical",
                     "service": pod["name"],
-                    "message": f"Pod Running but not Ready — {pod.get('reason', 'unknown reason')}",
+                    "message": f"Pod not ready — {pod.get('reason') or pod.get('phase')}",
                 })
 
     # Metric checks
@@ -367,7 +371,7 @@ def detect_anomalies(pods: list, metrics: dict) -> list[dict]:
         val = float(item.get("value", [0, "0"])[1])
         svc = item.get("metric", {}).get("container", "unknown")
         if val > 85:
-            alerts.append({"severity": "warning", "service": svc, "message": f"CPU {val:.1f}% of limit"})
+            alerts.append({"severity": "warning", "service": svc, "message": f"CPU {val:.1f}% of one core across replicas"})
 
     for item in metrics.get("pg_connections", []):
         val = float(item.get("value", [0, "0"])[1])
@@ -380,7 +384,27 @@ def detect_anomalies(pods: list, metrics: dict) -> list[dict]:
 # ─── Gemini diagnosis ─────────────────────────────────────────────────
 
 def diagnose_with_kira(incident: str, pods: list, metrics: dict, alerts: list) -> str:
-    """Send rich context to Gemini Flash for structured diagnosis."""
+    """Default to local evidence. Never invoke external services in offline mode."""
+    if OFFLINE:
+        causes = {
+            "ImagePullBackOff": "Image fetch failed. Check the image tag and registry access.",
+            "ErrImagePull": "Image fetch failed. Check registry events and image availability.",
+            "CrashLoopBackOff": "Repeated process exit. Check the previous exit code and startup configuration.",
+            "OOMKilled": "Memory limit exceeded. Compare the working set with the container limit.",
+            "CreateContainerConfigError": "Check referenced Secret and ConfigMap keys.",
+        }
+        evidence = []
+        for pod in pods:
+            if "error" in pod:
+                evidence.append("Pod telemetry unavailable. Check namespace and read permissions.")
+            elif not pod.get("ready") or pod.get("restarts", 0) > 2:
+                reason = pod.get("reason") or pod.get("phase", "Unknown")
+                evidence.append(f"{pod['name']} ({reason}) — " + causes.get(reason, "Check readiness, dependency health and recent events."))
+        evidence.extend(f"{a['service']} — {a['message']}" for a in alerts)
+        if not metrics.get("cpu_usage"):
+            evidence.append("CPU telemetry missing. Check the cAdvisor target before attributing load.")
+        return "### Local diagnosis\n" + ("\n".join("- " + row for row in evidence)
+            if evidence else "No matching pod or metric anomaly. Root cause unconfirmed.")
     # Summarise metrics into readable form for the LLM
     def fmt_metric(items, key="container", unit=""):
         return [
@@ -489,7 +513,7 @@ def render_metric_chart(title: str, query: str, unit: str = "", color: str = "#3
 
 with st.sidebar:
     st.markdown('<div class="kira-header">🧠 Kira</div>', unsafe_allow_html=True)
-    st.markdown('<div class="kira-sub">Gnosis AIOps · Gemini Flash</div>', unsafe_allow_html=True)
+    st.markdown('<div class="kira-sub">Gnosis AIOps</div>', unsafe_allow_html=True)
     st.divider()
 
     _, _, k8s_source = get_k8s_clients()
@@ -509,7 +533,9 @@ with st.sidebar:
     else:
         st.warning("Prometheus: not reachable", icon="⚠️")
 
-    if GEMINI_API_KEY:
+    if OFFLINE:
+        st.success("Local diagnosis enabled")
+    elif GEMINI_API_KEY:
         st.success("Gemini: configured", icon="✅")
     else:
         st.error("GEMINI_API_KEY: missing", icon="❌")
@@ -683,7 +709,7 @@ with col_right:
         diag_btn = st.button(
             "🧠 Diagnose with Kira",
             type="primary",
-            disabled=not incident_text or not GEMINI_API_KEY,
+            disabled=not incident_text or (not OFFLINE and not GEMINI_API_KEY),
             use_container_width=True,
         )
 
