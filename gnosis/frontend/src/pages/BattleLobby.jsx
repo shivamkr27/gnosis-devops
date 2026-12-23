@@ -1,3 +1,4 @@
+import {avatar} from '../lib/avatar';
 import React, { useEffect, useState } from "react";
 import { useNavigate } from "react-router-dom";
 import Layout from "../components/Layout";
@@ -141,11 +142,11 @@ export default function BattleLobby() {
   };
 
   const handleSearch = async () => {
-    if (!query) return;
+    if (!query.trim()) {setSearchResults([]);setMessage("Enter a username to search.");return;}
     try {
-      const res = await api.get(`/auth/users/search?q=${query}`);
+      const res = await api.get(`/auth/users/search?q=${encodeURIComponent(query.trim())}`);
       setSearchResults(res.data);
-      setMessage("");
+      setMessage(res.data.length?"":"No matching scholars.");
     } catch (err) {
       console.error(err);
       setMessage("Search failed");
@@ -213,7 +214,8 @@ export default function BattleLobby() {
 
   const handleCreateGroup = () => navigate("/battle/host");
   const handleJoinGroup = () => {
-    if (roomCode.length === 6) navigate(`/battle/lobby/${roomCode}`);
+    if(!/^[A-F0-9]{6}$/.test(roomCode)){setMessage('Enter the six-character room code (0–9 and A–F).');return;}
+    navigate(`/battle/lobby/${roomCode}`);
   };
 
   return (
@@ -242,8 +244,8 @@ export default function BattleLobby() {
                     type="text"
                     placeholder="Enter Code..."
                     value={roomCode}
-                    onChange={(e) => setRoomCode(e.target.value.toUpperCase())}
-                    maxLength={6}
+                    onChange={(e) => setRoomCode(e.target.value.trim().toUpperCase())}
+                    onKeyDown={e=>{if(e.key==="Enter")handleJoinGroup()}} maxLength={6}
                     className="bg-transparent border-none outline-none px-4 py-2 text-white font-black placeholder:text-white/40 w-32 tracking-[0.2em]"
                   />
                   <button
@@ -316,10 +318,11 @@ export default function BattleLobby() {
                   onKeyDown={(e) => e.key === "Enter" && handleSearch()}
                   className="w-full bg-[#FAF7F2] border-2 border-transparent focus:border-[#8B2500] rounded-2xl py-4 pl-12 pr-4 text-sm font-bold text-[#1a1a1a] outline-none transition-all"
                 />
-                <Search className="absolute left-4 top-1/2 -translate-y-1/2 text-[#8a8a8a] w-5 h-5" />
+                <button aria-label="Search scholars" onClick={handleSearch} className="absolute left-3 top-1/2 -translate-y-1/2 p-1"><Search className="w-5 h-5" /></button>
               </div>
 
-              {/* Search Results */}
+              <p role="status" className="mt-2 text-sm">{message}</p>
+{/* Search Results */}
               <AnimatePresence>
                 {searchResults.length > 0 && (
                   <motion.div 
@@ -331,14 +334,14 @@ export default function BattleLobby() {
                     {searchResults.map((res) => (
                       <div key={res.id} className="flex items-center gap-3 p-3 bg-[#FFF4E5] rounded-2xl border border-[#FFE4CC]">
                         <div className="w-10 h-10 rounded-xl overflow-hidden bg-white">
-                          <img src={imageMap?.avatars?.[res.id] || `https://api.dicebear.com/7.x/avataaars/svg?seed=${res.username}`} alt="" />
+                          <img src={imageMap?.avatars?.[res.id] || avatar(res.username)} alt="" />
                         </div>
                         <div className="flex-1">
                           <p className="font-bold text-xs text-[#1a1a1a]">{res.username}</p>
                           <p className="text-[10px] font-black text-[#D4641A] uppercase">{res.total_xp} XP</p>
                         </div>
                         <button 
-                          onClick={() => sendRequest(res.id, res.username)}
+                          aria-label="Send friend request" onClick={() => sendRequest(res.id, res.username)}
                           className="bg-[#1a1a1a] text-white p-2 rounded-lg hover:scale-105 transition-transform"
                         >
                           <UserPlus className="w-4 h-4" />
@@ -380,7 +383,7 @@ export default function BattleLobby() {
                     >
                       <div className="relative">
                         <div className="w-14 h-14 rounded-2xl overflow-hidden border-2 border-white shadow-md bg-[#F0E6D2]">
-                          <img src={imageMap?.avatars?.[friend.id] || `https://api.dicebear.com/7.x/avataaars/svg?seed=${friend.username}`} alt="" />
+                          <img src={imageMap?.avatars?.[friend.id] || avatar(friend.username)} alt="" />
                         </div>
                         <div className={`absolute -bottom-1 -right-1 w-4 h-4 rounded-full border-2 border-white transition-colors ${friend.online ? 'bg-green-500' : 'bg-gray-300'}`}></div>
                       </div>
@@ -388,7 +391,7 @@ export default function BattleLobby() {
                         <p className="font-bold text-[#1a1a1a] group-hover:text-[#8B2500] transition-colors">{friend.username}</p>
                         <p className="text-[10px] font-black text-[#8a8a8a] uppercase tracking-wider">{friend.online ? 'Ready for Duel' : 'Ancient Slumber'}</p>
                       </div>
-                      <div className="w-10 h-10 rounded-xl bg-white border border-[#E8DFD1] flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity">
+                      <div className="w-10 h-10 rounded-xl bg-white border border-[#E8DFD1] flex items-center justify-center opacity-100 transition-opacity">
                         <Swords className="w-5 h-5 text-[#8B2500]" />
                       </div>
                     </motion.div>
@@ -419,7 +422,7 @@ export default function BattleLobby() {
                       <Zap className="w-6 h-6 text-[#D4641A]" />
                     </div>
                     <div>
-                      <h4 className="font-black text-[#1a1a1a] text-sm">Winning Streak</h4>
+                      <h4 className="font-black text-[#1a1a1a] text-sm">Duel victories</h4>
                       <p className="text-[10px] font-black text-[#8a8a8a] uppercase tracking-widest leading-none mt-1">Consistency is key</p>
                     </div>
                   </div>
@@ -438,13 +441,13 @@ export default function BattleLobby() {
                       <Crown className="w-6 h-6 text-[#8B2500]" />
                     </div>
                     <div>
-                      <h4 className="font-black text-[#1a1a1a] text-sm">Current Prestige</h4>
-                      <p className="text-[10px] font-black text-[#8a8a8a] uppercase tracking-widest leading-none mt-1">Tier: Master Scholar</p>
+                      <h4 className="font-black text-[#1a1a1a] text-sm">Leaderboard</h4>
+                      <p className="text-[10px] font-black text-[#8a8a8a] uppercase tracking-widest leading-none mt-1">Global standings</p>
                     </div>
                   </div>
                   <div className="flex items-end gap-2">
                     <span className="text-4xl font-black text-[#1a1a1a]">#{userRank || '??'}</span>
-                    <span className="text-xs font-bold text-[#8a8a8a] mb-1.5 uppercase">Local Rank</span>
+                    <span className="text-xs font-bold text-[#8a8a8a] mb-1.5 uppercase">Global Rank</span>
                   </div>
                   <div className="mt-4 flex gap-1">
                     {[1,2,3,4,5].map(i => <div key={i} className={`h-1.5 flex-1 rounded-full ${userRank && userRank <= (6-i)*10 ? 'bg-[#8B2500]' : 'bg-[#FAF7F2]'}`}></div>)}
@@ -470,7 +473,7 @@ export default function BattleLobby() {
                  <h3 className="font-black text-[#1a1a1a] text-xl uppercase tracking-tighter italic flex items-center gap-3">
                    <History className="w-6 h-6 text-[#8a8a8a]" /> Battle History
                  </h3>
-                 <button className="text-xs font-black text-[#8B2500] hover:underline uppercase tracking-widest">View All</button>
+                 
               </div>
               
               <div className="bg-white rounded-[40px] border border-[#E8DFD1] shadow-xl overflow-hidden">
@@ -526,16 +529,16 @@ export default function BattleLobby() {
                           </div>
                           <div className="text-right">
                              <p className={`${is1v1 ? (isDraw ? 'text-yellow-600' : isWinner ? 'text-green-600' : 'text-red-600') : 'text-blue-600'} font-black italic`}>
-                               {xpText}
+                               {(results.find(p=>p.userId===user.id)?.score ?? 0)+' pts'}
                              </p>
                              <p className={`text-[10px] font-bold uppercase ${labelColor}`}>
                                {labelText}
                              </p>
                           </div>
-                          {is1v1 && (
+                          {results.some(p=>p.userId===user.id && p.answers?.length) && (
                             <button
                               onClick={(e) => { e.stopPropagation(); navigate(`/battle/review/${b.id}`); }}
-                              className="flex items-center gap-1 px-3 py-1.5 rounded-xl border border-[#E8DFD1] text-[#8B2500] text-[10px] font-black uppercase tracking-wider hover:bg-[#FFF4E5] transition-colors opacity-0 group-hover:opacity-100"
+                              className="flex items-center gap-1 px-3 py-1.5 rounded-xl border border-[#E8DFD1] text-[#8B2500] text-[10px] font-black uppercase tracking-wider hover:bg-[#FFF4E5] transition-colors opacity-100 md:opacity-0 md:group-hover:opacity-100 focus:opacity-100"
                               title="Review answers"
                             >
                               <BookOpen className="w-3 h-3" /> Review
@@ -573,7 +576,7 @@ export default function BattleLobby() {
                 <div className="p-8 border-b border-[#FAF7F2] bg-gradient-to-r from-[#8B2500] to-[#5C1800] text-white">
                   <div className="flex items-center gap-4">
                     <div className="w-16 h-16 rounded-2xl overflow-hidden border-2 border-white/20">
-                      <img src={imageMap?.avatars?.[selectedFriend?.id] || `https://api.dicebear.com/7.x/avataaars/svg?seed=${selectedFriend?.username}`} alt="" />
+                      <img src={imageMap?.avatars?.[selectedFriend?.id] || avatar(selectedFriend?.username)} alt="" />
                     </div>
                     <div>
                       <h3 className="text-2xl font-black">Challenge {selectedFriend?.username}</h3>

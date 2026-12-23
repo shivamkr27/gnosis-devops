@@ -1,3 +1,4 @@
+document.documentElement.classList.toggle("large-text",localStorage.getItem("gnosisLarge")==="yes");
 import React, { useEffect } from "react";
 import {
   BrowserRouter as Router,
@@ -37,6 +38,7 @@ function ProtectedRoute({ children }) {
     return <Navigate to="/auth" />;
   }
 
+  if(authStatus==="unavailable")return <main className="min-h-screen grid place-items-center p-6 bg-[#FAF7F2]"><section className="max-w-sm text-center"><h1 className="text-2xl font-bold">Can’t confirm your session</h1><p className="my-4" role="alert">Your session is still saved. Check your connection and try again.</p><button onClick={()=>window.location.reload()} className="rounded-xl px-4 py-3 bg-[#8B2500] text-white">Retry session</button></section></main>;
   if (authStatus === "checking" || !user) {
     return (
       <div className="flex h-screen w-full items-center justify-center bg-background">
@@ -94,7 +96,7 @@ function App() {
         if (disposed) return;
 
         if (err.response?.status === 401) {
-          console.error("Session expired", err);
+          
           logout();
           return;
         }
@@ -107,15 +109,8 @@ function App() {
           return;
         }
 
-        // Non-401 error (network, 429, timeout) after retries — never force-logout.
-        // If we already have user data keep it; if not, hold in checking so the
-        // user isn't kicked out due to a transient server issue.
-        const existingUser = useAuthStore.getState().user;
-        if (existingUser) {
-          setAuthStatus("authenticated");
-        }
-        // If no user yet, authStatus stays "checking" — ProtectedRoute shows
-        // a spinner rather than redirecting to /auth.
+        // Preserve the local session on transport errors without exposing a cold protected route.
+        setAuthStatus(useAuthStore.getState().user ? "authenticated" : "unavailable");
       } finally {
         clearTimeout(timeoutId);
       }

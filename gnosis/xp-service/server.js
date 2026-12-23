@@ -48,8 +48,7 @@ redisClient.on('reconnecting', () => {
 
 const startServer = async () => {
   try {
-    await redisClient.connect();
-    console.log('[xp-service] Connected to Redis');
+    redisClient.connect().catch(()=>console.warn('Ranking mirror unavailable'));
     
     // Load routes
     const xpRoutes = require('./routes/xp')(redisClient);

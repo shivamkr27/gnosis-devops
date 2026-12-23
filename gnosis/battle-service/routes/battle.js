@@ -6,12 +6,12 @@ module.exports = (redisClient) => {
   // GET /battle/history/review/:battleId?userId=xxx
   router.get('/history/review/:battleId', async (req, res) => {
     const { battleId } = req.params;
-    const { userId } = req.query;
+    const userId=require('../../common/atomic').principal(req);
     if (!userId) return res.status(400).json({ error: 'userId is required' });
     try {
       const result = await pool.query(
-        `SELECT id, results, subject_name, type, created_at FROM battle_history WHERE id = $1`,
-        [battleId]
+        `SELECT id, results, subject_name, type, created_at FROM battle_history WHERE id = $1 AND EXISTS(SELECT 1 FROM jsonb_array_elements(participants) p WHERE p->>'userId'=$2)`,
+        [battleId,userId]
       );
       if (result.rows.length === 0) return res.status(404).json({ error: 'Battle not found' });
       const battle = result.rows[0];
@@ -32,7 +32,8 @@ module.exports = (redisClient) => {
 
   // GET /battle/history/:userId
   router.get('/history/:userId', async (req, res) => {
-    const { userId } = req.params;
+    const userId=require('../../common/atomic').principal(req);
+    if(req.params.userId!==userId)return res.sendStatus(403);
     try {
       const result = await pool.query(
         `SELECT id, room_code, type, subject_name, level_number,
@@ -57,12 +58,12 @@ module.exports = (redisClient) => {
   router.get('/room/:roomCode', async (req, res) => {
     const { roomCode } = req.params;
     try {
-      const roomData = await redisClient.hGetAll('gnosis:room:' + roomCode);
+      const roomData = await require('../helpers/room').load(redisClient,roomCode);
       if (!roomData || !roomData.type) {
         return res.status(404).json({ error: 'Room not found' });
       }
 
-      const players = JSON.parse(roomData.players || '[]');
+      const players = roomData.players;
       
       res.json({
         roomCode,

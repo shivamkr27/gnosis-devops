@@ -1,3 +1,5 @@
+import api from '../lib/api';
+import {avatar} from '../lib/avatar';
 import React, { useEffect, useMemo, useRef, useState } from "react";
 import { useLocation, useNavigate, useParams } from "react-router-dom";
 import Layout from "../components/Layout";
@@ -113,11 +115,7 @@ export default function ParticipantLobby() {
       });
     };
 
-    if (socket.connected) {
-      emitJoin();
-    } else {
-      socket.on("connect", emitJoin);
-    }
+    socket.on("connect", emitJoin); if(socket.connected) emitJoin();
 
     socket.on("room:joined", (payload) => {
       setQuizName(payload.quizName || "");
@@ -145,7 +143,7 @@ export default function ParticipantLobby() {
       setOpponentTimeLeft(0);
       setOpponentName("");
       setQuestionPayload(payload);
-      setTimeLeft(payload.timerSeconds || 15);
+      setTimeLeft(payload.timerSeconds ?? 15);
       setSelected(null);
       setAnswerResult(null);
       setStarting(false);
@@ -203,6 +201,9 @@ export default function ParticipantLobby() {
         setOpponentTimeLeft(0);
         setOpponentName("");
         setResults(payload);
+        api.get('/auth/me').then(({data})=>{
+          if(useAuthStore.getState().user?.id===data.id)useAuthStore.getState().setUser(data)
+        }).catch(()=>setError('Refresh to see your latest XP.'));
     });
 
     return () => {
@@ -224,7 +225,7 @@ export default function ParticipantLobby() {
       socket.off("quiz:opponent_finishing");
       socket.off("quiz:results");
     };
-  }, [code, isHost, user, navigate, socket]);
+  }, [code, isHost, user?.id, user?.username, navigate, socket]);
 
   const startQuiz = () => {
     socket?.emit("host:start_quiz", { roomCode: code });
@@ -252,6 +253,7 @@ export default function ParticipantLobby() {
     });
   };
 
+  if(error&&!results&&!question)return <Layout><section className="mx-auto max-w-lg p-8"><h1 className="text-xl font-bold">Room unavailable</h1><p role="alert" className="my-4">{error}</p><button className="rounded-xl bg-[#8B2500] px-4 py-3 text-white" onClick={()=>navigate('/battle',{replace:true})}>Back to Arena</button></section></Layout>;
   if (results) {
     // Use winnerId from server — only reliable source
     // Draw is true only if:
@@ -325,7 +327,7 @@ export default function ParticipantLobby() {
                     </div>
                     <div className="text-right">
                       <span className="font-black text-2xl text-[#8B2500] block">{player.score}</span>
-                      <span className="text-[10px] font-black uppercase text-[#D4641A]">XP Earned</span>
+                      <span className="text-[10px] font-black uppercase text-[#D4641A]">Match points</span>
                     </div>
                   </div>
                 );
@@ -478,7 +480,7 @@ export default function ParticipantLobby() {
             <div className="absolute -top-1 -right-1 w-2 h-2 bg-red-500 rounded-full border-2 border-white"></div>
           </div>
           <div className="w-10 h-10 rounded-2xl overflow-hidden border-2 border-white shadow-md">
-            <img src={imageMap?.avatars?.[user?.id] || `https://api.dicebear.com/7.x/avataaars/svg?seed=${user?.username}`} alt="My Avatar" />
+            <img src={imageMap?.avatars?.[user?.id] || avatar(user?.username)} alt="My Avatar" />
           </div>
         </div>
       </div>
@@ -491,7 +493,7 @@ export default function ParticipantLobby() {
                 <div className="relative mb-12">
                     <div className="w-48 h-48 rounded-[3rem] overflow-hidden border-8 border-white shadow-2xl skew-y-1 rotate-2">
                         <img 
-                            src={imageMap?.tutor_avatar || "https://api.dicebear.com/7.x/bottts/svg?seed=Gnosis"} 
+                            src={imageMap?.tutor_avatar || "/assets/img_ae1eb6dd7f.jpg"} 
                             alt="Sage" 
                             className="w-full h-full object-cover bg-gradient-to-br from-[#FFF4E5] to-[#F0C090]" 
                         />
@@ -556,7 +558,7 @@ export default function ParticipantLobby() {
                     <div key={player.userId} className="bg-white rounded-[1.5rem] p-4 border border-[#E6D8C4] shadow-sm flex items-center justify-between group">
                         <div className="flex items-center gap-4 overflow-hidden">
                             <div className="w-12 h-12 rounded-2xl overflow-hidden border-2 border-white shadow-sm flex-shrink-0">
-                                <img src={imageMap?.avatars?.[player.userId] || `https://api.dicebear.com/7.x/avataaars/svg?seed=${player.username}`} alt="" />
+                                <img src={imageMap?.avatars?.[player.userId] || avatar(player.username)} alt="" />
                             </div>
                             <div className="min-w-0">
                                 <h4 className="font-bold text-[#2F2C28] truncate">{player.username}</h4>
@@ -573,7 +575,7 @@ export default function ParticipantLobby() {
                         <div className="bg-white rounded-[1.5rem] p-4 border-2 border-[#A34714]/10 shadow-sm relative">
                             <div className="flex items-center gap-4">
                                 <div className="w-12 h-12 rounded-2xl overflow-hidden border-2 border-white shadow-md">
-                                    <img src={imageMap?.avatars?.[hostPlayer.userId] || `https://api.dicebear.com/7.x/avataaars/svg?seed=${hostPlayer.username}`} alt="" />
+                                    <img src={imageMap?.avatars?.[hostPlayer.userId] || avatar(hostPlayer.username)} alt="" />
                                 </div>
                                 <div className="flex-1 min-w-0">
                                     <div className="flex items-center gap-2">
@@ -592,7 +594,7 @@ export default function ParticipantLobby() {
                         <div key={player.userId} className="bg-white rounded-[1.5rem] p-4 border border-[#E6D8C4] shadow-sm flex items-center justify-between group">
                             <div className="flex items-center gap-4 overflow-hidden">
                                 <div className="w-12 h-12 rounded-2xl overflow-hidden grayscale group-hover:grayscale-0 transition-all border-2 border-white shadow-sm flex-shrink-0">
-                                    <img src={imageMap?.avatars?.[player.userId] || `https://api.dicebear.com/7.x/avataaars/svg?seed=${player.username}`} alt="" />
+                                    <img src={imageMap?.avatars?.[player.userId] || avatar(player.username)} alt="" />
                                 </div>
                                 <div className="min-w-0">
                                     <h4 className="font-bold text-[#2F2C28] truncate">{player.username}</h4>

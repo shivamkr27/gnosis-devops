@@ -44,7 +44,7 @@ const Landing = () => {
           <Award size={20} className="text-gnosis-text cursor-pointer" />
           <div className="w-8 h-8 rounded-full bg-gray-300 overflow-hidden cursor-pointer">
             {/* Placeholder for user avatar */}
-            <img src="https://i.pravatar.cc/150?img=11" alt="User" />
+            <img src="/assets/img_0190d0ab67.jpg" alt="User" />
           </div>
         </div>
       </nav>

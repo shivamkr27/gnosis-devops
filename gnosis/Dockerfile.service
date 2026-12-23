@@ -1,0 +1,10 @@
+FROM node:22-alpine
+ARG SERVICE
+WORKDIR /app/service
+COPY ${SERVICE}/package*.json ./
+RUN npm ci --omit=dev --no-audit --no-fund
+COPY common/ /app/common/
+ENV NODE_PATH=/app/service/node_modules
+COPY ${SERVICE}/ ./
+USER node
+CMD ["node","server.js"]

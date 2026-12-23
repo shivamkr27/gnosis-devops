@@ -106,7 +106,7 @@ export default function QuizReview() {
     if (retaking || !user?.id) return;
 
     const confirmRetake = window.confirm(
-      "Retaking this module will reset your previous progress. Your new score will be updated. Do you want to continue?"
+      "Practice again? Your first completion and XP stay saved. Practice earns no additional XP."
     );
 
     if (!confirmRetake) return;
@@ -115,7 +115,7 @@ export default function QuizReview() {
 
     addNotification({
       id: Date.now() + "-retake",
-      message: "Resetting progress for retake...",
+      message: "Opening practice...",
       source: "local",
       type: "info",
       duration: 3000,

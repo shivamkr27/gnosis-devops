@@ -1,3 +1,4 @@
+import {avatar} from '../lib/avatar';
 import React, { useState, useEffect } from "react";
 import Layout from "../components/Layout";
 import api from "../lib/api";
@@ -19,7 +20,7 @@ export default function Leaderboard() {
         let data = [];
         let myRank = null;
 
-        if (activeTab === "global") {
+        if(activeTab==="weekly"){data=(await api.get("/xp/leaderboard/weekly")).data.leaderboard;}else if (activeTab === "global") {
           const res = await api.get(`/xp/leaderboard/global?currentUserId=${user.id}`);
           data = res.data.leaderboard || [];
           myRank = res.data.currentUserRank;
@@ -74,18 +75,26 @@ export default function Leaderboard() {
             <p className="text-[#6b6b6b] font-medium text-lg">Ascend the ranks by mastering knowledge.</p>
           </div>
 
-          <div className="flex bg-white p-1 rounded-2xl border border-[#E8DFD1] shadow-sm self-start">
+          <div className="flex flex-wrap max-w-full bg-white p-1 rounded-2xl border border-[#E8DFD1] shadow-sm self-start">
             <button
               onClick={() => setActiveTab("global")}
-              className={`flex items-center gap-2 px-6 py-2.5 rounded-xl font-bold transition-all ${
+              className={`flex items-center gap-1 sm:gap-2 px-2 sm:px-3 text-sm sm:text-base py-2.5 rounded-xl font-bold transition-all ${
                 activeTab === "global" ? "bg-[#8B2500] text-white shadow-md shadow-[#8B2500]/20" : "text-[#8a8a8a] hover:text-[#1a1a1a]"
               }`}
             >
               <Globe className="w-4 h-4" /> Global
             </button>
+<button
+              onClick={() => setActiveTab("weekly")}
+              className={`flex items-center gap-1 sm:gap-2 px-2 sm:px-3 text-sm sm:text-base py-2.5 rounded-xl font-bold transition-all ${
+                activeTab === "weekly" ? "bg-[#8B2500] text-white shadow-md shadow-[#8B2500]/20" : "text-[#8a8a8a] hover:text-[#1a1a1a]"
+              }`}
+            >
+              <Globe className="w-4 h-4" /> Weekly
+            </button>
             <button
               onClick={() => setActiveTab("friends")}
-              className={`flex items-center gap-2 px-6 py-2.5 rounded-xl font-bold transition-all ${
+              className={`flex items-center gap-1 sm:gap-2 px-2 sm:px-3 text-sm sm:text-base py-2.5 rounded-xl font-bold transition-all ${
                 activeTab === "friends" ? "bg-[#8B2500] text-white shadow-md shadow-[#8B2500]/20" : "text-[#8a8a8a] hover:text-[#1a1a1a]"
               }`}
             >
@@ -109,7 +118,7 @@ export default function Leaderboard() {
                     <>
                       <div className="relative mb-4">
                         <div className="w-24 h-24 rounded-full border-4 border-[#C0C0C0] overflow-hidden shadow-lg bg-white p-1">
-                          <img src={podium[1].profile_picture || imageMap?.avatars?.[podium[1].user_id || podium[1].userId] || `https://api.dicebear.com/7.x/avataaars/svg?seed=${podium[1].username}`} alt={podium[1].username} className="w-full h-full object-cover rounded-full" />
+                          <img src={podium[1].profile_picture || imageMap?.avatars?.[podium[1].user_id || podium[1].userId] || avatar(podium[1].username)} alt={podium[1].username} className="w-full h-full object-cover rounded-full" />
                         </div>
                         <div className="absolute -bottom-2 -right-2 w-8 h-8 bg-[#C0C0C0] rounded-full flex items-center justify-center text-white font-bold text-xs ring-4 ring-[#FAF7F2]">2</div>
                       </div>
@@ -123,13 +132,13 @@ export default function Leaderboard() {
                 </div>
 
                 {/* 1st Place */}
-                <div className="order-1 md:order-2 flex flex-col items-center scale-110 relative z-10">
+                <div className="order-1 md:order-2 flex flex-col items-center md:scale-110 relative z-10">
                   {podium[0] && (
                     <>
                       <Crown className="w-8 h-8 text-[#FFD700] mb-2 animate-bounce" />
                       <div className="relative mb-4">
                         <div className="w-32 h-32 rounded-full border-4 border-[#FFD700] overflow-hidden shadow-xl bg-white ring-4 ring-[#FFD700]/20 p-1">
-                          <img src={podium[0].profile_picture || imageMap?.avatars?.[podium[0].user_id || podium[0].userId] || `https://api.dicebear.com/7.x/avataaars/svg?seed=${podium[0].username}`} alt={podium[0].username} className="w-full h-full object-cover rounded-full" />
+                          <img src={podium[0].profile_picture || imageMap?.avatars?.[podium[0].user_id || podium[0].userId] || avatar(podium[0].username)} alt={podium[0].username} className="w-full h-full object-cover rounded-full" />
                         </div>
                         <div className="absolute -bottom-2 -right-2 w-10 h-10 bg-[#FFD700] rounded-full flex items-center justify-center text-white font-bold ring-4 ring-[#FAF7F2]">1</div>
                       </div>
@@ -148,7 +157,7 @@ export default function Leaderboard() {
                     <>
                       <div className="relative mb-4">
                         <div className="w-20 h-20 rounded-full border-4 border-[#CD7F32] overflow-hidden shadow-lg bg-white p-1">
-                          <img src={podium[2].profile_picture || imageMap?.avatars?.[podium[2].user_id || podium[2].userId] || `https://api.dicebear.com/7.x/avataaars/svg?seed=${podium[2].username}`} alt={podium[2].username} className="w-full h-full object-cover rounded-full" />
+                          <img src={podium[2].profile_picture || imageMap?.avatars?.[podium[2].user_id || podium[2].userId] || avatar(podium[2].username)} alt={podium[2].username} className="w-full h-full object-cover rounded-full" />
                         </div>
                         <div className="absolute -bottom-2 -right-2 w-8 h-8 bg-[#CD7F32] rounded-full flex items-center justify-center text-white font-bold text-xs ring-4 ring-[#FAF7F2]">3</div>
                       </div>
@@ -178,14 +187,14 @@ export default function Leaderboard() {
                   listItems.map((item, index) => (
                     <div 
                       key={item.user_id || item.userId} 
-                      className={`grid grid-cols-12 gap-4 items-center px-8 py-5 hover:bg-[#FAF7F2] transition-colors ${item.user_id === user.id || item.userId === user.id ? 'bg-[#FFF4E5]/50' : ''}`}
+                      className={`grid grid-cols-12 gap-1 sm:gap-4 items-center px-3 sm:px-8 py-5 hover:bg-[#FAF7F2] transition-colors ${item.user_id === user.id || item.userId === user.id ? 'bg-[#FFF4E5]/50' : ''}`}
                     >
                       <div className="col-span-1 md:col-span-1">
                         <span className="font-black text-[#8a8a8a] italic">#{index + 4}</span>
                       </div>
                       <div className="col-span-2 md:col-span-1">
                         <div className="w-10 h-10 rounded-xl border-2 border-white overflow-hidden bg-[#FAF7F2] shadow-sm">
-                          <img src={item.profile_picture || imageMap?.avatars?.[item.user_id || item.userId] || `https://api.dicebear.com/7.x/avataaars/svg?seed=${item.username}`} alt={item.username} className="w-full h-full object-cover" />
+                          <img src={item.profile_picture || imageMap?.avatars?.[item.user_id || item.userId] || avatar(item.username)} alt={item.username} className="w-full h-full object-cover" />
                         </div>
                       </div>
                       <div className="col-span-6 md:col-span-7 px-2">
@@ -215,11 +224,11 @@ export default function Leaderboard() {
           <div className="fixed bottom-24 md:bottom-12 left-1/2 -translate-x-1/2 w-[min(90vw,36rem)] bg-[#8B2500] text-white rounded-[24px] p-5 shadow-2xl flex items-center gap-5 border-4 border-white z-[70] animate-in slide-in-from-bottom duration-500">
             <span className="font-black text-2xl italic opacity-50 px-2">#{currentUserRank.rank}</span>
             <div className="w-12 h-12 rounded-2xl border-2 border-white/20 overflow-hidden bg-white flex-shrink-0">
-              <img src={currentUserRank.profile_picture || imageMap?.avatars?.[user.id] || `https://api.dicebear.com/7.x/avataaars/svg?seed=${currentUserRank.username}`} alt="You" className="w-full h-full object-cover" />
+              <img src={currentUserRank.profile_picture || imageMap?.avatars?.[user.id] || avatar(currentUserRank.username)} alt="You" className="w-full h-full object-cover" />
             </div>
             <div className="flex-1 min-w-0">
               <p className="font-bold text-lg leading-tight truncate">You're catching up!</p>
-              <p className="text-white/60 text-[10px] font-black uppercase tracking-widest mt-1">{activeTab === 'friends' ? 'Battle XP' : 'Global XP'}: {currentUserRank?.total_xp || 0}</p>
+              <p className="text-white/60 text-[10px] font-black uppercase tracking-widest mt-1">{activeTab === 'weekly' ? 'Weekly XP' : 'Total XP'}: {currentUserRank?.total_xp || 0}</p>
             </div>
             <div className="text-right flex-shrink-0">
               <div className="w-10 h-10 rounded-full bg-white/20 flex items-center justify-center">

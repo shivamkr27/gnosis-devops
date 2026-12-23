@@ -8,7 +8,7 @@ function authenticateToken(req, res, next) {
     return res.status(401).json({ error: 'unauthorized' });
   }
 
-  jwt.verify(token, process.env.JWT_SECRET, (err, decoded) => {
+  jwt.verify(token, require('../../common/identity').verify,require('../../common/identity').options,(err, decoded) => {
     if (err) {
       return res.status(401).json({ error: 'unauthorized' });
     }

@@ -14,10 +14,10 @@ function escapeHtml(str) {
 
 const router = express.Router();
 
-const ADMIN_EMAIL = process.env.ADMIN_EMAIL || 'shivamkumarbxr8@gmail.com';
+const ADMIN_EMAIL = process.env.ADMIN_EMAIL || '';
 const SMTP_USER   = process.env.SMTP_USER;
 const SMTP_PASS   = process.env.SMTP_PASS;
-const SITE_URL    = process.env.SITE_URL || 'http://80.225.228.31';
+const SITE_URL = process.env.SITE_URL || 'http://127.0.0.1:18085';
 
 function getTransporter() {
   if (!SMTP_USER || !SMTP_PASS) return null;
@@ -73,7 +73,10 @@ async function sendReviewEmail(review, approveToken, rejectToken) {
 
 // POST /content/reviews — public, no auth
 router.post('/', async (req, res) => {
-  const { reviewer_name, review_text, rating } = req.body;
+  try{require('../../common/atomic').principal(req)}catch{return res.sendStatus(401)}
+  const reviewer_name=req.get('x-username');
+  const { review_text, rating }=req.body||{};
+  if(typeof review_text!=='string'||review_text.length>2000||!Number.isInteger(rating))return res.status(400).json({error:'Check review length and rating'});
 
   if (!reviewer_name || !reviewer_name.trim()) {
     return res.status(400).json({ error: 'reviewer_name is required' });
@@ -81,7 +84,7 @@ router.post('/', async (req, res) => {
   if (!review_text || review_text.trim().length < 10) {
     return res.status(400).json({ error: 'review_text must be at least 10 characters' });
   }
-  const ratingNum = Number(rating) || 5;
+  const ratingNum=rating;
   if (ratingNum < 1 || ratingNum > 5) {
     return res.status(400).json({ error: 'rating must be 1-5' });
   }

@@ -12,6 +12,7 @@ export const useAuthStore = create((set) => ({
 
   logout: () => {
     localStorage.removeItem("gnosis_token");
+    useSocketStore.setState({notifications:[],unreadCount:0,lastToastNotifId:null});
     set({ user: null, token: null, authStatus: "unauthenticated" });
   },
 

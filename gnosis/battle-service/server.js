@@ -69,8 +69,8 @@ const startServer = async () => {
       if (!token) {
         return next(new Error('unauthorized: missing token'));
       }
-      jwt.verify(token, process.env.JWT_SECRET, (err, decoded) => {
-        if (err) {
+      jwt.verify(token, require('../common/identity').verify,require('../common/identity').options,(err, decoded) => {
+        if (err || !require('../common/atomic').uuid(decoded?.userId) || !decoded?.username) {
           return next(new Error('unauthorized: invalid token'));
         }
         socket.userId = decoded.userId;
@@ -80,6 +80,10 @@ const startServer = async () => {
     });
 
     // Setup Socket IO handlers
+    const pub=redisClient.duplicate(),sub=redisClient.duplicate();
+    for(const client of [pub,sub])client.on('error',()=>console.warn('Battle transport unavailable'));
+    await Promise.all([pub.connect(),sub.connect()]);
+    io.adapter(require('@socket.io/redis-adapter').createAdapter(pub,sub));
     setupSocketHandlers(io, redisClient);
 
     // Load REST routes

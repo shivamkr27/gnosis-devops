@@ -17,6 +17,7 @@ export default function ActiveQuiz() {
   const navigate = useNavigate();
   const { user } = useAuthStore();
 
+  const [attemptId,setAttemptId]=useState(null);
   const [questions, setQuestions] = useState([]);
   const [currentIndex, setCurrentIndex] = useState(0);
   const [startTime, setStartTime] = useState(Date.now());
@@ -26,6 +27,7 @@ export default function ActiveQuiz() {
 
   // XP Tracking
   const [initialTotalXp, setInitialTotalXp] = useState(0);
+  const [practice,setPractice]=useState(false);
   const [sessionXp, setSessionXp] = useState(0);
 
   const [correctCount, setCorrectCount] = useState(0);
@@ -62,15 +64,21 @@ export default function ActiveQuiz() {
           api.get(`/content/levels/${levelId}/questions`),
         ]);
 
-        setInitialTotalXp(userRes.data.xp || 0);
-
-        if (qRes.data.length === 0) {
-          setError("No questions available for this level yet. Please check back later or try another level.");
+        const {questions:items,answers:stored,attemptId:id,remaining}=qRes.data;
+        const points=stored.reduce((sum,row)=>sum+row.xpEarned,0);
+        const count=stored.filter(row=>row.correct).length;
+        if(stored.length===items.length){
+          navigate('/lesson/'+levelId+'/complete',{replace:true,state:{attemptId:id,totalXp:points,correctCount:count,totalQuestions:items.length,answers:stored}});
           return;
         }
-
-        setQuestions(qRes.data);
-        setTimeLeft(qRes.data[0]?.timer_seconds || 20);
+        setPractice(qRes.data.practice);setInitialTotalXp(userRes.data.total_xp || 0);
+        setAttemptId(id);
+        setQuestions(items);
+        setAnswers(stored);
+        setCorrectCount(count);
+        setSessionXp(points);
+        setCurrentIndex(stored.length);
+        setTimeLeft(remaining);
         setStartTime(Date.now());
       } catch (err) {
         setError(err.response?.data?.error || "Failed to load quiz.");
@@ -82,11 +90,12 @@ export default function ActiveQuiz() {
     initQuiz();
   }, [levelId]);
 
-  const handleNext = useCallback(() => {
+  const handleNext = useCallback(async () => {
     if (currentIndex >= questions.length - 1) {
       // End of quiz - transition to complete page
       navigate(`/lesson/${levelId}/complete`, {
         state: {
+          attemptId,
           totalXp: sessionXp,
           correctCount,
           totalQuestions: questions.length,
@@ -97,14 +106,18 @@ export default function ActiveQuiz() {
       return;
     }
 
-    const nextIndex = currentIndex + 1;
-    const nextQuestion = questions[nextIndex];
-    setCurrentIndex(nextIndex);
-    setSelectedOptions([]);
-    setResult(null);
-    setTimeLeft(nextQuestion?.timer_seconds || 20);
-    setStartTime(Date.now());
+    try {
+      const {data}=await api.get('/content/levels/'+levelId+'/questions');
+      if(data.attemptId!==attemptId||data.answers.length!==currentIndex+1){
+        window.location.reload();return;
+      }
+      setQuestions(data.questions);
+      setCurrentIndex(data.answers.length);
+      setSelectedOptions([]);setResult(null);
+      setTimeLeft(data.remaining);setStartTime(Date.now());
+    }catch{setError('Connection interrupted. Reload to resume.')}
   }, [
+    attemptId,
     currentIndex,
     levelId,
     navigate,
@@ -116,7 +129,7 @@ export default function ActiveQuiz() {
 
   const submitAnswer = useCallback(
     async (finalSelectedOptions) => {
-      if (!question || result || isSubmitting) return;
+      if (error || !question || result || isSubmitting) return;
       setIsSubmitting(true);
 
       try {
@@ -125,7 +138,7 @@ export default function ActiveQuiz() {
           {
             questionId: question.id,
             selectedOptions: finalSelectedOptions,
-            servedToken: question.servedToken,
+            attemptId,
           },
         );
 
@@ -146,19 +159,12 @@ export default function ActiveQuiz() {
           },
         ]);
       } catch (err) {
-        console.error("Submit answer error:", err);
-        // Even on error, we must move forward to prevent getting stuck
-        setResult({
-          correct: false,
-          correctOptions: [],
-          explanation: "Error validating answer.",
-          xpEarned: 0,
-        });
+        setError("Answer interrupted. Reload to resume the stored attempt.");
       } finally {
         setIsSubmitting(false);
       }
     },
-    [levelId, question, result, startTime, timerSeconds, isSubmitting],
+    [attemptId, levelId, question, result, startTime, timerSeconds, isSubmitting],
   );
 
   // Timer Effect
@@ -208,9 +214,9 @@ export default function ActiveQuiz() {
     return (
       <div className="flex h-screen items-center justify-center bg-[#EFEEE8] p-8">
         <div className="max-w-xl text-center font-bold text-red-500">
-          {error || "No questions found for this level."}
+          {error || "No questions found for this level."}<button className="mx-3 underline" onClick={()=>window.location.reload()}>Resume</button>
           <button
-            onClick={() => navigate(-1)}
+            aria-label="Leave lesson" onClick={confirmQuit}
             className="mt-4 block w-full rounded-2xl bg-[#B0681B] py-3 text-white"
           >
             Go Back
@@ -220,28 +226,28 @@ export default function ActiveQuiz() {
     );
   }
 
-  const currentTotalXp = initialTotalXp + sessionXp;
+  const currentTotalXp = initialTotalXp + (practice ? 0 : sessionXp);
   const progressPercentage = (currentIndex / questions.length) * 100;
 
   return (
-    <div className="flex h-screen flex-col bg-[#EFEEE8] font-sans">
+    <div className="flex min-h-screen flex-col bg-[#EFEEE8] font-sans">
       {/* Header */}
-      <header className="flex w-full items-center justify-between px-6 py-4">
+      <header className="flex w-full flex-wrap items-center justify-between px-3 sm:px-6 py-3 gap-y-2">
         <button
-          onClick={() => navigate(-1)}
+          aria-label="Close quiz" onClick={handleQuit}
           className="rounded-full p-2 text-gray-500 transition-colors hover:bg-gray-200"
         >
           <X className="h-6 w-6" />
         </button>
 
-        <div className="flex flex-1 items-center px-8">
+        <div className="flex order-last basis-full sm:order-none sm:flex-1 items-center px-2 sm:px-5">
           <div className="mr-4 text-sm font-bold text-gray-500 whitespace-nowrap">
             Question {currentIndex + 1} of {questions.length}
           </div>
           <div className="relative flex-1 h-3 rounded-full bg-gray-300 overflow-hidden">
             <motion.div
               initial={{
-                width: `${((currentIndex - 1) / questions.length) * 100}%`,
+                width: `${(Math.max(0,currentIndex - 1) / questions.length) * 100}%`,
               }}
               animate={{ width: `${progressPercentage}%` }}
               className="absolute left-0 top-0 h-full bg-gradient-to-r from-[#A67B46] to-[#6A4E2B] rounded-full"
@@ -254,7 +260,7 @@ export default function ActiveQuiz() {
 
         <div className="flex items-center gap-4">
           <div className="flex items-center gap-2 rounded-xl bg-[#E3D9CC] px-4 py-2 font-bold text-[#A67B46]">
-            <Trophy className="h-5 w-5" /> {currentTotalXp}
+            <Trophy className="h-5 w-5" /> {currentTotalXp} {practice && "· Practice (no XP)"}
           </div>
           <button
             onClick={handleQuit}
@@ -266,10 +272,10 @@ export default function ActiveQuiz() {
       </header>
 
       {/* Main Content */}
-      <main className="relative flex flex-1 px-4 md:px-8 pb-10 overflow-hidden">
+      <main className="relative flex flex-1 px-4 md:px-8 pb-10 overflow-x-clip [overflow-wrap:anywhere]">
         <div className="absolute top-[-12%] right-[-8%] h-[480px] w-[480px] rounded-full bg-[#E3D9CC] opacity-45 blur-3xl z-0 pointer-events-none" />
 
-        <div className="z-10 w-full max-w-7xl mx-auto pt-4">
+        <div className="z-10 min-w-0 w-full max-w-7xl mx-auto pt-4">
           <div className="grid grid-cols-1 lg:grid-cols-[minmax(0,1fr)_260px] gap-6 items-start">
             <motion.div
               key={currentIndex}
@@ -286,7 +292,7 @@ export default function ActiveQuiz() {
                 <p className="text-xs tracking-wider font-bold text-[#A67B46] uppercase mb-2">
                   Question {currentIndex + 1} of {questions.length}
                 </p>
-                <h2 className="text-3xl md:text-4xl font-extrabold text-[#2F2C28] leading-tight mb-6">
+                <h2 className="text-xl sm:text-3xl md:text-4xl font-extrabold text-[#2F2C28] leading-tight mb-6">
                   {question.question_text}
                 </h2>
               </div>
@@ -361,7 +367,7 @@ export default function ActiveQuiz() {
             <div className="space-y-4">
               <div className="bg-white border border-[#D9CEBE] rounded-3xl p-3 shadow-sm">
                 <img
-                  src="https://lh3.googleusercontent.com/aida-public/AB6AXuAIxuMyjeACwWBPWC2B9WRbwsFXVXV8eUCnPUdWgSwv6owm4CqI6okAMsQ8GolHxtUBFiTs0IcBJ2CNM4uNupJifH89SSY3PVKkRpNHYECq7Tw8Su5JqqvP2N4wtmHm4l52vQ8HTiDHBQuH9b-84lP8pBxShBXuZUgkirM2d8-lhV-b5KndUaxI-LzNQz7s-JY8RLcwfrAKOijz0KjYIR766ayZD53J74kNVOXcQhJO3TTn9uNcbXu_-SHxAybDJxIcuBU9vgjWKqd8"
+                  src="/assets/img_ae1eb6dd7f.jpg"
                   alt="Quiz robot"
                   className="w-full h-44 object-cover rounded-2xl"
                 />
@@ -376,7 +382,7 @@ export default function ActiveQuiz() {
                   <motion.div
                     key={`focus-${currentIndex}`}
                     initial={{ width: "100%" }}
-                    animate={{ width: `${Math.max(20, (timeLeft / timerSeconds) * 100)}%` }}
+                    animate={{ width: `${Math.max(0, (timeLeft / timerSeconds) * 100)}%` }}
                       className="h-full bg-gradient-to-r from-[#D48C2B] to-[#B0681B] shadow-[0_0_18px_rgba(180,104,27,0.5)]"
                   />
                 </div>
@@ -389,9 +395,9 @@ export default function ActiveQuiz() {
           <div className="fixed inset-0 z-[60] flex items-center justify-center bg-black/35 backdrop-blur-sm px-4">
             <div className="w-full max-w-md rounded-[28px] border border-[#D9CEBE] bg-[#F9F8F4] p-6 shadow-2xl">
               <p className="text-xs font-bold uppercase tracking-widest text-[#A67B46] mb-2">Confirm Quit</p>
-              <h3 className="text-2xl font-extrabold text-[#2F2C28] mb-3">Quit aur progress reset?</h3>
+              <h3 className="text-2xl font-extrabold text-[#2F2C28] mb-3">Leave this quiz?</h3>
               <p className="text-sm leading-relaxed text-[#6B655B] mb-6">
-                Quit karne se tumhara progress reset ho jayega. Kya tum sure ho ki exit karna chahte ho?
+                Saved answers will still be here when you return. The current question timer keeps running.
               </p>
               <div className="flex gap-3">
                 <button
@@ -424,7 +430,7 @@ export default function ActiveQuiz() {
             <motion.div
               initial={{ scale: 0.9, y: 20 }}
               animate={{ scale: 1, y: 0 }}
-              className="w-full max-w-lg rounded-[2rem] bg-white p-8 shadow-2xl relative overflow-hidden"
+              className="w-full max-w-lg max-h-[90dvh] overflow-y-auto rounded-[2rem] bg-white p-5 sm:p-8 shadow-2xl relative"
             >
               {/* Decorative background circle */}
               <div

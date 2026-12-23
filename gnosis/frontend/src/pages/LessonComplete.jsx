@@ -83,25 +83,7 @@ export default function LessonComplete() {
 
         setLevelInfo(levelRes.data);
 
-        await api.post("/xp/award", {
-          userId: user.id,
-          username: user.username,
-          amount: totalXp,
-          source: "lesson",
-          scope: "global",
-        });
-
-      await api.post(
-  "/progress/complete-level",
-  {
-    userId: user.id,
-    levelId,
-    subjectId,
-    xpEarned: totalXp,
-    answers: state?.answers || []
-  }
-);
-
+        const {data:receipt}=await api.post("/progress/complete-level",{attemptId:state?.attemptId});
         const [streakRes, meRes] =
           await Promise.all([
             api.get(
@@ -123,6 +105,7 @@ export default function LessonComplete() {
             state: {
               ...state,
               saved: true,
+              totalXp:receipt.xpEarned,
               levelName:
                 levelRes.data.topic,
             },
@@ -157,7 +140,7 @@ export default function LessonComplete() {
     0;
 
   const totalXpEarned =
-    totalXp || 107;
+    state?.saved ? totalXp : 0;
 
   // Dynamic Level Computation
   const currentGlobalXp =
@@ -316,7 +299,7 @@ export default function LessonComplete() {
               className="inline-block relative mb-6"
             >
               <img
-                src="https://lh3.googleusercontent.com/aida-public/AB6AXuCr5NiPoMbGkbfY4O-Tr1FmHhz5sI08O6UTpZxGLzpy0D0CC7eLQagaui-dlcoRkILNnT21_DignHB3QayKcPUBQLRGL3KNC8eE9dQ6Vi7VlhFB4DJfmre480CzYLM0e1Sid4vZ6HeoELXgOs79ucVq0rg9Z7qtsXZBTmjM6YWmSR-pgWz760zlL_VLAxOFclWoPInAqed6gykXjXkwsT7OGd3E_HjZNLeF4YNgiUE1t69DDmJVc1d_qjBt7618MjQCzBeiN4YS_2hc"
+                src="/assets/img_ae1eb6dd7f.jpg"
                 alt="Victory robot"
                 className="w-32 h-32 md:w-40 md:h-40 object-cover rounded-[24px] shadow-lg border-4 border-[#FFF4E5] mx-auto"
               />
@@ -584,8 +567,8 @@ export default function LessonComplete() {
           </motion.div>
         </div>
 
-        <div className="fixed bottom-4 left-4 right-4 md:hidden text-center text-xs text-[#6E675F]">
-          {status}
+        <div className="fixed bottom-4 left-4 right-4 text-center text-xs text-[#6E675F]">
+          {status} {status!=="Progress saved" && status!=="Saving progress..." && <button className="underline" onClick={()=>window.location.reload()}>Retry save</button>}
         </div>
       </main>
     </div>

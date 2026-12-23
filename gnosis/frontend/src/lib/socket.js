@@ -7,7 +7,7 @@ const SOCKET_URL = rawSocketUrl && rawSocketUrl.length > 0 ? rawSocketUrl : unde
 export function createSocket(user) {
   const token = localStorage.getItem("gnosis_token");
   const socket = io(SOCKET_URL, {
-    transports: ["polling", "websocket"],
+    transports: ["websocket"],
     auth: { token }
   });
 
