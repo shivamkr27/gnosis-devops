@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Dedicated Linux runner with Buildx (amd64 + arm64), Trivy, Syft and Cosign v3.
+# A hosted job builds its native architecture. Local release runs default to both.
 set -euo pipefail
 : "${GITHUB_SHA:?}" "${GITHUB_RUN_ID:?}" "${GITHUB_RUN_ATTEMPT:?}" "${GITHUB_ENV:?}"
 [[ "$GITHUB_SHA" =~ ^[0-9a-f]{40}$ ]]
@@ -10,9 +10,14 @@ mkdir "$out"
 for tool in syft trivy cosign docker; do command -v "$tool" >/dev/null; done
 docker buildx inspect --bootstrap
 trivy fs --scanners secret --exit-code 1 gnosis
-trivy config --severity HIGH,CRITICAL --format json --output "$out/kubernetes.json" gitops/local
+trivy config --exit-code 1 --severity HIGH,CRITICAL --format json --output "$out/kubernetes.json" gitops/local
 export SYFT_CHECK_FOR_APP_UPDATE=false
-for arch in amd64 arm64; do
+arches=(amd64 arm64)
+if (( $# )); then
+  [[ "$1" == amd64 || "$1" == arm64 ]]
+  arches=("$1")
+fi
+for arch in "${arches[@]}"; do
   for service in api-gateway auth-service content-service progress-service xp-service battle-service notification-service frontend; do
     opts=(--file gnosis/Dockerfile.service --build-arg "SERVICE=$service")
     if [[ "$service" == frontend ]]; then opts=(--file gnosis/Dockerfile.web); fi
@@ -20,6 +25,7 @@ for arch in amd64 arm64; do
     docker buildx build --platform "linux/$arch" "${opts[@]}" --provenance=false \
       --tag "gnosis5clean-$service:$GITHUB_SHA" --output "type=docker,dest=$target.tar" gnosis
     syft "docker-archive:$target.tar" -o "spdx-json=$target.spdx.json"
+    jq -e '.spdxVersion and (.packages | length > 0)' "$target.spdx.json" >/dev/null
     trivy image --input "$target.tar" --scanners vuln,secret --severity HIGH,CRITICAL \
       --exit-code 1 --format json --output "$target.trivy.json"
   done
@@ -30,5 +36,7 @@ cp gitops/local/{apps.yaml,storage.yaml,kustomization.yaml} "$out/"
 sed "s/REPLACE_WITH_REVIEWED_COMMIT/$GITHUB_SHA/g" gitops/argocd-local.yaml > "$out/argocd-local.yaml"
 cd "$out"
 printf '%s\n' "$GITHUB_SHA" > revision
-sha256sum *.tar *.json *.yaml revision > SHA256SUMS
+sha256sum *.tar > IMAGES.sha256
+sha256sum --check IMAGES.sha256
+sha256sum IMAGES.sha256 *.json *.yaml revision > SHA256SUMS
 printf 'GNOSIS_RELEASE=%s\n' "$out" >> "$GITHUB_ENV"
