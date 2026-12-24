@@ -1,0 +1,1003 @@
+[
+  {
+    "subject_name": "COA",
+    "order_index": 3,
+    "level_number": 2,
+    "id": "02e1c6fa-f7cf-4478-b568-beb1626bcaa4",
+    "level_id": "036ab2db-bcc6-48b8-a88d-d6d0b7f102bb",
+    "question_text": "Which algorithm is commonly used for fast multiplication of signed integers?",
+    "option_a": "Restoring division",
+    "option_b": "Non-restoring division",
+    "option_c": "Booth's Algorithm",
+    "option_d": "Wallace Tree",
+    "correct_options": [
+      "C"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 40,
+    "explanation": "Booth's algorithm handles signed integers efficiently using bit-shifting and additions/subtractions.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:47.198796"
+  },
+  {
+    "subject_name": "COA",
+    "order_index": 3,
+    "level_number": 2,
+    "id": "0bc97b4f-ac4c-4a06-a680-ff1b471afb73",
+    "level_id": "036ab2db-bcc6-48b8-a88d-d6d0b7f102bb",
+    "question_text": "What is the function of a Flip-Flop?",
+    "option_a": "Arithmetic addition",
+    "option_b": "Binary data storage (1 bit)",
+    "option_c": "Decoding instructions",
+    "option_d": "Voltage regulation",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 30,
+    "explanation": "Flip-flops are the basic units of sequential logic used for memory.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:47.214175"
+  },
+  {
+    "subject_name": "COA",
+    "order_index": 3,
+    "level_number": 2,
+    "id": "19b53d01-a107-4db3-bb13-f699bb3d629f",
+    "level_id": "036ab2db-bcc6-48b8-a88d-d6d0b7f102bb",
+    "question_text": "Speedup in an ideal 'k' stage pipeline compared to non-pipelined execution is:",
+    "option_a": "k",
+    "option_b": "1/k",
+    "option_c": "k^2",
+    "option_d": "log k",
+    "correct_options": [
+      "A"
+    ],
+    "question_type": "tricky",
+    "timer_seconds": 45,
+    "explanation": "Under ideal conditions (no hazards), the speedup is equal to the number of stages.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:47.224174"
+  },
+  {
+    "subject_name": "COA",
+    "order_index": 3,
+    "level_number": 2,
+    "id": "19d9a2dd-450a-4afb-b3ca-1a5555cdac0e",
+    "level_id": "036ab2db-bcc6-48b8-a88d-d6d0b7f102bb",
+    "question_text": "The sequence of control signals required to execute a single micro-operation is determined by the:",
+    "option_a": "ALU",
+    "option_b": "Control Unit",
+    "option_c": "Register File",
+    "option_d": "Memory Bus",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 40,
+    "explanation": "The Control Unit generates the gating signals for registers and ALU functions.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:47.16249"
+  },
+  {
+    "subject_name": "COA",
+    "order_index": 3,
+    "level_number": 2,
+    "id": "1da590dd-cfeb-4333-a480-aa6ccb2ac3e1",
+    "level_id": "036ab2db-bcc6-48b8-a88d-d6d0b7f102bb",
+    "question_text": "An instruction with zero addresses is commonly found in which type of architecture?",
+    "option_a": "Stack-based architecture",
+    "option_b": "Register-based architecture",
+    "option_c": "Accumulator architecture",
+    "option_d": "Memory-to-memory architecture",
+    "correct_options": [
+      "A"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 30,
+    "explanation": "Stack architectures use implicit operands from the top of the stack.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:47.138807"
+  },
+  {
+    "subject_name": "COA",
+    "order_index": 3,
+    "level_number": 2,
+    "id": "222ef40b-6d80-4d03-bfbf-53061d2265a3",
+    "level_id": "036ab2db-bcc6-48b8-a88d-d6d0b7f102bb",
+    "question_text": "Relative addressing mode calculates the effective address by adding an offset to the:",
+    "option_a": "Stack Pointer",
+    "option_b": "Program Counter (PC)",
+    "option_c": "Base Register",
+    "option_d": "Instruction Register",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 35,
+    "explanation": "PC-relative addressing is common for branch instructions.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:47.195643"
+  },
+  {
+    "subject_name": "COA",
+    "order_index": 3,
+    "level_number": 2,
+    "id": "259faff4-d902-44b7-bc8c-c3cfa49f673d",
+    "level_id": "036ab2db-bcc6-48b8-a88d-d6d0b7f102bb",
+    "question_text": "Which I/O technique allows a device to transfer data directly to memory without constant CPU intervention?",
+    "option_a": "Programmed I/O",
+    "option_b": "Interrupt-initiated I/O",
+    "option_c": "Direct Memory Access (DMA)",
+    "option_d": "Polling",
+    "correct_options": [
+      "C"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 25,
+    "explanation": "DMA controllers handle the data transfer, freeing the CPU for other tasks.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:47.14227"
+  },
+  {
+    "subject_name": "COA",
+    "order_index": 3,
+    "level_number": 2,
+    "id": "28cf598e-c122-4fd3-80e5-4650c197a97f",
+    "level_id": "036ab2db-bcc6-48b8-a88d-d6d0b7f102bb",
+    "question_text": "The path through which data flows within a processor is called:",
+    "option_a": "Control path",
+    "option_b": "Data path",
+    "option_c": "Memory path",
+    "option_d": "Execution path",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 30,
+    "explanation": "Data path includes ALU, registers, and interconnecting buses.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:47.181979"
+  },
+  {
+    "subject_name": "COA",
+    "order_index": 3,
+    "level_number": 2,
+    "id": "303af64b-92ec-456a-9c97-f1127af8dd4a",
+    "level_id": "036ab2db-bcc6-48b8-a88d-d6d0b7f102bb",
+    "question_text": "What determines the maximum amount of addressable memory in a system?",
+    "option_a": "The width of the data bus",
+    "option_b": "The width of the address bus",
+    "option_c": "The size of the cache",
+    "option_d": "The clock frequency",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 30,
+    "explanation": "An 'n' bit address bus can access 2^n unique memory locations.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:47.221025"
+  },
+  {
+    "subject_name": "COA",
+    "order_index": 3,
+    "level_number": 2,
+    "id": "37581ba5-b955-4ccd-be4d-3e8f6c8c09da",
+    "level_id": "036ab2db-bcc6-48b8-a88d-d6d0b7f102bb",
+    "question_text": "Mnemonics are used in which type of language?",
+    "option_a": "Machine code",
+    "option_b": "Assembly language",
+    "option_c": "High-level language",
+    "option_d": "Natural language",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 30,
+    "explanation": "Assembly uses mnemonics like MOV, ADD, JMP to represent binary opcodes.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:47.233965"
+  },
+  {
+    "subject_name": "COA",
+    "order_index": 3,
+    "level_number": 2,
+    "id": "386d7dbb-67b9-4137-a4be-b2b2aaa9816f",
+    "level_id": "036ab2db-bcc6-48b8-a88d-d6d0b7f102bb",
+    "question_text": "Which memory type must be periodically 'refreshed' to retain data?",
+    "option_a": "SRAM",
+    "option_b": "DRAM",
+    "option_c": "ROM",
+    "option_d": "EPROM",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 30,
+    "explanation": "Dynamic RAM (DRAM) uses capacitors that leak charge, necessitating a refresh cycle.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:47.189291"
+  },
+  {
+    "subject_name": "COA",
+    "order_index": 3,
+    "level_number": 2,
+    "id": "3c17c273-14f2-4ffd-9b2f-c663529701c9",
+    "level_id": "036ab2db-bcc6-48b8-a88d-d6d0b7f102bb",
+    "question_text": "Which cache mapping is the most flexible but also the most complex?",
+    "option_a": "Direct Mapping",
+    "option_b": "Fully Associative Mapping",
+    "option_c": "Set Associative Mapping",
+    "option_d": "Linear Mapping",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 35,
+    "explanation": "Fully associative allows any memory block to be placed in any cache line.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:47.296823"
+  },
+  {
+    "subject_name": "COA",
+    "order_index": 3,
+    "level_number": 2,
+    "id": "45452dc6-3514-4673-ad62-014313e65b75",
+    "level_id": "036ab2db-bcc6-48b8-a88d-d6d0b7f102bb",
+    "question_text": "A standard BCD (Binary Coded Decimal) uses how many bits for each decimal digit?",
+    "option_a": "2",
+    "option_b": "4",
+    "option_c": "8",
+    "option_d": "10",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 25,
+    "explanation": "BCD encodes each digit 0-9 into a 4-bit binary nibble.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:47.240629"
+  },
+  {
+    "subject_name": "COA",
+    "order_index": 3,
+    "level_number": 2,
+    "id": "4577618b-a7a4-4f48-b6c4-5e3b05f5a6c4",
+    "level_id": "036ab2db-bcc6-48b8-a88d-d6d0b7f102bb",
+    "question_text": "In auto-increment addressing mode, when is the register incremented?",
+    "option_a": "Before fetching the operand",
+    "option_b": "After fetching the operand",
+    "option_c": "During instruction fetch",
+    "option_d": "Only on branch instructions",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 30,
+    "explanation": "The effective address is the register's current value, which is then incremented for the next use.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:47.145363"
+  },
+  {
+    "subject_name": "COA",
+    "order_index": 3,
+    "level_number": 2,
+    "id": "47c29151-3bdd-4c48-af51-a5b231b80f73",
+    "level_id": "036ab2db-bcc6-48b8-a88d-d6d0b7f102bb",
+    "question_text": "In IEEE 754 single precision, how many bits are used for the exponent?",
+    "option_a": "1",
+    "option_b": "8",
+    "option_c": "11",
+    "option_d": "23",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 50,
+    "explanation": "1 bit sign, 8 bits exponent, 23 bits fraction (mantissa).",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:47.178699"
+  },
+  {
+    "subject_name": "COA",
+    "order_index": 3,
+    "level_number": 2,
+    "id": "4e0f2b72-2284-46b8-b54e-ffc61b7fbe69",
+    "level_id": "036ab2db-bcc6-48b8-a88d-d6d0b7f102bb",
+    "question_text": "As we move down the memory hierarchy (from registers to disk), which of the following is true?",
+    "option_a": "Speed increases, Cost per bit increases",
+    "option_b": "Speed decreases, Cost per bit decreases",
+    "option_c": "Capacity decreases, Speed increases",
+    "option_d": "Capacity increases, Speed increases",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 25,
+    "explanation": "Lower levels are larger, slower, and cheaper.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:47.169226"
+  },
+  {
+    "subject_name": "COA",
+    "order_index": 3,
+    "level_number": 2,
+    "id": "4ea148c6-34ea-4714-8a63-4da52fd71546",
+    "level_id": "036ab2db-bcc6-48b8-a88d-d6d0b7f102bb",
+    "question_text": "Which register holds the current instruction being executed?",
+    "option_a": "Program Counter",
+    "option_b": "Memory Buffer Register",
+    "option_c": "Instruction Register (IR)",
+    "option_d": "Stack Pointer",
+    "correct_options": [
+      "C"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 25,
+    "explanation": "The IR stores the opcode and operands of the instruction currently being processed.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:47.158769"
+  },
+  {
+    "subject_name": "COA",
+    "order_index": 3,
+    "level_number": 2,
+    "id": "56bad85c-95a4-41fe-9713-50532c7433c6",
+    "level_id": "036ab2db-bcc6-48b8-a88d-d6d0b7f102bb",
+    "question_text": "Which representation is most commonly used for signed integers in modern computers?",
+    "option_a": "Sign-magnitude",
+    "option_b": "1's complement",
+    "option_c": "2's complement",
+    "option_d": "Excess-3",
+    "correct_options": [
+      "C"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 30,
+    "explanation": "2's complement simplifies arithmetic hardware and avoids the problem of 'positive' and 'negative' zero.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:47.165953"
+  },
+  {
+    "subject_name": "COA",
+    "order_index": 3,
+    "level_number": 2,
+    "id": "65f7a738-ac1d-4705-9955-08be88286f0a",
+    "level_id": "036ab2db-bcc6-48b8-a88d-d6d0b7f102bb",
+    "question_text": "Hardwired control units are generally ________ than microprogrammed ones.",
+    "option_a": "Faster but less flexible",
+    "option_b": "Slower but more flexible",
+    "option_c": "Easier to design",
+    "option_d": "Cheaper for complex systems",
+    "correct_options": [
+      "A"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 45,
+    "explanation": "Hardwired units use combinational logic which is fast but difficult to modify.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:47.192447"
+  },
+  {
+    "subject_name": "COA",
+    "order_index": 3,
+    "level_number": 2,
+    "id": "66175860-ba6a-4b36-8a25-84289971761b",
+    "level_id": "036ab2db-bcc6-48b8-a88d-d6d0b7f102bb",
+    "question_text": "What is the main purpose of virtual memory?",
+    "option_a": "To speed up the CPU",
+    "option_b": "To allow programs larger than physical memory to run",
+    "option_c": "To protect against viruses",
+    "option_d": "To share files",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 30,
+    "explanation": "Virtual memory creates an illusion of a very large memory space by using disk storage.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:47.301023"
+  },
+  {
+    "subject_name": "COA",
+    "order_index": 3,
+    "level_number": 2,
+    "id": "701aee12-4ed7-4f20-a90f-06f9a4a5fdf0",
+    "level_id": "036ab2db-bcc6-48b8-a88d-d6d0b7f102bb",
+    "question_text": "The time required to move the read/write head of a disk drive to the specified track is called:",
+    "option_a": "Rotational latency",
+    "option_b": "Transfer time",
+    "option_c": "Seek time",
+    "option_d": "Access time",
+    "correct_options": [
+      "C"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 30,
+    "explanation": "Seek time is a major component of disk access time.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:47.151659"
+  },
+  {
+    "subject_name": "COA",
+    "order_index": 3,
+    "level_number": 2,
+    "id": "744ef0d6-6afd-4d52-acf0-51f4b3a5c76c",
+    "level_id": "036ab2db-bcc6-48b8-a88d-d6d0b7f102bb",
+    "question_text": "Overflow in 2's complement addition occurs if:",
+    "option_a": "The carry into the MSB is different from carry out of the MSB",
+    "option_b": "The result is zero",
+    "option_c": "Both inputs are positive",
+    "option_d": "The sign bit is 1",
+    "correct_options": [
+      "A"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 30,
+    "explanation": "This is a standard logical check for overflow in signed binary math.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:47.254684"
+  },
+  {
+    "subject_name": "COA",
+    "order_index": 3,
+    "level_number": 2,
+    "id": "7e9a9db1-3286-481b-95c9-1073d9a4106e",
+    "level_id": "036ab2db-bcc6-48b8-a88d-d6d0b7f102bb",
+    "question_text": "The starting address of an Interrupt Service Routine (ISR) is often stored in a:",
+    "option_a": "Stack",
+    "option_b": "Queue",
+    "option_c": "Interrupt Vector Table",
+    "option_d": "Cache line",
+    "correct_options": [
+      "C"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 45,
+    "explanation": "The vector table contains pointers to handlers for different interrupt levels.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:47.217722"
+  },
+  {
+    "subject_name": "COA",
+    "order_index": 3,
+    "level_number": 2,
+    "id": "8a6916e0-a820-4927-9fa0-e086ef6b94bd",
+    "level_id": "036ab2db-bcc6-48b8-a88d-d6d0b7f102bb",
+    "question_text": "Which level of memory hierarchy is the fastest and closest to the CPU core?",
+    "option_a": "Main Memory (RAM)",
+    "option_b": "L1 Cache",
+    "option_c": "Registers",
+    "option_d": "L2 Cache",
+    "correct_options": [
+      "C"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 25,
+    "explanation": "Registers are located inside the CPU and provide almost instantaneous access compared to other memory types.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:47.122061"
+  },
+  {
+    "subject_name": "COA",
+    "order_index": 3,
+    "level_number": 2,
+    "id": "8d85d89b-9998-4a52-8ffb-f02d13bc8b47",
+    "level_id": "036ab2db-bcc6-48b8-a88d-d6d0b7f102bb",
+    "question_text": "In a write-through cache policy, when is the main memory updated?",
+    "option_a": "Only when a block is replaced",
+    "option_b": "Every time a write occurs in the cache",
+    "option_c": "Periodically by a background task",
+    "option_d": "When the CPU is idle",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 40,
+    "explanation": "Write-through ensures consistency but can be slower due to memory access on every write.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:47.210095"
+  },
+  {
+    "subject_name": "COA",
+    "order_index": 3,
+    "level_number": 2,
+    "id": "8f21b220-a9c7-4348-91f5-93683effa62e",
+    "level_id": "036ab2db-bcc6-48b8-a88d-d6d0b7f102bb",
+    "question_text": "The register that points to the top of the stack is called:",
+    "option_a": "Base Pointer",
+    "option_b": "Stack Pointer (SP)",
+    "option_c": "Index Register",
+    "option_d": "Program Counter",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 30,
+    "explanation": "The SP is automatically adjusted during PUSH and POP operations.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:47.281205"
+  },
+  {
+    "subject_name": "COA",
+    "order_index": 3,
+    "level_number": 2,
+    "id": "92ed76b8-c251-44d2-b1e5-ab6141265093",
+    "level_id": "036ab2db-bcc6-48b8-a88d-d6d0b7f102bb",
+    "question_text": "What does RAM stand for, and what is its primary characteristic?",
+    "option_a": "Read-Always Memory; Persistent",
+    "option_b": "Random Access Memory; Volatile",
+    "option_c": "Rapid Access Module; Volatile",
+    "option_d": "Real-time Array Management; Persistent",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 35,
+    "explanation": "RAM is Random Access Memory, meaning any byte can be accessed directly. It is volatile, losing data when power is removed.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:47.128822"
+  },
+  {
+    "subject_name": "COA",
+    "order_index": 3,
+    "level_number": 2,
+    "id": "9567f839-22ed-44d6-9016-476a52d73225",
+    "level_id": "036ab2db-bcc6-48b8-a88d-d6d0b7f102bb",
+    "question_text": "Which addressing mode requires two memory accesses to fetch an operand?",
+    "option_a": "Direct",
+    "option_b": "Indirect",
+    "option_c": "Index",
+    "option_d": "Relocatable",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 40,
+    "explanation": "In indirect mode, the first access gets the address of the operand, and the second gets the operand itself.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:47.227491"
+  },
+  {
+    "subject_name": "COA",
+    "order_index": 3,
+    "level_number": 2,
+    "id": "97faaf3a-c93f-4cb8-bda4-a128fc6f3bcd",
+    "level_id": "036ab2db-bcc6-48b8-a88d-d6d0b7f102bb",
+    "question_text": "A 'Dual-Core' processor is an example of:",
+    "option_a": "SISD",
+    "option_b": "SIMD",
+    "option_c": "MIMD",
+    "option_d": "MISD",
+    "correct_options": [
+      "C"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 30,
+    "explanation": "Multiple Instruction streams, Multiple Data streams (parallel processing).",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:47.261872"
+  },
+  {
+    "subject_name": "COA",
+    "order_index": 3,
+    "level_number": 2,
+    "id": "9f35dc08-d9ee-4d81-815c-3c75ab6141b4",
+    "level_id": "036ab2db-bcc6-48b8-a88d-d6d0b7f102bb",
+    "question_text": "A circuit that selects one of many data sources and sends it to one output is a:",
+    "option_a": "Demultiplexer",
+    "option_b": "Multiplexer",
+    "option_c": "Encoder",
+    "option_d": "Register",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 30,
+    "explanation": "Multiplexers are 'many-to-one' switches.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:47.230659"
+  },
+  {
+    "subject_name": "COA",
+    "order_index": 3,
+    "level_number": 2,
+    "id": "a737abe5-2d01-46be-b7fe-942652828a20",
+    "level_id": "036ab2db-bcc6-48b8-a88d-d6d0b7f102bb",
+    "question_text": "Which flip-flop is known for its ability to toggle the state?",
+    "option_a": "D flip-flop",
+    "option_b": "T flip-flop",
+    "option_c": "RS flip-flop",
+    "option_d": "Latch",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 30,
+    "explanation": "T stands for 'Toggle'.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:47.265266"
+  },
+  {
+    "subject_name": "COA",
+    "order_index": 3,
+    "level_number": 2,
+    "id": "aa58ffd0-223e-4241-8f42-b8f14488b339",
+    "level_id": "036ab2db-bcc6-48b8-a88d-d6d0b7f102bb",
+    "question_text": "Which of these is NOT a valid I/O communication technique?",
+    "option_a": "Memory-mapped I/O",
+    "option_b": "Isolated I/O",
+    "option_c": "Pipelined I/O",
+    "option_d": "Direct Memory Access",
+    "correct_options": [
+      "C"
+    ],
+    "question_type": "tricky",
+    "timer_seconds": 40,
+    "explanation": "Pipelining is an internal CPU feature, not a standard external I/O communication method.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:47.247339"
+  },
+  {
+    "subject_name": "COA",
+    "order_index": 3,
+    "level_number": 2,
+    "id": "aa9af53b-e37d-4907-9992-c8b3191515f3",
+    "level_id": "036ab2db-bcc6-48b8-a88d-d6d0b7f102bb",
+    "question_text": "What does the 'Status Register' (PSW) typically contain?",
+    "option_a": "Instruction opcodes",
+    "option_b": "Memory data",
+    "option_c": "Condition code flags",
+    "option_d": "User passwords",
+    "correct_options": [
+      "C"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 30,
+    "explanation": "Condition codes like Zero, Carry, Negative, and Overflow are stored here.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:47.244075"
+  },
+  {
+    "subject_name": "COA",
+    "order_index": 3,
+    "level_number": 2,
+    "id": "ba9725e9-36b5-49cd-a813-b3a23959f3cd",
+    "level_id": "036ab2db-bcc6-48b8-a88d-d6d0b7f102bb",
+    "question_text": "Which of the following are types of locality that caches exploit?",
+    "option_a": "Temporal Locality",
+    "option_b": "Spatial Locality",
+    "option_c": "Logical Locality",
+    "option_d": "Physical Locality",
+    "correct_options": [
+      "A",
+      "B"
+    ],
+    "question_type": "multi_correct",
+    "timer_seconds": 35,
+    "explanation": "Temporal locality means recently accessed data is likely to be accessed again soon. Spatial locality means nearby data is likely to be accessed soon.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:47.132245"
+  },
+  {
+    "subject_name": "COA",
+    "order_index": 3,
+    "level_number": 2,
+    "id": "c46a6771-c38c-4485-ae7c-8e75042e7020",
+    "level_id": "036ab2db-bcc6-48b8-a88d-d6d0b7f102bb",
+    "question_text": "A 'stall' in a pipeline is often called a ________.",
+    "option_a": "Bubble",
+    "option_b": "Leak",
+    "option_c": "Wait state",
+    "option_d": "Jump",
+    "correct_options": [
+      "A"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 30,
+    "explanation": "A bubble is an empty slot in the pipeline that performs no useful work.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:47.155203"
+  },
+  {
+    "subject_name": "COA",
+    "order_index": 3,
+    "level_number": 2,
+    "id": "c4fdb07f-d46f-46c6-9e4a-5e0d645017dc",
+    "level_id": "036ab2db-bcc6-48b8-a88d-d6d0b7f102bb",
+    "question_text": "The capacity of a memory chip is expressed as '2K x 8'. How many bits can it store?",
+    "option_a": "16",
+    "option_b": "2048",
+    "option_c": "16384",
+    "option_d": "8192",
+    "correct_options": [
+      "C"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 30,
+    "explanation": "2048 words * 8 bits/word = 16,384 bits.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:47.250885"
+  },
+  {
+    "subject_name": "COA",
+    "order_index": 3,
+    "level_number": 2,
+    "id": "cc5c566d-f2bf-43b0-97fb-cd82e3265810",
+    "level_id": "036ab2db-bcc6-48b8-a88d-d6d0b7f102bb",
+    "question_text": "A situation where the next instruction cannot execute because of a dependency on a previous instruction's data is called:",
+    "option_a": "Control Hazard",
+    "option_b": "Structural Hazard",
+    "option_c": "Data Hazard",
+    "option_d": "Memory Leak",
+    "correct_options": [
+      "C"
+    ],
+    "question_type": "tricky",
+    "timer_seconds": 40,
+    "explanation": "Data hazards occur when instructions that exhibit data dependence overlap in execution.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:47.135463"
+  },
+  {
+    "subject_name": "COA",
+    "order_index": 3,
+    "level_number": 2,
+    "id": "cf89e0fd-1661-4543-9560-437afec805bf",
+    "level_id": "036ab2db-bcc6-48b8-a88d-d6d0b7f102bb",
+    "question_text": "The 'Stack Pointer' register (SP) is used to track the address of the:",
+    "option_a": "Main program",
+    "option_b": "Next free memory slot",
+    "option_c": "Top of the stack",
+    "option_d": "Base of the memory",
+    "correct_options": [
+      "C"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 25,
+    "explanation": "The SP points to the most recently pushed item on the stack.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:47.258271"
+  },
+  {
+    "subject_name": "COA",
+    "order_index": 3,
+    "level_number": 2,
+    "id": "d03aa39a-2b37-4092-9c8e-62b4fb8c543b",
+    "level_id": "036ab2db-bcc6-48b8-a88d-d6d0b7f102bb",
+    "question_text": "What is the 'hit ratio' in cache memory?",
+    "option_a": "Successful accesses / Total accesses",
+    "option_b": "Failed accesses / Total accesses",
+    "option_c": "Total bits / Cache size",
+    "option_d": "Data bus width / Address bus width",
+    "correct_options": [
+      "A"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 45,
+    "explanation": "Hit ratio measures the effectiveness of the cache in fulfilling requests.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:47.237083"
+  },
+  {
+    "subject_name": "COA",
+    "order_index": 3,
+    "level_number": 2,
+    "id": "d068cdf2-f831-447c-b5cd-4703803bd4cf",
+    "level_id": "036ab2db-bcc6-48b8-a88d-d6d0b7f102bb",
+    "question_text": "In CPU pipelining, what is the goal of overlapping instruction execution?",
+    "option_a": "To reduce the clock cycle time",
+    "option_b": "To increase instruction throughput (instructions per second)",
+    "option_c": "To simplify the control unit",
+    "option_d": "To eliminate the need for a clock",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 30,
+    "explanation": "Pipelining doesn't speed up a single instruction (latency) but increases the number of instructions finished per second (throughput).",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:47.125572"
+  },
+  {
+    "subject_name": "COA",
+    "order_index": 3,
+    "level_number": 2,
+    "id": "da64324d-d7d5-40c6-a7f4-091e285e811f",
+    "level_id": "036ab2db-bcc6-48b8-a88d-d6d0b7f102bb",
+    "question_text": "Which bus arbitration method uses a centralized controller to grant access in a specific priority order?",
+    "option_a": "Daisy chaining",
+    "option_b": "Polling",
+    "option_c": "Independent requesting",
+    "option_d": "Time-slice",
+    "correct_options": [
+      "A"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 45,
+    "explanation": "In daisy chaining, the grant signal passes through devices in a serial chain.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:47.175579"
+  },
+  {
+    "subject_name": "COA",
+    "order_index": 3,
+    "level_number": 2,
+    "id": "da9b8a71-4ab6-44a6-a299-0065316ecf1e",
+    "level_id": "036ab2db-bcc6-48b8-a88d-d6d0b7f102bb",
+    "question_text": "How many NAND gates are required to implement an OR gate?",
+    "option_a": "2",
+    "option_b": "3",
+    "option_c": "4",
+    "option_d": "1",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 30,
+    "explanation": "De Morgan's law: A OR B = NOT( (NOT A) AND (NOT B) ).",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:47.27252"
+  },
+  {
+    "subject_name": "COA",
+    "order_index": 3,
+    "level_number": 2,
+    "id": "dc1ffb77-ba83-490b-9c00-409f689e29c4",
+    "level_id": "036ab2db-bcc6-48b8-a88d-d6d0b7f102bb",
+    "question_text": "In paging, memory is divided into fixed-size blocks called:",
+    "option_a": "Segments",
+    "option_b": "Pages and Frames",
+    "option_c": "Sectors",
+    "option_d": "Lines",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 35,
+    "explanation": "Logical memory uses pages; physical memory uses frames.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:47.269091"
+  },
+  {
+    "subject_name": "COA",
+    "order_index": 3,
+    "level_number": 2,
+    "id": "dc77c203-78da-42d1-85fb-05f525f0d06f",
+    "level_id": "036ab2db-bcc6-48b8-a88d-d6d0b7f102bb",
+    "question_text": "An interrupt that can be delayed or ignored by the CPU is called a:",
+    "option_a": "Vectored interrupt",
+    "option_b": "Non-maskable interrupt (NMI)",
+    "option_c": "Maskable interrupt",
+    "option_d": "Software interrupt",
+    "correct_options": [
+      "C"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 35,
+    "explanation": "Maskable interrupts can be disabled using a flag in the status register.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:47.17243"
+  },
+  {
+    "subject_name": "COA",
+    "order_index": 3,
+    "level_number": 2,
+    "id": "dce545ab-7d3d-439c-8068-8880e4835598",
+    "level_id": "036ab2db-bcc6-48b8-a88d-d6d0b7f102bb",
+    "question_text": "What is the primary benefit of instruction pipelining?",
+    "option_a": "Lower power consumption",
+    "option_b": "Increased instruction throughput",
+    "option_c": "Reduced clock frequency",
+    "option_d": "Smaller CPU size",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 30,
+    "explanation": "Pipelining allows multiple instructions to be in different stages of execution simultaneously.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:47.285525"
+  },
+  {
+    "subject_name": "COA",
+    "order_index": 3,
+    "level_number": 2,
+    "id": "e5a22ed8-6f22-4599-bbe3-daa8fc80e362",
+    "level_id": "036ab2db-bcc6-48b8-a88d-d6d0b7f102bb",
+    "question_text": "Which cache mapping technique allows a block of main memory to be loaded into any line of the cache?",
+    "option_a": "Direct mapping",
+    "option_b": "Fully associative mapping",
+    "option_c": "Set-associative mapping",
+    "option_d": "Sector mapping",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 45,
+    "explanation": "Fully associative mapping provides the most flexibility but requires complex hardware for searching.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:47.14841"
+  },
+  {
+    "subject_name": "COA",
+    "order_index": 3,
+    "level_number": 2,
+    "id": "e877fcf6-a4a8-4c83-8c11-fa0ce517c0da",
+    "level_id": "036ab2db-bcc6-48b8-a88d-d6d0b7f102bb",
+    "question_text": "What is the primary advantage of CISC over RISC in early computing?",
+    "option_a": "Fewer transistors required",
+    "option_b": "Lower power consumption",
+    "option_c": "Smaller program size (memory efficiency)",
+    "option_d": "Faster clock speeds",
+    "correct_options": [
+      "C"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 35,
+    "explanation": "CISC instructions are dense, requiring less memory to store complex programs.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:47.185806"
+  },
+  {
+    "subject_name": "COA",
+    "order_index": 3,
+    "level_number": 2,
+    "id": "f2fb3b6d-8b81-4072-a561-bc17f8b14f85",
+    "level_id": "036ab2db-bcc6-48b8-a88d-d6d0b7f102bb",
+    "question_text": "The CPU checking a status bit of an I/O device in a loop is known as:",
+    "option_a": "Interrupting",
+    "option_b": "Polling",
+    "option_c": "Vectoring",
+    "option_d": "Handshaking",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 25,
+    "explanation": "Polling is a simple but inefficient way to manage I/O as it wastes CPU cycles.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:47.206469"
+  },
+  {
+    "subject_name": "COA",
+    "order_index": 3,
+    "level_number": 2,
+    "id": "f661b694-7a30-4490-892e-fb433c9bcd61",
+    "level_id": "036ab2db-bcc6-48b8-a88d-d6d0b7f102bb",
+    "question_text": "A computer system with multiple processors sharing a single common memory is called a:",
+    "option_a": "Multicomputer",
+    "option_b": "Multiprocessor (Symmetric)",
+    "option_c": "Distributed system",
+    "option_d": "Vector processor",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 30,
+    "explanation": "SMP (Symmetric Multi-Processing) involves multiple CPUs sharing main RAM.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:47.20257"
+  },
+  {
+    "subject_name": "COA",
+    "order_index": 3,
+    "level_number": 2,
+    "id": "fb093c1a-c18c-49c5-98b7-060a01997784",
+    "level_id": "036ab2db-bcc6-48b8-a88d-d6d0b7f102bb",
+    "question_text": "Which addressing mode uses the value in a register as the address of the operand?",
+    "option_a": "Direct",
+    "option_b": "Register Indirect",
+    "option_c": "Immediate",
+    "option_d": "Relative",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 30,
+    "explanation": "Register indirect uses a register as a pointer to memory.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:47.276671"
+  }
+]

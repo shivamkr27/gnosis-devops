@@ -8,16 +8,26 @@ const router = express.Router();
 
 const PROGRESS_SERVICE_URL = process.env.PROGRESS_SERVICE_URL || 'http://localhost:3003';
 
-const validateEmail = (email) => /\S+@\S+\.\S+/.test(email);
+const validateEmail = email => /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email);
+// Normalize consistently across signup, recovery and login.
+router.use(async (req,res,next)=>{
+ if(!['/login','/register','/forgot-password-step1','/forgot-password-step2'].includes(req.path)||req.method!=='POST')return next();
+ const email=typeof req.body?.email==='string'?req.body.email.trim():'';
+ if(!validateEmail(email)||email.length>200)return res.status(400).json({error:'Enter a valid email address.'});
+ req.body.email=email.toLowerCase();
+ next();
+});
 const validateUsername = (username) => /^[a-zA-Z0-9]{3,20}$/.test(username);
 
 // ── Register ─────────────────────────────────────────────────────────
 router.post('/register', async (req, res) => {
   const { username, email, password, securityQuestion, securityAnswer } = req.body;
 
-  if (!username || !email || !password) {
-    return res.status(400).json({ error: 'username, email, and password are required' });
+  if (![username,password,securityQuestion,securityAnswer].every(v=>typeof v==='string'&&v.trim())){
+    return res.status(400).json({error:'Fill in username, password, security question and answer.'});
   }
+  if(Buffer.byteLength(password)>72)return res.status(400).json({error:'Password exceeds the 72-byte limit.'});
+  if(securityQuestion.length>200||Buffer.byteLength(securityAnswer.trim().toLowerCase())>72)return res.status(400).json({error:'Use a shorter security question or answer.'});
   if (!validateUsername(username)) {
     return res.status(400).json({ error: 'username must be 3-20 alphanumeric characters' });
   }
@@ -34,30 +44,19 @@ router.post('/register', async (req, res) => {
   try {
     const passwordHash = await bcrypt.hash(password, 12);
 
-    const result = await pool.query(
-      `INSERT INTO users (username, email, password_hash)
-       VALUES ($1, $2, $3) RETURNING id`,
-      [username, email, passwordHash]
-    );
-    const userId = result.rows[0].id;
-
-    // Save security question (answer stored as bcrypt hash, lowercased+trimmed)
-    const answerHash = await bcrypt.hash(securityAnswer.toLowerCase().trim(), 10);
-    await pool.query(
-      `INSERT INTO security_questions (user_id, question, answer_hash) VALUES ($1, $2, $3)`,
-      [userId, securityQuestion, answerHash]
-    );
-
-    // Initialize progress asynchronously — don't block registration on this
-    axios.post(`${PROGRESS_SERVICE_URL}/progress/initialize/${userId}`)
-      .catch(err => console.error('Progress init failed (non-blocking):', err.message));
-
+    const answerHash=await bcrypt.hash(securityAnswer.toLowerCase().trim(),10);
+    const userId=await require('../../common/atomic').transaction(pool,async client=>{
+      const {rows:[u]}=await client.query('INSERT INTO users(username,email,password_hash) VALUES($1,$2,$3) RETURNING id',[username,email,passwordHash]);
+      await client.query('INSERT INTO security_questions(user_id,question,answer_hash) VALUES($1,$2,$3)',[u.id,securityQuestion,answerHash]);
+      await require('../../common/enroll')(client,u.id);
+      return u.id;
+    });
     return res.status(201).json({ message: 'registered', userId });
   } catch (error) {
     if (error.code === '23505') {
       return res.status(409).json({ error: 'username or email already exists' });
     }
-    console.error('Register error:', error);
+    console.error('Register error:', error.code);
     return res.status(500).json({ error: 'internal server error' });
   }
 });
@@ -66,7 +65,7 @@ router.post('/register', async (req, res) => {
 router.post('/login', async (req, res) => {
   const { email, password } = req.body;
 
-  if (!email || !password) {
+  if (typeof email!=='string'||typeof password!=='string'||!password||Buffer.byteLength(password)>72) {
     return res.status(400).json({ error: 'email and password are required' });
   }
 
@@ -90,8 +89,8 @@ router.post('/login', async (req, res) => {
 
     const token = jwt.sign(
       { userId: user.id, username: user.username, isAdmin: user.is_admin === true },
-      process.env.JWT_SECRET,
-      { expiresIn: '7d' }
+      require('crypto').createPrivateKey({key:Buffer.from(process.env.JWT_SIGN_KEY,'base64'),format:'der',type:'pkcs8'}),
+      { expiresIn:'2h',algorithm:'RS256',issuer:'gnosis-auth',audience:'gnosis-web' }
     );
 
     return res.status(200).json({
@@ -112,42 +111,22 @@ router.post('/login', async (req, res) => {
   }
 });
 
-// ── Forgot Password Step 1 — return security question for email ───────
-router.post('/forgot-password-step1', async (req, res) => {
-  const { email } = req.body;
-  if (!email) {
-    return res.status(400).json({ error: 'email is required' });
-  }
-
-  try {
-    const result = await pool.query(
-      `SELECT u.id, sq.question
-       FROM users u
-       JOIN security_questions sq ON sq.user_id = u.id
-       WHERE u.email = $1`,
-      [email]
-    );
-
-    if (result.rows.length === 0) {
-      return res.status(404).json({ error: 'no account found with that email, or no security question set' });
-    }
-
-    // frontend reads res.data.securityQuestion
-    return res.json({ securityQuestion: result.rows[0].question });
-  } catch (error) {
-    console.error('Forgot step1 error:', error);
-    return res.status(500).json({ error: 'internal server error' });
-  }
+// Never disclose whether the address exists or which question it uses.
+router.post('/forgot-password-step1', (_req, res) => {
+  return res.json({ securityQuestion: 'Enter the answer you chose at registration.' });
 });
+
+// Match the registration work factor even when there is no stored answer.
+const missingAnswerHash = bcrypt.hashSync(require('node:crypto').randomBytes(32).toString('hex'), 10);
 
 // ── Forgot Password Step 2 — verify answer and reset password ─────────
 router.post('/forgot-password-step2', async (req, res) => {
   const { email, securityAnswer, newPassword } = req.body;
 
-  if (!email || !securityAnswer || !newPassword) {
+  if (typeof email!=='string'||typeof securityAnswer!=='string'||!securityAnswer.trim()||Buffer.byteLength(securityAnswer)>72||!newPassword) {
     return res.status(400).json({ error: 'email, securityAnswer and newPassword are required' });
   }
-  if (typeof newPassword !== 'string' || newPassword.length < 8) {
+  if (typeof newPassword !== 'string' || newPassword.length < 8 || Buffer.byteLength(newPassword)>72) {
     return res.status(400).json({ error: 'password must be at least 8 characters' });
   }
 
@@ -160,20 +139,17 @@ router.post('/forgot-password-step2', async (req, res) => {
       [email]
     );
 
-    if (result.rows.length === 0) {
-      return res.status(404).json({ error: 'no account found with that email' });
-    }
-
-    const { id: userId, answer_hash } = result.rows[0];
+    const account = result.rows[0];
     const answerMatch = await bcrypt.compare(
       securityAnswer.toLowerCase().trim(),
-      answer_hash
+      account?.answer_hash || missingAnswerHash
     );
 
-    if (!answerMatch) {
-      return res.status(401).json({ error: 'incorrect security answer' });
+    if (!account?.answer_hash || !answerMatch) {
+      return res.status(401).json({ error: 'Unable to verify these recovery details.' });
     }
 
+    const userId = account.id;
     const newHash = await bcrypt.hash(newPassword, 12);
     await pool.query('UPDATE users SET password_hash = $1 WHERE id = $2', [newHash, userId]);
 

@@ -108,7 +108,7 @@ function requireAdmin(req, res, next) {
   if (!token) {
     return res.status(401).json({ error: 'unauthorized' });
   }
-  jwt.verify(token, process.env.JWT_SECRET, (err, decoded) => {
+  jwt.verify(token, require('../../common/identity').verify,require('../../common/identity').options,(err, decoded) => {
     if (err || !decoded.isAdmin) {
       return res.status(403).json({ error: 'forbidden: admin access required' });
     }
@@ -116,103 +116,7 @@ function requireAdmin(req, res, next) {
   });
 }
 
-router.get('/levels/:levelId/questions', async (req, res) => {
-  const { levelId } = req.params;
-  const isInternal = isInternalServiceRequest(req);
-
-  try {
-    const query = isInternal
-      ? `SELECT id, question_text, option_a, option_b, option_c, option_d, question_type, timer_seconds, correct_options, explanation
-         FROM questions
-         WHERE level_id = $1
-         ORDER BY RANDOM()
-         LIMIT 10`
-      : `SELECT id, question_text, option_a, option_b, option_c, option_d, question_type, timer_seconds
-         FROM questions
-         WHERE level_id = $1
-         ORDER BY RANDOM()
-         LIMIT 10`;
-
-    const result = await db.query(query, [levelId]);
-    const secret = process.env.JWT_SECRET;
-    const now = Date.now();
-    const rows = secret
-      ? result.rows.map((q) => ({
-          ...q,
-          servedToken: jwt.sign({ qid: q.id, at: now }, secret, { expiresIn: '5m' }),
-        }))
-      : result.rows;
-    res.json(rows);
-  } catch (error) {
-    console.error('GET /content/levels/:levelId/questions error', error);
-    res.status(500).json({ error: 'Failed to fetch questions' });
-  }
-});
-
-router.post('/levels/:levelId/answer', async (req, res) => {
-  const { levelId } = req.params;
-  const { questionId, selectedOptions, servedToken } = req.body;
-
-  if (!questionId || !Array.isArray(selectedOptions)) {
-    return res.status(400).json({ error: 'questionId and selectedOptions are required' });
-  }
-
-  let serverElapsedMs = null;
-  if (servedToken && process.env.JWT_SECRET) {
-    try {
-      const decoded = jwt.verify(servedToken, process.env.JWT_SECRET);
-      if (decoded.qid !== questionId) {
-        return res.status(400).json({ error: 'servedToken does not match questionId' });
-      }
-      serverElapsedMs = Date.now() - decoded.at;
-    } catch {
-      return res.status(400).json({ error: 'invalid or expired servedToken' });
-    }
-  }
-
-  try {
-    const result = await db.query(
-      `SELECT correct_options, explanation, question_type
-       FROM questions
-       WHERE id = $1 AND level_id = $2`,
-      [questionId, levelId]
-    );
-
-    if (!result.rowCount) {
-      return res.status(404).json({ error: 'Question not found for this level' });
-    }
-
-    const { correct_options: correctOptionsFromDb, explanation, question_type: questionType } = result.rows[0];
-    const normalizedSelected = normalizeArray(selectedOptions);
-    const normalizedCorrect = normalizeArray(correctOptionsFromDb);
-    const correct =
-      normalizedSelected.length === normalizedCorrect.length &&
-      normalizedSelected.every((value, index) => value === normalizedCorrect[index]);
-
-    let xpEarned = 0;
-    if (correct) {
-      xpEarned = questionType === 'multi_correct' ? 15 : 10;
-      if (serverElapsedMs !== null) {
-        if (serverElapsedMs < 5000) {
-          xpEarned += 5;
-        } else if (serverElapsedMs <= 8000) {
-          xpEarned += 2;
-        }
-      }
-    }
-
-    res.json({
-      correct,
-      correctOptions: correctOptionsFromDb,
-      explanation,
-      xpEarned,
-      questionId,
-    });
-  } catch (error) {
-    console.error('POST /content/levels/:levelId/answer error', error);
-    res.status(500).json({ error: 'Failed to evaluate answer' });
-  }
-});
+require('./attempts')(router,isInternalServiceRequest);
 
 router.post('/admin/subjects', requireAdmin, async (req, res) => {
   const { name, description, order_index } = req.body;
@@ -311,6 +215,7 @@ router.post('/admin/questions/bulk', requireAdmin, async (req, res) => {
 });
 
 router.get('/levels/:levelId/questions/gemini', async (req, res) => {
+  if(!process.env.GEMINI_API_KEY)return res.sendStatus(503);
   const { levelId } = req.params;
 
   try {

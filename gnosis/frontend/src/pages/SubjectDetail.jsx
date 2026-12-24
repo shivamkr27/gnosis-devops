@@ -1,3 +1,4 @@
+import {avatar} from '../lib/avatar';
 import React, { useEffect, useState } from "react";
 import { NavLink, useNavigate, useParams } from "react-router-dom";
 import api from "../lib/api";
@@ -97,9 +98,10 @@ export default function SubjectDetail() {
 
         // user is guaranteed non-null here — ProtectedRoute blocks rendering until user is loaded.
         // Do NOT call /auth/me or setUser here: that creates a Zustand feedback loop.
-        const [contentRes, progRes] = await Promise.all([
+        const [contentRes, progRes, activity] = await Promise.all([
           api.get(`/content/subjects/${id}`),
           api.get(`/progress/${user.id}/subject/${id}`),
+          api.get(`/progress/${user.id}/streak`),
         ]);
 
         const mergedLevels = contentRes.data.levels.map((level) => {
@@ -111,7 +113,7 @@ export default function SubjectDetail() {
           };
         });
 
-        setSubject({ ...contentRes.data, levels: mergedLevels });
+        setSubject({ ...contentRes.data, levels: mergedLevels, activity:activity.data });
       } catch (err) {
         console.error("Failed to fetch subject details:", err);
         setFetchError(true);
@@ -149,15 +151,15 @@ export default function SubjectDetail() {
   const progressPercent = subject.levels.length > 0 ? (completedCount / subject.levels.length) * 100 : 0;
 
   const skills = getSkillsForSubject(subject.name);
-  const fallbackMascotUrl = imageMap?.[subject.name] || `https://api.dicebear.com/7.x/bottts/svg?seed=${subject.name}`;
+  const fallbackMascotUrl = imageMap?.[subject.name] || avatar(subject.name);
   const designRobotUrl =
-    "https://lh3.googleusercontent.com/aida-public/AB6AXuAaHE29tLlJ7b6NWaE_4O3ZN7C-ftpoJN6sNkwj1j14hl-zgKH43h78yx9e7hrqZJ5mIvD3EGAJHJq2Egvx3U-JGW5J1c-npx1pL7eqRZqHk6GRCNNOgZ5LWnJotgJYh9JHsq5J_P9aO4Aot-q4IHVVb38bY0g2V0PwZuSZnFISJBe1TnCKmUJd7eq2Dm6Mlp6hw-DJtU-nhPtWu5p1oSwIi7Gy6MtRtA88lpM00p0vM9jQIdoQWgobqVabohKx61bagZfYyvY0AJYD";
+    "/assets/img_ae1eb6dd7f.jpg";
 
   const handleRetakeLevel = async (level) => {
     if (!user) return;
 
     const shouldRetake = window.confirm(
-      `Retake Level ${level.level_number}? This will reset this module and everything after it.`,
+      `Retake Level ${level.level_number}? Practice keeps your progress and awards no extra XP.`,
     );
     if (!shouldRetake) return;
 
@@ -371,8 +373,8 @@ export default function SubjectDetail() {
                           {isLocked
                             ? "Complete previous module to unlock"
                             : isComplete
-                              ? `${level.xp_reward || 100} XP earned`
-                              : `${level.xp_reward || 100} XP reward`}
+                              ? `${level.xp_earned} XP earned`
+                              : `XP based on your answers`}
                         </p>
                       </div>
 
@@ -428,14 +430,14 @@ export default function SubjectDetail() {
 
             <div className="bg-[#FAF7F2] rounded-2xl p-4 border border-[#E8DFD1] text-center">
               <Flame className="w-8 h-8 text-[#D4641A] mx-auto mb-2" />
-              <h3 className="text-lg font-extrabold text-[#1a1a1a] mb-0.5">{user?.streak_count || 0} Day Streak</h3>
+              <h3 className="text-lg font-extrabold text-[#1a1a1a] mb-0.5">{subject.activity.streakCount} Day Streak</h3>
               <p className="text-[#6b6b6b] text-sm mb-2">Keep the flame alive!</p>
               <div className="flex justify-between items-center gap-1 px-1">
-                {["M", "T", "W", "T", "F", "S", "S"].map((day, i) => (
+                {Array.from({length:7},(_,i)=>"SMTWTFS"[new Date(Date.now()-(6-i)*86400000).getUTCDay()]).map((day, i) => (
                   <div
                     key={i}
                     className={`w-6 h-6 rounded-full flex items-center justify-center text-xs font-bold ${
-                      i < Math.min(user?.streak_count || 0, 7)
+                      subject.activity.weekActivity[i]
                         ? "bg-[#8B2500] text-white"
                         : "bg-[#E8DFD1] text-[#8a8a8a]"
                     }`}

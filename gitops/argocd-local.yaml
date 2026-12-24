@@ -1,0 +1,33 @@
+# Manual only. Apply to a local Argo CD controller after choosing a reviewed commit.
+apiVersion: argoproj.io/v1alpha1
+kind: Application
+metadata:
+  name: gnosis-local
+  namespace: argocd
+spec:
+  project: default
+  source:
+    repoURL: https://github.com/shivamkr27/gnosis-devops.git
+    targetRevision: REPLACE_WITH_REVIEWED_COMMIT
+    path: gitops/local
+    kustomize:
+      images:
+        - gnosis5clean-api-gateway:REPLACE_WITH_REVIEWED_COMMIT
+        - gnosis5clean-auth-service:REPLACE_WITH_REVIEWED_COMMIT
+        - gnosis5clean-content-service:REPLACE_WITH_REVIEWED_COMMIT
+        - gnosis5clean-progress-service:REPLACE_WITH_REVIEWED_COMMIT
+        - gnosis5clean-xp-service:REPLACE_WITH_REVIEWED_COMMIT
+        - gnosis5clean-battle-service:REPLACE_WITH_REVIEWED_COMMIT
+        - gnosis5clean-notification-service:REPLACE_WITH_REVIEWED_COMMIT
+        - gnosis5clean-frontend:REPLACE_WITH_REVIEWED_COMMIT
+  destination:
+    server: https://kubernetes.default.svc
+    namespace: gnosis
+  ignoreDifferences:
+    - group: apps
+      kind: Deployment
+      jqPathExpressions:
+        - 'select(.metadata.name == "api-gateway" or .metadata.name == "battle-service" or .metadata.name == "content-service") | .spec.replicas'
+  syncPolicy:
+    syncOptions:
+      - RespectIgnoreDifferences=true

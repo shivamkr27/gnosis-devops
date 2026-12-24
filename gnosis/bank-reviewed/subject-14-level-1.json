@@ -1,0 +1,1011 @@
+[
+  {
+    "subject_name": "Java Development",
+    "order_index": 14,
+    "level_number": 1,
+    "id": "01bd8c8b-1ee8-4b8c-8013-d6ac6e4ee7d3",
+    "level_id": "5f046fa9-19af-47d4-9a3d-51ed7887f43e",
+    "question_text": "If you use a custom ClassLoader, which part of the JVM Architecture are you interacting with?",
+    "option_a": "Execution Engine",
+    "option_b": "Class Loader Subsystem",
+    "option_c": "Runtime Data Areas",
+    "option_d": "Native Method Library",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "tricky",
+    "timer_seconds": 30,
+    "explanation": "It's part of the loading process where you can define how classes are find and loaded.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:56.555047"
+  },
+  {
+    "subject_name": "Java Development",
+    "order_index": 14,
+    "level_number": 1,
+    "id": "01e53a6b-5c56-4056-a65c-77e8355de158",
+    "level_id": "5f046fa9-19af-47d4-9a3d-51ed7887f43e",
+    "question_text": "Which of these is used to compile Java code?",
+    "option_a": "java",
+    "option_b": "javac",
+    "option_c": "javadoc",
+    "option_d": "javap",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "easy",
+    "timer_seconds": 20,
+    "explanation": "The 'javac' command is the Java compiler included in the JDK.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:56.428857"
+  },
+  {
+    "subject_name": "Java Development",
+    "order_index": 14,
+    "level_number": 1,
+    "id": "05457fa9-2c51-4a81-a04c-546729557aa0",
+    "level_id": "5f046fa9-19af-47d4-9a3d-51ed7887f43e",
+    "question_text": "Which of these are parts of the JDK but NOT the JRE?",
+    "option_a": "javac (compiler)",
+    "option_b": "jar (archiver)",
+    "option_c": "java (launcher)",
+    "option_d": "jlink",
+    "correct_options": [
+      "A",
+      "B",
+      "D"
+    ],
+    "question_type": "multi_correct",
+    "timer_seconds": 30,
+    "explanation": "JRE only contains tools for execution; dev tools like javac and jar are JDK exclusive.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:56.598881"
+  },
+  {
+    "subject_name": "Java Development",
+    "order_index": 14,
+    "level_number": 1,
+    "id": "09d4cc89-17c4-4072-a35d-4451ac99d680",
+    "level_id": "5f046fa9-19af-47d4-9a3d-51ed7887f43e",
+    "question_text": "Which of these is stored in the 'Metaspace' (Java 8+)?",
+    "option_a": "Local variables",
+    "option_b": "Method Bytecode and Class metadata",
+    "option_c": "Instance objects",
+    "option_d": "Temporary strings",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "tricky",
+    "timer_seconds": 30,
+    "explanation": "Metaspace replaced the Permanent Generation (PermGen) and uses native memory to store class metadata.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:56.550699"
+  },
+  {
+    "subject_name": "Java Development",
+    "order_index": 14,
+    "level_number": 1,
+    "id": "0d67389a-9bec-45ac-87d4-bdb4d89448c7",
+    "level_id": "5f046fa9-19af-47d4-9a3d-51ed7887f43e",
+    "question_text": "Which of these wrapper classes does NOT extend the 'Number' class?",
+    "option_a": "Float",
+    "option_b": "Long",
+    "option_c": "Boolean",
+    "option_d": "Short",
+    "correct_options": [
+      "C"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 30,
+    "explanation": "Boolean and Character wrapper classes do not extend Number; they extend Object directly.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:56.520931"
+  },
+  {
+    "subject_name": "Java Development",
+    "order_index": 14,
+    "level_number": 1,
+    "id": "0df77edf-1a46-45ec-a981-a20107289ec4",
+    "level_id": "5f046fa9-19af-47d4-9a3d-51ed7887f43e",
+    "question_text": "Which of these wrapper classes is NOT final?",
+    "option_a": "Integer",
+    "option_b": "Boolean",
+    "option_c": "Double",
+    "option_d": "None of the above (All are final)",
+    "correct_options": [
+      "D"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 20,
+    "explanation": "All primitive wrapper classes in Java are declared as 'final' and cannot be inherited.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:56.49688"
+  },
+  {
+    "subject_name": "Java Development",
+    "order_index": 14,
+    "level_number": 1,
+    "id": "1172ab55-ec94-448a-80ba-83ef544d2eb6",
+    "level_id": "5f046fa9-19af-47d4-9a3d-51ed7887f43e",
+    "question_text": "Properties of Wrapper objects:",
+    "option_a": "They are immutable",
+    "option_b": "Stored in the stack only",
+    "option_c": "Stored in the heap",
+    "option_d": "Subject to garbage collection",
+    "correct_options": [
+      "A",
+      "C",
+      "D"
+    ],
+    "question_type": "multi_correct",
+    "timer_seconds": 30,
+    "explanation": "As they are objects, they live on the heap and follow object life cycles.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:56.60657"
+  },
+  {
+    "subject_name": "Java Development",
+    "order_index": 14,
+    "level_number": 1,
+    "id": "12e4790e-4a0b-49f0-916e-872ce84ecf2c",
+    "level_id": "5f046fa9-19af-47d4-9a3d-51ed7887f43e",
+    "question_text": "Which component is responsible for running the Java program?",
+    "option_a": "JDK",
+    "option_b": "JRE",
+    "option_c": "JVM",
+    "option_d": "JIT",
+    "correct_options": [
+      "C"
+    ],
+    "question_type": "easy",
+    "timer_seconds": 20,
+    "explanation": "The Java Virtual Machine (JVM) is the engine that provides the runtime environment to drive the Java Code.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:56.42496"
+  },
+  {
+    "subject_name": "Java Development",
+    "order_index": 14,
+    "level_number": 1,
+    "id": "1f92f68f-406e-4bef-af07-f28432d49d44",
+    "level_id": "5f046fa9-19af-47d4-9a3d-51ed7887f43e",
+    "question_text": "What happens in JVM memory when a method finishes running?",
+    "option_a": "The stack frame for that method is popped/discarded",
+    "option_b": "Heap is cleared fully",
+    "option_c": "Static variables are deleted",
+    "option_d": "The whole thread is terminated",
+    "correct_options": [
+      "A"
+    ],
+    "question_type": "core_concept",
+    "timer_seconds": 30,
+    "explanation": "Local variables used in the method (stored in the frame) are automatically removed when the frame is popped off the stack.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:56.58397"
+  },
+  {
+    "subject_name": "Java Development",
+    "order_index": 14,
+    "level_number": 1,
+    "id": "23e77ea8-d1d1-4340-acf6-cf60d2390c53",
+    "level_id": "5f046fa9-19af-47d4-9a3d-51ed7887f43e",
+    "question_text": "JRE includes which of the following?",
+    "option_a": "JVM + Library classes",
+    "option_b": "JVM + Compiler",
+    "option_c": "Compiler + Debugger",
+    "option_d": "Only JVM",
+    "correct_options": [
+      "A"
+    ],
+    "question_type": "easy",
+    "timer_seconds": 20,
+    "explanation": "Java Runtime Environment (JRE) consists of the JVM and the core class libraries needed to run Java apps.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:56.447446"
+  },
+  {
+    "subject_name": "Java Development",
+    "order_index": 14,
+    "level_number": 1,
+    "id": "2894d839-5176-46df-aafa-09fbe95996c7",
+    "level_id": "5f046fa9-19af-47d4-9a3d-51ed7887f43e",
+    "question_text": "Which component of the JVM loads '.class' files into the Method Area?",
+    "option_a": "Execution Engine",
+    "option_b": "Class Loader",
+    "option_c": "Garbage Collector",
+    "option_d": "Native interface",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 20,
+    "explanation": "The Class Loader subsystem loads, links, and initializes the class files.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:56.489579"
+  },
+  {
+    "subject_name": "Java Development",
+    "order_index": 14,
+    "level_number": 1,
+    "id": "28bf42ab-a49c-45b9-88c2-b403eab2fcb8",
+    "level_id": "5f046fa9-19af-47d4-9a3d-51ed7887f43e",
+    "question_text": "What is the process of converting a primitive type to a Wrapper object automatically called?",
+    "option_a": "Autoboxing",
+    "option_b": "Unboxing",
+    "option_c": "Typecasting",
+    "option_d": "Binding",
+    "correct_options": [
+      "A"
+    ],
+    "question_type": "easy",
+    "timer_seconds": 20,
+    "explanation": "Autoboxing is the automatic conversion that the Java compiler makes between the primitive types and their corresponding object wrapper classes.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:56.432681"
+  },
+  {
+    "subject_name": "Java Development",
+    "order_index": 14,
+    "level_number": 1,
+    "id": "3047169e-57c4-418a-b520-a8a368688e53",
+    "level_id": "5f046fa9-19af-47d4-9a3d-51ed7887f43e",
+    "question_text": "What is the extension of a Java bytecode file?",
+    "option_a": ".java",
+    "option_b": ".class",
+    "option_c": ".exe",
+    "option_d": ".jar",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "easy",
+    "timer_seconds": 20,
+    "explanation": "Java source code (.java) is compiled into bytecode (.class) which runs on the JVM.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:56.420983"
+  },
+  {
+    "subject_name": "Java Development",
+    "order_index": 14,
+    "level_number": 1,
+    "id": "3114d3b7-f505-4806-b885-b39df8a4a059",
+    "level_id": "5f046fa9-19af-47d4-9a3d-51ed7887f43e",
+    "question_text": "The dynamic nature of Java is supported by which JVM feature?",
+    "option_a": "Dynamic Loading of classes",
+    "option_b": "Static compile time check",
+    "option_c": "Fixed stack size",
+    "option_d": "Native compiler",
+    "correct_options": [
+      "A"
+    ],
+    "question_type": "core_concept",
+    "timer_seconds": 30,
+    "explanation": "Classes are loaded on demand (when first referenced), not all at once at startup.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:56.591051"
+  },
+  {
+    "subject_name": "Java Development",
+    "order_index": 14,
+    "level_number": 1,
+    "id": "3eb98c69-6a46-4e50-ad17-296987cd4012",
+    "level_id": "5f046fa9-19af-47d4-9a3d-51ed7887f43e",
+    "question_text": "What is the difference between 'JDK' and 'JRE'?",
+    "option_a": "JDK is for running, JRE is for building",
+    "option_b": "JDK = JRE + Development tools (javac, debugger, etc.)",
+    "option_c": "JRE = JDK + JVM",
+    "option_d": "There is no functional difference",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 30,
+    "explanation": "JDK is the super-set used by developers, whereas JRE is a minimum requirement to execute programs.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:56.511219"
+  },
+  {
+    "subject_name": "Java Development",
+    "order_index": 14,
+    "level_number": 1,
+    "id": "462544ec-1a64-4334-b852-c7ff4acb5078",
+    "level_id": "5f046fa9-19af-47d4-9a3d-51ed7887f43e",
+    "question_text": "How many bits are used to represent a Bytecode instruction?",
+    "option_a": "4 bits",
+    "option_b": "8 bits (1 byte)",
+    "option_c": "16 bits",
+    "option_d": "32 bits",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 30,
+    "explanation": "As the name suggest, each opcode in Java bytecode is exactly one byte long.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:56.524263"
+  },
+  {
+    "subject_name": "Java Development",
+    "order_index": 14,
+    "level_number": 1,
+    "id": "469eec4a-24a1-4163-b858-4b92d4c2d3bc",
+    "level_id": "5f046fa9-19af-47d4-9a3d-51ed7887f43e",
+    "question_text": "Which memory area in JVM is used for dynamic allocation of objects?",
+    "option_a": "Stack",
+    "option_b": "Method Area",
+    "option_c": "Heap",
+    "option_d": "Native Method Stack",
+    "correct_options": [
+      "C"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 20,
+    "explanation": "All Java objects are allocated on the heap, and governed by Garbage Collection.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:56.472771"
+  },
+  {
+    "subject_name": "Java Development",
+    "order_index": 14,
+    "level_number": 1,
+    "id": "539fd820-db66-4878-8373-e3345cb517ef",
+    "level_id": "5f046fa9-19af-47d4-9a3d-51ed7887f43e",
+    "question_text": "Does Java Bytecode run natively on the operating system?",
+    "option_a": "Yes, if converted by a special loader",
+    "option_b": "No, it requires a JVM instance to translate it",
+    "option_c": "Yes, starting from Java 9",
+    "option_d": "Only on Linux",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "tricky",
+    "timer_seconds": 30,
+    "explanation": "Bytecode is virtual machine code; it is translated to native instructions by the JVM at runtime.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:56.544152"
+  },
+  {
+    "subject_name": "Java Development",
+    "order_index": 14,
+    "level_number": 1,
+    "id": "5b05a4fc-25e1-409e-8570-f66526dfc1c0",
+    "level_id": "5f046fa9-19af-47d4-9a3d-51ed7887f43e",
+    "question_text": "The command `java MyClass` starts which process?",
+    "option_a": "The compiler",
+    "option_b": "The JVM and Execution Engine",
+    "option_c": "The JAR packager",
+    "option_d": "The documentation generator",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 20,
+    "explanation": "The 'java' command launches the JVM and starts executing the main method of the specified class.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:56.50424"
+  },
+  {
+    "subject_name": "Java Development",
+    "order_index": 14,
+    "level_number": 1,
+    "id": "6c6f9a64-e054-4703-b02b-07c5925ed18d",
+    "level_id": "5f046fa9-19af-47d4-9a3d-51ed7887f43e",
+    "question_text": "JDK stands for:",
+    "option_a": "Java Data Kit",
+    "option_b": "Java Definition Kit",
+    "option_c": "Java Development Kit",
+    "option_d": "Java Design Kit",
+    "correct_options": [
+      "C"
+    ],
+    "question_type": "easy",
+    "timer_seconds": 20,
+    "explanation": "JDK is the full development environment that includes JRE and development tools.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:56.440336"
+  },
+  {
+    "subject_name": "Java Development",
+    "order_index": 14,
+    "level_number": 1,
+    "id": "6d040454-ab6e-421c-8bde-aaad567e5518",
+    "level_id": "5f046fa9-19af-47d4-9a3d-51ed7887f43e",
+    "question_text": "Bytecode's magic number (first 4 bytes of .class file) is:",
+    "option_a": "JAVA",
+    "option_b": "CAFEBABE",
+    "option_c": "DEADBEEF",
+    "option_d": "BABECAFE",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "tricky",
+    "timer_seconds": 30,
+    "explanation": "All Java .class files start with the hex sequence 0xCAFEBABE.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:56.565127"
+  },
+  {
+    "subject_name": "Java Development",
+    "order_index": 14,
+    "level_number": 1,
+    "id": "71e75d47-1118-4cde-932d-c8d3e022cf10",
+    "level_id": "5f046fa9-19af-47d4-9a3d-51ed7887f43e",
+    "question_text": "Which of these is NOT part of the Runtime Data Areas?",
+    "option_a": "Heap",
+    "option_b": "Method Area",
+    "option_c": "JIT Compiler",
+    "option_d": "PC Register",
+    "correct_options": [
+      "C"
+    ],
+    "question_type": "tricky",
+    "timer_seconds": 30,
+    "explanation": "The JIT compiler is part of the Execution Engine, not the Data Areas.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:56.568695"
+  },
+  {
+    "subject_name": "Java Development",
+    "order_index": 14,
+    "level_number": 1,
+    "id": "72641491-be8d-45c4-8856-d83b8b1c241e",
+    "level_id": "5f046fa9-19af-47d4-9a3d-51ed7887f43e",
+    "question_text": "What does a '.class' file contain?",
+    "option_a": "Machine code",
+    "option_b": "Source code",
+    "option_c": "Bytecode",
+    "option_d": "Assembly code",
+    "correct_options": [
+      "C"
+    ],
+    "question_type": "easy",
+    "timer_seconds": 20,
+    "explanation": "The compiler transforms readable Java code into platform-independent bytecode.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:56.450905"
+  },
+  {
+    "subject_name": "Java Development",
+    "order_index": 14,
+    "level_number": 1,
+    "id": "7eecd81b-89e1-44ee-aa20-dd56aac100be",
+    "level_id": "5f046fa9-19af-47d4-9a3d-51ed7887f43e",
+    "question_text": "Which JVM sub-component is responsible for interpreting bytecode?",
+    "option_a": "JIT Compiler",
+    "option_b": "Interpreter",
+    "option_c": "Profiler",
+    "option_d": "Garbage Collector",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 30,
+    "explanation": "The Interpreter reads bytecode instructions one by one and executes them.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:56.514581"
+  },
+  {
+    "subject_name": "Java Development",
+    "order_index": 14,
+    "level_number": 1,
+    "id": "89eebad3-d63e-4a59-a39e-8827cfbd3627",
+    "level_id": "5f046fa9-19af-47d4-9a3d-51ed7887f43e",
+    "question_text": "What is the result of `Integer val = null; int p = val;`?",
+    "option_a": "p becomes 0",
+    "option_b": "p becomes null",
+    "option_c": "NullPointerException at runtime",
+    "option_d": "Compilation Error",
+    "correct_options": [
+      "C"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 30,
+    "explanation": "Unboxing a null wrapper object into a primitive results in a NullPointerException.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:56.52736"
+  },
+  {
+    "subject_name": "Java Development",
+    "order_index": 14,
+    "level_number": 1,
+    "id": "908053a6-a05f-424c-b70e-650b99434b00",
+    "level_id": "5f046fa9-19af-47d4-9a3d-51ed7887f43e",
+    "question_text": "What is 'Bytecode' exactly?",
+    "option_a": "CPU dependent code",
+    "option_b": "An intermediate representation of code for the JVM",
+    "option_c": "Optimized assembly language",
+    "option_d": "The same as binary machine code",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 20,
+    "explanation": "Bytecode is a highly optimized set of instructions designed to be executed by the Java Virtual Machine.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:56.49349"
+  },
+  {
+    "subject_name": "Java Development",
+    "order_index": 14,
+    "level_number": 1,
+    "id": "95e9a527-12f8-40c7-aa7d-f1465db63e88",
+    "level_id": "5f046fa9-19af-47d4-9a3d-51ed7887f43e",
+    "question_text": "Why use wrapper classes instead of primitives sometimes?",
+    "option_a": "To use in Generic collections (like ArrayList)",
+    "option_b": "To allow null values",
+    "option_c": "To use utility methods like Integer.parseInt()",
+    "option_d": "All of the above",
+    "correct_options": [
+      "D"
+    ],
+    "question_type": "core_concept",
+    "timer_seconds": 30,
+    "explanation": "Collections require objects, and wrappers provide nullability and useful static methods.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:56.587633"
+  },
+  {
+    "subject_name": "Java Development",
+    "order_index": 14,
+    "level_number": 1,
+    "id": "a2903c44-6e6a-4e3e-af54-3cf6fd88322b",
+    "level_id": "5f046fa9-19af-47d4-9a3d-51ed7887f43e",
+    "question_text": "What happens if you run `java MyProgram.java` (Java 11+)?",
+    "option_a": "Compilation Error (needs .class)",
+    "option_b": "It compiles and executes in memory without creating a .class file",
+    "option_c": "It only checks for syntax",
+    "option_d": "It opens as a text file",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "tricky",
+    "timer_seconds": 30,
+    "explanation": "JEP 330 allows running single-file source code programs directly without manual compilation step.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:56.547108"
+  },
+  {
+    "subject_name": "Java Development",
+    "order_index": 14,
+    "level_number": 1,
+    "id": "a3697c8f-3303-45b4-80c2-853559ae9c29",
+    "level_id": "5f046fa9-19af-47d4-9a3d-51ed7887f43e",
+    "question_text": "What does 'Write Once, Run Anywhere' actually mean in Java?",
+    "option_a": "Compiled machine code runs on all CPUs",
+    "option_b": "Bytecode can be verified and executed by any platform-specific JVM",
+    "option_c": "Source code is translated to C++",
+    "option_d": "Java doesn't need an OS",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "core_concept",
+    "timer_seconds": 30,
+    "explanation": "The portability is achieved by using Bytecode which the JVM interprets or compiles to native code.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:56.576092"
+  },
+  {
+    "subject_name": "Java Development",
+    "order_index": 14,
+    "level_number": 1,
+    "id": "a541cdf0-76e5-4529-a8fd-ca6b0552e31f",
+    "level_id": "5f046fa9-19af-47d4-9a3d-51ed7887f43e",
+    "question_text": "What is the output: `Object obj = 10; System.out.println(obj.getClass().getName());`?",
+    "option_a": "int",
+    "option_b": "java.lang.Integer",
+    "option_c": "java.lang.Object",
+    "option_d": "Compilation Error",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "tricky",
+    "timer_seconds": 30,
+    "explanation": "The primitive '10' is autoboxed into an 'Integer' object.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:56.562001"
+  },
+  {
+    "subject_name": "Java Development",
+    "order_index": 14,
+    "level_number": 1,
+    "id": "a76dc551-a33e-4f50-9e72-879d0e32cc35",
+    "level_id": "5f046fa9-19af-47d4-9a3d-51ed7887f43e",
+    "question_text": "Which JVM sub-component is responsible for allocating memory for objects?",
+    "option_a": "Stack Manager",
+    "option_b": "Garbage Collector",
+    "option_c": "Memory Management Subsystem",
+    "option_d": "Interpreter",
+    "correct_options": [
+      "C"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 30,
+    "explanation": "The Execution Engine uses its memory management system to allocate space in the heap.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:56.530354"
+  },
+  {
+    "subject_name": "Java Development",
+    "order_index": 14,
+    "level_number": 1,
+    "id": "aa89ec6c-64b4-4b0a-9c04-14b2c0d69c32",
+    "level_id": "5f046fa9-19af-47d4-9a3d-51ed7887f43e",
+    "question_text": "What will happen if we compare `Integer a = 200; Integer b = 200; System.out.println(a == b);`?",
+    "option_a": "true",
+    "option_b": "false",
+    "option_c": "true if using .equals()",
+    "option_d": "false if using .equals()",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 20,
+    "explanation": "Values outside the -128 to 127 range are not cached, so '==' compares different object references.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:56.48544"
+  },
+  {
+    "subject_name": "Java Development",
+    "order_index": 14,
+    "level_number": 1,
+    "id": "ae3bfc2e-459a-4f68-8983-15130af831e9",
+    "level_id": "5f046fa9-19af-47d4-9a3d-51ed7887f43e",
+    "question_text": "Parts of the Execution Engine in JVM include:",
+    "option_a": "Interpreter",
+    "option_b": "JIT Compiler",
+    "option_c": "Symbolic Linker",
+    "option_d": "Garbage Collector",
+    "correct_options": [
+      "A",
+      "B",
+      "D"
+    ],
+    "question_type": "multi_correct",
+    "timer_seconds": 30,
+    "explanation": "Interpretation, Optimization, and Memory Cleanup are core execution tasks.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:56.61419"
+  },
+  {
+    "subject_name": "Java Development",
+    "order_index": 14,
+    "level_number": 1,
+    "id": "c149dd86-0287-422e-ae7f-4f7b637deb6d",
+    "level_id": "5f046fa9-19af-47d4-9a3d-51ed7887f43e",
+    "question_text": "The JVM is platform-independent?",
+    "option_a": "True",
+    "option_b": "False, JVM is platform-dependent",
+    "option_c": "Depends on the vendor (Oracle vs IBM)",
+    "option_d": "True only for JRE",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "tricky",
+    "timer_seconds": 30,
+    "explanation": "Java (the language) is independent, but the JVM itself must be built specifically for each OS (Windows, Mac, Linux).",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:56.558649"
+  },
+  {
+    "subject_name": "Java Development",
+    "order_index": 14,
+    "level_number": 1,
+    "id": "c719e5a8-b285-4cb7-83fb-ab61d826a741",
+    "level_id": "5f046fa9-19af-47d4-9a3d-51ed7887f43e",
+    "question_text": "What is the output of: `Integer a = 127; Integer b = 127; System.out.println(a == b);`?",
+    "option_a": "true",
+    "option_b": "false",
+    "option_c": "Compilation error",
+    "option_d": "Runtime error",
+    "correct_options": [
+      "A"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 20,
+    "explanation": "Java caches Integer objects for values between -128 and 127.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:56.478986"
+  },
+  {
+    "subject_name": "Java Development",
+    "order_index": 14,
+    "level_number": 1,
+    "id": "cac9ee69-1531-412e-82bf-e5243622bf0c",
+    "level_id": "5f046fa9-19af-47d4-9a3d-51ed7887f43e",
+    "question_text": "The primary goal of Bytecode verification is:",
+    "option_a": "Performance",
+    "option_b": "Security and Integrity of code",
+    "option_c": "Compression",
+    "option_d": "Code formatting",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "core_concept",
+    "timer_seconds": 30,
+    "explanation": "The Verifier checks that bytecode doesn't violate access constraints or pointer rules before execution.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:56.580224"
+  },
+  {
+    "subject_name": "Java Development",
+    "order_index": 14,
+    "level_number": 1,
+    "id": "cd92f444-ea6c-4367-b41d-98ab6a09cf2a",
+    "level_id": "5f046fa9-19af-47d4-9a3d-51ed7887f43e",
+    "question_text": "Select the per-thread memory areas in JVM:",
+    "option_a": "JVM Stack",
+    "option_b": "Native Method Stack",
+    "option_c": "PC Register",
+    "option_d": "Method Area",
+    "correct_options": [
+      "A",
+      "B",
+      "C"
+    ],
+    "question_type": "multi_correct",
+    "timer_seconds": 30,
+    "explanation": "Stacks and registers are thread-private. Method area and Heap are common.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:56.602604"
+  },
+  {
+    "subject_name": "Java Development",
+    "order_index": 14,
+    "level_number": 1,
+    "id": "ce328cf5-5226-4870-8147-cadf7f94e46a",
+    "level_id": "5f046fa9-19af-47d4-9a3d-51ed7887f43e",
+    "question_text": "Which memory area is NOT shared among all threads in a JVM process?",
+    "option_a": "Heap",
+    "option_b": "Method Area",
+    "option_c": "JVM Stack",
+    "option_d": "Shared Library Area",
+    "correct_options": [
+      "C"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 30,
+    "explanation": "JVM Stacks and PC Registers are per-thread, while Heap and Method Area are shared.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:56.507778"
+  },
+  {
+    "subject_name": "Java Development",
+    "order_index": 14,
+    "level_number": 1,
+    "id": "d5fc5df9-b8c0-4c58-8b83-376798121dee",
+    "level_id": "5f046fa9-19af-47d4-9a3d-51ed7887f43e",
+    "question_text": "What is the purpose of JVM Stack?",
+    "option_a": "To store global objects",
+    "option_b": "To store method execution frames and local variables",
+    "option_c": "To store class level information",
+    "option_d": "To store runtime code",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 20,
+    "explanation": "Each thread has a private JVM stack, created at the same time as the thread, storing frames.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:56.500693"
+  },
+  {
+    "subject_name": "Java Development",
+    "order_index": 14,
+    "level_number": 1,
+    "id": "df930895-813e-4dc1-a25d-39760229592c",
+    "level_id": "5f046fa9-19af-47d4-9a3d-51ed7887f43e",
+    "question_text": "Which primitive type corresponds to the 'Character' wrapper class?",
+    "option_a": "char",
+    "option_b": "string",
+    "option_c": "byte",
+    "option_d": "short",
+    "correct_options": [
+      "A"
+    ],
+    "question_type": "easy",
+    "timer_seconds": 20,
+    "explanation": "The 'char' primitive is wrapped by the 'Character' class.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:56.454381"
+  },
+  {
+    "subject_name": "Java Development",
+    "order_index": 14,
+    "level_number": 1,
+    "id": "e3c441eb-a22a-42c9-9fb2-b6339a141b0e",
+    "level_id": "5f046fa9-19af-47d4-9a3d-51ed7887f43e",
+    "question_text": "What is the role of the JIT compiler?",
+    "option_a": "To translate source code to bytecode",
+    "option_b": "To optimize bytecode into machine code at runtime",
+    "option_c": "To manage memory allocation",
+    "option_d": "To debug the code line by line",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 20,
+    "explanation": "Just-In-Time (JIT) compiler improves performance by compiling frequently executed bytecode sequences into native machine code.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:56.459071"
+  },
+  {
+    "subject_name": "Java Development",
+    "order_index": 14,
+    "level_number": 1,
+    "id": "ec9e651e-7ebf-43fc-9f43-07d4dbe78ca1",
+    "level_id": "5f046fa9-19af-47d4-9a3d-51ed7887f43e",
+    "question_text": "Which of these is NOT a wrapper class?",
+    "option_a": "Integer",
+    "option_b": "Byte",
+    "option_c": "String",
+    "option_d": "Character",
+    "correct_options": [
+      "C"
+    ],
+    "question_type": "easy",
+    "timer_seconds": 20,
+    "explanation": "String is a regular class in java.lang, not a wrapper for a primitive type.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:56.436393"
+  },
+  {
+    "subject_name": "Java Development",
+    "order_index": 14,
+    "level_number": 1,
+    "id": "edd799a2-a52b-4a5a-a394-229ea00855e9",
+    "level_id": "5f046fa9-19af-47d4-9a3d-51ed7887f43e",
+    "question_text": "Which of these correctly compares two 'Double' wrapper objects for equality?",
+    "option_a": "d1 == d2",
+    "option_b": "d1.equals(d2)",
+    "option_c": "d1.compareTo(d2) == 0",
+    "option_d": "B and C both",
+    "correct_options": [
+      "D"
+    ],
+    "question_type": "tricky",
+    "timer_seconds": 30,
+    "explanation": "'==' compares references; .equals() and .compareTo() compare the actual values.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:56.53772"
+  },
+  {
+    "subject_name": "Java Development",
+    "order_index": 14,
+    "level_number": 1,
+    "id": "f157462b-1815-4f48-8ffe-9bd6fca4ee98",
+    "level_id": "5f046fa9-19af-47d4-9a3d-51ed7887f43e",
+    "question_text": "What does a PC Register store for a thread?",
+    "option_a": "The address of the next instruction to execute",
+    "option_b": "The value of local variables",
+    "option_c": "The reference to the main thread",
+    "option_d": "Memory limit details",
+    "correct_options": [
+      "A"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 30,
+    "explanation": "The Program Counter (PC) register contains the address of the Java Virtual Machine instruction currently being executed.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:56.517628"
+  },
+  {
+    "subject_name": "Java Development",
+    "order_index": 14,
+    "level_number": 1,
+    "id": "f4aab926-7a53-4af4-a91b-0874d68769cb",
+    "level_id": "5f046fa9-19af-47d4-9a3d-51ed7887f43e",
+    "question_text": "Wrapper classes are immutable?",
+    "option_a": "Yes",
+    "option_b": "No",
+    "option_c": "Only Integer is immutable",
+    "option_d": "Depends on the Java version",
+    "correct_options": [
+      "A"
+    ],
+    "question_type": "core_concept",
+    "timer_seconds": 30,
+    "explanation": "Like String, all primitive wrapper classes are immutable; once created, their values cannot be changed.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:56.572529"
+  },
+  {
+    "subject_name": "Java Development",
+    "order_index": 14,
+    "level_number": 1,
+    "id": "f4eba15d-45e2-4213-a886-6ad6e07e8a93",
+    "level_id": "5f046fa9-19af-47d4-9a3d-51ed7887f43e",
+    "question_text": "Autoboxing was introduced in which Java version?",
+    "option_a": "Java 1.2",
+    "option_b": "Java 5",
+    "option_c": "Java 8",
+    "option_d": "Java 11",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "core_concept",
+    "timer_seconds": 30,
+    "explanation": "J2SE 5.0 introduced autoboxing, unboxing, generics, and enums.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:56.594601"
+  },
+  {
+    "subject_name": "Java Development",
+    "order_index": 14,
+    "level_number": 1,
+    "id": "f9e612a2-5cae-4a3f-9bf2-2174a3bf8939",
+    "level_id": "5f046fa9-19af-47d4-9a3d-51ed7887f43e",
+    "question_text": "Can we change the default size of the heap memory in JVM?",
+    "option_a": "No, it is fixed by the OS",
+    "option_b": "Yes, using -Xms and -Xmx arguments",
+    "option_c": "Yes, but only via Java code",
+    "option_d": "Only in Java EE",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 30,
+    "explanation": "-Xms sets initial heap size, -Xmx sets maximum heap size.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:56.533827"
+  },
+  {
+    "subject_name": "Java Development",
+    "order_index": 14,
+    "level_number": 1,
+    "id": "fa136d0c-47a6-4093-a76d-93152226d8f5",
+    "level_id": "5f046fa9-19af-47d4-9a3d-51ed7887f43e",
+    "question_text": "What is the size of the 'Boolean' wrapper object in memory?",
+    "option_a": "1 bit",
+    "option_b": "1 byte",
+    "option_c": "Varies by JVM implementation (typically 12-16 bytes)",
+    "option_d": "4 bytes",
+    "correct_options": [
+      "C"
+    ],
+    "question_type": "tricky",
+    "timer_seconds": 30,
+    "explanation": "Primitive boolean size is small, but a Wrapper Object has object overhead (header, etc.).",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:56.541217"
+  },
+  {
+    "subject_name": "Java Development",
+    "order_index": 14,
+    "level_number": 1,
+    "id": "fad9a867-2083-417c-806a-6435d401ee26",
+    "level_id": "5f046fa9-19af-47d4-9a3d-51ed7887f43e",
+    "question_text": "Which of these are valid numeric Wrapper classes?",
+    "option_a": "Float",
+    "option_b": "AtomicInteger",
+    "option_c": "Double",
+    "option_d": "Numeric",
+    "correct_options": [
+      "A",
+      "C"
+    ],
+    "question_type": "multi_correct",
+    "timer_seconds": 30,
+    "explanation": "Numeric is not a class; AtomicInteger is for concurrency, not a simple primitive wrapper.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:56.610319"
+  },
+  {
+    "subject_name": "Java Development",
+    "order_index": 14,
+    "level_number": 1,
+    "id": "fb6eff83-58ce-42aa-b383-8f87914f38ad",
+    "level_id": "5f046fa9-19af-47d4-9a3d-51ed7887f43e",
+    "question_text": "Which area in JVM memory stores class-level data and static variables?",
+    "option_a": "Stack",
+    "option_b": "Heap",
+    "option_c": "Method Area",
+    "option_d": "PC Register",
+    "correct_options": [
+      "C"
+    ],
+    "question_type": "easy",
+    "timer_seconds": 20,
+    "explanation": "The Method Area (or Metaspace in newer versions) stores per-class structures such as the runtime constant pool and static fields.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:56.443998"
+  }
+]

@@ -1,0 +1,1004 @@
+[
+  {
+    "subject_name": "Linux",
+    "order_index": 16,
+    "level_number": 2,
+    "id": "0998f2ef-fe99-4678-b7e3-e10a52f9b700",
+    "level_id": "ea5e2c1b-032d-4b1b-971c-0f53be4a4a01",
+    "question_text": "Which command shows how memory is being used (RAM, swap)?",
+    "option_a": "mem",
+    "option_b": "free",
+    "option_c": "raminfo",
+    "option_d": "usage",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 30,
+    "explanation": "The 'free' command provides a table of physical and swap memory.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:58.598407"
+  },
+  {
+    "subject_name": "Linux",
+    "order_index": 16,
+    "level_number": 2,
+    "id": "0b579718-456f-4a80-9dee-838a63c00d76",
+    "level_id": "ea5e2c1b-032d-4b1b-971c-0f53be4a4a01",
+    "question_text": "Which command is used to securely log into a remote Linux server?",
+    "option_a": "telnet",
+    "option_b": "ftp",
+    "option_c": "ssh",
+    "option_d": "login",
+    "correct_options": [
+      "C"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 30,
+    "explanation": "SSH (Secure Shell) provides encrypted communication for remote access.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:21.503931"
+  },
+  {
+    "subject_name": "Linux",
+    "order_index": 16,
+    "level_number": 2,
+    "id": "1aa860e0-7fc9-4d0f-a6ee-3a6d9649f633",
+    "level_id": "ea5e2c1b-032d-4b1b-971c-0f53be4a4a01",
+    "question_text": "What is the difference between '>' and '>>' in Linux redirection?",
+    "option_a": "> overwrites the file, while >> appends to the file",
+    "option_b": ">> overwrites the file, while > appends",
+    "option_c": "> is for errors, >> is for data",
+    "option_d": "There is no difference",
+    "correct_options": [
+      "A"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 30,
+    "explanation": "Single bracket wipes existing content; double bracket adds to the end of the file.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:21.468256"
+  },
+  {
+    "subject_name": "Linux",
+    "order_index": 16,
+    "level_number": 2,
+    "id": "1bc21279-1658-4611-9ce6-3b24fcdcd872",
+    "level_id": "ea5e2c1b-032d-4b1b-971c-0f53be4a4a01",
+    "question_text": "In a shell, which character matches exactly one character?",
+    "option_a": "*",
+    "option_b": "?",
+    "option_c": ".",
+    "option_d": "!",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 25,
+    "explanation": "'?' is the single-character wildcard; '*' matches any number of characters.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:21.507144"
+  },
+  {
+    "subject_name": "Linux",
+    "order_index": 16,
+    "level_number": 2,
+    "id": "21be54fe-7ec7-4d26-a488-8821031c0de5",
+    "level_id": "ea5e2c1b-032d-4b1b-971c-0f53be4a4a01",
+    "question_text": "To hide the output of a command completely, you can redirect it to:",
+    "option_a": "/dev/zero",
+    "option_b": "/dev/null",
+    "option_c": "/tmp/null",
+    "option_d": "/etc/shadow",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "tricky",
+    "timer_seconds": 35,
+    "explanation": "/dev/null is the 'black hole' of the file system; output sent there is discarded.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:21.547792"
+  },
+  {
+    "subject_name": "Linux",
+    "order_index": 16,
+    "level_number": 2,
+    "id": "2437119a-ce3e-4b26-99ce-2f6778648265",
+    "level_id": "ea5e2c1b-032d-4b1b-971c-0f53be4a4a01",
+    "question_text": "Which command tells you how long the system has been running?",
+    "option_a": "time",
+    "option_b": "uptime",
+    "option_c": "runstats",
+    "option_d": "clock",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "easy",
+    "timer_seconds": 20,
+    "explanation": "uptime shows current time, duration since boot, and load average.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:58.505731"
+  },
+  {
+    "subject_name": "Linux",
+    "order_index": 16,
+    "level_number": 2,
+    "id": "2b0aa7e0-4626-41f9-92d4-8f2e9f812b99",
+    "level_id": "ea5e2c1b-032d-4b1b-971c-0f53be4a4a01",
+    "question_text": "Which variable contains the directories that the shell searches for executable commands?",
+    "option_a": "$HOME",
+    "option_b": "$USER",
+    "option_c": "$PATH",
+    "option_d": "$SHELL",
+    "correct_options": [
+      "C"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 35,
+    "explanation": "PATH is a colon-separated list of directories.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:21.585994"
+  },
+  {
+    "subject_name": "Linux",
+    "order_index": 16,
+    "level_number": 2,
+    "id": "37e55994-f841-4481-843c-38cf0d485baf",
+    "level_id": "ea5e2c1b-032d-4b1b-971c-0f53be4a4a01",
+    "question_text": "What does '2>&1' do?",
+    "option_a": "Redirects errors to stdout",
+    "option_b": "Redirects data to errors",
+    "option_c": "Hides all errors",
+    "option_d": "Duplicates a file",
+    "correct_options": [
+      "A"
+    ],
+    "question_type": "tricky",
+    "timer_seconds": 35,
+    "explanation": "It sends the stderr stream (fd 2) to the same location as the stdout stream (fd 1).",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:58.577227"
+  },
+  {
+    "subject_name": "Linux",
+    "order_index": 16,
+    "level_number": 2,
+    "id": "4097ebbc-dd6b-416f-96e6-75349eb034fd",
+    "level_id": "ea5e2c1b-032d-4b1b-971c-0f53be4a4a01",
+    "question_text": "In Linux, everything is a:",
+    "option_a": "Process",
+    "option_b": "File",
+    "option_c": "Directory",
+    "option_d": "Shell",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "easy",
+    "timer_seconds": 20,
+    "explanation": "The 'everything is a file' philosophy includes hardware devices, sockets, and pipes.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:21.530498"
+  },
+  {
+    "subject_name": "Linux",
+    "order_index": 16,
+    "level_number": 2,
+    "id": "4466281b-978f-41d8-acf0-7d764ab80c38",
+    "level_id": "ea5e2c1b-032d-4b1b-971c-0f53be4a4a01",
+    "question_text": "What is the 'setuid' (SUID) bit used for?",
+    "option_a": "Setting a password",
+    "option_b": "Allowing a user to execute a file with the permissions of the file owner",
+    "option_c": "Hiding a file",
+    "option_d": "Running a file in the background",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 40,
+    "explanation": "SUID is often used on commands like 'passwd' so users can update root-protected files.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:21.571807"
+  },
+  {
+    "subject_name": "Linux",
+    "order_index": 16,
+    "level_number": 2,
+    "id": "49c7a16d-2f7a-4ff8-aad0-903e0d847475",
+    "level_id": "ea5e2c1b-032d-4b1b-971c-0f53be4a4a01",
+    "question_text": "Which command is used to sort the lines of a text file alphabetically?",
+    "option_a": "abc",
+    "option_b": "sort",
+    "option_c": "order",
+    "option_d": "organize",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 30,
+    "explanation": "'sort' command re-orders lines of text.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:58.590135"
+  },
+  {
+    "subject_name": "Linux",
+    "order_index": 16,
+    "level_number": 2,
+    "id": "4c61785f-6db2-4731-8b19-da5f9506f7a7",
+    "level_id": "ea5e2c1b-032d-4b1b-971c-0f53be4a4a01",
+    "question_text": "Which command provides a brief description of what a command does in one line?",
+    "option_a": "describe",
+    "option_b": "whatis",
+    "option_c": "intro",
+    "option_d": "help",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 25,
+    "explanation": "whatis searches the manual page descriptions for keywords.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:21.597744"
+  },
+  {
+    "subject_name": "Linux",
+    "order_index": 16,
+    "level_number": 2,
+    "id": "4deb8513-2b4a-4201-9f02-b3b521311d28",
+    "level_id": "ea5e2c1b-032d-4b1b-971c-0f53be4a4a01",
+    "question_text": "What does the pipe operator `|` do?",
+    "option_a": "It deletes two files at once",
+    "option_b": "It takes the output of the first command and passes it as input to the second command",
+    "option_c": "It creates a backup",
+    "option_d": "It hides the output from the screen",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 30,
+    "explanation": "Piping is a core Unix philosophy: building complex tools by chaining simple ones together.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:21.47295"
+  },
+  {
+    "subject_name": "Linux",
+    "order_index": 16,
+    "level_number": 2,
+    "id": "54dfc820-d8ca-4668-9804-e2ed58635b13",
+    "level_id": "ea5e2c1b-032d-4b1b-971c-0f53be4a4a01",
+    "question_text": "Which stream editor is commonly used for basic text substitution (find and replace) via the CLI?",
+    "option_a": "grep",
+    "option_b": "vim",
+    "option_c": "sed",
+    "option_d": "awk",
+    "correct_options": [
+      "C"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 40,
+    "explanation": "sed (stream editor) is used to perform basic transformations on an input stream.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:21.554276"
+  },
+  {
+    "subject_name": "Linux",
+    "order_index": 16,
+    "level_number": 2,
+    "id": "5d3b3533-a1d2-4384-a824-c370fff4ab20",
+    "level_id": "ea5e2c1b-032d-4b1b-971c-0f53be4a4a01",
+    "question_text": "Which file is executed when a bash shell starts for an interactive user?",
+    "option_a": ".bash_config",
+    "option_b": ".profile",
+    "option_c": ".bashrc",
+    "option_d": ".bash_history",
+    "correct_options": [
+      "C"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 25,
+    "explanation": ".bashrc contains shell configurations, aliases, and functions.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:21.544233"
+  },
+  {
+    "subject_name": "Linux",
+    "order_index": 16,
+    "level_number": 2,
+    "id": "66b5eb87-0c8e-482b-9324-006853896f11",
+    "level_id": "ea5e2c1b-032d-4b1b-971c-0f53be4a4a01",
+    "question_text": "Which command creates a symbolic link to a file?",
+    "option_a": "link file linkname",
+    "option_b": "ln file linkname",
+    "option_c": "ln -s file linkname",
+    "option_d": "cp -l file linkname",
+    "correct_options": [
+      "C"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 35,
+    "explanation": "The -s flag specifies a symbolic (soft) link.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:21.50013"
+  },
+  {
+    "subject_name": "Linux",
+    "order_index": 16,
+    "level_number": 2,
+    "id": "68c236d4-17eb-4886-ad27-4652391a82f7",
+    "level_id": "ea5e2c1b-032d-4b1b-971c-0f53be4a4a01",
+    "question_text": "Which command updates the database used by the 'locate' command?",
+    "option_a": "update",
+    "option_b": "dbupdate",
+    "option_c": "updatedb",
+    "option_d": "findupdate",
+    "correct_options": [
+      "C"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 30,
+    "explanation": "locate is fast because it uses a database, which needs periodically updated via updatedb.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:21.578228"
+  },
+  {
+    "subject_name": "Linux",
+    "order_index": 16,
+    "level_number": 2,
+    "id": "6cc68613-a9a2-49f8-b7d7-fae1f0d851b9",
+    "level_id": "ea5e2c1b-032d-4b1b-971c-0f53be4a4a01",
+    "question_text": "To find all directories (not files) named 'tmp' in root, use:",
+    "option_a": "find / -name tmp -type d",
+    "option_b": "find / -name tmp -file f",
+    "option_c": "locate tmp",
+    "option_d": "ls -d /tmp",
+    "correct_options": [
+      "A"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 30,
+    "explanation": "-type d filters results to only include directories.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:58.602792"
+  },
+  {
+    "subject_name": "Linux",
+    "order_index": 16,
+    "level_number": 2,
+    "id": "6f937c96-524d-4462-ab2f-8a844608e3a8",
+    "level_id": "ea5e2c1b-032d-4b1b-971c-0f53be4a4a01",
+    "question_text": "Which system service is responsible for running scheduled tasks?",
+    "option_a": "syslog",
+    "option_b": "cron",
+    "option_c": "init",
+    "option_d": "bash",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 40,
+    "explanation": "The 'cron' daemon executes commands at specified intervals defined in 'crontabs'.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:21.514143"
+  },
+  {
+    "subject_name": "Linux",
+    "order_index": 16,
+    "level_number": 2,
+    "id": "6fb96441-37d2-43f7-a6a2-167ef0190d32",
+    "level_id": "ea5e2c1b-032d-4b1b-971c-0f53be4a4a01",
+    "question_text": "Which command shows the hostname of the system?",
+    "option_a": "host",
+    "option_b": "hostname",
+    "option_c": "name",
+    "option_d": "domain",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 30,
+    "explanation": "hostname prints or sets the system's network name.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:58.586132"
+  },
+  {
+    "subject_name": "Linux",
+    "order_index": 16,
+    "level_number": 2,
+    "id": "700f9fab-0bd5-41f5-8076-05ac0144d1e6",
+    "level_id": "ea5e2c1b-032d-4b1b-971c-0f53be4a4a01",
+    "question_text": "How do you redirect only the error messages (stderr) of a command to a file?",
+    "option_a": "command > error.log",
+    "option_b": "command 2> error.log",
+    "option_c": "command E> error.log",
+    "option_d": "command | error.log",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "tricky",
+    "timer_seconds": 40,
+    "explanation": "In Linux, fd 1 is stdout and fd 2 is stderr. Using 2> targets the error stream specifically.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:21.485011"
+  },
+  {
+    "subject_name": "Linux",
+    "order_index": 16,
+    "level_number": 2,
+    "id": "730b1ab2-29b5-4cc7-8c22-b23122211d10",
+    "level_id": "ea5e2c1b-032d-4b1b-971c-0f53be4a4a01",
+    "question_text": "What does the command 'chown root:admins file.txt' do?",
+    "option_a": "Changes the file owner to admins and group to root",
+    "option_b": "Changes the file owner to root and group to admins",
+    "option_c": "Changes permissions for root",
+    "option_d": "Deletes the file",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 30,
+    "explanation": "The colon separates the user and the group in the chown command.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:21.496307"
+  },
+  {
+    "subject_name": "Linux",
+    "order_index": 16,
+    "level_number": 2,
+    "id": "756df5cf-e729-4859-9b81-9cf53a73c8e2",
+    "level_id": "ea5e2c1b-032d-4b1b-971c-0f53be4a4a01",
+    "question_text": "Which command displays the message buffer of the kernel (boot messages, hardware issues)?",
+    "option_a": "log",
+    "option_b": "dmesg",
+    "option_c": "syslog",
+    "option_d": "bootlog",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 35,
+    "explanation": "dmesg helps in diagnosing drivers and hardware detection issues.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:21.561229"
+  },
+  {
+    "subject_name": "Linux",
+    "order_index": 16,
+    "level_number": 2,
+    "id": "7d3dfc96-10eb-4f23-a4ac-35450e9f8c93",
+    "level_id": "ea5e2c1b-032d-4b1b-971c-0f53be4a4a01",
+    "question_text": "Which package manager is used on Red Hat based systems like Fedora or RHEL?",
+    "option_a": "apt",
+    "option_b": "yum (or dnf)",
+    "option_c": "brew",
+    "option_d": "pacman",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 30,
+    "explanation": "dnf is the modern successor to the yum package manager.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:21.574927"
+  },
+  {
+    "subject_name": "Linux",
+    "order_index": 16,
+    "level_number": 2,
+    "id": "7d819ac2-06ea-43a3-9c57-eaea1ec01067",
+    "level_id": "ea5e2c1b-032d-4b1b-971c-0f53be4a4a01",
+    "question_text": "Which command find files larger than 100MB in the home directory?",
+    "option_a": "find ~ -size +100M",
+    "option_b": "ls -lh ~",
+    "option_c": "grep 100MB ~",
+    "option_d": "locate 100M",
+    "correct_options": [
+      "A"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 40,
+    "explanation": "The find command allows filtering by various metadata like size or type.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:21.540685"
+  },
+  {
+    "subject_name": "Linux",
+    "order_index": 16,
+    "level_number": 2,
+    "id": "814cfc27-26be-4a41-bd3a-58d4aea9ac89",
+    "level_id": "ea5e2c1b-032d-4b1b-971c-0f53be4a4a01",
+    "question_text": "Which command is used to extract specific columns from a text file?",
+    "option_a": "grep",
+    "option_b": "sed",
+    "option_c": "cut",
+    "option_d": "tr",
+    "correct_options": [
+      "C"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 40,
+    "explanation": "The 'cut' command extracts sections from each line of a file.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:21.551201"
+  },
+  {
+    "subject_name": "Linux",
+    "order_index": 16,
+    "level_number": 2,
+    "id": "89a1b042-decf-45ff-8b02-f67c93c1c0ea",
+    "level_id": "ea5e2c1b-032d-4b1b-971c-0f53be4a4a01",
+    "question_text": "Which command is used to search for a specific text pattern inside files?",
+    "option_a": "search",
+    "option_b": "find",
+    "option_c": "grep",
+    "option_d": "awk",
+    "correct_options": [
+      "C"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 35,
+    "explanation": "grep (Global Regular Expression Print) searches through files for lines that match a given pattern.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:21.476959"
+  },
+  {
+    "subject_name": "Linux",
+    "order_index": 16,
+    "level_number": 2,
+    "id": "8b0f32a1-5a60-4991-891d-0924dd497eab",
+    "level_id": "ea5e2c1b-032d-4b1b-971c-0f53be4a4a01",
+    "question_text": "Which command is used to add a user to a group?",
+    "option_a": "useradd",
+    "option_b": "usermod",
+    "option_c": "groupadd",
+    "option_d": "groupmod",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 25,
+    "explanation": "usermod -aG groupname username is the standard way to modify user group memberships.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:21.568021"
+  },
+  {
+    "subject_name": "Linux",
+    "order_index": 16,
+    "level_number": 2,
+    "id": "91768cf4-4630-4c1c-bc52-8d79ca8e9c67",
+    "level_id": "ea5e2c1b-032d-4b1b-971c-0f53be4a4a01",
+    "question_text": "What is the numeric equivalent of 'r--r--r--'?",
+    "option_a": "777",
+    "option_b": "444",
+    "option_c": "Read All",
+    "option_d": "666",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 30,
+    "explanation": "r=4, w=2, x=1. 4+0+0 = 4.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:21.610669"
+  },
+  {
+    "subject_name": "Linux",
+    "order_index": 16,
+    "level_number": 2,
+    "id": "92310f7d-2b05-4c8f-ad6e-086fd2360470",
+    "level_id": "ea5e2c1b-032d-4b1b-971c-0f53be4a4a01",
+    "question_text": "Which file contains the list of local users and their basic info?",
+    "option_a": "/etc/users",
+    "option_b": "/home/passwd",
+    "option_c": "/etc/passwd",
+    "option_d": "/root/users",
+    "correct_options": [
+      "C"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 30,
+    "explanation": "/etc/passwd contains UID, GID, home directory, and default shell.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:21.510918"
+  },
+  {
+    "subject_name": "Linux",
+    "order_index": 16,
+    "level_number": 2,
+    "id": "92b37ef7-094b-439f-b0ec-bdf213760d32",
+    "level_id": "ea5e2c1b-032d-4b1b-971c-0f53be4a4a01",
+    "question_text": "How do you extract a .zip file in Linux?",
+    "option_a": "zip -e",
+    "option_b": "unzip",
+    "option_c": "tar -xvz",
+    "option_d": "gunzip",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 30,
+    "explanation": "The unzip utility is standard on most distributions.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:21.617462"
+  },
+  {
+    "subject_name": "Linux",
+    "order_index": 16,
+    "level_number": 2,
+    "id": "9a31b978-5af8-4980-8888-4e82b9fe916a",
+    "level_id": "ea5e2c1b-032d-4b1b-971c-0f53be4a4a01",
+    "question_text": "What is the signal number for 'SIGKILL', which forced-stops a process?",
+    "option_a": "1",
+    "option_b": "15",
+    "option_c": "9",
+    "option_d": "0",
+    "correct_options": [
+      "C"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 35,
+    "explanation": "kill -9 sends SIGKILL, which cannot be ignored or handled by the process.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:21.492734"
+  },
+  {
+    "subject_name": "Linux",
+    "order_index": 16,
+    "level_number": 2,
+    "id": "a6697210-e857-4178-a82c-2d1403f33d42",
+    "level_id": "ea5e2c1b-032d-4b1b-971c-0f53be4a4a01",
+    "question_text": "Which command shows active network connections and listening ports?",
+    "option_a": "ifconfig",
+    "option_b": "netstat",
+    "option_c": "ping",
+    "option_d": "traceroute",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 40,
+    "explanation": "netstat (or its replacement 'ss') is used for network troubleshooting.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:21.527373"
+  },
+  {
+    "subject_name": "Linux",
+    "order_index": 16,
+    "level_number": 2,
+    "id": "add5b8a1-d143-4c3f-9e54-b34d1835d425",
+    "level_id": "ea5e2c1b-032d-4b1b-971c-0f53be4a4a01",
+    "question_text": "In which directory are most system log files stored?",
+    "option_a": "/etc/logs",
+    "option_b": "/home/logs",
+    "option_c": "/var/log",
+    "option_d": "/root/log",
+    "correct_options": [
+      "C"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 30,
+    "explanation": "/var/log contains logs for the kernel, auth, web servers, and more.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:21.581802"
+  },
+  {
+    "subject_name": "Linux",
+    "order_index": 16,
+    "level_number": 2,
+    "id": "ae064c69-39af-4571-a4a5-feb50e7376a9",
+    "level_id": "ea5e2c1b-032d-4b1b-971c-0f53be4a4a01",
+    "question_text": "What does a '+' at the end of a permission string (e.g. -rwxrwxr--) indicate?",
+    "option_a": "An error",
+    "option_b": "An Access Control List (ACL) is attached to the file",
+    "option_c": "The file is a directory",
+    "option_d": "The file is extra large",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 30,
+    "explanation": "ACLs allow more granular permissions than the standard owner-group-other model.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:21.558014"
+  },
+  {
+    "subject_name": "Linux",
+    "order_index": 16,
+    "level_number": 2,
+    "id": "afd78d49-f7f1-40b6-a315-600cc6ee9767",
+    "level_id": "ea5e2c1b-032d-4b1b-971c-0f53be4a4a01",
+    "question_text": "Which command shows information about CPU architecture and kernel version?",
+    "option_a": "sysinfo",
+    "option_b": "uname -a",
+    "option_c": "kernel",
+    "option_d": "osinfo",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 30,
+    "explanation": "uname -a provides a full system summary.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:21.517393"
+  },
+  {
+    "subject_name": "Linux",
+    "order_index": 16,
+    "level_number": 2,
+    "id": "b86c5d24-3bae-4ec1-9cc7-4358b830d028",
+    "level_id": "ea5e2c1b-032d-4b1b-971c-0f53be4a4a01",
+    "question_text": "Which command shows the path taken by packets to a network host?",
+    "option_a": "ping",
+    "option_b": "route",
+    "option_c": "traceroute",
+    "option_d": "path",
+    "correct_options": [
+      "C"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 30,
+    "explanation": "traceroute lists all the intermediate routers between your computer and the destination.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:21.564518"
+  },
+  {
+    "subject_name": "Linux",
+    "order_index": 16,
+    "level_number": 2,
+    "id": "b8c32a4a-5137-4eae-8b61-bcf51bac2491",
+    "level_id": "ea5e2c1b-032d-4b1b-971c-0f53be4a4a01",
+    "question_text": "Which command is used to attach a storage device to a specific directory?",
+    "option_a": "attach",
+    "option_b": "mount",
+    "option_c": "link",
+    "option_d": "map",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 30,
+    "explanation": "Mounting makes the contents of a drive accessible at a point in the file tree.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:21.592605"
+  },
+  {
+    "subject_name": "Linux",
+    "order_index": 16,
+    "level_number": 2,
+    "id": "c01413ab-328a-4f9e-9d27-faf9f6756e47",
+    "level_id": "ea5e2c1b-032d-4b1b-971c-0f53be4a4a01",
+    "question_text": "How do you run a command in the background?",
+    "option_a": "&& at the end",
+    "option_b": "& at the end",
+    "option_c": "run-bg",
+    "option_d": "detach",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 30,
+    "explanation": "sleep 10 & runs the sleep process without blocking the terminal.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:21.606861"
+  },
+  {
+    "subject_name": "Linux",
+    "order_index": 16,
+    "level_number": 2,
+    "id": "c1132f0d-35e3-493b-96ea-89283b12680e",
+    "level_id": "ea5e2c1b-032d-4b1b-971c-0f53be4a4a01",
+    "question_text": "How do you set an environment variable named 'MY_VAR' that is accessible to sub-processes?",
+    "option_a": "MY_VAR=value",
+    "option_b": "set MY_VAR value",
+    "option_c": "export MY_VAR=value",
+    "option_d": "env MY_VAR=value",
+    "correct_options": [
+      "C"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 25,
+    "explanation": "'export' turns a shell variable into an environment variable.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:21.520548"
+  },
+  {
+    "subject_name": "Linux",
+    "order_index": 16,
+    "level_number": 2,
+    "id": "c722c3c6-51eb-4473-be9a-070bf769504c",
+    "level_id": "ea5e2c1b-032d-4b1b-971c-0f53be4a4a01",
+    "question_text": "What is the first process launched by the Linux kernel with PID 1?",
+    "option_a": "bash",
+    "option_b": "init (or systemd)",
+    "option_c": "kthreadd",
+    "option_d": "login",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "tricky",
+    "timer_seconds": 40,
+    "explanation": "PID 1 is the parent of all other non-kernel processes.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:21.589519"
+  },
+  {
+    "subject_name": "Linux",
+    "order_index": 16,
+    "level_number": 2,
+    "id": "ce621407-4675-4bef-9704-d1badef602ce",
+    "level_id": "ea5e2c1b-032d-4b1b-971c-0f53be4a4a01",
+    "question_text": "Which command is used to terminate a process by its PID?",
+    "option_a": "stop",
+    "option_b": "kill",
+    "option_c": "exit",
+    "option_d": "end",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 30,
+    "explanation": "The 'kill' command sends a signal (defaults to SIGTERM) to a process.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:21.488605"
+  },
+  {
+    "subject_name": "Linux",
+    "order_index": 16,
+    "level_number": 2,
+    "id": "d184d89a-a76d-4248-911b-8727d8db7636",
+    "level_id": "ea5e2c1b-032d-4b1b-971c-0f53be4a4a01",
+    "question_text": "Which of these are valid ways to search for a file named 'config.json' in the current directory?",
+    "option_a": "find . -name 'config.json'",
+    "option_b": "locate config.json",
+    "option_c": "grep config.json",
+    "option_d": "ls -R | grep config.json",
+    "correct_options": [
+      "A",
+      "B",
+      "D"
+    ],
+    "question_type": "multi_correct",
+    "timer_seconds": 35,
+    "explanation": "find and locate search for filenames. Grep searches inside file content. Chaining ls and grep is a manual way to find files.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:21.481089"
+  },
+  {
+    "subject_name": "Linux",
+    "order_index": 16,
+    "level_number": 2,
+    "id": "da3d28ed-e867-4858-9976-893ba1b183af",
+    "level_id": "ea5e2c1b-032d-4b1b-971c-0f53be4a4a01",
+    "question_text": "Which command brings a background process to the foreground?",
+    "option_a": "bg",
+    "option_b": "fg",
+    "option_c": "front",
+    "option_d": "call",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 30,
+    "explanation": "fg (foreground) restores a stopped or backgrounded task.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:58.553018"
+  },
+  {
+    "subject_name": "Linux",
+    "order_index": 16,
+    "level_number": 2,
+    "id": "ddb458e3-69e6-4159-92b8-791411122b12",
+    "level_id": "ea5e2c1b-032d-4b1b-971c-0f53be4a4a01",
+    "question_text": "Which command allows you to see the process hierarchy in a tree format?",
+    "option_a": "ps -tree",
+    "option_b": "pstree",
+    "option_c": "top",
+    "option_d": "tree",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 30,
+    "explanation": "pstree shows parents and children processes visually.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:21.524091"
+  },
+  {
+    "subject_name": "Linux",
+    "order_index": 16,
+    "level_number": 2,
+    "id": "e3319784-9c99-45ad-aae3-46debc19ee90",
+    "level_id": "ea5e2c1b-032d-4b1b-971c-0f53be4a4a01",
+    "question_text": "What is the numeric equivalent of 'rwx------'?",
+    "option_a": "777",
+    "option_b": "700",
+    "option_c": "Full owner",
+    "option_d": "100",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 30,
+    "explanation": "4+2+1=7 for owner, 0 for group/others.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:21.614138"
+  },
+  {
+    "subject_name": "Linux",
+    "order_index": 16,
+    "level_number": 2,
+    "id": "e7ffd8a4-0c7c-430c-b00a-309ad0456930",
+    "level_id": "ea5e2c1b-032d-4b1b-971c-0f53be4a4a01",
+    "question_text": "To repeat the very last command typed, you can use:",
+    "option_a": "!!",
+    "option_b": "!last",
+    "option_c": "..",
+    "option_d": "rep",
+    "correct_options": [
+      "A"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 20,
+    "explanation": "!! is an 'event designator' that translates to the previous command line.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:21.602744"
+  },
+  {
+    "subject_name": "Linux",
+    "order_index": 16,
+    "level_number": 2,
+    "id": "f39c4a23-917f-4029-87dd-1c2857400213",
+    "level_id": "ea5e2c1b-032d-4b1b-971c-0f53be4a4a01",
+    "question_text": "Which command is used to format a partition with the ext4 filesystem?",
+    "option_a": "fdisk",
+    "option_b": "mkfs.ext4",
+    "option_c": "format",
+    "option_d": "mount",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 30,
+    "explanation": "mkfs (make filesystem) creates common Linux partition formats.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:21.537471"
+  },
+  {
+    "subject_name": "Linux",
+    "order_index": 16,
+    "level_number": 2,
+    "id": "f9cba7f8-2b0e-4d96-bd23-f90f596e219e",
+    "level_id": "ea5e2c1b-032d-4b1b-971c-0f53be4a4a01",
+    "question_text": "Which command displays the lines of a file in reverse order?",
+    "option_a": "rev",
+    "option_b": "tac",
+    "option_c": "cat -r",
+    "option_d": "back",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 30,
+    "explanation": "tac is 'cat' spelled backwards and prints lines from last to first.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:58.594337"
+  },
+  {
+    "subject_name": "Linux",
+    "order_index": 16,
+    "level_number": 2,
+    "id": "fc790270-09bf-44de-8ed9-d66819217215",
+    "level_id": "ea5e2c1b-032d-4b1b-971c-0f53be4a4a01",
+    "question_text": "How do you create a shortcut 'll' that runs 'ls -l'?",
+    "option_a": "alias ll='ls -l'",
+    "option_b": "shortcut ll='ls -l'",
+    "option_c": "map ll='ls -l'",
+    "option_d": "ll := 'ls -l'",
+    "correct_options": [
+      "A"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 25,
+    "explanation": "'alias' creates temporary command shortcuts in the current shell session.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:21.534133"
+  }
+]

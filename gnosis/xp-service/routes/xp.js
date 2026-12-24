@@ -3,52 +3,14 @@ const crypto = require('crypto');
 const router = express.Router();
 const pool = require('../db/index');
 
-function verifyGatewaySecret(req) {
-  const secret = process.env.INTERNAL_GATEWAY_SECRET;
-  const provided = req.headers['x-gateway-secret'];
-  if (!secret || !provided) return false;
-  try {
-    return crypto.timingSafeEqual(Buffer.from(secret), Buffer.from(provided));
-  } catch {
-    return false;
-  }
-}
-
 module.exports = (redisClient) => {
-  // POST /xp/award
-  router.post('/award', async (req, res) => {
-    if (!verifyGatewaySecret(req)) {
-      return res.status(401).json({ error: 'Unauthorized' });
-    }
-
-    const { userId, username, amount, source, scope, roomId } = req.body;
-
-    try {
-      await pool.query(
-        `INSERT INTO xp_ledger (user_id, username, amount, source, scope, room_id)
-         VALUES ($1, $2, $3, $4, $5, $6)`,
-        [userId, username, amount, source, scope, roomId]
-      );
-
-      await pool.query(
-        `UPDATE users SET total_xp = COALESCE(total_xp, 0) + $1 WHERE id = $2`,
-        [amount, userId]
-      );
-
-      if (scope === 'global') {
-        const member = `${userId}:${username}`;
-        await redisClient.zIncrBy('gnosis:leaderboard:global', amount, member);
-      }
-
-      res.status(201).json({ message: 'XP awarded', amount });
-    } catch (err) {
-      console.error(err);
-      res.status(500).json({ error: 'Internal server error' });
-    }
+  router.get('/leaderboard/weekly',async(req,res)=>{
+    const rows=await require('../cron/weeklyReset').ranking();
+    res.json({leaderboard:rows.slice(0,20).map((r,i)=>({...r,rank:i+1}))});
   });
+  // No HTTP caller may mint credit. Only the transaction owners write awards.
+  router.post('/award', (req,res)=>res.sendStatus(403));
 
-  // GET /xp/leaderboard/global
-  // Query from users.total_xp directly (authoritative source, not Redis)
   router.get('/leaderboard/global', async (req, res) => {
     try {
       const { currentUserId } = req.query;
@@ -58,7 +20,7 @@ module.exports = (redisClient) => {
         `SELECT id as user_id, username, total_xp
          FROM users
          WHERE total_xp > 0
-         ORDER BY total_xp DESC
+         ORDER BY total_xp DESC,id
          LIMIT 20`
       );
 
@@ -75,7 +37,7 @@ module.exports = (redisClient) => {
         // Get current user's rank
         const rankResult = await pool.query(
           `SELECT COUNT(*) + 1 as rank FROM users 
-           WHERE total_xp > (SELECT total_xp FROM users WHERE id = $1)`,
+           WHERE total_xp > (SELECT total_xp FROM users WHERE id = $1) OR (total_xp=(SELECT total_xp FROM users WHERE id=$1) AND id<$1)`,
           [currentUserId]
         );
         if (rankResult.rows.length > 0) {
@@ -93,26 +55,11 @@ module.exports = (redisClient) => {
   // GET /xp/leaderboard/friends
   router.get('/leaderboard/friends', async (req, res) => {
     try {
-      const { userId, friendIds } = req.query;
-      
-      if (!userId || !friendIds) {
-        return res.status(400).json({ error: 'userId and friendIds query params required' });
-      }
-
-      const allIds = friendIds.split(',').map(id => id.trim());
-      if (!allIds.includes(userId)) {
-        allIds.push(userId);
-      }
-
-      // Query from users table directly (authoritative source)
-      const result = await pool.query(
-        `SELECT id as user_id, username, total_xp
-         FROM users
-         WHERE id = ANY($1::uuid[])
-         ORDER BY total_xp DESC`,
-        [allIds]
-      );
-
+      const userId=require('../../common/atomic').principal(req);
+      const result=await pool.query(`SELECT id AS user_id,username,total_xp FROM users
+        WHERE id=$1 OR id IN (SELECT CASE WHEN requester_id=$1 THEN receiver_id ELSE requester_id END
+        FROM friendships WHERE (requester_id=$1 OR receiver_id=$1) AND status='accepted')
+        ORDER BY total_xp DESC,id`,[userId]);
       const ranked = result.rows.map((row, index) => ({
         rank: index + 1,
         userId: row.user_id,
@@ -134,7 +81,7 @@ module.exports = (redisClient) => {
       const result = await pool.query(
         `SELECT COALESCE(SUM(amount), 0) as total
          FROM xp_ledger
-         WHERE user_id = $1 AND scope = 'global'`,
+         WHERE user_id = $1`,
         [userId]
       );
       

@@ -1,0 +1,1002 @@
+[
+  {
+    "subject_name": "Computer Networks (DCN)",
+    "order_index": 8,
+    "level_number": 1,
+    "id": "00d9ac5d-c06e-4b09-8956-b4706aa437c6",
+    "level_id": "fff9560e-7443-4bb1-9c58-6dfbf9d3d554",
+    "question_text": "Which OSI layer is responsible for routing and logical addressing?",
+    "option_a": "Data Link Layer",
+    "option_b": "Network Layer",
+    "option_c": "Transport Layer",
+    "option_d": "Physical Layer",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "easy",
+    "timer_seconds": 20,
+    "explanation": "The Network Layer (Layer 3) handles IP addressing and routing packets between different networks.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:51.238357"
+  },
+  {
+    "subject_name": "Computer Networks (DCN)",
+    "order_index": 8,
+    "level_number": 1,
+    "id": "05af589e-320d-403d-a457-dd574bf82976",
+    "level_id": "fff9560e-7443-4bb1-9c58-6dfbf9d3d554",
+    "question_text": "In which network topology are all nodes connected to a central hub?",
+    "option_a": "Bus",
+    "option_b": "Star",
+    "option_c": "Mesh",
+    "option_d": "Ring",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "easy",
+    "timer_seconds": 20,
+    "explanation": "In a Star topology, all devices are connected to a central switch or hub.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:51.296648"
+  },
+  {
+    "subject_name": "Computer Networks (DCN)",
+    "order_index": 8,
+    "level_number": 1,
+    "id": "0b602b71-ac47-4730-9b71-9431d310c8c6",
+    "level_id": "fff9560e-7443-4bb1-9c58-6dfbf9d3d554",
+    "question_text": "Which layer handles encryption, compression, and translation of data?",
+    "option_a": "Application Layer",
+    "option_b": "Presentation Layer",
+    "option_c": "Session Layer",
+    "option_d": "Data Link Layer",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 25,
+    "explanation": "The Presentation Layer (Layer 6) transforms data into the format that the application layer can accept.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:51.289889"
+  },
+  {
+    "subject_name": "Computer Networks (DCN)",
+    "order_index": 8,
+    "level_number": 1,
+    "id": "0d29c369-c376-47bd-b13d-aacfc343c29c",
+    "level_id": "fff9560e-7443-4bb1-9c58-6dfbf9d3d554",
+    "question_text": "Which network device operates at the Physical layer and simply repeats signals to all outgoing ports?",
+    "option_a": "Router",
+    "option_b": "Switch",
+    "option_c": "Hub",
+    "option_d": "Modem",
+    "correct_options": [
+      "C"
+    ],
+    "question_type": "easy",
+    "timer_seconds": 20,
+    "explanation": "A hub creates a single collision domain and is generally considered obsolete.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:51.403678"
+  },
+  {
+    "subject_name": "Computer Networks (DCN)",
+    "order_index": 8,
+    "level_number": 1,
+    "id": "0f6bb567-a5f3-4092-a6b1-1736e3e50ada",
+    "level_id": "fff9560e-7443-4bb1-9c58-6dfbf9d3d554",
+    "question_text": "What is the maximum efficiency of 'Pure ALOHA'?",
+    "option_a": "18.4%",
+    "option_b": "36.8%",
+    "option_c": "50%",
+    "option_d": "100%",
+    "correct_options": [
+      "A"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 40,
+    "explanation": "Pure ALOHA has a peak throughput of approximately 18.4% due to collisions.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:51.391759"
+  },
+  {
+    "subject_name": "Computer Networks (DCN)",
+    "order_index": 8,
+    "level_number": 1,
+    "id": "10d04038-3585-453a-b9e3-7c7144df13f8",
+    "level_id": "fff9560e-7443-4bb1-9c58-6dfbf9d3d554",
+    "question_text": "What is 'Encapsulation' in networking?",
+    "option_a": "Breaking data into tiny pieces",
+    "option_b": "The process of adding headers (and sometimes trailers) to data as it moves down the OSI layers",
+    "option_c": "Encrypting a file",
+    "option_d": "Deleting used packets",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 25,
+    "explanation": "Each layer adds its own control information to the data passed from the layer above.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:51.347888"
+  },
+  {
+    "subject_name": "Computer Networks (DCN)",
+    "order_index": 8,
+    "level_number": 1,
+    "id": "1349ce0a-d701-4c2e-90f6-3ab703b79160",
+    "level_id": "fff9560e-7443-4bb1-9c58-6dfbf9d3d554",
+    "question_text": "What is the function of the DHCP protocol?",
+    "option_a": "To provide domain names",
+    "option_b": "To automatically assign dynamic IP addresses to devices on a network",
+    "option_c": "To host web pages",
+    "option_d": "To manage emails",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "easy",
+    "timer_seconds": 20,
+    "explanation": "Dynamic Host Configuration Protocol (DHCP) automates the IP assignment process.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:51.316105"
+  },
+  {
+    "subject_name": "Computer Networks (DCN)",
+    "order_index": 8,
+    "level_number": 1,
+    "id": "13c18116-95a0-4e5a-9fe7-60883b879ddb",
+    "level_id": "fff9560e-7443-4bb1-9c58-6dfbf9d3d554",
+    "question_text": "What is a CRC used for in networking?",
+    "option_a": "Routing packets",
+    "option_b": "Detecting errors in data transmission",
+    "option_c": "Encrypting data",
+    "option_d": "Compresing files",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 30,
+    "explanation": "CRC (Cyclic Redundancy Check) is an error-detecting code used to verify the integrity of data.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:51.306222"
+  },
+  {
+    "subject_name": "Computer Networks (DCN)",
+    "order_index": 8,
+    "level_number": 1,
+    "id": "1652d9cf-fb62-4bd1-b35d-6880a6f067da",
+    "level_id": "fff9560e-7443-4bb1-9c58-6dfbf9d3d554",
+    "question_text": "What is the primary difference between the OSI model and the TCP/IP model regarding layers?",
+    "option_a": "OSI has 4 layers, TCP/IP has 7",
+    "option_b": "OSI has 7 layers, TCP/IP has 4 (or 5 standard)",
+    "option_c": "OSI is practical, TCP/IP is theoretical",
+    "option_d": "There is no difference in the number of layers",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 25,
+    "explanation": "The OSI model is a 7-layer theoretical framework, while the practical TCP/IP model is generally interpreted as 4 or 5 layers.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:51.243025"
+  },
+  {
+    "subject_name": "Computer Networks (DCN)",
+    "order_index": 8,
+    "level_number": 1,
+    "id": "166b93ca-7f85-42a4-bc1c-0f98eaad9d8b",
+    "level_id": "fff9560e-7443-4bb1-9c58-6dfbf9d3d554",
+    "question_text": "What happens if a 'Checksum' fails at the receiving end?",
+    "option_a": "The data is automatically fixed",
+    "option_b": "The packet/frame is discarded",
+    "option_c": "The system ignores the error",
+    "option_d": "The user is notified immediately",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 30,
+    "explanation": "Network protocols discard corrupted packets to maintain data integrity.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:51.351356"
+  },
+  {
+    "subject_name": "Computer Networks (DCN)",
+    "order_index": 8,
+    "level_number": 1,
+    "id": "1846d0e4-bcf8-4b5a-ac01-43fa9aa015c3",
+    "level_id": "fff9560e-7443-4bb1-9c58-6dfbf9d3d554",
+    "question_text": "Which port number is assigned to SSH?",
+    "option_a": "20",
+    "option_b": "22",
+    "option_c": "25",
+    "option_d": "53",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "easy",
+    "timer_seconds": 15,
+    "explanation": "Secure Shell (SSH) uses port 22 by default.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:51.362188"
+  },
+  {
+    "subject_name": "Computer Networks (DCN)",
+    "order_index": 8,
+    "level_number": 1,
+    "id": "1fb32460-c6cb-4ae8-9458-c955bb049c44",
+    "level_id": "fff9560e-7443-4bb1-9c58-6dfbf9d3d554",
+    "question_text": "What is the 'Loopback' address for IPv4?",
+    "option_a": "0.0.0.0",
+    "option_b": "127.0.0.1",
+    "option_c": "192.168.1.1",
+    "option_d": "10.0.0.1",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 25,
+    "explanation": "127.0.0.1 refers to the local machine (localhost).",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:51.365548"
+  },
+  {
+    "subject_name": "Computer Networks (DCN)",
+    "order_index": 8,
+    "level_number": 1,
+    "id": "2c3dace6-dbc9-4a77-aa4e-4aca8b5cc2b3",
+    "level_id": "fff9560e-7443-4bb1-9c58-6dfbf9d3d554",
+    "question_text": "Calculate the number of usable hosts in a /27 subnet.",
+    "option_a": "32",
+    "option_b": "30",
+    "option_c": "14",
+    "option_d": "62",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 35,
+    "explanation": "A /27 subnet has 32 addresses total. 30 are usable (32 - 2 for Network and Broadcast).",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:51.252772"
+  },
+  {
+    "subject_name": "Computer Networks (DCN)",
+    "order_index": 8,
+    "level_number": 1,
+    "id": "2f4d8021-b59a-4d66-b37a-f530df1f7d59",
+    "level_id": "fff9560e-7443-4bb1-9c58-6dfbf9d3d554",
+    "question_text": "What is the size of an IPv6 address?",
+    "option_a": "32 bits",
+    "option_b": "64 bits",
+    "option_c": "128 bits",
+    "option_d": "256 bits",
+    "correct_options": [
+      "C"
+    ],
+    "question_type": "easy",
+    "timer_seconds": 20,
+    "explanation": "IPv6 uses 128-bit addresses to provide a much larger address space than IPv4.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:51.269222"
+  },
+  {
+    "subject_name": "Computer Networks (DCN)",
+    "order_index": 8,
+    "level_number": 1,
+    "id": "35232462-a92d-42f4-a37f-807ee21ca8d7",
+    "level_id": "fff9560e-7443-4bb1-9c58-6dfbf9d3d554",
+    "question_text": "What is the primary function of the 'LLC' sublayer in the Data Link Layer?",
+    "option_a": "Handling MAC addresses",
+    "option_b": "Providing flow control and multiplexing protocols across the link",
+    "option_c": "Physical signal timing",
+    "option_d": "Routing data",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 35,
+    "explanation": "The Logical Link Control (LLC) sublayer interacts with the Network layer.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:51.337686"
+  },
+  {
+    "subject_name": "Computer Networks (DCN)",
+    "order_index": 8,
+    "level_number": 1,
+    "id": "38cd7aab-c278-4b67-aec7-c664a7ea3a76",
+    "level_id": "fff9560e-7443-4bb1-9c58-6dfbf9d3d554",
+    "question_text": "At which layer do 'Frames' exist?",
+    "option_a": "Physical Layer",
+    "option_b": "Data Link Layer",
+    "option_c": "Network Layer",
+    "option_d": "Transport Layer",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "easy",
+    "timer_seconds": 20,
+    "explanation": "The Data Link Layer (Layer 2) organizes bits into frames.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:51.322928"
+  },
+  {
+    "subject_name": "Computer Networks (DCN)",
+    "order_index": 8,
+    "level_number": 1,
+    "id": "3eb043d7-64fa-4738-81b0-98fe6fb0e661",
+    "level_id": "fff9560e-7443-4bb1-9c58-6dfbf9d3d554",
+    "question_text": "What is the length of a MAC address?",
+    "option_a": "32 bits",
+    "option_b": "48 bits",
+    "option_c": "64 bits",
+    "option_d": "128 bits",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 25,
+    "explanation": "A MAC address is a 48-bit (6-byte) unique identifier assigned to a network interface controller.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:51.286785"
+  },
+  {
+    "subject_name": "Computer Networks (DCN)",
+    "order_index": 8,
+    "level_number": 1,
+    "id": "436f23c5-b638-4890-af16-9cf3e6c81961",
+    "level_id": "fff9560e-7443-4bb1-9c58-6dfbf9d3d554",
+    "question_text": "What does CSMA/CD stand for?",
+    "option_a": "Carrier Sense Multiple Access with Collision Detection",
+    "option_b": "Controlled Signal Multiple Access with Collision Detection",
+    "option_c": "Common Server Media Access with Coding Detection",
+    "option_d": "Carrier Source Mobile Access",
+    "correct_options": [
+      "A"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 35,
+    "explanation": "CSMA/CD is used in wired Ethernet to manage how nodes share the communication medium.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:51.355096"
+  },
+  {
+    "subject_name": "Computer Networks (DCN)",
+    "order_index": 8,
+    "level_number": 1,
+    "id": "5610df1b-77a9-4fb6-a4ac-5cac724ef1fa",
+    "level_id": "fff9560e-7443-4bb1-9c58-6dfbf9d3d554",
+    "question_text": "Which address is used to identify a specific process running on a host computer?",
+    "option_a": "IP Address",
+    "option_b": "MAC Address",
+    "option_c": "Port Number",
+    "option_d": "URL",
+    "correct_options": [
+      "C"
+    ],
+    "question_type": "easy",
+    "timer_seconds": 20,
+    "explanation": "Port numbers identify specific services or applications on a device.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:51.408206"
+  },
+  {
+    "subject_name": "Computer Networks (DCN)",
+    "order_index": 8,
+    "level_number": 1,
+    "id": "56e27a04-cdb4-4364-be89-9b3c64e5182d",
+    "level_id": "fff9560e-7443-4bb1-9c58-6dfbf9d3d554",
+    "question_text": "Which IP address class is intended for small networks with few hosts?",
+    "option_a": "Class A",
+    "option_b": "Class B",
+    "option_c": "Class C",
+    "option_d": "Class D",
+    "correct_options": [
+      "C"
+    ],
+    "question_type": "easy",
+    "timer_seconds": 20,
+    "explanation": "Class C uses a /24 default mask, supporting up to 254 hosts per network.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:51.309679"
+  },
+  {
+    "subject_name": "Computer Networks (DCN)",
+    "order_index": 8,
+    "level_number": 1,
+    "id": "5f0e931e-634b-4698-a58b-32da889f4494",
+    "level_id": "fff9560e-7443-4bb1-9c58-6dfbf9d3d554",
+    "question_text": "A 'Router' operates at which layer of the OSI model?",
+    "option_a": "Layer 1",
+    "option_b": "Layer 2",
+    "option_c": "Layer 3",
+    "option_d": "Layer 4",
+    "correct_options": [
+      "C"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 25,
+    "explanation": "Routers use IP addresses (Layer 3) to forward packets between different networks.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:51.368798"
+  },
+  {
+    "subject_name": "Computer Networks (DCN)",
+    "order_index": 8,
+    "level_number": 1,
+    "id": "66266f38-fd91-4257-b1fc-3483a17f82ed",
+    "level_id": "fff9560e-7443-4bb1-9c58-6dfbf9d3d554",
+    "question_text": "What is ICMP used for?",
+    "option_a": "File transfer",
+    "option_b": "Network error reporting and diagnostic (e.g., Ping)",
+    "option_c": "Email delivery",
+    "option_d": "IP to MAC resolution",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "easy",
+    "timer_seconds": 20,
+    "explanation": "ICMP (Internet Control Message Protocol) is used by network devices to send error messages and operational information.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:51.344391"
+  },
+  {
+    "subject_name": "Computer Networks (DCN)",
+    "order_index": 8,
+    "level_number": 1,
+    "id": "667c0918-20fc-4e07-8ef2-a849a4b6bf17",
+    "level_id": "fff9560e-7443-4bb1-9c58-6dfbf9d3d554",
+    "question_text": "What is the range of Class A IP addresses?",
+    "option_a": "1.0.0.0 to 126.255.255.255",
+    "option_b": "128.0.0.0 to 191.255.255.255",
+    "option_c": "192.0.0.0 to 223.255.255.255",
+    "option_d": "224.0.0.0 to 239.255.255.255",
+    "correct_options": [
+      "A"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 25,
+    "explanation": "Class A addresses have a leading bit of 0, ranging from 1 to 126 (127 is reserved for loopback).",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:51.312965"
+  },
+  {
+    "subject_name": "Computer Networks (DCN)",
+    "order_index": 8,
+    "level_number": 1,
+    "id": "69dfb7ec-03ed-4485-bc39-27d773c5100a",
+    "level_id": "fff9560e-7443-4bb1-9c58-6dfbf9d3d554",
+    "question_text": "What is 'Packet Fragmentation'?",
+    "option_a": "Breaking data into smaller pieces so it can pass through a link with a smaller MTU",
+    "option_b": "Deleting corrupted packets",
+    "option_c": "Duplicating packets for safety",
+    "option_d": "Encrypting individual bits",
+    "correct_options": [
+      "A"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 25,
+    "explanation": "If a packet is larger than the Maximum Transmission Unit (MTU), it must be fragmented.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:51.383983"
+  },
+  {
+    "subject_name": "Computer Networks (DCN)",
+    "order_index": 8,
+    "level_number": 1,
+    "id": "76c0ef14-733c-461d-b4f7-f08fe4d3958c",
+    "level_id": "fff9560e-7443-4bb1-9c58-6dfbf9d3d554",
+    "question_text": "What is the main difference between a Hub and a Switch?",
+    "option_a": "Hubs are faster than Switches",
+    "option_b": "A Switch is intelligent and sends data to a specific destination port; a Hub broadcasts to everyone",
+    "option_c": "Hubs use IP addresses; Switches use MAC addresses",
+    "option_d": "Switches are Physical layer devices",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 25,
+    "explanation": "Switches work at Layer 2 and use MAC addresses to forward data selectively, reducing collisions.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:51.300033"
+  },
+  {
+    "subject_name": "Computer Networks (DCN)",
+    "order_index": 8,
+    "level_number": 1,
+    "id": "77074e25-e2d6-42a5-b2b1-ef6cee9dd742",
+    "level_id": "fff9560e-7443-4bb1-9c58-6dfbf9d3d554",
+    "question_text": "What is the primary used of FTP?",
+    "option_a": "Loading web pages",
+    "option_b": "Transferring files between a client and server",
+    "option_c": "Syncing time",
+    "option_d": "Streaming video",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "easy",
+    "timer_seconds": 20,
+    "explanation": "File Transfer Protocol (FTP) is designed for transferring files over a network.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:51.41664"
+  },
+  {
+    "subject_name": "Computer Networks (DCN)",
+    "order_index": 8,
+    "level_number": 1,
+    "id": "774e27d3-832f-4038-9812-8eccd1efc9b2",
+    "level_id": "fff9560e-7443-4bb1-9c58-6dfbf9d3d554",
+    "question_text": "What does a 'Modem' actually do?",
+    "option_a": "Stores files",
+    "option_b": "Modulates/Demodulates signals between digital and analog formats",
+    "option_c": "Routes IP packets",
+    "option_d": "Repeats electrical signals",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "tricky",
+    "timer_seconds": 35,
+    "explanation": "A modem allows digital devices to communicate over analog lines (like phone or cable).",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:51.431748"
+  },
+  {
+    "subject_name": "Computer Networks (DCN)",
+    "order_index": 8,
+    "level_number": 1,
+    "id": "78054817-1a9f-46e4-8eb5-ac7a581d0e58",
+    "level_id": "fff9560e-7443-4bb1-9c58-6dfbf9d3d554",
+    "question_text": "What does ARP stand for?",
+    "option_a": "Address Resolution Protocol",
+    "option_b": "Advanced Routing Protocol",
+    "option_c": "Access Remote Port",
+    "option_d": "Application Relay Port",
+    "correct_options": [
+      "A"
+    ],
+    "question_type": "easy",
+    "timer_seconds": 15,
+    "explanation": "ARP is used to map an IP address to a physical MAC address on a local area network.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:51.293056"
+  },
+  {
+    "subject_name": "Computer Networks (DCN)",
+    "order_index": 8,
+    "level_number": 1,
+    "id": "80ff6311-8d4e-48fc-91a3-3a6b4dd36d71",
+    "level_id": "fff9560e-7443-4bb1-9c58-6dfbf9d3d554",
+    "question_text": "Which of these is a 'Connectionless' protocol?",
+    "option_a": "TCP",
+    "option_b": "UDP",
+    "option_c": "HTTP",
+    "option_d": "FTP",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 25,
+    "explanation": "UDP (User Datagram Protocol) does not perform a handshake or maintain a connection state.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:51.32748"
+  },
+  {
+    "subject_name": "Computer Networks (DCN)",
+    "order_index": 8,
+    "level_number": 1,
+    "id": "87ece251-95b5-4b02-85d8-507bd032fd4b",
+    "level_id": "fff9560e-7443-4bb1-9c58-6dfbf9d3d554",
+    "question_text": "Which layer is responsible for end-to-end communication, flow control, and error recovery?",
+    "option_a": "Network Layer",
+    "option_b": "Transport Layer",
+    "option_c": "Session Layer",
+    "option_d": "Data Link Layer",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 25,
+    "explanation": "The Transport Layer (Layer 4) ensures reliable data transfer between the source and destination hosts.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:51.274899"
+  },
+  {
+    "subject_name": "Computer Networks (DCN)",
+    "order_index": 8,
+    "level_number": 1,
+    "id": "8fd53889-2c4b-459e-9938-f9d315bf87bf",
+    "level_id": "fff9560e-7443-4bb1-9c58-6dfbf9d3d554",
+    "question_text": "Which protocol uses a 'Three-way Handshake' to establish a connection?",
+    "option_a": "UDP",
+    "option_b": "TCP",
+    "option_c": "IP",
+    "option_d": "ICMP",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 30,
+    "explanation": "TCP establishes a connection using SYN, SYN-ACK, and ACK messages.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:51.331264"
+  },
+  {
+    "subject_name": "Computer Networks (DCN)",
+    "order_index": 8,
+    "level_number": 1,
+    "id": "932b6c29-321d-4052-ba72-c1ca78305edb",
+    "level_id": "fff9560e-7443-4bb1-9c58-6dfbf9d3d554",
+    "question_text": "What is 'Hamming Code' commonly used for?",
+    "option_a": "Encryption",
+    "option_b": "Error detection and correction (ECC)",
+    "option_c": "Routing",
+    "option_d": "Compression",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 45,
+    "explanation": "Hamming code can detect up to two-bit errors and correct one-bit errors.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:51.424014"
+  },
+  {
+    "subject_name": "Computer Networks (DCN)",
+    "order_index": 8,
+    "level_number": 1,
+    "id": "94121def-9f25-49f5-a449-3ff19d648a30",
+    "level_id": "fff9560e-7443-4bb1-9c58-6dfbf9d3d554",
+    "question_text": "Which device connects two different networks using different protocols or architectures?",
+    "option_a": "Hub",
+    "option_b": "Switch",
+    "option_c": "Gateway",
+    "option_d": "Repeater",
+    "correct_options": [
+      "C"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 25,
+    "explanation": "A gateway acts as a node connecting two networks that use different protocols.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:51.319615"
+  },
+  {
+    "subject_name": "Computer Networks (DCN)",
+    "order_index": 8,
+    "level_number": 1,
+    "id": "94d3eac6-379f-49d2-9653-a6c811f9c513",
+    "level_id": "fff9560e-7443-4bb1-9c58-6dfbf9d3d554",
+    "question_text": "Which topology requires a 'Multipoint' connection?",
+    "option_a": "Mesh",
+    "option_b": "Star",
+    "option_c": "Bus",
+    "option_d": "Ring",
+    "correct_options": [
+      "C"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 25,
+    "explanation": "In a Bus topology, one long cable acts as a backbone to link all the devices in a network.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:51.399947"
+  },
+  {
+    "subject_name": "Computer Networks (DCN)",
+    "order_index": 8,
+    "level_number": 1,
+    "id": "979fce8d-5875-4072-828a-f2d54f3d81fb",
+    "level_id": "fff9560e-7443-4bb1-9c58-6dfbf9d3d554",
+    "question_text": "What is the maximum segment length for a standard 100BASE-T Ethernet cable?",
+    "option_a": "10 meters",
+    "option_b": "100 meters",
+    "option_c": "500 meters",
+    "option_d": "1000 meters",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 25,
+    "explanation": "Standard twisted-pair Ethernet cables are limited to 100 meters per segment.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:51.387699"
+  },
+  {
+    "subject_name": "Computer Networks (DCN)",
+    "order_index": 8,
+    "level_number": 1,
+    "id": "ac7ce8b3-5728-4536-8a2a-43b142a921c4",
+    "level_id": "fff9560e-7443-4bb1-9c58-6dfbf9d3d554",
+    "question_text": "What is the primary used of SMTP?",
+    "option_a": "File transfer",
+    "option_b": "Sending Emails",
+    "option_c": "Managing databases",
+    "option_d": "Network time sync",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "easy",
+    "timer_seconds": 20,
+    "explanation": "Simple Mail Transfer Protocol (SMTP) is used to send email messages.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:51.372931"
+  },
+  {
+    "subject_name": "Computer Networks (DCN)",
+    "order_index": 8,
+    "level_number": 1,
+    "id": "ace9aac9-2524-4044-a041-72085a68a591",
+    "level_id": "fff9560e-7443-4bb1-9c58-6dfbf9d3d554",
+    "question_text": "Which protocol is used to translate a domain name into an IP address?",
+    "option_a": "HTTP",
+    "option_b": "FTP",
+    "option_c": "DNS",
+    "option_d": "ARP",
+    "correct_options": [
+      "C"
+    ],
+    "question_type": "easy",
+    "timer_seconds": 20,
+    "explanation": "DNS (Domain Name System) is the phonebook of the internet.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:51.279012"
+  },
+  {
+    "subject_name": "Computer Networks (DCN)",
+    "order_index": 8,
+    "level_number": 1,
+    "id": "afdbc4b6-8de7-4aff-a4dd-0a5373388577",
+    "level_id": "fff9560e-7443-4bb1-9c58-6dfbf9d3d554",
+    "question_text": "What is the maximum efficiency of 'Slotted ALOHA'?",
+    "option_a": "18.4%",
+    "option_b": "36.8%",
+    "option_c": "73.6%",
+    "option_d": "100%",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 40,
+    "explanation": "Slotted ALOHA doubles the efficiency of Pure ALOHA by synchronizing transmissions.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:51.396031"
+  },
+  {
+    "subject_name": "Computer Networks (DCN)",
+    "order_index": 8,
+    "level_number": 1,
+    "id": "b4156285-79ad-427c-a160-a29438b72a09",
+    "level_id": "fff9560e-7443-4bb1-9c58-6dfbf9d3d554",
+    "question_text": "What type of connector is most commonly used for UTP Ethernet cables?",
+    "option_a": "RJ-11",
+    "option_b": "RJ-45",
+    "option_c": "BNC",
+    "option_d": "USB-C",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 30,
+    "explanation": "The RJ-45 (Registered Jack 45) is the 8-pin connector used for Ethernet networking.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:51.411849"
+  },
+  {
+    "subject_name": "Computer Networks (DCN)",
+    "order_index": 8,
+    "level_number": 1,
+    "id": "b637ce4f-7820-42db-a2bb-5007df2175d7",
+    "level_id": "fff9560e-7443-4bb1-9c58-6dfbf9d3d554",
+    "question_text": "Which cable type is most immune to electromagnetic interference (EMI)?",
+    "option_a": "Coaxial Cable",
+    "option_b": "Unshielded Twisted Pair (UTP)",
+    "option_c": "Fiber Optic Cable",
+    "option_d": "Shielded Twisted Pair (STP)",
+    "correct_options": [
+      "C"
+    ],
+    "question_type": "easy",
+    "timer_seconds": 20,
+    "explanation": "Fiber optics use light pulses, making them immune to EMI.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:51.334514"
+  },
+  {
+    "subject_name": "Computer Networks (DCN)",
+    "order_index": 8,
+    "level_number": 1,
+    "id": "b9167c45-4630-4ad3-b007-ff181ea7b92e",
+    "level_id": "fff9560e-7443-4bb1-9c58-6dfbf9d3d554",
+    "question_text": "What is the size of the TCP header (minimum)?",
+    "option_a": "8 bytes",
+    "option_b": "16 bytes",
+    "option_c": "20 bytes",
+    "option_d": "32 bytes",
+    "correct_options": [
+      "C"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 40,
+    "explanation": "The standard TCP header without options is 20 bytes long.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:51.377059"
+  },
+  {
+    "subject_name": "Computer Networks (DCN)",
+    "order_index": 8,
+    "level_number": 1,
+    "id": "b91b5c64-1093-4748-82f3-f673045f16ff",
+    "level_id": "fff9560e-7443-4bb1-9c58-6dfbf9d3d554",
+    "question_text": "What is the size of an IPv4 address?",
+    "option_a": "16 bits",
+    "option_b": "32 bits",
+    "option_c": "64 bits",
+    "option_d": "128 bits",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "easy",
+    "timer_seconds": 20,
+    "explanation": "IPv4 addresses are 32-bit binary numbers, typically expressed in dotted-decimal format.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:51.261519"
+  },
+  {
+    "subject_name": "Computer Networks (DCN)",
+    "order_index": 8,
+    "level_number": 1,
+    "id": "c0cb658b-7ad7-4d21-af82-99a94de07585",
+    "level_id": "fff9560e-7443-4bb1-9c58-6dfbf9d3d554",
+    "question_text": "Which port number is assigned to the HTTP protocol?",
+    "option_a": "21",
+    "option_b": "22",
+    "option_c": "80",
+    "option_d": "443",
+    "correct_options": [
+      "C"
+    ],
+    "question_type": "easy",
+    "timer_seconds": 15,
+    "explanation": "Standard (unencrypted) web traffic uses port 80.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:51.358813"
+  },
+  {
+    "subject_name": "Computer Networks (DCN)",
+    "order_index": 8,
+    "level_number": 1,
+    "id": "c630c3cd-4042-4db2-94e6-bc1c0b116f61",
+    "level_id": "fff9560e-7443-4bb1-9c58-6dfbf9d3d554",
+    "question_text": "What is the default subnet mask for a Class B network?",
+    "option_a": "255.0.0.0",
+    "option_b": "255.255.0.0",
+    "option_c": "255.255.255.0",
+    "option_d": "255.255.255.255",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 30,
+    "explanation": "A Class B network has a 16-bit network portion (/16).",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:51.341263"
+  },
+  {
+    "subject_name": "Computer Networks (DCN)",
+    "order_index": 8,
+    "level_number": 1,
+    "id": "c794be6c-ff34-4816-a9aa-5120fb614c5c",
+    "level_id": "fff9560e-7443-4bb1-9c58-6dfbf9d3d554",
+    "question_text": "What is a 'Session' in the Session Layer?",
+    "option_a": "A user's login time",
+    "option_b": "A logical connection between two applications that allows for dialogue control and synchronization",
+    "option_c": "A database query",
+    "option_d": "One internet packet",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 30,
+    "explanation": "The Session Layer (Layer 5) manages the establishment, maintenance, and termination of conversations.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:51.42028"
+  },
+  {
+    "subject_name": "Computer Networks (DCN)",
+    "order_index": 8,
+    "level_number": 1,
+    "id": "d6b09b7a-7153-4215-9f8d-81d1d71e63fe",
+    "level_id": "fff9560e-7443-4bb1-9c58-6dfbf9d3d554",
+    "question_text": "How many bits are in a 'Port Number'?",
+    "option_a": "8 bits",
+    "option_b": "16 bits",
+    "option_c": "32 bits",
+    "option_d": "48 bits",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 30,
+    "explanation": "Port numbers range from 0 to 65535, which is the range of a 16-bit integer.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:51.435297"
+  },
+  {
+    "subject_name": "Computer Networks (DCN)",
+    "order_index": 8,
+    "level_number": 1,
+    "id": "db23d8e9-765c-4cf1-955f-c353f5e000b4",
+    "level_id": "fff9560e-7443-4bb1-9c58-6dfbf9d3d554",
+    "question_text": "What is 'Baseband' transmission?",
+    "option_a": "Using the entire frequency of the cable to send only one signal at a time",
+    "option_b": "Using many frequencies together",
+    "option_c": "Wireless transmission",
+    "option_d": "Satellite communication",
+    "correct_options": [
+      "A"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 25,
+    "explanation": "Digital signals in Ethernet use baseband transmission.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:51.427243"
+  },
+  {
+    "subject_name": "Computer Networks (DCN)",
+    "order_index": 8,
+    "level_number": 1,
+    "id": "f3a0b8bd-da3e-46e2-9826-749b0063c537",
+    "level_id": "fff9560e-7443-4bb1-9c58-6dfbf9d3d554",
+    "question_text": "What is the size of the UDP header?",
+    "option_a": "8 bytes",
+    "option_b": "20 bytes",
+    "option_c": "32 bytes",
+    "option_d": "Variable",
+    "correct_options": [
+      "A"
+    ],
+    "question_type": "easy",
+    "timer_seconds": 20,
+    "explanation": "A UDP header is fixed at 8 bytes (Source Port, Destination Port, Length, Checksum).",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:51.380534"
+  },
+  {
+    "subject_name": "Computer Networks (DCN)",
+    "order_index": 8,
+    "level_number": 1,
+    "id": "fe715411-525c-4f2a-a31d-0264ba41065c",
+    "level_id": "fff9560e-7443-4bb1-9c58-6dfbf9d3d554",
+    "question_text": "A 'Repeater' operates at which layer of the OSI model?",
+    "option_a": "Physical Layer",
+    "option_b": "Data Link Layer",
+    "option_c": "Network Layer",
+    "option_d": "Transport Layer",
+    "correct_options": [
+      "A"
+    ],
+    "question_type": "easy",
+    "timer_seconds": 15,
+    "explanation": "A repeater is a physical layer device used to regenerate and amplify signals.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:51.283495"
+  },
+  {
+    "subject_name": "Computer Networks (DCN)",
+    "order_index": 8,
+    "level_number": 1,
+    "id": "fea3a50a-5e12-4c8d-a88f-53e3f69d1c6a",
+    "level_id": "fff9560e-7443-4bb1-9c58-6dfbf9d3d554",
+    "question_text": "In which mode can data be transmitted in both directions simultaneously?",
+    "option_a": "Simplex",
+    "option_b": "Half-Duplex",
+    "option_c": "Full-Duplex",
+    "option_d": "Quarter-Duplex",
+    "correct_options": [
+      "C"
+    ],
+    "question_type": "easy",
+    "timer_seconds": 20,
+    "explanation": "Full-duplex allows simultaneous two-way communication (like a phone call).",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:51.303132"
+  }
+]

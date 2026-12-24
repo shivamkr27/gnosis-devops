@@ -1,0 +1,1011 @@
+[
+  {
+    "subject_name": "Java Development",
+    "order_index": 14,
+    "level_number": 2,
+    "id": "1407e43e-1c03-4e0a-9c49-9699a0320e92",
+    "level_id": "37f1f1e7-b936-4885-9f7e-a8f4c7a65d7d",
+    "question_text": "Which keyword is used to inherit a class in Java?",
+    "option_a": "implements",
+    "option_b": "extends",
+    "option_c": "inherits",
+    "option_d": "using",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "easy",
+    "timer_seconds": 20,
+    "explanation": "The 'extends' keyword is used to establish inheritance between classes in Java.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:56.61948"
+  },
+  {
+    "subject_name": "Java Development",
+    "order_index": 14,
+    "level_number": 2,
+    "id": "145ad323-c1af-47c1-bafd-11506613f46d",
+    "level_id": "37f1f1e7-b936-4885-9f7e-a8f4c7a65d7d",
+    "question_text": "Consider: 'try { ... } finally { return 10; }'. If the try block returns 5, what is the final return value?",
+    "option_a": "5",
+    "option_b": "10",
+    "option_c": "Compile error",
+    "option_d": "Runtime error",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 30,
+    "explanation": "A 'return' statement in a finally block overrides any previous return or exception from the try or catch block.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:56.740155"
+  },
+  {
+    "subject_name": "Java Development",
+    "order_index": 14,
+    "level_number": 2,
+    "id": "154df45e-1b74-42f7-81ce-ec705d0ca252",
+    "level_id": "37f1f1e7-b936-4885-9f7e-a8f4c7a65d7d",
+    "question_text": "Which of these are valid ways to handle exceptions?",
+    "option_a": "Using a try-catch-finally block",
+    "option_b": "Declaring the exception in the method signature using 'throws'",
+    "option_c": "Using a 'catch-all' block with Exception class",
+    "option_d": "Using a 'goto' statement",
+    "correct_options": [
+      "A",
+      "B",
+      "C"
+    ],
+    "question_type": "multi_correct",
+    "timer_seconds": 20,
+    "explanation": "Java uses try-catch-finally and 'throws' for exception handling. 'goto' is not used for logic control or exception handling.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:56.726417"
+  },
+  {
+    "subject_name": "Java Development",
+    "order_index": 14,
+    "level_number": 2,
+    "id": "1b269a20-aada-4da0-8da0-c4a0b4e2c0f8",
+    "level_id": "37f1f1e7-b936-4885-9f7e-a8f4c7a65d7d",
+    "question_text": "Which of the following can be members of an interface?",
+    "option_a": "Instance variables",
+    "option_b": "Static and final variables (Constants)",
+    "option_c": "Private methods (Java 9+)",
+    "option_d": "Both B and C",
+    "correct_options": [
+      "D"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 20,
+    "explanation": "Interfaces can have public static final variables and private methods since Java 9 for internal logic sharing.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:56.711867"
+  },
+  {
+    "subject_name": "Java Development",
+    "order_index": 14,
+    "level_number": 2,
+    "id": "1fb6903a-b6fe-473f-a1a2-6c43ae66811d",
+    "level_id": "37f1f1e7-b936-4885-9f7e-a8f4c7a65d7d",
+    "question_text": "Which exception handling strategy is preferred for 'Resource Management'?",
+    "option_a": "Try-Catch",
+    "option_b": "Try-with-resources",
+    "option_c": "Throws declaration",
+    "option_d": "Manual null checks",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "core_concept",
+    "timer_seconds": 30,
+    "explanation": "Try-with-resources (introduced in Java 7) automatically closes resources, preventing leaks and reducing boilerplate.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:56.834474"
+  },
+  {
+    "subject_name": "Java Development",
+    "order_index": 14,
+    "level_number": 2,
+    "id": "22b5c388-b0ba-41fd-8d11-2e5814b1d254",
+    "level_id": "37f1f1e7-b936-4885-9f7e-a8f4c7a65d7d",
+    "question_text": "Which block is used to catch exceptions thrown by a try block?",
+    "option_a": "finally",
+    "option_b": "throw",
+    "option_c": "catch",
+    "option_d": "throws",
+    "correct_options": [
+      "C"
+    ],
+    "question_type": "easy",
+    "timer_seconds": 20,
+    "explanation": "The 'catch' block contains code that executes if an exception of a specific type occurs in the try block.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:56.639062"
+  },
+  {
+    "subject_name": "Java Development",
+    "order_index": 14,
+    "level_number": 2,
+    "id": "28927a1f-6147-4c88-b886-f0d0193eca14",
+    "level_id": "37f1f1e7-b936-4885-9f7e-a8f4c7a65d7d",
+    "question_text": "Which access modifiers allow visibility in a subclass located in a different package?",
+    "option_a": "public",
+    "option_b": "protected",
+    "option_c": "default (no modifier)",
+    "option_d": "private",
+    "correct_options": [
+      "A",
+      "B"
+    ],
+    "question_type": "multi_correct",
+    "timer_seconds": 30,
+    "explanation": "Public is visible everywhere; protected is visible in subclasses even in different packages.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:56.794918"
+  },
+  {
+    "subject_name": "Java Development",
+    "order_index": 14,
+    "level_number": 2,
+    "id": "295fd587-648b-4f8c-8dca-2d56c5f830ce",
+    "level_id": "37f1f1e7-b936-4885-9f7e-a8f4c7a65d7d",
+    "question_text": "Which exception is thrown when an array index is out of bounds?",
+    "option_a": "ArrayIndexOutOfBoundsException",
+    "option_b": "IndexOutOfBoundsException",
+    "option_c": "BoundaryException",
+    "option_d": "ArrayOverflowException",
+    "correct_options": [
+      "A"
+    ],
+    "question_type": "easy",
+    "timer_seconds": 20,
+    "explanation": "ArrayIndexOutOfBoundsException is specifically thrown when an invalid index is used to access an array.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:56.661805"
+  },
+  {
+    "subject_name": "Java Development",
+    "order_index": 14,
+    "level_number": 2,
+    "id": "2b8485c1-9ddf-47ee-b1a0-37a86915dd75",
+    "level_id": "37f1f1e7-b936-4885-9f7e-a8f4c7a65d7d",
+    "question_text": "Which keyword is used to bypass the inheritance restriction and prevent method overriding?",
+    "option_a": "static",
+    "option_b": "const",
+    "option_c": "final",
+    "option_d": "sealed",
+    "correct_options": [
+      "C"
+    ],
+    "question_type": "easy",
+    "timer_seconds": 20,
+    "explanation": "Declaring a method as 'final' prevents it from being overridden by subclasses.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:56.643677"
+  },
+  {
+    "subject_name": "Java Development",
+    "order_index": 14,
+    "level_number": 2,
+    "id": "305ddca9-a231-4abb-bce7-394da0e9260a",
+    "level_id": "37f1f1e7-b936-4885-9f7e-a8f4c7a65d7d",
+    "question_text": "Can a static method be overridden in Java?",
+    "option_a": "Yes, static methods participate in runtime polymorphism",
+    "option_b": "No, static methods can only be hidden",
+    "option_c": "No, static methods cannot be redefined in subclasses",
+    "option_d": "Yes, if they are public",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 30,
+    "explanation": "Static methods belong to the class, not instance. If a subclass has an identical static method, it 'hides' the parent's method (Static Polymorphism).",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:56.733562"
+  },
+  {
+    "subject_name": "Java Development",
+    "order_index": 14,
+    "level_number": 2,
+    "id": "32434714-3aaf-430f-80fe-d58f4e08398b",
+    "level_id": "37f1f1e7-b936-4885-9f7e-a8f4c7a65d7d",
+    "question_text": "What does the Liskov Substitution Principle (LSP) state?",
+    "option_a": "Subclasses must be substitutable for their base classes",
+    "option_b": "Classes must have only one reason to change",
+    "option_c": "Interfaces should be small",
+    "option_d": "Objects should be created via factories",
+    "correct_options": [
+      "A"
+    ],
+    "question_type": "core_concept",
+    "timer_seconds": 30,
+    "explanation": "LSP ensures that inheriting classes do not break the expectations set by the parent class interface.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:56.829993"
+  },
+  {
+    "subject_name": "Java Development",
+    "order_index": 14,
+    "level_number": 2,
+    "id": "326c47e9-4c07-43b3-9baa-f3950ef90647",
+    "level_id": "37f1f1e7-b936-4885-9f7e-a8f4c7a65d7d",
+    "question_text": "What does polymorphism allow in Java?",
+    "option_a": "Hiding implementation details",
+    "option_b": "Creating multiple objects of a class",
+    "option_c": "A single action to be performed in different ways",
+    "option_d": "Faster execution of code",
+    "correct_options": [
+      "C"
+    ],
+    "question_type": "easy",
+    "timer_seconds": 20,
+    "explanation": "Polymorphism (many forms) allows one interface/method to be used for a general class of actions.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:56.648262"
+  },
+  {
+    "subject_name": "Java Development",
+    "order_index": 14,
+    "level_number": 2,
+    "id": "35882d30-c8f2-43ec-b055-479a1b6322af",
+    "level_id": "37f1f1e7-b936-4885-9f7e-a8f4c7a65d7d",
+    "question_text": "Which of these is true about an abstract class?",
+    "option_a": "It can be instantiated",
+    "option_b": "It cannot have methods",
+    "option_c": "It can have both abstract and non-abstract methods",
+    "option_d": "It must be final",
+    "correct_options": [
+      "C"
+    ],
+    "question_type": "easy",
+    "timer_seconds": 20,
+    "explanation": "Abstract classes serve as blueprints and can contain both implemented methods and abstract method signatures.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:56.667038"
+  },
+  {
+    "subject_name": "Java Development",
+    "order_index": 14,
+    "level_number": 2,
+    "id": "3a884a88-b583-4679-bc94-2590700d49b3",
+    "level_id": "37f1f1e7-b936-4885-9f7e-a8f4c7a65d7d",
+    "question_text": "What is the main advantage of Abstraction?",
+    "option_a": "Multiple lines of code can be merged",
+    "option_b": "Focuses on 'what' the object does rather than 'how' it does it",
+    "option_c": "Automatically generates documentation",
+    "option_d": "Replaces the need for variables",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "core_concept",
+    "timer_seconds": 30,
+    "explanation": "Abstraction hides complexity by focusing on the essential features of an object.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:56.818331"
+  },
+  {
+    "subject_name": "Java Development",
+    "order_index": 14,
+    "level_number": 2,
+    "id": "3def370b-a100-4a27-9769-c0127cd2a88b",
+    "level_id": "37f1f1e7-b936-4885-9f7e-a8f4c7a65d7d",
+    "question_text": "Which of these are true about Polymorphism in Java?",
+    "option_a": "Dynamic method dispatch is how runtime polymorphism is implemented",
+    "option_b": "Variables can be polymorphic, but methods cannot",
+    "option_c": "A reference of a superclass can point to an object of a subclass",
+    "option_d": "Overriding leads to runtime polymorphism",
+    "correct_options": [
+      "A",
+      "C",
+      "D"
+    ],
+    "question_type": "multi_correct",
+    "timer_seconds": 30,
+    "explanation": "Dynamic dispatch (JVM selecting the right overridden method) is central to runtime polymorphism using superclass references.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:56.758134"
+  },
+  {
+    "subject_name": "Java Development",
+    "order_index": 14,
+    "level_number": 2,
+    "id": "40aceabf-680f-4741-9a2f-be9ee37a4e05",
+    "level_id": "37f1f1e7-b936-4885-9f7e-a8f4c7a65d7d",
+    "question_text": "How does Polymorphism help in building extensible systems?",
+    "option_a": "By allowing the same code to handle new subclasses without modification",
+    "option_b": "By increasing memory efficiency",
+    "option_c": "By reducing the total number of classes in a project",
+    "option_d": "By providing faster data access",
+    "correct_options": [
+      "A"
+    ],
+    "question_type": "core_concept",
+    "timer_seconds": 30,
+    "explanation": "When logic works with a superclass/interface reference, you can add new implementations later and existing logic will 'just work'.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:56.806461"
+  },
+  {
+    "subject_name": "Java Development",
+    "order_index": 14,
+    "level_number": 2,
+    "id": "432aa041-1770-45f9-bbcb-860ecc0157f2",
+    "level_id": "37f1f1e7-b936-4885-9f7e-a8f4c7a65d7d",
+    "question_text": "What is the primary goal of Encapsulation?",
+    "option_a": "To allow code reuse",
+    "option_b": "To protect internal state and promote modularity",
+    "option_c": "To increase speed of execution",
+    "option_d": "To force subclasses to implement methods",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "core_concept",
+    "timer_seconds": 30,
+    "explanation": "Encapsulation bundles data and methods, hiding the internal implementation and using public methods to control access.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:56.80226"
+  },
+  {
+    "subject_name": "Java Development",
+    "order_index": 14,
+    "level_number": 2,
+    "id": "4858ed55-3fe5-4ffd-a8e9-84ab45a45ce8",
+    "level_id": "37f1f1e7-b936-4885-9f7e-a8f4c7a65d7d",
+    "question_text": "Which of these keywords prevent inheritance or overriding?",
+    "option_a": "final on a class",
+    "option_b": "static on a method",
+    "option_c": "final on a method",
+    "option_d": "private on a method",
+    "correct_options": [
+      "A",
+      "C",
+      "D"
+    ],
+    "question_type": "multi_correct",
+    "timer_seconds": 20,
+    "explanation": "final class prevents inheritance; final method prevents overriding; private method is essentially hidden from subclasses and cannot be overridden.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:56.722884"
+  },
+  {
+    "subject_name": "Java Development",
+    "order_index": 14,
+    "level_number": 2,
+    "id": "4a4bb8b8-5815-4449-8044-7597792a258a",
+    "level_id": "37f1f1e7-b936-4885-9f7e-a8f4c7a65d7d",
+    "question_text": "Can an exception be re-thrown from a catch block?",
+    "option_a": "No, it must be handled fully",
+    "option_b": "Yes, but only a different type of exception",
+    "option_c": "Yes, using the 'throw' keyword again",
+    "option_d": "Only if inside another try block",
+    "correct_options": [
+      "C"
+    ],
+    "question_type": "tricky",
+    "timer_seconds": 30,
+    "explanation": "Re-throwing is a common pattern to perform some logic (log error) and then let the caller handle the final outcome.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:56.780304"
+  },
+  {
+    "subject_name": "Java Development",
+    "order_index": 14,
+    "level_number": 2,
+    "id": "507a4aa2-74c2-419e-a18e-a3ca7f3bd400",
+    "level_id": "37f1f1e7-b936-4885-9f7e-a8f4c7a65d7d",
+    "question_text": "What is the difference between method overloading and method overriding?",
+    "option_a": "Overloading is compile-time polymorphism, overriding is run-time polymorphism",
+    "option_b": "Overloading is run-time polymorphism, overriding is compile-time polymorphism",
+    "option_c": "They are exactly the same",
+    "option_d": "Overloading belongs to inheritance, overriding does not",
+    "correct_options": [
+      "A"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 20,
+    "explanation": "Overloading (static) is resolved at compile time based on parameters; Overriding (dynamic) is resolved at runtime based on object type.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:56.67844"
+  },
+  {
+    "subject_name": "Java Development",
+    "order_index": 14,
+    "level_number": 2,
+    "id": "51260375-66d5-46c6-bb53-19186d1ecc66",
+    "level_id": "37f1f1e7-b936-4885-9f7e-a8f4c7a65d7d",
+    "question_text": "What is the purpose of 'Custom Exceptions'?",
+    "option_a": "To replace built-in exceptions",
+    "option_b": "To provide domain-specific error information",
+    "option_c": "To make the program run faster",
+    "option_d": "To bypass the JVM exception handler",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "core_concept",
+    "timer_seconds": 30,
+    "explanation": "Creating your own exception classes allows you to provide more meaningful error context for specific application logic.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:56.846169"
+  },
+  {
+    "subject_name": "Java Development",
+    "order_index": 14,
+    "level_number": 2,
+    "id": "5aef7acb-62c0-4d92-8e83-d5282f7f8f2e",
+    "level_id": "37f1f1e7-b936-4885-9f7e-a8f4c7a65d7d",
+    "question_text": "Which of these is not an access modifier in Java?",
+    "option_a": "public",
+    "option_b": "protected",
+    "option_c": "internal",
+    "option_d": "private",
+    "correct_options": [
+      "C"
+    ],
+    "question_type": "easy",
+    "timer_seconds": 20,
+    "explanation": "Java has public, protected, private, and default (no keyword). 'internal' is used in languages like C# or Kotlin.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:56.630241"
+  },
+  {
+    "subject_name": "Java Development",
+    "order_index": 14,
+    "level_number": 2,
+    "id": "5bab1f6e-fb7c-4532-814d-9f48a1cfaa4e",
+    "level_id": "37f1f1e7-b936-4885-9f7e-a8f4c7a65d7d",
+    "question_text": "Which statement is true about the finally block?",
+    "option_a": "It only executes if an exception is caught",
+    "option_b": "It only executes if no exception occurs",
+    "option_c": "It executes regardless of whether an exception occurs or not",
+    "option_d": "It is required for every try block",
+    "correct_options": [
+      "C"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 20,
+    "explanation": "The finally block is guaranteed to run after try/catch, unless System.exit() is called or the JVM crashes.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:56.687927"
+  },
+  {
+    "subject_name": "Java Development",
+    "order_index": 14,
+    "level_number": 2,
+    "id": "63f92359-e45f-477e-8b58-3b9086832df0",
+    "level_id": "37f1f1e7-b936-4885-9f7e-a8f4c7a65d7d",
+    "question_text": "What happens if an exception is thrown in a try block but there is no matching catch block?",
+    "option_a": "The program ignores it and continues",
+    "option_b": "The finally block (if any) executes, and the exception is propagated to the caller",
+    "option_c": "The program enters an infinite loop",
+    "option_d": "The JVM automatically generates a default catch block for it",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 20,
+    "explanation": "Uncaught exceptions propagate up the call stack after finally blocks finish. If never caught, the thread terminates.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:56.708446"
+  },
+  {
+    "subject_name": "Java Development",
+    "order_index": 14,
+    "level_number": 2,
+    "id": "6fa9df20-afce-4aec-bada-5b634ab818d8",
+    "level_id": "37f1f1e7-b936-4885-9f7e-a8f4c7a65d7d",
+    "question_text": "In inheritance, which keyword is used to call a superclass constructor?",
+    "option_a": "this()",
+    "option_b": "base()",
+    "option_c": "super()",
+    "option_d": "parent()",
+    "correct_options": [
+      "C"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 20,
+    "explanation": "The 'super()' call invokes the constructor of the immediate parent class.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:56.696794"
+  },
+  {
+    "subject_name": "Java Development",
+    "order_index": 14,
+    "level_number": 2,
+    "id": "7321035f-0e34-4495-8c04-c028c0db42db",
+    "level_id": "37f1f1e7-b936-4885-9f7e-a8f4c7a65d7d",
+    "question_text": "What happens if a parent class has a private constructor?",
+    "option_a": "It can only be inherited within the same package",
+    "option_b": "It cannot be inherited by any class",
+    "option_c": "It can be inherited but not instantiated",
+    "option_d": "It causes a compiler warning",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "tricky",
+    "timer_seconds": 30,
+    "explanation": "Since a subclass constructor must call a parent constructor, a private parent constructor makes inheritance impossible.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:56.765787"
+  },
+  {
+    "subject_name": "Java Development",
+    "order_index": 14,
+    "level_number": 2,
+    "id": "74d56b2f-a441-4759-89f0-ec58089c2d10",
+    "level_id": "37f1f1e7-b936-4885-9f7e-a8f4c7a65d7d",
+    "question_text": "Which types of classes can be specialized for specific uses?",
+    "option_a": "Abstract classes",
+    "option_b": "Final classes",
+    "option_c": "Interfaces",
+    "option_d": "Static classes",
+    "correct_options": [
+      "A",
+      "C"
+    ],
+    "question_type": "multi_correct",
+    "timer_seconds": 30,
+    "explanation": "Abstract classes and Interfaces are specifically designed to be extended or implemented.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:56.798437"
+  },
+  {
+    "subject_name": "Java Development",
+    "order_index": 14,
+    "level_number": 2,
+    "id": "74e88f21-5770-4277-a54f-d6f1ef732849",
+    "level_id": "37f1f1e7-b936-4885-9f7e-a8f4c7a65d7d",
+    "question_text": "Why should we use 'Composition' over 'Inheritance' sometimes?",
+    "option_a": "Inheritance is always better",
+    "option_b": "Composition provides greater flexibility by allowing runtime behavior changes",
+    "option_c": "Composition only works with interfaces",
+    "option_d": "Inheritance is deprecated in modern Java",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "core_concept",
+    "timer_seconds": 30,
+    "explanation": "Composition (HAS-A) avoids the rigid class hierarchy and 'fragile base class' problem of inheritance.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:56.825166"
+  },
+  {
+    "subject_name": "Java Development",
+    "order_index": 14,
+    "level_number": 2,
+    "id": "85ccf890-8ef3-49ff-8e9a-14ffc5cf878c",
+    "level_id": "37f1f1e7-b936-4885-9f7e-a8f4c7a65d7d",
+    "question_text": "What is the output if you call 'parentRef.staticMethod()' where parentRef points to a subclass object and both have staticMethod?",
+    "option_a": "Subclass method executes",
+    "option_b": "Parent class method executes",
+    "option_c": "Neither executes",
+    "option_d": "Throws ClassCastException",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "tricky",
+    "timer_seconds": 30,
+    "explanation": "Static methods are not polymorphic. They are dispatched based on the reference type (Parent), not the object type.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:56.772728"
+  },
+  {
+    "subject_name": "Java Development",
+    "order_index": 14,
+    "level_number": 2,
+    "id": "933e3b16-d26d-46ed-8ecc-de666d73c381",
+    "level_id": "37f1f1e7-b936-4885-9f7e-a8f4c7a65d7d",
+    "question_text": "When using 'Try-with-resources', which interface must the resource implement?",
+    "option_a": "Runnable",
+    "option_b": "Serializable",
+    "option_c": "AutoCloseable",
+    "option_d": "Cloneable",
+    "correct_options": [
+      "C"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 30,
+    "explanation": "The AutoCloseable interface (or its sub-interface Closeable) provides the close() method that JVM calls automatically.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:56.754492"
+  },
+  {
+    "subject_name": "Java Development",
+    "order_index": 14,
+    "level_number": 2,
+    "id": "a814f84c-e231-4200-85da-f0190c19a8a2",
+    "level_id": "37f1f1e7-b936-4885-9f7e-a8f4c7a65d7d",
+    "question_text": "Which principle does 'Interface Segregation' from SOLID suggest?",
+    "option_a": "Interfaces should have as many methods as possible",
+    "option_b": "Clients should not be forced to depend on methods they do not use",
+    "option_c": "All classes should implement at least one interface",
+    "option_d": "Interfaces should only be used for public APIs",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 30,
+    "explanation": "Large interfaces should be split into smaller, more specific ones so that callers only see methods relevant to them.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:56.743428"
+  },
+  {
+    "subject_name": "Java Development",
+    "order_index": 14,
+    "level_number": 2,
+    "id": "add2adcc-0d47-42ff-b7e4-b52f83b7fdbb",
+    "level_id": "37f1f1e7-b936-4885-9f7e-a8f4c7a65d7d",
+    "question_text": "If a class implements an interface but does not provide implementations for all its methods, what must the class be?",
+    "option_a": "A final class",
+    "option_b": "A static class",
+    "option_c": "An abstract class",
+    "option_d": "An inner class",
+    "correct_options": [
+      "C"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 20,
+    "explanation": "If a concrete class lacks implementations for inherited abstract methods, it cannot be instantiated and must be declared abstract.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:56.704055"
+  },
+  {
+    "subject_name": "Java Development",
+    "order_index": 14,
+    "level_number": 2,
+    "id": "aee98c8f-7652-433f-afb0-f4be3ff0ac24",
+    "level_id": "37f1f1e7-b936-4885-9f7e-a8f4c7a65d7d",
+    "question_text": "What is the result of 'try { System.exit(0); } finally { print('hi'); }'?",
+    "option_a": "'hi' is printed",
+    "option_b": "Nothing is printed",
+    "option_c": "Exception is thrown",
+    "option_d": "System hangs",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "tricky",
+    "timer_seconds": 30,
+    "explanation": "System.exit stops the JVM immediately. This is one of the rare cases where 'finally' does NOT execute.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:56.783975"
+  },
+  {
+    "subject_name": "Java Development",
+    "order_index": 14,
+    "level_number": 2,
+    "id": "b8f717e9-8603-42b1-ab59-8c7da1869213",
+    "level_id": "37f1f1e7-b936-4885-9f7e-a8f4c7a65d7d",
+    "question_text": "What is 'Diamond Problem' and how does Java avoid it?",
+    "option_a": "Multiple class inheritance; Java uses interfaces with default methods",
+    "option_b": "Multiple interface inheritance; Java uses abstract classes",
+    "option_c": "Circular dependency; Java uses garbage collector",
+    "option_d": "Runtime error; Java uses static analysis",
+    "correct_options": [
+      "A"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 30,
+    "explanation": "Multiple inheritance of classes can cause ambiguity (Diamond Problem). Java allows multiple interface implementation and requires manual conflict resolution for default methods.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:56.73688"
+  },
+  {
+    "subject_name": "Java Development",
+    "order_index": 14,
+    "level_number": 2,
+    "id": "b95119da-2f50-4822-8637-3d5f4839cd89",
+    "level_id": "37f1f1e7-b936-4885-9f7e-a8f4c7a65d7d",
+    "question_text": "Is it possible to have an empty 'try' block and only a 'finally' block?",
+    "option_a": "No, catch is mandatory",
+    "option_b": "Yes, it is valid syntax",
+    "option_c": "Yes, but results in a warning",
+    "option_d": "Only if code is inside finally",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "tricky",
+    "timer_seconds": 30,
+    "explanation": "A try/finally without catch is valid when you just want cleanup logic to run regardless of the block's outcome.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:56.791174"
+  },
+  {
+    "subject_name": "Java Development",
+    "order_index": 14,
+    "level_number": 2,
+    "id": "bae43977-338d-44a8-931f-952d4d4c303d",
+    "level_id": "37f1f1e7-b936-4885-9f7e-a8f4c7a65d7d",
+    "question_text": "Which concept describes a relationship where one class 'Is-A' type of another?",
+    "option_a": "Composition",
+    "option_b": "Association",
+    "option_c": "Inheritance",
+    "option_d": "Aggregation",
+    "correct_options": [
+      "C"
+    ],
+    "question_type": "core_concept",
+    "timer_seconds": 30,
+    "explanation": "Inheritance represents the IS-A relationship (e.g., Cat IS-A Animal).",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:56.812018"
+  },
+  {
+    "subject_name": "Java Development",
+    "order_index": 14,
+    "level_number": 2,
+    "id": "bb3dba83-c38d-4f64-a08e-6b6eeb2b22ec",
+    "level_id": "37f1f1e7-b936-4885-9f7e-a8f4c7a65d7d",
+    "question_text": "If a method throws Exception, can an overriding method throw RuntimeException instead?",
+    "option_a": "No, must be exactly Exception",
+    "option_b": "Yes, narrower or unchecked is allowed",
+    "option_c": "Yes, but only if the signature adds 'throws'",
+    "option_d": "No, RuntimeException is broader",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "tricky",
+    "timer_seconds": 30,
+    "explanation": "Overriding methods can throw any Unchecked Exception or a more specific Checked Exception than the parent.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:56.787859"
+  },
+  {
+    "subject_name": "Java Development",
+    "order_index": 14,
+    "level_number": 2,
+    "id": "be491f45-d343-41fa-ba23-2985ee5f4ff1",
+    "level_id": "37f1f1e7-b936-4885-9f7e-a8f4c7a65d7d",
+    "question_text": "What is 'Casting' in the context of Polymorphism?",
+    "option_a": "Changing an object's actual type",
+    "option_b": "Treating a reference of one type as another type",
+    "option_c": "Deleting an object",
+    "option_d": "Multiplying class instances",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "core_concept",
+    "timer_seconds": 30,
+    "explanation": "Upcasting (automatic) treats subclass as superclass; Downcasting (manual) treats superclass as subclass.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:56.842285"
+  },
+  {
+    "subject_name": "Java Development",
+    "order_index": 14,
+    "level_number": 2,
+    "id": "be8ec218-6341-45bf-b7e5-11e0ea3cdfc0",
+    "level_id": "37f1f1e7-b936-4885-9f7e-a8f4c7a65d7d",
+    "question_text": "What is the base class of all classes in Java?",
+    "option_a": "java.lang.Object",
+    "option_b": "java.lang.System",
+    "option_c": "java.lang.Class",
+    "option_d": "java.lang.Base",
+    "correct_options": [
+      "A"
+    ],
+    "question_type": "easy",
+    "timer_seconds": 20,
+    "explanation": "Object is the root of the class hierarchy. Every class has Object as a superclass.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:56.623714"
+  },
+  {
+    "subject_name": "Java Development",
+    "order_index": 14,
+    "level_number": 2,
+    "id": "c165a2ab-f6e4-4d0a-a4b2-69d25f872700",
+    "level_id": "37f1f1e7-b936-4885-9f7e-a8f4c7a65d7d",
+    "question_text": "Which keyword is used to explicitly throw an exception?",
+    "option_a": "throws",
+    "option_b": "throw",
+    "option_c": "try",
+    "option_d": "new",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "easy",
+    "timer_seconds": 20,
+    "explanation": "The 'throw' keyword is used to transfer control to an exception handler with a specific exception object.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:56.674702"
+  },
+  {
+    "subject_name": "Java Development",
+    "order_index": 14,
+    "level_number": 2,
+    "id": "c23a8183-ffa2-47a9-8a6a-c92fe4ecc2f1",
+    "level_id": "37f1f1e7-b936-4885-9f7e-a8f4c7a65d7d",
+    "question_text": "Consider 'A extends B'. If B has a constructor B(int x) and no default constructor, what must A's constructor do?",
+    "option_a": "Define any constructor",
+    "option_b": "Explicitly call super(int) in its constructor",
+    "option_c": "Initialize B's variables directly",
+    "option_d": "A does not need to call super()",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "tricky",
+    "timer_seconds": 30,
+    "explanation": "Automatically added 'super()' only works if a zero-argument constructor exists in the parent.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:56.77643"
+  },
+  {
+    "subject_name": "Java Development",
+    "order_index": 14,
+    "level_number": 2,
+    "id": "ccc304f3-b610-4670-bd03-10d572a139b9",
+    "level_id": "37f1f1e7-b936-4885-9f7e-a8f4c7a65d7d",
+    "question_text": "What is the restriction on the 'throws' clause of an overridden method in a subclass?",
+    "option_a": "It can throw any exception",
+    "option_b": "It can only throw unchecked exceptions",
+    "option_c": "It cannot throw broader checked exceptions than the superclass method",
+    "option_d": "It must throw exactly the same exceptions",
+    "correct_options": [
+      "C"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 30,
+    "explanation": "To maintain polymorphic behavior, an overridden method cannot throw more general checked exceptions.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:56.747436"
+  },
+  {
+    "subject_name": "Java Development",
+    "order_index": 14,
+    "level_number": 2,
+    "id": "d2ec8361-e5f2-4f40-9e48-5639478a63b3",
+    "level_id": "37f1f1e7-b936-4885-9f7e-a8f4c7a65d7d",
+    "question_text": "Can an interface have a constructor?",
+    "option_a": "Yes, always",
+    "option_b": "Yes, but only if it has default methods",
+    "option_c": "No, interfaces cannot be instantiated directly",
+    "option_d": "Only if it is a functional interface",
+    "correct_options": [
+      "C"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 20,
+    "explanation": "Interfaces do not represent stateful objects and cannot be instantiated, so they don't have constructors.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:56.692627"
+  },
+  {
+    "subject_name": "Java Development",
+    "order_index": 14,
+    "level_number": 2,
+    "id": "dd04e84c-c771-485e-ac23-278d9cbd3a97",
+    "level_id": "37f1f1e7-b936-4885-9f7e-a8f4c7a65d7d",
+    "question_text": "In a scenario with multi-level inheritance (A inherits B, B inherits C), what is the order of constructor execution when creating an object of class A?",
+    "option_a": "A, B, C",
+    "option_b": "C, B, A",
+    "option_c": "B, C, A",
+    "option_d": "Execution is simultaneous",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 30,
+    "explanation": "Constructors are called from the top of the hierarchy (superclass) down to the bottom (subclass).",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:56.730263"
+  },
+  {
+    "subject_name": "Java Development",
+    "order_index": 14,
+    "level_number": 2,
+    "id": "df31cdaf-4d79-42c2-8165-70fd007b9301",
+    "level_id": "37f1f1e7-b936-4885-9f7e-a8f4c7a65d7d",
+    "question_text": "The '@Override' annotation is used to:",
+    "option_a": "Speed up method execution",
+    "option_b": "Mark a method as obsolete",
+    "option_c": "Inform the compiler that a method is intended to override a superclass method",
+    "option_d": "Prevent other classes from overriding the method",
+    "correct_options": [
+      "C"
+    ],
+    "question_type": "core_concept",
+    "timer_seconds": 30,
+    "explanation": "@Override helps catch errors (like typos) at compile time if the signature doesn't match an inherited method.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:56.838362"
+  },
+  {
+    "subject_name": "Java Development",
+    "order_index": 14,
+    "level_number": 2,
+    "id": "eff5e5c7-aee9-4810-b373-7ca8785b4d13",
+    "level_id": "37f1f1e7-b936-4885-9f7e-a8f4c7a65d7d",
+    "question_text": "Which statements regarding abstract methods are correct?",
+    "option_a": "They provide only signature, no body",
+    "option_b": "They can be declared as final",
+    "option_c": "They must be overridden by the first concrete subclass",
+    "option_d": "They can reside in a non-abstract class",
+    "correct_options": [
+      "A",
+      "C"
+    ],
+    "question_type": "multi_correct",
+    "timer_seconds": 30,
+    "explanation": "Abstract methods cannot be final (they MUST be overridden) and can ONLY exist inside an abstract class.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:56.762262"
+  },
+  {
+    "subject_name": "Java Development",
+    "order_index": 14,
+    "level_number": 2,
+    "id": "f106f048-05ba-421c-8fe5-723e6e4f3030",
+    "level_id": "37f1f1e7-b936-4885-9f7e-a8f4c7a65d7d",
+    "question_text": "Can a parent class reference access fields added in a subclass?",
+    "option_a": "Yes, always",
+    "option_b": "No, only methods can be accessed",
+    "option_c": "No, only members (methods/fields) defined in the parent class are accessible",
+    "option_d": "Yes, if cast to the subclass",
+    "correct_options": [
+      "C"
+    ],
+    "question_type": "tricky",
+    "timer_seconds": 30,
+    "explanation": "The reference type determines which members are visible. To see subclass-specific fields, you must cast the reference.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:56.769202"
+  },
+  {
+    "subject_name": "Java Development",
+    "order_index": 14,
+    "level_number": 2,
+    "id": "f7099fa2-f737-4775-a6d9-8e2e1cce1206",
+    "level_id": "37f1f1e7-b936-4885-9f7e-a8f4c7a65d7d",
+    "question_text": "How many interfaces can a single Java class implement?",
+    "option_a": "Only one",
+    "option_b": "Up to two",
+    "option_c": "Multiple",
+    "option_d": "None",
+    "correct_options": [
+      "C"
+    ],
+    "question_type": "easy",
+    "timer_seconds": 20,
+    "explanation": "Java supports multiple inheritance through interfaces, allowing a class to implement any number of them.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:56.635283"
+  },
+  {
+    "subject_name": "Java Development",
+    "order_index": 14,
+    "level_number": 2,
+    "id": "f75d9db9-3d4c-4878-8d22-2d82deee9689",
+    "level_id": "37f1f1e7-b936-4885-9f7e-a8f4c7a65d7d",
+    "question_text": "Which of these are unchecked exceptions in Java?",
+    "option_a": "IOException",
+    "option_b": "RuntimeException",
+    "option_c": "SQLException",
+    "option_d": "ClassNotFoundException",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 20,
+    "explanation": "Unchecked exceptions are those that inherit from RuntimeException or Error.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:56.700392"
+  },
+  {
+    "subject_name": "Java Development",
+    "order_index": 14,
+    "level_number": 2,
+    "id": "f7f56ce5-7819-4611-bf14-170519976512",
+    "level_id": "37f1f1e7-b936-4885-9f7e-a8f4c7a65d7d",
+    "question_text": "What is a 'Checked Exception' and how is it different from 'Unchecked'?",
+    "option_a": "Checked are runtime, Unchecked are compile-time",
+    "option_b": "Checked must be caught or declared; Unchecked do not have this requirement",
+    "option_c": "Checked exceptions are for system failure; Unchecked for logic error",
+    "option_d": "Checked are faster to handle",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 30,
+    "explanation": "Java compiler forces handling of checked exceptions (descendants of Exception but not RuntimeException).",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:56.751151"
+  }
+]

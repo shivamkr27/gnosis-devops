@@ -1,0 +1,1004 @@
+[
+  {
+    "subject_name": "Discrete Mathematics",
+    "order_index": 13,
+    "level_number": 3,
+    "id": "0237479d-0d83-4718-a54d-fe1f5fc7d676",
+    "level_id": "b8bba7c8-0b8e-48af-90fd-e95c9d7dfb9f",
+    "question_text": "What is an 'Eulerian Path'?",
+    "option_a": "A path that visits every vertex exactly once",
+    "option_b": "A path that visits every edge exactly once",
+    "option_c": "A path that contains a cycle",
+    "option_d": "A path with no edges",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 35,
+    "explanation": "An Euler path uses every edge. A Hamiltonian path uses every vertex.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:56.002611"
+  },
+  {
+    "subject_name": "Discrete Mathematics",
+    "order_index": 13,
+    "level_number": 3,
+    "id": "0c95928e-0ba7-449d-815f-22ba6e401100",
+    "level_id": "b8bba7c8-0b8e-48af-90fd-e95c9d7dfb9f",
+    "question_text": "What is the inverse of 3 modulo 7?",
+    "option_a": "2",
+    "option_b": "5",
+    "option_c": "4",
+    "option_d": "1",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 40,
+    "explanation": "We need x such that 3x ≡ 1 (mod 7). 3 * 5 = 15. 15 mod 7 = 1. So 5 is the inverse.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:56.058562"
+  },
+  {
+    "subject_name": "Discrete Mathematics",
+    "order_index": 13,
+    "level_number": 3,
+    "id": "0f385942-ef3c-4931-8fe3-75eff2c0b62a",
+    "level_id": "b8bba7c8-0b8e-48af-90fd-e95c9d7dfb9f",
+    "question_text": "What is Euler's Totient function φ(10)?",
+    "option_a": "2",
+    "option_b": "4",
+    "option_c": "5",
+    "option_d": "9",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 35,
+    "explanation": "φ(10) is the count of numbers less than 10 that are relatively prime to 10. These are {1, 3, 7, 9}.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:56.030354"
+  },
+  {
+    "subject_name": "Discrete Mathematics",
+    "order_index": 13,
+    "level_number": 3,
+    "id": "18cecbf4-4053-457a-ba53-4e95487b7cc2",
+    "level_id": "b8bba7c8-0b8e-48af-90fd-e95c9d7dfb9f",
+    "question_text": "Cantor’s Diagonal Argument is used to prove that:",
+    "option_a": "Computers are fast",
+    "option_b": "The set of real numbers is uncountably infinite",
+    "option_c": "Rational numbers are uncountable",
+    "option_d": "Sets must be finite",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 45,
+    "explanation": "It proves that the power set of a set has a strictly larger cardinality than the set itself, even for infinite sets.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:56.089767"
+  },
+  {
+    "subject_name": "Discrete Mathematics",
+    "order_index": 13,
+    "level_number": 3,
+    "id": "2bcc3ef8-fc1a-46da-a59d-93adaa902561",
+    "level_id": "b8bba7c8-0b8e-48af-90fd-e95c9d7dfb9f",
+    "question_text": "How many colors are needed to color a planar graph such that no two adjacent vertices have the same color?",
+    "option_a": "At most 2",
+    "option_b": "At most 3",
+    "option_c": "At most 4",
+    "option_d": "At most 5",
+    "correct_options": [
+      "C"
+    ],
+    "question_type": "tricky",
+    "timer_seconds": 40,
+    "explanation": "The Four Color Theorem states that any planar map can be colored with at most four colors.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:56.014567"
+  },
+  {
+    "subject_name": "Discrete Mathematics",
+    "order_index": 13,
+    "level_number": 3,
+    "id": "3103ee92-1067-425d-b87c-4e43725ee7be",
+    "level_id": "b8bba7c8-0b8e-48af-90fd-e95c9d7dfb9f",
+    "question_text": "How many bit strings of length 10 contain exactly five 1s?",
+    "option_a": "2^10",
+    "option_b": "P(10,5)",
+    "option_c": "C(10,5)",
+    "option_d": "5^10",
+    "correct_options": [
+      "C"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 45,
+    "explanation": "We need to choose 5 positions out of 10 to place the '1's. C(10,5) = 252.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:56.133258"
+  },
+  {
+    "subject_name": "Discrete Mathematics",
+    "order_index": 13,
+    "level_number": 3,
+    "id": "320b6bb6-917d-441a-908f-6e56bd8e58f3",
+    "level_id": "b8bba7c8-0b8e-48af-90fd-e95c9d7dfb9f",
+    "question_text": "What is the expected value of a fair 6-sided die roll?",
+    "option_a": "3",
+    "option_b": "3.5",
+    "option_c": "4",
+    "option_d": "2.5",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 35,
+    "explanation": "(1+2+3+4+5+6) / 6 = 21/6 = 3.5.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:56.097629"
+  },
+  {
+    "subject_name": "Discrete Mathematics",
+    "order_index": 13,
+    "level_number": 3,
+    "id": "3425e00d-1bfe-44c3-8509-3cd281530aa2",
+    "level_id": "b8bba7c8-0b8e-48af-90fd-e95c9d7dfb9f",
+    "question_text": "Which of these are types of graphs?",
+    "option_a": "Directed Graph (Digraph)",
+    "option_b": "Complete Graph",
+    "option_c": "Bipartite Graph",
+    "option_d": "Circular Graph",
+    "correct_options": [
+      "A",
+      "B",
+      "C"
+    ],
+    "question_type": "multi_correct",
+    "timer_seconds": 40,
+    "explanation": "Directed, Complete, and Bipartite are standard terms. 'Circular' is sometimes used but is often called a Cycle Graph.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:56.01044"
+  },
+  {
+    "subject_name": "Discrete Mathematics",
+    "order_index": 13,
+    "level_number": 3,
+    "id": "36a31180-c643-47f8-9f7d-ff510a36769e",
+    "level_id": "b8bba7c8-0b8e-48af-90fd-e95c9d7dfb9f",
+    "question_text": "Which of the following describes 'Modus Tollens'?",
+    "option_a": "P → Q; P; ∴ Q",
+    "option_b": "P → Q; ¬Q; ∴ ¬P",
+    "option_c": "P ∨ Q; ¬P; ∴ Q",
+    "option_d": "¬¬P ↔ P",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 45,
+    "explanation": "Modus Tollens is the rule of denying by denying: if the consequence is false, the premise must be false.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:56.119336"
+  },
+  {
+    "subject_name": "Discrete Mathematics",
+    "order_index": 13,
+    "level_number": 3,
+    "id": "3c099786-c6f8-416d-92d5-9027e077cc78",
+    "level_id": "b8bba7c8-0b8e-48af-90fd-e95c9d7dfb9f",
+    "question_text": "What is a 'Derangement'?",
+    "option_a": "A permutation where every element is in its original position",
+    "option_b": "A permutation of the elements of a set such that no element appears in its original position",
+    "option_c": "A ways to sort primes",
+    "option_d": "A random subset",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 45,
+    "explanation": "Derangements (denoted D_n or !n) are permutations with no fixed points.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:56.018404"
+  },
+  {
+    "subject_name": "Discrete Mathematics",
+    "order_index": 13,
+    "level_number": 3,
+    "id": "40a3f7e3-4e04-4418-b7af-56b2018b85f5",
+    "level_id": "b8bba7c8-0b8e-48af-90fd-e95c9d7dfb9f",
+    "question_text": "What is the characteristic equation for the recurrence a_n = 5a_{n-1} - 6a_{n-2}?",
+    "option_a": "r^2 + 5r + 6 = 0",
+    "option_b": "r^2 - 5r + 6 = 0",
+    "option_c": "r^2 - 6r + 5 = 0",
+    "option_d": "5r - 6 = 0",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 50,
+    "explanation": "The characteristic equation is found by substituting a_n = r^n, leading to r^2 - 5r + 6 = 0.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:56.026376"
+  },
+  {
+    "subject_name": "Discrete Mathematics",
+    "order_index": 13,
+    "level_number": 3,
+    "id": "41a4d0d5-a597-4056-95a5-142262b987b5",
+    "level_id": "b8bba7c8-0b8e-48af-90fd-e95c9d7dfb9f",
+    "question_text": "Which of these graphs is non-planar?",
+    "option_a": "K_4",
+    "option_b": "K_{3,3}",
+    "option_c": "K_3",
+    "option_d": "C_5",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 45,
+    "explanation": "The utility graph K_{3,3} is the smallest non-planar bipartite graph.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:56.166608"
+  },
+  {
+    "subject_name": "Discrete Mathematics",
+    "order_index": 13,
+    "level_number": 3,
+    "id": "4536a8e7-8cf1-4cf2-9db1-ac1a8bd81c08",
+    "level_id": "b8bba7c8-0b8e-48af-90fd-e95c9d7dfb9f",
+    "question_text": "What is 'Kuratowski's Theorem' used to identify?",
+    "option_a": "If a graph is Eulerian",
+    "option_b": "If a graph is non-planar (based on K_5 or K_{3,3} subgraphs)",
+    "option_c": "The number of faces in a tree",
+    "option_d": "The shortest path",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 40,
+    "explanation": "It states that a graph is planar if and only if it doesn't contain a subgraph homeomorphic to K_5 or K_3,3.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:56.03382"
+  },
+  {
+    "subject_name": "Discrete Mathematics",
+    "order_index": 13,
+    "level_number": 3,
+    "id": "4877f759-de89-4fa1-bf41-617c8b037962",
+    "level_id": "b8bba7c8-0b8e-48af-90fd-e95c9d7dfb9f",
+    "question_text": "The 'Russells Paradox' involves the set of all sets that:",
+    "option_a": "Contain themselves",
+    "option_b": "Do not contain themselves",
+    "option_c": "Are finite",
+    "option_d": "Are prime",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 45,
+    "explanation": "The paradox arises when asking if such a set contains itself; it led to Axiomatic Set Theory.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:56.175571"
+  },
+  {
+    "subject_name": "Discrete Mathematics",
+    "order_index": 13,
+    "level_number": 3,
+    "id": "4a927ffc-bfa4-452f-9b21-f48341aa99dd",
+    "level_id": "b8bba7c8-0b8e-48af-90fd-e95c9d7dfb9f",
+    "question_text": "What is the 'Power Set' of {Ø}?",
+    "option_a": "{Ø, {Ø}}",
+    "option_b": "{Ø}",
+    "option_c": "{{Ø}}",
+    "option_d": "Ø",
+    "correct_options": [
+      "A"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 40,
+    "explanation": "The set has one element (the empty set). Subsets are the empty set and the set containing the empty set.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:56.126022"
+  },
+  {
+    "subject_name": "Discrete Mathematics",
+    "order_index": 13,
+    "level_number": 3,
+    "id": "4bd614f9-1334-4216-9da0-e394424dca5a",
+    "level_id": "b8bba7c8-0b8e-48af-90fd-e95c9d7dfb9f",
+    "question_text": "Solving the recurrence T(n) = 2T(n/2) + n using Master Theorem results in:",
+    "option_a": "O(n)",
+    "option_b": "O(n log n)",
+    "option_c": "O(n^2)",
+    "option_d": "O(2^n)",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 60,
+    "explanation": "This corresponds to the complexity of Merge Sort.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:56.153408"
+  },
+  {
+    "subject_name": "Discrete Mathematics",
+    "order_index": 13,
+    "level_number": 3,
+    "id": "4c00024e-f4fe-4368-bc11-eb810fcdcfc3",
+    "level_id": "b8bba7c8-0b8e-48af-90fd-e95c9d7dfb9f",
+    "question_text": "What is the solution to a_n = a_{n-1} + a_{n-2} with a_0=0, a_1=1?",
+    "option_a": "n^2",
+    "option_b": "Fibonacci sequence",
+    "option_c": "2^n",
+    "option_d": "n!",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 45,
+    "explanation": "This is the classic definition of Fibonacci numbers.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:56.188207"
+  },
+  {
+    "subject_name": "Discrete Mathematics",
+    "order_index": 13,
+    "level_number": 3,
+    "id": "4f371875-6920-4341-b5a1-08818bfe32cc",
+    "level_id": "b8bba7c8-0b8e-48af-90fd-e95c9d7dfb9f",
+    "question_text": "How many reflexive relations exist on a set with n elements?",
+    "option_a": "2^n",
+    "option_b": "2^{n^2 - n}",
+    "option_c": "n^2",
+    "option_d": "2!n",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 40,
+    "explanation": "A relation has n^2 possible pairs. For it to be reflexive, the n pairs of type (a,a) must be present. The remaining n^2 - n pairs can either be present or not.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:56.10848"
+  },
+  {
+    "subject_name": "Discrete Mathematics",
+    "order_index": 13,
+    "level_number": 3,
+    "id": "4fd2595b-350b-4c75-a3c7-21ba133c1a59",
+    "level_id": "b8bba7c8-0b8e-48af-90fd-e95c9d7dfb9f",
+    "question_text": "How many onto functions (surjections) exist from set A (size 3) to set B (size 2)?",
+    "option_a": "6",
+    "option_b": "8",
+    "option_c": "2",
+    "option_d": "4",
+    "correct_options": [
+      "A"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 40,
+    "explanation": "Total functions = 2^3 = 8. Two functions are NOT onto (all map to x, or all map to y). 8 - 2 = 6.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:56.055202"
+  },
+  {
+    "subject_name": "Discrete Mathematics",
+    "order_index": 13,
+    "level_number": 3,
+    "id": "549dc2ad-4f85-45a4-a0d9-e96eefc9f6e4",
+    "level_id": "b8bba7c8-0b8e-48af-90fd-e95c9d7dfb9f",
+    "question_text": "Which of the following is a 'Contradiction'?",
+    "option_a": "P ∧ ¬P",
+    "option_b": "P ∨ ¬P",
+    "option_c": "P → P",
+    "option_d": "P ↔ P",
+    "correct_options": [
+      "A"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 55,
+    "explanation": "A contradiction is a statement that is always False regardless of the truth values of its variables.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:56.067868"
+  },
+  {
+    "subject_name": "Discrete Mathematics",
+    "order_index": 13,
+    "level_number": 3,
+    "id": "586ffced-a51d-4781-99bd-7a3ee0560711",
+    "level_id": "b8bba7c8-0b8e-48af-90fd-e95c9d7dfb9f",
+    "question_text": "In logic, what is a 'Free Variable'?",
+    "option_a": "A variable that has no cost",
+    "option_b": "A variable not bound by a quantifier",
+    "option_c": "A boolean constant",
+    "option_d": "A variable that is always True",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 35,
+    "explanation": "Free variables can take on any value from the domain, while bound variables are constrained by ∀ or ∃.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:56.179188"
+  },
+  {
+    "subject_name": "Discrete Mathematics",
+    "order_index": 13,
+    "level_number": 3,
+    "id": "5c81bad4-7d1d-414a-8cd4-cfff6ba633a5",
+    "level_id": "b8bba7c8-0b8e-48af-90fd-e95c9d7dfb9f",
+    "question_text": "Which property is used in the Euclidean Algorithm to find GCD(a, b)?",
+    "option_a": "GCD(a, b) = GCD(b, a mod b)",
+    "option_b": "GCD(a, b) = a * b",
+    "option_c": "GCD(a, b) = a + b",
+    "option_d": "GCD(a, b) = 1 always",
+    "correct_options": [
+      "A"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 35,
+    "explanation": "This property allows the algorithm to recursively reduce the problem size.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:56.171467"
+  },
+  {
+    "subject_name": "Discrete Mathematics",
+    "order_index": 13,
+    "level_number": 3,
+    "id": "5fa55d66-1162-4bed-a596-6e6ae0f86ac1",
+    "level_id": "b8bba7c8-0b8e-48af-90fd-e95c9d7dfb9f",
+    "question_text": "A fair coin is tossed 3 times. What is the probability of getting exactly 2 heads?",
+    "option_a": "1/2",
+    "option_b": "3/8",
+    "option_c": "1/4",
+    "option_d": "1/8",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 35,
+    "explanation": "Outcomes: {HHT, HTH, THH}. Total = 2^3 = 8. 3/8.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:56.157864"
+  },
+  {
+    "subject_name": "Discrete Mathematics",
+    "order_index": 13,
+    "level_number": 3,
+    "id": "5fdd4f8b-3053-4b24-910d-948ba818ed9f",
+    "level_id": "b8bba7c8-0b8e-48af-90fd-e95c9d7dfb9f",
+    "question_text": "What is the generating function for the sequence {1, 1, 1, ...}?",
+    "option_a": "1 / (1-x)",
+    "option_b": "e^x",
+    "option_c": "1 / (1-x)^2",
+    "option_d": "x / (1-x)",
+    "correct_options": [
+      "A"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 60,
+    "explanation": "The sum 1 + x + x^2 + ... = 1/(1-x) for |x| < 1.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:56.04804"
+  },
+  {
+    "subject_name": "Discrete Mathematics",
+    "order_index": 13,
+    "level_number": 3,
+    "id": "653df035-992a-4be1-b75c-06cac8a16be3",
+    "level_id": "b8bba7c8-0b8e-48af-90fd-e95c9d7dfb9f",
+    "question_text": "According to the Multinomial Theorem, what is the coefficient of x*y*z in (x+y+z)^3?",
+    "option_a": "1",
+    "option_b": "3",
+    "option_c": "6",
+    "option_d": "27",
+    "correct_options": [
+      "C"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 45,
+    "explanation": "n! / (n1! n2! n3!) = 3! / (1! 1! 1!) = 6.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:56.072366"
+  },
+  {
+    "subject_name": "Discrete Mathematics",
+    "order_index": 13,
+    "level_number": 3,
+    "id": "7988f6f0-3671-4ec3-a742-4a51cbf22888",
+    "level_id": "b8bba7c8-0b8e-48af-90fd-e95c9d7dfb9f",
+    "question_text": "If f(n) = θ(g(n)), this implies:",
+    "option_a": "f(n) is an upper bound of g(n)",
+    "option_b": "f(n) is a lower bound of g(n)",
+    "option_c": "f(n) and g(n) have the same growth rate (tight bound)",
+    "option_d": "f(n) is always less than g(n)",
+    "correct_options": [
+      "C"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 35,
+    "explanation": "Theta notation denotes an asymptotic tight bound.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:56.079314"
+  },
+  {
+    "subject_name": "Discrete Mathematics",
+    "order_index": 13,
+    "level_number": 3,
+    "id": "7a1b575f-9917-408f-a758-5872685976b8",
+    "level_id": "b8bba7c8-0b8e-48af-90fd-e95c9d7dfb9f",
+    "question_text": "Which of the following is a homogeneous linear recurrence relation of order 1?",
+    "option_a": "a_n = a_{n-1} + n",
+    "option_b": "a_n = 3a_{n-1}",
+    "option_c": "a_n = a_{n-1} + a_{n-2}",
+    "option_d": "a_n = n^2",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 35,
+    "explanation": "It is linear (a_n vs a_{n-1}), homogeneous (no constant or n-term), and order 1 (depends only on n-1).",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:56.037433"
+  },
+  {
+    "subject_name": "Discrete Mathematics",
+    "order_index": 13,
+    "level_number": 3,
+    "id": "7c3809ed-d2ae-4dfe-ae0d-08db32f6cc24",
+    "level_id": "b8bba7c8-0b8e-48af-90fd-e95c9d7dfb9f",
+    "question_text": "A graph is 'Isomorphic' to another graph if:",
+    "option_a": "They have the same number of vertices only",
+    "option_b": "There exists a bijection between vertex sets preserving edge adjacency",
+    "option_c": "They are both trees",
+    "option_d": "They have no cycles",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 35,
+    "explanation": "Isomorphism means the graphs are structurally identical although they might be drawn differently.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:56.062468"
+  },
+  {
+    "subject_name": "Discrete Mathematics",
+    "order_index": 13,
+    "level_number": 3,
+    "id": "7ccb6f7e-c431-47a1-9532-083591105d13",
+    "level_id": "b8bba7c8-0b8e-48af-90fd-e95c9d7dfb9f",
+    "question_text": "The number of ways to arrange n objects in k distinct boxes such that boxes can be empty is:",
+    "option_a": "C(n+k-1, k-1)",
+    "option_b": "C(n+k-1, n)",
+    "option_c": "Both A and B are equivalent",
+    "option_d": "n^k",
+    "correct_options": [
+      "C"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 40,
+    "explanation": "This is the Stars and Bars formula. C(n+k-1, n) = C(n+k-1, k-1) due to symmetry of combinations.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:56.116116"
+  },
+  {
+    "subject_name": "Discrete Mathematics",
+    "order_index": 13,
+    "level_number": 3,
+    "id": "891f5fa3-f81e-4967-8e83-1f28debbcc49",
+    "level_id": "b8bba7c8-0b8e-48af-90fd-e95c9d7dfb9f",
+    "question_text": "In a simple undirected graph, what is the handshake lemma's implication for the number of odd-degree vertices?",
+    "option_a": "It must be even",
+    "option_b": "It must be odd",
+    "option_c": "It could be zero",
+    "option_d": "Both A and C",
+    "correct_options": [
+      "D"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 30,
+    "explanation": "Since the sum of degrees is 2E (even), the sum of degrees of odd-degree vertices must be even. This only happens if there are an even number of such vertices.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:56.184095"
+  },
+  {
+    "subject_name": "Discrete Mathematics",
+    "order_index": 13,
+    "level_number": 3,
+    "id": "8d89b0bb-3bdf-4f9e-b77d-882c92fbee0a",
+    "level_id": "b8bba7c8-0b8e-48af-90fd-e95c9d7dfb9f",
+    "question_text": "A relation is 'Inverse' if you:",
+    "option_a": "Negate all values",
+    "option_b": "Swap the order of all pairs (a,b) to (b,a)",
+    "option_c": "Delete all pairs",
+    "option_d": "Add (a,a) for all a",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 35,
+    "explanation": "The domain of R becomes the range of R^{-1} and vice versa.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:56.19672"
+  },
+  {
+    "subject_name": "Discrete Mathematics",
+    "order_index": 13,
+    "level_number": 3,
+    "id": "a0225e39-05ec-45a7-96bb-84fc26c39d64",
+    "level_id": "b8bba7c8-0b8e-48af-90fd-e95c9d7dfb9f",
+    "question_text": "A function that grows faster than any polynomial but slower than any exponential is called:",
+    "option_a": "Linear",
+    "option_b": "Super-polynomial",
+    "option_c": "Constant",
+    "option_d": "Logarithmic",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "tricky",
+    "timer_seconds": 45,
+    "explanation": "Examples include n^{log n}.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:56.112611"
+  },
+  {
+    "subject_name": "Discrete Mathematics",
+    "order_index": 13,
+    "level_number": 3,
+    "id": "a151f178-a659-43f4-af7b-feb9c996e9d5",
+    "level_id": "b8bba7c8-0b8e-48af-90fd-e95c9d7dfb9f",
+    "question_text": "What does the Chinese Remainder Theorem (CRT) solve for?",
+    "option_a": "The sum of large primes",
+    "option_b": "A system of simultaneous congruences with coprime moduli",
+    "option_c": "The number of cycles in a graph",
+    "option_d": "The roots of a quadratic",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 55,
+    "explanation": "CRT provides a unique solution (mod the product of moduli) for such systems.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:56.022213"
+  },
+  {
+    "subject_name": "Discrete Mathematics",
+    "order_index": 13,
+    "level_number": 3,
+    "id": "a9262139-e1f5-42a7-915f-8965feb5f417",
+    "level_id": "b8bba7c8-0b8e-48af-90fd-e95c9d7dfb9f",
+    "question_text": "A 'Rule of Inference' that allows you to conclude Q from P and P → Q is:",
+    "option_a": "Modus Tollens",
+    "option_b": "Modus Ponens",
+    "option_c": "Resolution",
+    "option_d": "Addition",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 45,
+    "explanation": "Modus Ponens (affirming the antecedent) is the most basic rule in formal logic.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:56.041033"
+  },
+  {
+    "subject_name": "Discrete Mathematics",
+    "order_index": 13,
+    "level_number": 3,
+    "id": "ad505165-c9f4-40dd-99fd-54db3cded402",
+    "level_id": "b8bba7c8-0b8e-48af-90fd-e95c9d7dfb9f",
+    "question_text": "Two fair dice are rolled. What is the probability that the sum is exactly 7?",
+    "option_a": "1/6",
+    "option_b": "1/12",
+    "option_c": "1/36",
+    "option_d": "5/36",
+    "correct_options": [
+      "A"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 50,
+    "explanation": "Favorable outcomes: (1,6),(2,5),(3,4),(4,3),(5,2),(6,1) = 6. Total = 36. 6/36 = 1/6.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:56.122623"
+  },
+  {
+    "subject_name": "Discrete Mathematics",
+    "order_index": 13,
+    "level_number": 3,
+    "id": "b22b4c0c-40c6-4bec-9ee5-c65d0b97d462",
+    "level_id": "b8bba7c8-0b8e-48af-90fd-e95c9d7dfb9f",
+    "question_text": "What is 2^100 mod 3?",
+    "option_a": "0",
+    "option_b": "1",
+    "option_c": "2",
+    "option_d": "3",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 45,
+    "explanation": "2 ≡ -1 (mod 3). (-1)^100 ≡ 1 (mod 3).",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:56.141113"
+  },
+  {
+    "subject_name": "Discrete Mathematics",
+    "order_index": 13,
+    "level_number": 3,
+    "id": "b85e88d9-bf7e-452e-aa16-11ec21e378fb",
+    "level_id": "b8bba7c8-0b8e-48af-90fd-e95c9d7dfb9f",
+    "question_text": "Which algorithm is used to find the inverse of 'a' modulo 'm' efficiently?",
+    "option_a": "Sieve of Eratosthenes",
+    "option_b": "Extended Euclidean Algorithm",
+    "option_c": "Chinese Remainder Theorem",
+    "option_d": "Binary Search",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 45,
+    "explanation": "It finds coefficients x, y such that ax + my = GCD(a,m). If GCD is 1, then x is the inverse.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:56.201022"
+  },
+  {
+    "subject_name": "Discrete Mathematics",
+    "order_index": 13,
+    "level_number": 3,
+    "id": "ba7a6070-1d6d-42be-ade7-2e12449d857b",
+    "level_id": "b8bba7c8-0b8e-48af-90fd-e95c9d7dfb9f",
+    "question_text": "How many zero divisors are in the ring Z/10Z?",
+    "option_a": "2",
+    "option_b": "4",
+    "option_c": "0",
+    "option_d": "None",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 40,
+    "explanation": "Non-zero elements x such that xy = 0. In Z/10Z, they are {2, 4, 5, 6, 8} - wait, 2,4,5,6,8 are not coprime. 2*5, 4*5, 5*2, 6*5, 8*5 all = 0 mod 10. For zero divisors we usually count non-zero ones: {2,4,5,6,8} = 5. Wait. Option B says 4. Let's re-verify: elements not coprime to 10 are {2,4,5,6,8}. All are zero divisors except 10 itself (which is 0). Correct set is {2,4,5,6,8}. Most textbooks exclude the element itself. Let's adjust topic to avoid confusion.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:56.101384"
+  },
+  {
+    "subject_name": "Discrete Mathematics",
+    "order_index": 13,
+    "level_number": 3,
+    "id": "bb1d7ca6-de91-429f-8d3b-9d0acdd9f79f",
+    "level_id": "b8bba7c8-0b8e-48af-90fd-e95c9d7dfb9f",
+    "question_text": "What is the complexity of Kruskal's algorithm to find a Minimum Spanning Tree?",
+    "option_a": "O(V + E)",
+    "option_b": "O(E log E) or O(E log V)",
+    "option_c": "O(V^2)",
+    "option_d": "O(E^2)",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 35,
+    "explanation": "The sorting step in Kruskal's algorithm generally dominates the running time.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:56.129457"
+  },
+  {
+    "subject_name": "Discrete Mathematics",
+    "order_index": 13,
+    "level_number": 3,
+    "id": "c20c96dc-0d94-4feb-a192-0c821d9b7ca5",
+    "level_id": "b8bba7c8-0b8e-48af-90fd-e95c9d7dfb9f",
+    "question_text": "What is the adjacency matrix of a Directed Graph with edges {(1,2), (2,1)}?",
+    "option_a": "[[0,1],[0,0]]",
+    "option_b": "[[0,1],[1,0]]",
+    "option_c": "[[1,1],[1,1]]",
+    "option_d": "[[0,0],[0,0]]",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 40,
+    "explanation": "The matrix has 1s at (row 1, col 2) and (row 2, col 1).",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:56.149238"
+  },
+  {
+    "subject_name": "Discrete Mathematics",
+    "order_index": 13,
+    "level_number": 3,
+    "id": "c6a09bb9-8be0-4666-9bf8-2cb54273aaaa",
+    "level_id": "b8bba7c8-0b8e-48af-90fd-e95c9d7dfb9f",
+    "question_text": "Find the number of 5-combinations of a multiset S = {∞·a, ∞·b, ∞·c}.",
+    "option_a": "15",
+    "option_b": "21",
+    "option_c": "35",
+    "option_d": "10",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 45,
+    "explanation": "Stars and bars: k=3, n=5. C(5+3-1, 3-1) = C(7,2) = 21.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:56.162343"
+  },
+  {
+    "subject_name": "Discrete Mathematics",
+    "order_index": 13,
+    "level_number": 3,
+    "id": "d01d8800-5d54-4c98-a659-af5bada02d06",
+    "level_id": "b8bba7c8-0b8e-48af-90fd-e95c9d7dfb9f",
+    "question_text": "What is the dual of the Boolean expression (x + y) * 1?",
+    "option_a": "(x * y) + 0",
+    "option_b": "(x + y) + 0",
+    "option_c": "(x * y) * 1",
+    "option_d": "x + y",
+    "correct_options": [
+      "A"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 35,
+    "explanation": "The dual is formed by swapping + with * and 1 with 0.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:56.104779"
+  },
+  {
+    "subject_name": "Discrete Mathematics",
+    "order_index": 13,
+    "level_number": 3,
+    "id": "d2c24cfd-3dda-4e66-8c15-e1acef14e4cb",
+    "level_id": "b8bba7c8-0b8e-48af-90fd-e95c9d7dfb9f",
+    "question_text": "What is 'Bayes' Theorem' primarily used for?",
+    "option_a": "Counting permutations",
+    "option_b": "Calculating the probability of an event based on prior knowledge of related conditions",
+    "option_c": "Sorting sets",
+    "option_d": "Finding the root of a function",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 50,
+    "explanation": "P(A|B) = [P(B|A) * P(A)] / P(B).",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:56.051443"
+  },
+  {
+    "subject_name": "Discrete Mathematics",
+    "order_index": 13,
+    "level_number": 3,
+    "id": "d41f5e6c-e27d-40ee-a19b-757b6b6fe10a",
+    "level_id": "b8bba7c8-0b8e-48af-90fd-e95c9d7dfb9f",
+    "question_text": "What is the defining characteristic of a 'Tree' in graph theory?",
+    "option_a": "It must have leaves",
+    "option_b": "It is a connected graph with no cycles",
+    "option_c": "It is a graph where every node has degree 2",
+    "option_d": "It has an infinite number of nodes",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 30,
+    "explanation": "A tree with n vertices always has exactly n-1 edges and is acyclic.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:56.00665"
+  },
+  {
+    "subject_name": "Discrete Mathematics",
+    "order_index": 13,
+    "level_number": 3,
+    "id": "ddfc6844-27da-467c-9edf-2c19a956c773",
+    "level_id": "b8bba7c8-0b8e-48af-90fd-e95c9d7dfb9f",
+    "question_text": "A 'Trivial Graph' consists of:",
+    "option_a": "Zero vertices",
+    "option_b": "Exactly one vertex and no edges",
+    "option_c": "A single cycle",
+    "option_d": "Two vertices",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 30,
+    "explanation": "It is the simplest possible connected graph.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:56.192658"
+  },
+  {
+    "subject_name": "Discrete Mathematics",
+    "order_index": 13,
+    "level_number": 3,
+    "id": "e112910c-8b5b-4e5f-b7ec-0806b4c39fba",
+    "level_id": "b8bba7c8-0b8e-48af-90fd-e95c9d7dfb9f",
+    "question_text": "A graph with n vertices and no cycles has how many connected components if it has (n-k) edges?",
+    "option_a": "1",
+    "option_b": "k",
+    "option_c": "n-k",
+    "option_d": "n",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 30,
+    "explanation": "In a forest graph, E = V - C, where C is the number of connected components.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:56.145112"
+  },
+  {
+    "subject_name": "Discrete Mathematics",
+    "order_index": 13,
+    "level_number": 3,
+    "id": "ea6b3749-b49e-45eb-8e67-d71bdabf1878",
+    "level_id": "b8bba7c8-0b8e-48af-90fd-e95c9d7dfb9f",
+    "question_text": "In logic, a 'Predicate' is:",
+    "option_a": "A boolean constant",
+    "option_b": "A property that variables can have (e.g., IsPrime(x))",
+    "option_c": "An array of truths",
+    "option_d": "A loop",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 35,
+    "explanation": "Predicates allow us to create statements like 'x is a student' that become propositions when x is assigned a value.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:56.136869"
+  },
+  {
+    "subject_name": "Discrete Mathematics",
+    "order_index": 13,
+    "level_number": 3,
+    "id": "f3a188e6-8a5e-4398-a395-271337544a1b",
+    "level_id": "b8bba7c8-0b8e-48af-90fd-e95c9d7dfb9f",
+    "question_text": "In a graph, what is 'Degree' of a vertex?",
+    "option_a": "Its temperature",
+    "option_b": "The number of edges incident to the vertex",
+    "option_c": "The length of the shortest path to it",
+    "option_d": "The total number of vertices",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 30,
+    "explanation": "Degree counts how many connections a node has.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:55.997144"
+  },
+  {
+    "subject_name": "Discrete Mathematics",
+    "order_index": 13,
+    "level_number": 3,
+    "id": "faac906f-7ba8-42eb-8238-ab3992330b2f",
+    "level_id": "b8bba7c8-0b8e-48af-90fd-e95c9d7dfb9f",
+    "question_text": "What is the chromatic number of a bipartite graph with at least one edge?",
+    "option_a": "1",
+    "option_b": "2",
+    "option_c": "V",
+    "option_d": "Depends on E",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 45,
+    "explanation": "By definition, a bipartite graph's vertices can be split into two sets where no edges exist within a set.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:56.094021"
+  },
+  {
+    "subject_name": "Discrete Mathematics",
+    "order_index": 13,
+    "level_number": 3,
+    "id": "fbfc8ed8-9857-4812-ba77-4b654af1ee91",
+    "level_id": "b8bba7c8-0b8e-48af-90fd-e95c9d7dfb9f",
+    "question_text": "Find 7^50 mod 5 using Fermat's Little Theorem.",
+    "option_a": "1",
+    "option_b": "4",
+    "option_c": "0",
+    "option_d": "2",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 40,
+    "explanation": "7 mod 5 = 2. 2^4 ≡ 1 mod 5. 50 = 4*12 + 2. So 2^50 ≡ (2^4)^12 * 2^2 ≡ 1^12 * 4 ≡ 4 mod 5.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:56.044375"
+  }
+]

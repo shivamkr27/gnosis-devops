@@ -41,7 +41,12 @@ export default function HostLobby() {
   };
 
   const handleAdd = () => {
-    if (currentQ.text && currentQ.a && currentQ.b && currentQ.c && currentQ.d) {
+    const options=[currentQ.a,currentQ.b,currentQ.c,currentQ.d].map(v=>v.trim());
+    if(!currentQ.text.trim()||options.some(v=>!v))return setError('Fill in the question and all four options.');
+    if(new Set(options).size!==4)return setError('Give each option a distinct value.');
+    if(currentQ.text.length>1000||options.some(v=>v.length>400))return setError('Limit the question to 1000 characters and each option to 400.');
+    if(questions.length>=50&&editingIndex===null)return setError('A group quiz can contain up to 50 questions.');
+    {
       const nextQuestion = {
         question_text: currentQ.text,
         option_a: currentQ.a,
@@ -99,7 +104,9 @@ export default function HostLobby() {
   };
 
   const handleCreate = () => {
-    if (!socket || questions.length === 0) return;
+    if(!quizName.trim()||quizName.length>100)return setError('Enter a quiz name of 1 to 100 characters.');
+    if(!socket?.connected)return setError('Reconnecting to the arena. Please try again.');
+    if(questions.length===0)return;
     socket.emit("group:create", {
       hostId: user.id,
       hostUsername: user.username,

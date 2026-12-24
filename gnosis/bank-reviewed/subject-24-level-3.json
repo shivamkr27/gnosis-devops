@@ -1,0 +1,1002 @@
+[
+  {
+    "subject_name": "Terraform (IaC)",
+    "order_index": 24,
+    "level_number": 3,
+    "id": "093a0947-c478-47ed-860f-e3f8a327ec94",
+    "level_id": "e4effcad-3333-4e85-8ac1-cc25a0bb671d",
+    "question_text": "A root module calls 80 child module instances with one output each. A list comprehension emits 5 copies of each output then flattens once. How many scalar entries result?",
+    "option_a": "399",
+    "option_b": "400",
+    "option_c": "401",
+    "option_d": "403",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 60,
+    "explanation": "Each module contributes a list of length 5. Flattening concatenates the lists. The result is 400.",
+    "source": "original",
+    "created_at": "2026-05-27T10:22:05.650329"
+  },
+  {
+    "subject_name": "Terraform (IaC)",
+    "order_index": 24,
+    "level_number": 3,
+    "id": "172f5523-5a8f-4fa0-af2d-b4191bde67ed",
+    "level_id": "e4effcad-3333-4e85-8ac1-cc25a0bb671d",
+    "question_text": "A Terraform resource uses count = 72. What is its largest instance index?",
+    "option_a": "70",
+    "option_b": "71",
+    "option_c": "72",
+    "option_d": "74",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 60,
+    "explanation": "Count indices start at zero. The result is 71.",
+    "source": "original",
+    "created_at": "2026-05-27T10:22:05.608924"
+  },
+  {
+    "subject_name": "Terraform (IaC)",
+    "order_index": 24,
+    "level_number": 3,
+    "id": "18154124-d760-44c5-a46e-0a1b4a590d5f",
+    "level_id": "e4effcad-3333-4e85-8ac1-cc25a0bb671d",
+    "question_text": "A Terraform resource uses count = 47. What is its largest instance index?",
+    "option_a": "49",
+    "option_b": "45",
+    "option_c": "46",
+    "option_d": "47",
+    "correct_options": [
+      "C"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 60,
+    "explanation": "Count indices start at zero. The result is 46.",
+    "source": "original",
+    "created_at": "2026-05-27T10:22:05.517583"
+  },
+  {
+    "subject_name": "Terraform (IaC)",
+    "order_index": 24,
+    "level_number": 3,
+    "id": "219bdc2d-6ed3-46e1-b4aa-8f19b71afe9e",
+    "level_id": "e4effcad-3333-4e85-8ac1-cc25a0bb671d",
+    "question_text": "A Terraform resource uses count = 37. What is its largest instance index?",
+    "option_a": "36",
+    "option_b": "37",
+    "option_c": "39",
+    "option_d": "35",
+    "correct_options": [
+      "A"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 60,
+    "explanation": "Count indices start at zero. The result is 36.",
+    "source": "original",
+    "created_at": "2026-05-27T10:22:05.482569"
+  },
+  {
+    "subject_name": "Terraform (IaC)",
+    "order_index": 24,
+    "level_number": 3,
+    "id": "2351faff-f55c-4ba9-bb5d-5559f58510a7",
+    "level_id": "e4effcad-3333-4e85-8ac1-cc25a0bb671d",
+    "question_text": "A module has 53 instances. Each declares one resource with count = 5. How many instances of that resource are planned from empty state?",
+    "option_a": "265",
+    "option_b": "266",
+    "option_c": "268",
+    "option_d": "264",
+    "correct_options": [
+      "A"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 60,
+    "explanation": "Multiply module instances by resource instances per module. The result is 265.",
+    "source": "original",
+    "created_at": "2026-05-27T10:22:05.538164"
+  },
+  {
+    "subject_name": "Terraform (IaC)",
+    "order_index": 24,
+    "level_number": 3,
+    "id": "2a0897f7-f566-4dda-964a-466177402b7b",
+    "level_id": "e4effcad-3333-4e85-8ac1-cc25a0bb671d",
+    "question_text": "A root module calls 75 child module instances with one output each. A list comprehension emits 5 copies of each output then flattens once. How many scalar entries result?",
+    "option_a": "378",
+    "option_b": "374",
+    "option_c": "375",
+    "option_d": "376",
+    "correct_options": [
+      "C"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 60,
+    "explanation": "Each module contributes a list of length 5. Flattening concatenates the lists. The result is 375.",
+    "source": "original",
+    "created_at": "2026-05-27T10:22:05.620257"
+  },
+  {
+    "subject_name": "Terraform (IaC)",
+    "order_index": 24,
+    "level_number": 3,
+    "id": "35df8a40-aabb-4588-86a5-79252585f445",
+    "level_id": "e4effcad-3333-4e85-8ac1-cc25a0bb671d",
+    "question_text": "A module has 48 instances. Each declares one resource with count = 5. How many instances of that resource are planned from empty state?",
+    "option_a": "239",
+    "option_b": "240",
+    "option_c": "241",
+    "option_d": "243",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 60,
+    "explanation": "Multiply module instances by resource instances per module. The result is 240.",
+    "source": "original",
+    "created_at": "2026-05-27T10:22:05.520784"
+  },
+  {
+    "subject_name": "Terraform (IaC)",
+    "order_index": 24,
+    "level_number": 3,
+    "id": "36fda770-d390-4f65-9846-9b6c95f83120",
+    "level_id": "e4effcad-3333-4e85-8ac1-cc25a0bb671d",
+    "question_text": "A Terraform resource uses count = 67. What is its largest instance index?",
+    "option_a": "69",
+    "option_b": "65",
+    "option_c": "66",
+    "option_d": "67",
+    "correct_options": [
+      "C"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 60,
+    "explanation": "Count indices start at zero. The result is 66.",
+    "source": "original",
+    "created_at": "2026-05-27T10:22:05.589618"
+  },
+  {
+    "subject_name": "Terraform (IaC)",
+    "order_index": 24,
+    "level_number": 3,
+    "id": "37a48f5e-2d13-44b6-98d4-edfb547773b8",
+    "level_id": "e4effcad-3333-4e85-8ac1-cc25a0bb671d",
+    "question_text": "A module has 43 instances. Each declares one resource with count = 5. How many instances of that resource are planned from empty state?",
+    "option_a": "218",
+    "option_b": "214",
+    "option_c": "215",
+    "option_d": "216",
+    "correct_options": [
+      "C"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 60,
+    "explanation": "Multiply module instances by resource instances per module. The result is 215.",
+    "source": "original",
+    "created_at": "2026-05-27T10:22:05.503353"
+  },
+  {
+    "subject_name": "Terraform (IaC)",
+    "order_index": 24,
+    "level_number": 3,
+    "id": "399e3290-3025-40bd-84bb-33077603d89a",
+    "level_id": "e4effcad-3333-4e85-8ac1-cc25a0bb671d",
+    "question_text": "A count-based resource scales from 56 to 64 instances. With unchanged existing arguments and state, how many additional instance addresses appear?",
+    "option_a": "7",
+    "option_b": "8",
+    "option_c": "9",
+    "option_d": "11",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 60,
+    "explanation": "The old index range is retained and the difference adds new indices. The result is 8.",
+    "source": "original",
+    "created_at": "2026-05-27T10:22:05.548708"
+  },
+  {
+    "subject_name": "Terraform (IaC)",
+    "order_index": 24,
+    "level_number": 3,
+    "id": "45dadcca-797e-45c8-b33a-d6d520008330",
+    "level_id": "e4effcad-3333-4e85-8ac1-cc25a0bb671d",
+    "question_text": "A count-based resource scales from 41 to 48 instances. With unchanged existing arguments and state, how many additional instance addresses appear?",
+    "option_a": "7",
+    "option_b": "8",
+    "option_c": "10",
+    "option_d": "6",
+    "correct_options": [
+      "A"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 60,
+    "explanation": "The old index range is retained and the difference adds new indices. The result is 7.",
+    "source": "original",
+    "created_at": "2026-05-27T10:22:05.496169"
+  },
+  {
+    "subject_name": "Terraform (IaC)",
+    "order_index": 24,
+    "level_number": 3,
+    "id": "493bb2df-1f65-48ca-9e88-dde21ad76cc7",
+    "level_id": "e4effcad-3333-4e85-8ac1-cc25a0bb671d",
+    "question_text": "A Terraform resource uses count = 77. What is its largest instance index?",
+    "option_a": "76",
+    "option_b": "77",
+    "option_c": "79",
+    "option_d": "75",
+    "correct_options": [
+      "A"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 60,
+    "explanation": "Count indices start at zero. The result is 76.",
+    "source": "original",
+    "created_at": "2026-05-27T10:22:05.628657"
+  },
+  {
+    "subject_name": "Terraform (IaC)",
+    "order_index": 24,
+    "level_number": 3,
+    "id": "4bef667a-c9a1-43a0-893f-f58e29a4a3fa",
+    "level_id": "e4effcad-3333-4e85-8ac1-cc25a0bb671d",
+    "question_text": "A for_each map has 44 keys. A revision keeps all but 3 keys and adds two fresh keys. How many keys are in the desired map?",
+    "option_a": "42",
+    "option_b": "43",
+    "option_c": "44",
+    "option_d": "46",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 60,
+    "explanation": "Remove the omitted keys and add the two distinct new ones. The result is 43.",
+    "source": "original",
+    "created_at": "2026-05-27T10:22:05.507018"
+  },
+  {
+    "subject_name": "Terraform (IaC)",
+    "order_index": 24,
+    "level_number": 3,
+    "id": "53e789d8-5257-4f81-a1fb-c92efe5bb876",
+    "level_id": "e4effcad-3333-4e85-8ac1-cc25a0bb671d",
+    "question_text": "A module has 38 instances. Each declares one resource with count = 5. How many instances of that resource are planned from empty state?",
+    "option_a": "191",
+    "option_b": "193",
+    "option_c": "189",
+    "option_d": "190",
+    "correct_options": [
+      "D"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 60,
+    "explanation": "Multiply module instances by resource instances per module. The result is 190.",
+    "source": "original",
+    "created_at": "2026-05-27T10:22:05.4858"
+  },
+  {
+    "subject_name": "Terraform (IaC)",
+    "order_index": 24,
+    "level_number": 3,
+    "id": "5a0b1675-cb2c-4cbe-9bd1-6440b2f0a7cb",
+    "level_id": "e4effcad-3333-4e85-8ac1-cc25a0bb671d",
+    "question_text": "A module has 63 instances. Each declares one resource with count = 5. How many instances of that resource are planned from empty state?",
+    "option_a": "318",
+    "option_b": "314",
+    "option_c": "315",
+    "option_d": "316",
+    "correct_options": [
+      "C"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 60,
+    "explanation": "Multiply module instances by resource instances per module. The result is 315.",
+    "source": "original",
+    "created_at": "2026-05-27T10:22:05.575007"
+  },
+  {
+    "subject_name": "Terraform (IaC)",
+    "order_index": 24,
+    "level_number": 3,
+    "id": "5add63d2-65e4-4fdb-b572-ebe57031caa8",
+    "level_id": "e4effcad-3333-4e85-8ac1-cc25a0bb671d",
+    "question_text": "A for_each map has 59 keys. A revision keeps all but 4 keys and adds two fresh keys. How many keys are in the desired map?",
+    "option_a": "60",
+    "option_b": "56",
+    "option_c": "57",
+    "option_d": "58",
+    "correct_options": [
+      "C"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 60,
+    "explanation": "Remove the omitted keys and add the two distinct new ones. The result is 57.",
+    "source": "original",
+    "created_at": "2026-05-27T10:22:05.560607"
+  },
+  {
+    "subject_name": "Terraform (IaC)",
+    "order_index": 24,
+    "level_number": 3,
+    "id": "5cc2a2fa-129f-43fc-a206-499e83507f7f",
+    "level_id": "e4effcad-3333-4e85-8ac1-cc25a0bb671d",
+    "question_text": "A for_each map has 34 keys. A revision keeps all but 7 keys and adds two fresh keys. How many keys are in the desired map?",
+    "option_a": "30",
+    "option_b": "32",
+    "option_c": "28",
+    "option_d": "29",
+    "correct_options": [
+      "D"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 60,
+    "explanation": "Remove the omitted keys and add the two distinct new ones. The result is 29.",
+    "source": "original",
+    "created_at": "2026-05-27T10:22:05.470101"
+  },
+  {
+    "subject_name": "Terraform (IaC)",
+    "order_index": 24,
+    "level_number": 3,
+    "id": "638851f1-874d-4e9b-bfb0-10945ffe5c78",
+    "level_id": "e4effcad-3333-4e85-8ac1-cc25a0bb671d",
+    "question_text": "A module has 68 instances. Each declares one resource with count = 5. How many instances of that resource are planned from empty state?",
+    "option_a": "339",
+    "option_b": "340",
+    "option_c": "341",
+    "option_d": "343",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 60,
+    "explanation": "Multiply module instances by resource instances per module. The result is 340.",
+    "source": "original",
+    "created_at": "2026-05-27T10:22:05.593411"
+  },
+  {
+    "subject_name": "Terraform (IaC)",
+    "order_index": 24,
+    "level_number": 3,
+    "id": "6f75dd82-a671-4e39-9842-81d846c6a299",
+    "level_id": "e4effcad-3333-4e85-8ac1-cc25a0bb671d",
+    "question_text": "A count-based resource scales from 76 to 83 instances. With unchanged existing arguments and state, how many additional instance addresses appear?",
+    "option_a": "6",
+    "option_b": "7",
+    "option_c": "8",
+    "option_d": "10",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 60,
+    "explanation": "The old index range is retained and the difference adds new indices. The result is 7.",
+    "source": "original",
+    "created_at": "2026-05-27T10:22:05.624597"
+  },
+  {
+    "subject_name": "Terraform (IaC)",
+    "order_index": 24,
+    "level_number": 3,
+    "id": "7df6db55-6028-4546-8215-aa8076381293",
+    "level_id": "e4effcad-3333-4e85-8ac1-cc25a0bb671d",
+    "question_text": "A for_each map has 69 keys. A revision keeps all but 7 keys and adds two fresh keys. How many keys are in the desired map?",
+    "option_a": "64",
+    "option_b": "65",
+    "option_c": "67",
+    "option_d": "63",
+    "correct_options": [
+      "A"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 60,
+    "explanation": "Remove the omitted keys and add the two distinct new ones. The result is 64.",
+    "source": "original",
+    "created_at": "2026-05-27T10:22:05.597506"
+  },
+  {
+    "subject_name": "Terraform (IaC)",
+    "order_index": 24,
+    "level_number": 3,
+    "id": "7fe06e28-bc0c-4242-8db6-9d555af4b742",
+    "level_id": "e4effcad-3333-4e85-8ac1-cc25a0bb671d",
+    "question_text": "A Terraform resource uses count = 57. What is its largest instance index?",
+    "option_a": "56",
+    "option_b": "57",
+    "option_c": "59",
+    "option_d": "55",
+    "correct_options": [
+      "A"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 60,
+    "explanation": "Count indices start at zero. The result is 56.",
+    "source": "original",
+    "created_at": "2026-05-27T10:22:05.553091"
+  },
+  {
+    "subject_name": "Terraform (IaC)",
+    "order_index": 24,
+    "level_number": 3,
+    "id": "84897f9d-0df9-494d-b053-15bf7a595a2d",
+    "level_id": "e4effcad-3333-4e85-8ac1-cc25a0bb671d",
+    "question_text": "A root module calls 35 child module instances with one output each. A list comprehension emits 5 copies of each output then flattens once. How many scalar entries result?",
+    "option_a": "178",
+    "option_b": "174",
+    "option_c": "175",
+    "option_d": "176",
+    "correct_options": [
+      "C"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 60,
+    "explanation": "Each module contributes a list of length 5. Flattening concatenates the lists. The result is 175.",
+    "source": "original",
+    "created_at": "2026-05-27T10:22:05.474606"
+  },
+  {
+    "subject_name": "Terraform (IaC)",
+    "order_index": 24,
+    "level_number": 3,
+    "id": "87d435c0-e05d-4475-9e2c-be25191c99ae",
+    "level_id": "e4effcad-3333-4e85-8ac1-cc25a0bb671d",
+    "question_text": "A count-based resource scales from 51 to 54 instances. With unchanged existing arguments and state, how many additional instance addresses appear?",
+    "option_a": "6",
+    "option_b": "2",
+    "option_c": "3",
+    "option_d": "4",
+    "correct_options": [
+      "C"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 60,
+    "explanation": "The old index range is retained and the difference adds new indices. The result is 3.",
+    "source": "original",
+    "created_at": "2026-05-27T10:22:05.531529"
+  },
+  {
+    "subject_name": "Terraform (IaC)",
+    "order_index": 24,
+    "level_number": 3,
+    "id": "88ce5b52-daf1-4891-918a-bc3c67b04218",
+    "level_id": "e4effcad-3333-4e85-8ac1-cc25a0bb671d",
+    "question_text": "A root module calls 45 child module instances with one output each. A list comprehension emits 5 copies of each output then flattens once. How many scalar entries result?",
+    "option_a": "225",
+    "option_b": "226",
+    "option_c": "228",
+    "option_d": "224",
+    "correct_options": [
+      "A"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 60,
+    "explanation": "Each module contributes a list of length 5. Flattening concatenates the lists. The result is 225.",
+    "source": "original",
+    "created_at": "2026-05-27T10:22:05.510692"
+  },
+  {
+    "subject_name": "Terraform (IaC)",
+    "order_index": 24,
+    "level_number": 3,
+    "id": "9157cdd2-3c60-4881-b576-a4193a983e74",
+    "level_id": "e4effcad-3333-4e85-8ac1-cc25a0bb671d",
+    "question_text": "A root module calls 40 child module instances with one output each. A list comprehension emits 5 copies of each output then flattens once. How many scalar entries result?",
+    "option_a": "199",
+    "option_b": "200",
+    "option_c": "201",
+    "option_d": "203",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 60,
+    "explanation": "Each module contributes a list of length 5. Flattening concatenates the lists. The result is 200.",
+    "source": "original",
+    "created_at": "2026-05-27T10:22:05.492824"
+  },
+  {
+    "subject_name": "Terraform (IaC)",
+    "order_index": 24,
+    "level_number": 3,
+    "id": "9650e391-13c0-455e-9602-d198c96781bc",
+    "level_id": "e4effcad-3333-4e85-8ac1-cc25a0bb671d",
+    "question_text": "A count-based resource scales from 61 to 67 instances. With unchanged existing arguments and state, how many additional instance addresses appear?",
+    "option_a": "6",
+    "option_b": "7",
+    "option_c": "9",
+    "option_d": "5",
+    "correct_options": [
+      "A"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 60,
+    "explanation": "The old index range is retained and the difference adds new indices. The result is 6.",
+    "source": "original",
+    "created_at": "2026-05-27T10:22:05.568138"
+  },
+  {
+    "subject_name": "Terraform (IaC)",
+    "order_index": 24,
+    "level_number": 3,
+    "id": "9d309dcb-0c1a-4bce-b3c1-ff3501a91380",
+    "level_id": "e4effcad-3333-4e85-8ac1-cc25a0bb671d",
+    "question_text": "A count-based resource scales from 31 to 35 instances. With unchanged existing arguments and state, how many additional instance addresses appear?",
+    "option_a": "7",
+    "option_b": "3",
+    "option_c": "4",
+    "option_d": "5",
+    "correct_options": [
+      "C"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 60,
+    "explanation": "The old index range is retained and the difference adds new indices. The result is 4.",
+    "source": "original",
+    "created_at": "2026-05-27T10:22:05.45223"
+  },
+  {
+    "subject_name": "Terraform (IaC)",
+    "order_index": 24,
+    "level_number": 3,
+    "id": "a18b9113-309a-45bd-94f6-972028452766",
+    "level_id": "e4effcad-3333-4e85-8ac1-cc25a0bb671d",
+    "question_text": "A module has 73 instances. Each declares one resource with count = 5. How many instances of that resource are planned from empty state?",
+    "option_a": "365",
+    "option_b": "366",
+    "option_c": "368",
+    "option_d": "364",
+    "correct_options": [
+      "A"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 60,
+    "explanation": "Multiply module instances by resource instances per module. The result is 365.",
+    "source": "original",
+    "created_at": "2026-05-27T10:22:05.612842"
+  },
+  {
+    "subject_name": "Terraform (IaC)",
+    "order_index": 24,
+    "level_number": 3,
+    "id": "a2d7c3c7-55f5-4a13-8fd9-edc37ae09f63",
+    "level_id": "e4effcad-3333-4e85-8ac1-cc25a0bb671d",
+    "question_text": "A root module calls 50 child module instances with one output each. A list comprehension emits 5 copies of each output then flattens once. How many scalar entries result?",
+    "option_a": "251",
+    "option_b": "253",
+    "option_c": "249",
+    "option_d": "250",
+    "correct_options": [
+      "D"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 60,
+    "explanation": "Each module contributes a list of length 5. Flattening concatenates the lists. The result is 250.",
+    "source": "original",
+    "created_at": "2026-05-27T10:22:05.528097"
+  },
+  {
+    "subject_name": "Terraform (IaC)",
+    "order_index": 24,
+    "level_number": 3,
+    "id": "a44cd093-b307-4c7c-928c-4a57b9dab2fd",
+    "level_id": "e4effcad-3333-4e85-8ac1-cc25a0bb671d",
+    "question_text": "A Terraform resource uses count = 52. What is its largest instance index?",
+    "option_a": "50",
+    "option_b": "51",
+    "option_c": "52",
+    "option_d": "54",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 60,
+    "explanation": "Count indices start at zero. The result is 51.",
+    "source": "original",
+    "created_at": "2026-05-27T10:22:05.534827"
+  },
+  {
+    "subject_name": "Terraform (IaC)",
+    "order_index": 24,
+    "level_number": 3,
+    "id": "a875cf53-43e7-4efb-8ba7-8e00ef694e53",
+    "level_id": "e4effcad-3333-4e85-8ac1-cc25a0bb671d",
+    "question_text": "A count-based resource scales from 66 to 70 instances. With unchanged existing arguments and state, how many additional instance addresses appear?",
+    "option_a": "5",
+    "option_b": "7",
+    "option_c": "3",
+    "option_d": "4",
+    "correct_options": [
+      "D"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 60,
+    "explanation": "The old index range is retained and the difference adds new indices. The result is 4.",
+    "source": "original",
+    "created_at": "2026-05-27T10:22:05.586406"
+  },
+  {
+    "subject_name": "Terraform (IaC)",
+    "order_index": 24,
+    "level_number": 3,
+    "id": "b21c2478-5e8e-4b52-8d2f-a7f8038b7729",
+    "level_id": "e4effcad-3333-4e85-8ac1-cc25a0bb671d",
+    "question_text": "A for_each map has 74 keys. A revision keeps all but 5 keys and adds two fresh keys. How many keys are in the desired map?",
+    "option_a": "72",
+    "option_b": "74",
+    "option_c": "70",
+    "option_d": "71",
+    "correct_options": [
+      "D"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 60,
+    "explanation": "Remove the omitted keys and add the two distinct new ones. The result is 71.",
+    "source": "original",
+    "created_at": "2026-05-27T10:22:05.616692"
+  },
+  {
+    "subject_name": "Terraform (IaC)",
+    "order_index": 24,
+    "level_number": 3,
+    "id": "b92f4a0e-9979-4552-acfe-a0243bcace7e",
+    "level_id": "e4effcad-3333-4e85-8ac1-cc25a0bb671d",
+    "question_text": "A for_each map has 39 keys. A revision keeps all but 5 keys and adds two fresh keys. How many keys are in the desired map?",
+    "option_a": "39",
+    "option_b": "35",
+    "option_c": "36",
+    "option_d": "37",
+    "correct_options": [
+      "C"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 60,
+    "explanation": "Remove the omitted keys and add the two distinct new ones. The result is 36.",
+    "source": "original",
+    "created_at": "2026-05-27T10:22:05.489048"
+  },
+  {
+    "subject_name": "Terraform (IaC)",
+    "order_index": 24,
+    "level_number": 3,
+    "id": "bcc3885c-4d47-4c03-b1e4-66b1d3646606",
+    "level_id": "e4effcad-3333-4e85-8ac1-cc25a0bb671d",
+    "question_text": "A count-based resource scales from 36 to 45 instances. With unchanged existing arguments and state, how many additional instance addresses appear?",
+    "option_a": "8",
+    "option_b": "9",
+    "option_c": "10",
+    "option_d": "12",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 60,
+    "explanation": "The old index range is retained and the difference adds new indices. The result is 9.",
+    "source": "original",
+    "created_at": "2026-05-27T10:22:05.47855"
+  },
+  {
+    "subject_name": "Terraform (IaC)",
+    "order_index": 24,
+    "level_number": 3,
+    "id": "c7d9fca2-3de5-407c-b595-5b5b887033db",
+    "level_id": "e4effcad-3333-4e85-8ac1-cc25a0bb671d",
+    "question_text": "A count-based resource scales from 71 to 80 instances. With unchanged existing arguments and state, how many additional instance addresses appear?",
+    "option_a": "12",
+    "option_b": "8",
+    "option_c": "9",
+    "option_d": "10",
+    "correct_options": [
+      "C"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 60,
+    "explanation": "The old index range is retained and the difference adds new indices. The result is 9.",
+    "source": "original",
+    "created_at": "2026-05-27T10:22:05.605191"
+  },
+  {
+    "subject_name": "Terraform (IaC)",
+    "order_index": 24,
+    "level_number": 3,
+    "id": "cafd5118-edd4-4a78-ad34-803c0981a9b6",
+    "level_id": "e4effcad-3333-4e85-8ac1-cc25a0bb671d",
+    "question_text": "A for_each map has 79 keys. A revision keeps all but 3 keys and adds two fresh keys. How many keys are in the desired map?",
+    "option_a": "81",
+    "option_b": "77",
+    "option_c": "78",
+    "option_d": "79",
+    "correct_options": [
+      "C"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 60,
+    "explanation": "Remove the omitted keys and add the two distinct new ones. The result is 78.",
+    "source": "original",
+    "created_at": "2026-05-27T10:22:05.645434"
+  },
+  {
+    "subject_name": "Terraform (IaC)",
+    "order_index": 24,
+    "level_number": 3,
+    "id": "cf35c13d-09ce-41bd-aca2-94df325ca2b2",
+    "level_id": "e4effcad-3333-4e85-8ac1-cc25a0bb671d",
+    "question_text": "A root module calls 70 child module instances with one output each. A list comprehension emits 5 copies of each output then flattens once. How many scalar entries result?",
+    "option_a": "351",
+    "option_b": "353",
+    "option_c": "349",
+    "option_d": "350",
+    "correct_options": [
+      "D"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 60,
+    "explanation": "Each module contributes a list of length 5. Flattening concatenates the lists. The result is 350.",
+    "source": "original",
+    "created_at": "2026-05-27T10:22:05.601434"
+  },
+  {
+    "subject_name": "Terraform (IaC)",
+    "order_index": 24,
+    "level_number": 3,
+    "id": "cfa4bb56-7094-4e7a-b540-dac32a3f158c",
+    "level_id": "e4effcad-3333-4e85-8ac1-cc25a0bb671d",
+    "question_text": "A module has 58 instances. Each declares one resource with count = 5. How many instances of that resource are planned from empty state?",
+    "option_a": "291",
+    "option_b": "293",
+    "option_c": "289",
+    "option_d": "290",
+    "correct_options": [
+      "D"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 60,
+    "explanation": "Multiply module instances by resource instances per module. The result is 290.",
+    "source": "original",
+    "created_at": "2026-05-27T10:22:05.556413"
+  },
+  {
+    "subject_name": "Terraform (IaC)",
+    "order_index": 24,
+    "level_number": 3,
+    "id": "d0476f81-8b61-42e4-98bd-60a2d648dcf4",
+    "level_id": "e4effcad-3333-4e85-8ac1-cc25a0bb671d",
+    "question_text": "A Terraform resource uses count = 62. What is its largest instance index?",
+    "option_a": "62",
+    "option_b": "64",
+    "option_c": "60",
+    "option_d": "61",
+    "correct_options": [
+      "D"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 60,
+    "explanation": "Count indices start at zero. The result is 61.",
+    "source": "original",
+    "created_at": "2026-05-27T10:22:05.571404"
+  },
+  {
+    "subject_name": "Terraform (IaC)",
+    "order_index": 24,
+    "level_number": 3,
+    "id": "d0e50d82-b70e-4796-bdf5-2b76d7cc5dd5",
+    "level_id": "e4effcad-3333-4e85-8ac1-cc25a0bb671d",
+    "question_text": "A for_each map has 49 keys. A revision keeps all but 8 keys and adds two fresh keys. How many keys are in the desired map?",
+    "option_a": "43",
+    "option_b": "44",
+    "option_c": "46",
+    "option_d": "42",
+    "correct_options": [
+      "A"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 60,
+    "explanation": "Remove the omitted keys and add the two distinct new ones. The result is 43.",
+    "source": "original",
+    "created_at": "2026-05-27T10:22:05.524417"
+  },
+  {
+    "subject_name": "Terraform (IaC)",
+    "order_index": 24,
+    "level_number": 3,
+    "id": "d6b15114-a677-4eb9-b490-4704cbc89fa6",
+    "level_id": "e4effcad-3333-4e85-8ac1-cc25a0bb671d",
+    "question_text": "A module has 78 instances. Each declares one resource with count = 5. How many instances of that resource are planned from empty state?",
+    "option_a": "391",
+    "option_b": "393",
+    "option_c": "389",
+    "option_d": "390",
+    "correct_options": [
+      "D"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 60,
+    "explanation": "Multiply module instances by resource instances per module. The result is 390.",
+    "source": "original",
+    "created_at": "2026-05-27T10:22:05.63312"
+  },
+  {
+    "subject_name": "Terraform (IaC)",
+    "order_index": 24,
+    "level_number": 3,
+    "id": "d6b9413b-cda8-4f09-8928-fbfa53ca7637",
+    "level_id": "e4effcad-3333-4e85-8ac1-cc25a0bb671d",
+    "question_text": "A root module calls 60 child module instances with one output each. A list comprehension emits 5 copies of each output then flattens once. How many scalar entries result?",
+    "option_a": "299",
+    "option_b": "300",
+    "option_c": "301",
+    "option_d": "303",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 60,
+    "explanation": "Each module contributes a list of length 5. Flattening concatenates the lists. The result is 300.",
+    "source": "original",
+    "created_at": "2026-05-27T10:22:05.56435"
+  },
+  {
+    "subject_name": "Terraform (IaC)",
+    "order_index": 24,
+    "level_number": 3,
+    "id": "dde3f186-e4a6-47c4-a641-50e0f2aa12e8",
+    "level_id": "e4effcad-3333-4e85-8ac1-cc25a0bb671d",
+    "question_text": "A for_each map has 54 keys. A revision keeps all but 6 keys and adds two fresh keys. How many keys are in the desired map?",
+    "option_a": "51",
+    "option_b": "53",
+    "option_c": "49",
+    "option_d": "50",
+    "correct_options": [
+      "D"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 60,
+    "explanation": "Remove the omitted keys and add the two distinct new ones. The result is 50.",
+    "source": "original",
+    "created_at": "2026-05-27T10:22:05.541477"
+  },
+  {
+    "subject_name": "Terraform (IaC)",
+    "order_index": 24,
+    "level_number": 3,
+    "id": "e3d2083f-4872-4056-8d33-8150e20f1578",
+    "level_id": "e4effcad-3333-4e85-8ac1-cc25a0bb671d",
+    "question_text": "A module has 33 instances. Each declares one resource with count = 5. How many instances of that resource are planned from empty state?",
+    "option_a": "165",
+    "option_b": "166",
+    "option_c": "168",
+    "option_d": "164",
+    "correct_options": [
+      "A"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 60,
+    "explanation": "Multiply module instances by resource instances per module. The result is 165.",
+    "source": "original",
+    "created_at": "2026-05-27T10:22:05.465973"
+  },
+  {
+    "subject_name": "Terraform (IaC)",
+    "order_index": 24,
+    "level_number": 3,
+    "id": "e8d7c399-6866-4456-bce7-391c6863fad3",
+    "level_id": "e4effcad-3333-4e85-8ac1-cc25a0bb671d",
+    "question_text": "A Terraform resource uses count = 42. What is its largest instance index?",
+    "option_a": "42",
+    "option_b": "44",
+    "option_c": "40",
+    "option_d": "41",
+    "correct_options": [
+      "D"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 60,
+    "explanation": "Count indices start at zero. The result is 41.",
+    "source": "original",
+    "created_at": "2026-05-27T10:22:05.499505"
+  },
+  {
+    "subject_name": "Terraform (IaC)",
+    "order_index": 24,
+    "level_number": 3,
+    "id": "eab58440-451f-4313-9b83-16d1f0b5bedb",
+    "level_id": "e4effcad-3333-4e85-8ac1-cc25a0bb671d",
+    "question_text": "A root module calls 65 child module instances with one output each. A list comprehension emits 5 copies of each output then flattens once. How many scalar entries result?",
+    "option_a": "325",
+    "option_b": "326",
+    "option_c": "328",
+    "option_d": "324",
+    "correct_options": [
+      "A"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 60,
+    "explanation": "Each module contributes a list of length 5. Flattening concatenates the lists. The result is 325.",
+    "source": "original",
+    "created_at": "2026-05-27T10:22:05.583015"
+  },
+  {
+    "subject_name": "Terraform (IaC)",
+    "order_index": 24,
+    "level_number": 3,
+    "id": "f03e0e48-a59c-4345-b7f1-520d2a354e1e",
+    "level_id": "e4effcad-3333-4e85-8ac1-cc25a0bb671d",
+    "question_text": "A count-based resource scales from 46 to 51 instances. With unchanged existing arguments and state, how many additional instance addresses appear?",
+    "option_a": "6",
+    "option_b": "8",
+    "option_c": "4",
+    "option_d": "5",
+    "correct_options": [
+      "D"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 60,
+    "explanation": "The old index range is retained and the difference adds new indices. The result is 5.",
+    "source": "original",
+    "created_at": "2026-05-27T10:22:05.513917"
+  },
+  {
+    "subject_name": "Terraform (IaC)",
+    "order_index": 24,
+    "level_number": 3,
+    "id": "f2d7d139-9425-44d9-aeb8-8c303764a692",
+    "level_id": "e4effcad-3333-4e85-8ac1-cc25a0bb671d",
+    "question_text": "A for_each map has 64 keys. A revision keeps all but 9 keys and adds two fresh keys. How many keys are in the desired map?",
+    "option_a": "56",
+    "option_b": "57",
+    "option_c": "58",
+    "option_d": "60",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 60,
+    "explanation": "Remove the omitted keys and add the two distinct new ones. The result is 57.",
+    "source": "original",
+    "created_at": "2026-05-27T10:22:05.579064"
+  },
+  {
+    "subject_name": "Terraform (IaC)",
+    "order_index": 24,
+    "level_number": 3,
+    "id": "f4526b61-8eae-4f17-9c0b-cf45c6a6cd58",
+    "level_id": "e4effcad-3333-4e85-8ac1-cc25a0bb671d",
+    "question_text": "A root module calls 55 child module instances with one output each. A list comprehension emits 5 copies of each output then flattens once. How many scalar entries result?",
+    "option_a": "278",
+    "option_b": "274",
+    "option_c": "275",
+    "option_d": "276",
+    "correct_options": [
+      "C"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 60,
+    "explanation": "Each module contributes a list of length 5. Flattening concatenates the lists. The result is 275.",
+    "source": "original",
+    "created_at": "2026-05-27T10:22:05.544808"
+  },
+  {
+    "subject_name": "Terraform (IaC)",
+    "order_index": 24,
+    "level_number": 3,
+    "id": "feae43a2-3624-4b41-9b2f-fe011b556c84",
+    "level_id": "e4effcad-3333-4e85-8ac1-cc25a0bb671d",
+    "question_text": "A Terraform resource uses count = 32. What is its largest instance index?",
+    "option_a": "30",
+    "option_b": "31",
+    "option_c": "32",
+    "option_d": "34",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 60,
+    "explanation": "Count indices start at zero. The result is 31.",
+    "source": "original",
+    "created_at": "2026-05-27T10:22:05.458701"
+  }
+]

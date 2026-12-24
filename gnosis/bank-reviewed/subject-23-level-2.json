@@ -1,0 +1,1002 @@
+[
+  {
+    "subject_name": "System Design",
+    "order_index": 23,
+    "level_number": 2,
+    "id": "0123b5dd-9aa1-498d-8384-bf930f3d4c40",
+    "level_id": "fa7ba738-f0ab-4d01-93d5-4439dce91638",
+    "question_text": "Apache Zookeeper is often used as a:",
+    "option_a": "Web Server",
+    "option_b": "Distributed Configuration and Coordination Service",
+    "option_c": "Database for storing gigabytes of text",
+    "option_d": "Streaming video platform",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 40,
+    "explanation": "Zookeeper manages centralized config, leader election, and group membership for distributed systems.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:04.369235"
+  },
+  {
+    "subject_name": "System Design",
+    "order_index": 23,
+    "level_number": 2,
+    "id": "02dcb288-9cd9-4fdf-a2b8-3a498b59aacb",
+    "level_id": "fa7ba738-f0ab-4d01-93d5-4439dce91638",
+    "question_text": "Which database type is generally preferred for data with many-to-many relationships and a rigid schema?",
+    "option_a": "KeyValue Store",
+    "option_b": "Document Database",
+    "option_c": "Relational Database (SQL)",
+    "option_d": "Graph Database",
+    "correct_options": [
+      "C"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 25,
+    "explanation": "SQL databases excel at managing relationships and maintaining data integrity via joins.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:04.34773"
+  },
+  {
+    "subject_name": "System Design",
+    "order_index": 23,
+    "level_number": 2,
+    "id": "03727d19-febe-4ee3-899d-4bad6e15cf6c",
+    "level_id": "fa7ba738-f0ab-4d01-93d5-4439dce91638",
+    "question_text": "Which of these is a binary communication protocol often used for efficiency in microservices?",
+    "option_a": "JSON",
+    "option_b": "XML",
+    "option_c": "gRPC (using Protocol Buffers)",
+    "option_d": "HTML",
+    "correct_options": [
+      "C"
+    ],
+    "question_type": "easy",
+    "timer_seconds": 20,
+    "explanation": "gRPC is more efficient than REST/JSON for inter-service communication because it uses a binary format.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:04.488951"
+  },
+  {
+    "subject_name": "System Design",
+    "order_index": 23,
+    "level_number": 2,
+    "id": "058c7d29-0eed-4139-ba9a-50a9b43b7fe1",
+    "level_id": "fa7ba738-f0ab-4d01-93d5-4439dce91638",
+    "question_text": "Which of these provides real-time, bi-directional communication between client and server?",
+    "option_a": "HTTP GET",
+    "option_b": "WebSockets",
+    "option_c": "REST API",
+    "option_d": "FTP",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "tricky",
+    "timer_seconds": 30,
+    "explanation": "WebSockets maintain a persistent connection for low-latency full-duplex communication.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:04.523504"
+  },
+  {
+    "subject_name": "System Design",
+    "order_index": 23,
+    "level_number": 2,
+    "id": "0d9a8497-fee1-4d74-b37c-7b715f4d49b3",
+    "level_id": "fa7ba738-f0ab-4d01-93d5-4439dce91638",
+    "question_text": "What is 'RAID'?",
+    "option_a": "A bug in the system",
+    "option_b": "Redundant Array of Independent Disks, used for data redundancy and/or performance",
+    "option_c": "A type of network router",
+    "option_d": "An internet security protocol",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 30,
+    "explanation": "RAID combines multiple disks to prevent data loss if one disk fails.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:04.448589"
+  },
+  {
+    "subject_name": "System Design",
+    "order_index": 23,
+    "level_number": 2,
+    "id": "108aa9ec-22ea-4c99-be2f-00108605bdcf",
+    "level_id": "fa7ba738-f0ab-4d01-93d5-4439dce91638",
+    "question_text": "What is 'Multi-Master' replication?",
+    "option_a": "One master server and many slave servers",
+    "option_b": "Multiple servers that can handle both read and write requests and sync with each other",
+    "option_c": "A server that doesn't share data",
+    "option_d": "Using a secondary database as a backup only",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 35,
+    "explanation": "Multi-master replication increases write scalability but introduces complex conflict resolution issues.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:04.354826"
+  },
+  {
+    "subject_name": "System Design",
+    "order_index": 23,
+    "level_number": 2,
+    "id": "12e75ff6-d79c-4c70-8fe2-cfcb35f504f4",
+    "level_id": "fa7ba738-f0ab-4d01-93d5-4439dce91638",
+    "question_text": "What is a 'Forward Proxy' used for?",
+    "option_a": "Protecting a group of servers from the internet",
+    "option_b": "Protecting a group of clients (users) as they access the internet",
+    "option_c": "Scaling a database",
+    "option_d": "Storing images",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 25,
+    "explanation": "Forward proxies act on behalf of the client, often for security, privacy, or content filtering.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:04.378957"
+  },
+  {
+    "subject_name": "System Design",
+    "order_index": 23,
+    "level_number": 2,
+    "id": "1cda2b7c-336a-49cc-9ebd-bc910e12008e",
+    "level_id": "fa7ba738-f0ab-4d01-93d5-4439dce91638",
+    "question_text": "What is the trade-off for adding many indexes to a database table?",
+    "option_a": "Reads become slower",
+    "option_b": "Writes become slower and more storage is consumed",
+    "option_c": "The database becomes smaller",
+    "option_d": "The system uses less CPU",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 35,
+    "explanation": "Every index must be updated whenever a row is inserted, updated, or deleted.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:04.386294"
+  },
+  {
+    "subject_name": "System Design",
+    "order_index": 23,
+    "level_number": 2,
+    "id": "1f51b07b-4b69-49b2-8ad2-fedf0b3a578e",
+    "level_id": "fa7ba738-f0ab-4d01-93d5-4439dce91638",
+    "question_text": "What is 'Saga' pattern in microservices?",
+    "option_a": "A long story about the server",
+    "option_b": "A pattern for managing distributed transactions by breaking them into a series of local transactions with compensations",
+    "option_c": "A way to merge all code into one file",
+    "option_d": "A database backup tool",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 40,
+    "explanation": "Sagas provide a way to maintain data consistency across multiple independent services.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:04.543922"
+  },
+  {
+    "subject_name": "System Design",
+    "order_index": 23,
+    "level_number": 2,
+    "id": "27019d5b-9cbd-4b6c-9e68-b3cb06058bb8",
+    "level_id": "fa7ba738-f0ab-4d01-93d5-4439dce91638",
+    "question_text": "What is a 'Cold Standby'?",
+    "option_a": "A running server that acts as a backup",
+    "option_b": "A server that is available but turned off, needing time to start up and sync during a failover",
+    "option_c": "A server in a very cold room",
+    "option_d": "A backup on paper",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 25,
+    "explanation": "Cold standby is cheaper but significantly increases recovery time (RTO).",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:04.474282"
+  },
+  {
+    "subject_name": "System Design",
+    "order_index": 23,
+    "level_number": 2,
+    "id": "2bfd8e3a-bd2f-48d9-972d-4caea38b3734",
+    "level_id": "fa7ba738-f0ab-4d01-93d5-4439dce91638",
+    "question_text": "What is the purpose of 'Service Discovery' in a microservices environment?",
+    "option_a": "To find a job",
+    "option_b": "To automatically detect the network location (IP/Port) of services in a dynamic cluster",
+    "option_c": "To delete unused code",
+    "option_d": "To encrypt network traffic",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 30,
+    "explanation": "Tools like Consul, Etcd, or Zookeeper help services find each other in a cloud environment.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:04.364493"
+  },
+  {
+    "subject_name": "System Design",
+    "order_index": 23,
+    "level_number": 2,
+    "id": "307bab7f-365f-41cb-ac3d-539d1c6f4ca2",
+    "level_id": "fa7ba738-f0ab-4d01-93d5-4439dce91638",
+    "question_text": "In a distributed system, what is 'Read-Your-Writes' consistency?",
+    "option_a": "A user can read their own updates immediately after writing them",
+    "option_b": "Users can only read what others have written",
+    "option_c": "The system reads random data",
+    "option_d": "None of the above",
+    "correct_options": [
+      "A"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 40,
+    "explanation": "This ensures a user sees their own changes even if the total system is eventually consistent.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:04.357689"
+  },
+  {
+    "subject_name": "System Design",
+    "order_index": 23,
+    "level_number": 2,
+    "id": "39c2ded1-09d7-4f23-a4f8-cc966ec4673f",
+    "level_id": "fa7ba738-f0ab-4d01-93d5-4439dce91638",
+    "question_text": "What is 'Fan-out' in messaging systems?",
+    "option_a": "Decreasing the number of servers",
+    "option_b": "Delivering a single message to multiple consumers at the same time",
+    "option_c": "The cooling system of a server",
+    "option_d": "A way to sort data",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 25,
+    "explanation": "Fan-out is common in pub/sub architectures.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:04.424026"
+  },
+  {
+    "subject_name": "System Design",
+    "order_index": 23,
+    "level_number": 2,
+    "id": "3c7e0460-fc25-4932-aa21-9f7c4e15eb3f",
+    "level_id": "fa7ba738-f0ab-4d01-93d5-4439dce91638",
+    "question_text": "What is a 'Cache Miss'?",
+    "option_a": "When the cache is too small",
+    "option_b": "When the requested data is not found in the cache and must be fetched from the slower primary store",
+    "option_c": "When the cache is deleted",
+    "option_d": "When the wrong data is stored",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 30,
+    "explanation": "Cache misses increase latency because they require a backend data fetch.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:04.399402"
+  },
+  {
+    "subject_name": "System Design",
+    "order_index": 23,
+    "level_number": 2,
+    "id": "4aa165f3-4a8a-4996-a6b6-97782f954700",
+    "level_id": "fa7ba738-f0ab-4d01-93d5-4439dce91638",
+    "question_text": "In a 'Pub/Sub' model, what do the components represent?",
+    "option_a": "Public and Sub-public",
+    "option_b": "Publisher and Subscriber",
+    "option_c": "Processor and Server",
+    "option_d": "Printer and Scanner",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 30,
+    "explanation": "The publisher sends messages without knowing who will receive them; subscribers sign up to receive specific topics.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:04.437174"
+  },
+  {
+    "subject_name": "System Design",
+    "order_index": 23,
+    "level_number": 2,
+    "id": "51bdb491-131a-49e7-8483-04dec5ee950c",
+    "level_id": "fa7ba738-f0ab-4d01-93d5-4439dce91638",
+    "question_text": "What is a 'Hot Spot' in database sharding?",
+    "option_a": "A high-speed internet area",
+    "option_b": "A specific shard that receives a disproportionately large amount of traffic or data, causing a performance bottleneck",
+    "option_c": "A server that is too hot",
+    "option_d": "A popular database feature",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 40,
+    "explanation": "Hot spots usually occur due to poor choice of a shard key (e.g., sharding by date for a trending event).",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:04.500195"
+  },
+  {
+    "subject_name": "System Design",
+    "order_index": 23,
+    "level_number": 2,
+    "id": "5a2845ba-99aa-4690-b53e-6d7aecd18e9e",
+    "level_id": "fa7ba738-f0ab-4d01-93d5-4439dce91638",
+    "question_text": "What is 'Dead Letter Queue' (DLQ)?",
+    "option_a": "A queue for letters that weren't mailed",
+    "option_b": "A secondary queue where messages that cannot be processed successfully are sent for debugging",
+    "option_c": "A deleted database",
+    "option_d": "A type of server crash",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 30,
+    "explanation": "DLQs prevent messages from cycling indefinitely and allow developers to investigate failures.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:04.547534"
+  },
+  {
+    "subject_name": "System Design",
+    "order_index": 23,
+    "level_number": 2,
+    "id": "5df13deb-0e61-43c4-b819-112c42474e86",
+    "level_id": "fa7ba738-f0ab-4d01-93d5-4439dce91638",
+    "question_text": "What is 'SLA' (Service Level Agreement)?",
+    "option_a": "A type of code comment",
+    "option_b": "A contract between a service provider and client that defines the level of service and uptime expected",
+    "option_c": "A software library",
+    "option_d": "A type of hardware",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 25,
+    "explanation": "SLAs provide a baseline for availability guarantees.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:04.485291"
+  },
+  {
+    "subject_name": "System Design",
+    "order_index": 23,
+    "level_number": 2,
+    "id": "7071aea8-e276-4a86-b479-ff89634d2408",
+    "level_id": "fa7ba738-f0ab-4d01-93d5-4439dce91638",
+    "question_text": "What is the role of a 'Message Queue' like RabbitMQ or Kafka?",
+    "option_a": "To store only the final output of the code",
+    "option_b": "To enable asynchronous communication between services by decoupling the producer and consumer",
+    "option_c": "To manage the server's user login",
+    "option_d": "To increase the system's internet speed",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 30,
+    "explanation": "Queues allow systems to handle spikes in traffic and process tasks in the background.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:04.340994"
+  },
+  {
+    "subject_name": "System Design",
+    "order_index": 23,
+    "level_number": 2,
+    "id": "740555ac-bb95-46da-affb-930d1a406d62",
+    "level_id": "fa7ba738-f0ab-4d01-93d5-4439dce91638",
+    "question_text": "What is an 'Edge Server' in a Content Delivery Network (CDN)?",
+    "option_a": "A server located at the center of the world",
+    "option_b": "A server located at the 'edge' of a network, physically close to users to serve cached content",
+    "option_c": "A server that backups data once a month",
+    "option_d": "A physical wall in the data center",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 30,
+    "explanation": "Edge servers minimize request travel distance (latency) for users.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:04.351495"
+  },
+  {
+    "subject_name": "System Design",
+    "order_index": 23,
+    "level_number": 2,
+    "id": "76587d5c-dd4a-4b2b-8236-2d3908b164f2",
+    "level_id": "fa7ba738-f0ab-4d01-93d5-4439dce91638",
+    "question_text": "What does the 'LRU' cache eviction policy stand for?",
+    "option_a": "Longest Running Unit",
+    "option_b": "Least Recently Used",
+    "option_c": "Low Resource Unit",
+    "option_d": "Last Reliable Update",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 30,
+    "explanation": "LRU removes the item that hasn't been accessed for the longest time when the cache is full.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:04.344356"
+  },
+  {
+    "subject_name": "System Design",
+    "order_index": 23,
+    "level_number": 2,
+    "id": "77b9a55b-28fc-4c43-9ce8-d8558d92a31d",
+    "level_id": "fa7ba738-f0ab-4d01-93d5-4439dce91638",
+    "question_text": "What is 'Back-pressure' in a distributed system?",
+    "option_a": "The wind speed in the server room",
+    "option_b": "The resistance or force exerted against the flow of data when a consumer cannot keep up with a producer",
+    "option_c": "A type of database indexing",
+    "option_d": "A way to push updates to users",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 25,
+    "explanation": "Back-pressure prevents the consumer from being overwhelmed and potentially crashing.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:04.457564"
+  },
+  {
+    "subject_name": "System Design",
+    "order_index": 23,
+    "level_number": 2,
+    "id": "7a2fca62-512a-4416-82eb-b9e4edf2c7cf",
+    "level_id": "fa7ba738-f0ab-4d01-93d5-4439dce91638",
+    "question_text": "What is 'IP Hashing' in load balancing?",
+    "option_a": "Changing the user's IP",
+    "option_b": "Determining which server handles a request by taking the hash of the client's IP address",
+    "option_c": "A way to encrypt IPs",
+    "option_d": "A database partitioning technique",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 40,
+    "explanation": "IP hashing helps in achieving session persistence by routing the same client IP to the same server.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:04.403858"
+  },
+  {
+    "subject_name": "System Design",
+    "order_index": 23,
+    "level_number": 2,
+    "id": "8159427f-dd1d-45c2-96d4-1cd8ecc07a76",
+    "level_id": "fa7ba738-f0ab-4d01-93d5-4439dce91638",
+    "question_text": "What does 'ELK stack' stand for?",
+    "option_a": "Elasticsearch, Logstash, Kibana",
+    "option_b": "Easy Log Keeper",
+    "option_c": "Encryption Layer Kernel",
+    "option_d": "Elastic Link Kernel",
+    "correct_options": [
+      "A"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 25,
+    "explanation": "The ELK stack is a popular log aggregation and visualization toolset.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:04.417141"
+  },
+  {
+    "subject_name": "System Design",
+    "order_index": 23,
+    "level_number": 2,
+    "id": "8ef18fe5-6da3-477b-8ca1-76c2835ab3a7",
+    "level_id": "fa7ba738-f0ab-4d01-93d5-4439dce91638",
+    "question_text": "What is 'Write-Ahead Logging' (WAL)?",
+    "option_a": "Writing logs after the data is committed",
+    "option_b": "A technique where data changes are first recorded in a persistent log before being applied to the actual database",
+    "option_c": "Logging only successful queries",
+    "option_d": "Deleting logs every hour",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 35,
+    "explanation": "WAL is used to ensure atomic commits and data durability in case of a crash.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:04.441717"
+  },
+  {
+    "subject_name": "System Design",
+    "order_index": 23,
+    "level_number": 2,
+    "id": "9290b9aa-0779-4b7f-b6ad-988366a9dc9d",
+    "level_id": "fa7ba738-f0ab-4d01-93d5-4439dce91638",
+    "question_text": "What is 'Heartbeat' monitoring primarily used for?",
+    "option_a": "To check the developer's pulse",
+    "option_b": "To detect if a node or service in a cluster has failed",
+    "option_c": "To count the number of visitors",
+    "option_d": "To optimize database queries",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 25,
+    "explanation": "If the heartbeat stops, the system can initiate failover.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:04.511471"
+  },
+  {
+    "subject_name": "System Design",
+    "order_index": 23,
+    "level_number": 2,
+    "id": "98b0276d-8883-420a-8696-d27a9d774870",
+    "level_id": "fa7ba738-f0ab-4d01-93d5-4439dce91638",
+    "question_text": "What is 'Denormalization' in database design?",
+    "option_a": "Creating more table relationships",
+    "option_b": "Introducing redundant data into a database to improve read performance by avoiding joins",
+    "option_c": "Cleaning up the data schema",
+    "option_d": "Converting NoSQL to SQL",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 35,
+    "explanation": "Denormalization trades storage space and write complexity for significantly faster read queries.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:04.539821"
+  },
+  {
+    "subject_name": "System Design",
+    "order_index": 23,
+    "level_number": 2,
+    "id": "991101ec-a582-43e5-bb8c-7a0abc0b4b7d",
+    "level_id": "fa7ba738-f0ab-4d01-93d5-4439dce91638",
+    "question_text": "What is the 'Purge' strategy in CDN caching?",
+    "option_a": "Removing all servers",
+    "option_b": "Manually forcing the removal of cached content before its TTL expires",
+    "option_c": "Automatically deleting logs",
+    "option_d": "Encrypting the cache",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 40,
+    "explanation": "Purging is necessary when content changes upstream and users must see the update immediately.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:04.535471"
+  },
+  {
+    "subject_name": "System Design",
+    "order_index": 23,
+    "level_number": 2,
+    "id": "a116b723-ba83-4215-b89b-54114476d8fc",
+    "level_id": "fa7ba738-f0ab-4d01-93d5-4439dce91638",
+    "question_text": "What is 'Quorum' in a distributed database system?",
+    "option_a": "The maximum number of users",
+    "option_b": "The minimum number of nodes that must agree to a read or write operation to be considered successful",
+    "option_c": "The speed of the database",
+    "option_d": "A type of SQL query",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 40,
+    "explanation": "Quorum ensures data consistency by requiring a majority of nodes to respond.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:04.39517"
+  },
+  {
+    "subject_name": "System Design",
+    "order_index": 23,
+    "level_number": 2,
+    "id": "abdf43e4-f415-4b60-a894-7fbc9d9b0e11",
+    "level_id": "fa7ba738-f0ab-4d01-93d5-4439dce91638",
+    "question_text": "What is a 'Wide-column Store' database?",
+    "option_a": "A database that only stores strings",
+    "option_b": "A NoSQL type that uses a column-oriented data structure (e.g., Cassandra, HBase)",
+    "option_c": "A SQL table with many columns",
+    "option_d": "A physical storage method",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 35,
+    "explanation": "Wide-column stores offer high performance and a highly scalable architecture.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:04.481792"
+  },
+  {
+    "subject_name": "System Design",
+    "order_index": 23,
+    "level_number": 2,
+    "id": "ac77b0a0-61f2-489b-a950-a2805aa2879a",
+    "level_id": "fa7ba738-f0ab-4d01-93d5-4439dce91638",
+    "question_text": "What is 'Throughput' vs 'Latency' tradeoff?",
+    "option_a": "There is no tradeoff",
+    "option_b": "Optimizing for handling many requests (Throughput) may increase the time per request (Latency)",
+    "option_c": "Decreasing latency always increases throughput",
+    "option_d": "Throughput and latency are the same thing",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 30,
+    "explanation": "Designing a system often involves balancing these two depending on user needs.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:04.478169"
+  },
+  {
+    "subject_name": "System Design",
+    "order_index": 23,
+    "level_number": 2,
+    "id": "ad8cb5fc-13bf-4681-b0bc-303007247c10",
+    "level_id": "fa7ba738-f0ab-4d01-93d5-4439dce91638",
+    "question_text": "What is a 'Sidecar' pattern in microservices?",
+    "option_a": "A passenger on a motorcycle",
+    "option_b": "Attaching a helper component to a service to handle infrastructure concerns like logging, monitoring, or networking",
+    "option_c": "A second server that does the same thing as the first",
+    "option_d": "A way to scale databases",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 35,
+    "explanation": "Sidecars are commonly used in service meshes like Istio.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:04.507491"
+  },
+  {
+    "subject_name": "System Design",
+    "order_index": 23,
+    "level_number": 2,
+    "id": "af98799e-7909-449a-8c23-6b899d6de6c3",
+    "level_id": "fa7ba738-f0ab-4d01-93d5-4439dce91638",
+    "question_text": "What is 'Least Connections' load balancing?",
+    "option_a": "Avoiding servers with high latency",
+    "option_b": "Sending a request to the server that currently has the fewest active sessions",
+    "option_c": "Sending a request to the oldest server",
+    "option_d": "Using a random server",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 40,
+    "explanation": "This method is useful when servers have different capacities or processing requirements.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:04.452929"
+  },
+  {
+    "subject_name": "System Design",
+    "order_index": 23,
+    "level_number": 2,
+    "id": "af9a5d8f-645f-417d-b21e-f85c263f7a79",
+    "level_id": "fa7ba738-f0ab-4d01-93d5-4439dce91638",
+    "question_text": "What is 'Vertical Partitioning' of a database?",
+    "option_a": "Splitting rows across multiple servers",
+    "option_b": "Splitting tables by dividing columns into separate tables to reduce I/O",
+    "option_c": "Deleting columns that aren't used",
+    "option_d": "Sorting data by size",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 30,
+    "explanation": "This is often used to move infrequently accessed columns to separate storage.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:04.470678"
+  },
+  {
+    "subject_name": "System Design",
+    "order_index": 23,
+    "level_number": 2,
+    "id": "b3e57f8b-b818-4766-8623-c2ceede1f8f3",
+    "level_id": "fa7ba738-f0ab-4d01-93d5-4439dce91638",
+    "question_text": "What is the primary problem solved by 'Consistent Hashing' in a distributed system?",
+    "option_a": "Encrypting data across multiple servers",
+    "option_b": "Minimizing data movement when nodes are added or removed from a cluster",
+    "option_c": "Speeding up the CPU speed",
+    "option_d": "Cleaning up the hard drive",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 40,
+    "explanation": "Consistent hashing ensures that only a small fraction of keys need to be remapped when the number of slots changes.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:04.337392"
+  },
+  {
+    "subject_name": "System Design",
+    "order_index": 23,
+    "level_number": 2,
+    "id": "b51e3ac4-ac74-4d58-a745-24fc4b77075e",
+    "level_id": "fa7ba738-f0ab-4d01-93d5-4439dce91638",
+    "question_text": "In distributed systems, what is the 'Gossip Protocol'?",
+    "option_a": "Servers sharing rumors about the users",
+    "option_b": "A peer-to-peer communication protocol where nodes share information about neighbors to reach cluster-wide consensus",
+    "option_c": "A way to delete database logs",
+    "option_d": "A high-speed internet protocol",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 40,
+    "explanation": "Gossip protocols are used for failure detection and state dissemination in large clusters like Cassandra.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:04.493153"
+  },
+  {
+    "subject_name": "System Design",
+    "order_index": 23,
+    "level_number": 2,
+    "id": "b51e9901-8a2e-4b48-85b0-5fee640971c8",
+    "level_id": "fa7ba738-f0ab-4d01-93d5-4439dce91638",
+    "question_text": "What is 'N+1' redundancy?",
+    "option_a": "Having one more component than theoretically required to handle the load",
+    "option_b": "Having double the servers",
+    "option_c": "Adding one user at a time",
+    "option_d": "A type of math problem",
+    "correct_options": [
+      "A"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 25,
+    "explanation": "N+1 ensures that if one server fails, the remaining N can still handle the entire traffic.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:04.515469"
+  },
+  {
+    "subject_name": "System Design",
+    "order_index": 23,
+    "level_number": 2,
+    "id": "bbb2df2b-5812-47df-ad6e-416dd5bdaa75",
+    "level_id": "fa7ba738-f0ab-4d01-93d5-4439dce91638",
+    "question_text": "According to the CAP Theorem, which two properties do most distributed NoSQL databases like Cassandra prioritize during a network partition?",
+    "option_a": "Consistency and Availability",
+    "option_b": "Availability and Partition Tolerance",
+    "option_c": "Consistency and Partition Tolerance",
+    "option_d": "Performance and Scalability",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 30,
+    "explanation": "In the event of a partition (P), a system must choose between Availability (A) or strict Consistency (C).",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:04.333503"
+  },
+  {
+    "subject_name": "System Design",
+    "order_index": 23,
+    "level_number": 2,
+    "id": "c55c94ad-8779-447d-825f-b26f0d4c3927",
+    "level_id": "fa7ba738-f0ab-4d01-93d5-4439dce91638",
+    "question_text": "What is the 'Circuit Breaker' pattern?",
+    "option_a": "A physical switch in the server room",
+    "option_b": "A pattern used to detect failures and prevent cascading failures by stopping calls to a failing service",
+    "option_c": "A way to speed up network traffic",
+    "option_d": "A database optimization tool",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 35,
+    "explanation": "Circuit breakers protect the system from getting overwhelmed by failing downstream dependencies.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:04.432856"
+  },
+  {
+    "subject_name": "System Design",
+    "order_index": 23,
+    "level_number": 2,
+    "id": "cff9594d-978d-4e93-80b5-4f7244e704a3",
+    "level_id": "fa7ba738-f0ab-4d01-93d5-4439dce91638",
+    "question_text": "What is 'Distributed File System' (DFS)?",
+    "option_a": "A way to store files on one computer",
+    "option_b": "A file system that allows many machines to access and share files as if they were local",
+    "option_c": "A file that is shared on social media",
+    "option_d": "A database tool",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 25,
+    "explanation": "Examples include HDFS (Hadoop) and S3, which provide scalable and durable storage.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:04.503387"
+  },
+  {
+    "subject_name": "System Design",
+    "order_index": 23,
+    "level_number": 2,
+    "id": "d67406e3-6d99-430b-81d4-2e66478d8103",
+    "level_id": "fa7ba738-f0ab-4d01-93d5-4439dce91638",
+    "question_text": "Which algorithm is commonly used for 'Rate Limiting'?",
+    "option_a": "Bubble Sort",
+    "option_b": "Token Bucket",
+    "option_c": "Binary Search",
+    "option_d": "Round Robin",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 40,
+    "explanation": "The Token Bucket algorithm allows for bursts of traffic while maintaining a steady average rate.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:04.360879"
+  },
+  {
+    "subject_name": "System Design",
+    "order_index": 23,
+    "level_number": 2,
+    "id": "d69b8d92-e945-4ef3-a38c-e5cdad1658e4",
+    "level_id": "fa7ba738-f0ab-4d01-93d5-4439dce91638",
+    "question_text": "What is 'Stateless' scaling?",
+    "option_a": "Scaling by adding more hard drives",
+    "option_b": "Scaling application servers that do not store client context locally, making them easily replaceable",
+    "option_c": "Scaling without using code",
+    "option_d": "Using only one server",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 30,
+    "explanation": "Stateless servers are key to efficient horizontal scaling.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:04.496888"
+  },
+  {
+    "subject_name": "System Design",
+    "order_index": 23,
+    "level_number": 2,
+    "id": "d9798027-8865-4033-b945-7c1d5b93ed15",
+    "level_id": "fa7ba738-f0ab-4d01-93d5-4439dce91638",
+    "question_text": "What is a 'VIP' (Virtual IP) in load balancing?",
+    "option_a": "A Very Important Person's IP",
+    "option_b": "An IP address that is not tied to a specific physical server, allowing it to move to a backup server during failover",
+    "option_c": "An encrypted IP address",
+    "option_d": "A private local IP",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 25,
+    "explanation": "VIPs are crucial for floating load balancers or highly available database clusters.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:04.519202"
+  },
+  {
+    "subject_name": "System Design",
+    "order_index": 23,
+    "level_number": 2,
+    "id": "e0306430-c81e-40a5-8832-eb4df676e795",
+    "level_id": "fa7ba738-f0ab-4d01-93d5-4439dce91638",
+    "question_text": "What is a 'Hot Standby'?",
+    "option_a": "A server that is turned off but ready to be used",
+    "option_b": "A secondary server that is running and kept fully synchronized with the primary, ready for immediate failover",
+    "option_c": "A backup on a USB drive",
+    "option_d": "A very hot server room",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 30,
+    "explanation": "Hot standby minimizes failover time with nearly zero interruption.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:04.373942"
+  },
+  {
+    "subject_name": "System Design",
+    "order_index": 23,
+    "level_number": 2,
+    "id": "e1d1cc6e-bb63-4a22-ab46-bd5737631f7a",
+    "level_id": "fa7ba738-f0ab-4d01-93d5-4439dce91638",
+    "question_text": "What is 'Throttling' in system design?",
+    "option_a": "Stopping the server completely",
+    "option_b": "Intentional slowing down of a service or user request to prevent system overload",
+    "option_c": "A way to speed up the database",
+    "option_d": "Deleting old files",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 30,
+    "explanation": "Throttling protects system resources during traffic spikes or DDoS attacks.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:04.531554"
+  },
+  {
+    "subject_name": "System Design",
+    "order_index": 23,
+    "level_number": 2,
+    "id": "e47be5d2-b330-47ed-baf1-5491f2414a79",
+    "level_id": "fa7ba738-f0ab-4d01-93d5-4439dce91638",
+    "question_text": "What does 'ACID' stand for in relational databases?",
+    "option_a": "Atomicity, Consistency, Isolation, Durability",
+    "option_b": "Accuracy, Core, Internal, Data",
+    "option_c": "Access, Control, Internal, Database",
+    "option_d": "All-in-one Consistency, Integrity, Durability",
+    "correct_options": [
+      "A"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 40,
+    "explanation": "ACID properties ensure reliable processing of database transactions.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:04.466504"
+  },
+  {
+    "subject_name": "System Design",
+    "order_index": 23,
+    "level_number": 2,
+    "id": "eb354e12-61b3-41e4-ae05-5fe1dd1c33b1",
+    "level_id": "fa7ba738-f0ab-4d01-93d5-4439dce91638",
+    "question_text": "Can a single system guarantee all three: Consistency, Availability, and Partition Tolerance simultaneously?",
+    "option_a": "Yes, with enough Geld (money)",
+    "option_b": "No, it is technically impossible in a distributed system",
+    "option_c": "Yes, if the servers are all in the same building",
+    "option_d": "No, unless you use SQL",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "tricky",
+    "timer_seconds": 35,
+    "explanation": "The CAP theorem states that you can only provide two of the three guarantees at once.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:04.412742"
+  },
+  {
+    "subject_name": "System Design",
+    "order_index": 23,
+    "level_number": 2,
+    "id": "f219fd3d-c2ad-49c9-bbae-d45b67a6ea20",
+    "level_id": "fa7ba738-f0ab-4d01-93d5-4439dce91638",
+    "question_text": "What is 'Write-Back' (or Write-Behind) caching?",
+    "option_a": "Data is written to the cache and then immediately to the DB",
+    "option_b": "Data is written solely to the cache, and the database is updated asynchronously after some delay",
+    "option_c": "Deleting the cache before a write",
+    "option_d": "None of the above",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 35,
+    "explanation": "This provides high write performance but carries the risk of data loss if the cache fails before the DB is updated.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:04.462432"
+  },
+  {
+    "subject_name": "System Design",
+    "order_index": 23,
+    "level_number": 2,
+    "id": "fc6fa92d-0e44-4829-b409-4f96b24416e5",
+    "level_id": "fa7ba738-f0ab-4d01-93d5-4439dce91638",
+    "question_text": "What does 'JWT' stand for in web security and API design?",
+    "option_a": "Java Web Token",
+    "option_b": "JSON Web Token",
+    "option_c": "Joint Web Task",
+    "option_d": "Just Web Tool",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 30,
+    "explanation": "JWT is an open standard for securely transmitting information between parties as a JSON object.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:04.391533"
+  },
+  {
+    "subject_name": "System Design",
+    "order_index": 23,
+    "level_number": 2,
+    "id": "fe3cc453-92c8-4b70-a34c-f8b9e5845cd9",
+    "level_id": "fa7ba738-f0ab-4d01-93d5-4439dce91638",
+    "question_text": "What is a 'Layer 4' load balancer?",
+    "option_a": "A load balancer that understands cookies",
+    "option_b": "A load balancer that operates based on TCP/UDP ports and IP addresses",
+    "option_c": "A load balancer for image processing only",
+    "option_d": "A random routing tool",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 40,
+    "explanation": "Layer 4 load balancers are faster but less intelligent than Layer 7 ones.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:04.527417"
+  }
+]

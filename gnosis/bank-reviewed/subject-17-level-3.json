@@ -1,0 +1,1002 @@
+[
+  {
+    "subject_name": "Logical Reasoning",
+    "order_index": 17,
+    "level_number": 3,
+    "id": "00904584-5d5c-4ef4-935b-76e7c75578ad",
+    "level_id": "67a0fd33-14c7-420f-8c1c-b7105616f93d",
+    "question_text": "Each box has one of 8 labels. How many boxes guarantee at least 35 with the same label?",
+    "option_a": "276",
+    "option_b": "272",
+    "option_c": "273",
+    "option_d": "274",
+    "correct_options": [
+      "C"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 60,
+    "explanation": "At most n−1 per label can avoid this. One additional box guarantees the threshold. The result is 273.",
+    "source": "original",
+    "created_at": "2026-05-27T10:21:59.482687"
+  },
+  {
+    "subject_name": "Logical Reasoning",
+    "order_index": 17,
+    "level_number": 3,
+    "id": "01eac331-227a-409b-b149-0c9e7de10702",
+    "level_id": "67a0fd33-14c7-420f-8c1c-b7105616f93d",
+    "question_text": "There are 59 people in a queue. Pat is 4 places ahead of the person in last place. What is Pat’s position from the front?",
+    "option_a": "58",
+    "option_b": "54",
+    "option_c": "55",
+    "option_d": "56",
+    "correct_options": [
+      "C"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 60,
+    "explanation": "The last position is the queue length. Move back by the stated gap. The result is 55.",
+    "source": "original",
+    "created_at": "2026-05-27T10:21:59.593378"
+  },
+  {
+    "subject_name": "Logical Reasoning",
+    "order_index": 17,
+    "level_number": 3,
+    "id": "07706f40-8784-4d99-925d-c79f4fd1fbd5",
+    "level_id": "67a0fd33-14c7-420f-8c1c-b7105616f93d",
+    "question_text": "In a line of 92 students, Lee is number 72 from the front. How many students stand behind Lee?",
+    "option_a": "19",
+    "option_b": "20",
+    "option_c": "21",
+    "option_d": "23",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 60,
+    "explanation": "Subtract the inclusive position from the total. The result is 20.",
+    "source": "original",
+    "created_at": "2026-05-27T10:21:59.64466"
+  },
+  {
+    "subject_name": "Logical Reasoning",
+    "order_index": 17,
+    "level_number": 3,
+    "id": "0faac1d4-9791-4a2a-a2cf-8f9b228a3020",
+    "level_id": "67a0fd33-14c7-420f-8c1c-b7105616f93d",
+    "question_text": "A clock reads 6:00. After 61 hours what hour does a 12-hour dial show?",
+    "option_a": "7",
+    "option_b": "8",
+    "option_c": "10",
+    "option_d": "6",
+    "correct_options": [
+      "A"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 60,
+    "explanation": "Add hours modulo 12 and represent zero as 12. The result is 7.",
+    "source": "original",
+    "created_at": "2026-05-27T10:21:59.601243"
+  },
+  {
+    "subject_name": "Logical Reasoning",
+    "order_index": 17,
+    "level_number": 3,
+    "id": "12caa86d-beef-4ffd-a00d-c9bb57cbaedb",
+    "level_id": "67a0fd33-14c7-420f-8c1c-b7105616f93d",
+    "question_text": "There are 34 people in a queue. Pat is 7 places ahead of the person in last place. What is Pat’s position from the front?",
+    "option_a": "28",
+    "option_b": "30",
+    "option_c": "26",
+    "option_d": "27",
+    "correct_options": [
+      "D"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 60,
+    "explanation": "The last position is the queue length. Move back by the stated gap. The result is 27.",
+    "source": "original",
+    "created_at": "2026-05-27T10:21:59.478935"
+  },
+  {
+    "subject_name": "Logical Reasoning",
+    "order_index": 17,
+    "level_number": 3,
+    "id": "1366ed65-cd51-442d-9276-7f5bf7a78519",
+    "level_id": "67a0fd33-14c7-420f-8c1c-b7105616f93d",
+    "question_text": "Starting at 33, a sequence repeatedly doubles then adds 6. What is the third term?",
+    "option_a": "150",
+    "option_b": "151",
+    "option_c": "153",
+    "option_d": "149",
+    "correct_options": [
+      "A"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 60,
+    "explanation": "Two steps give 2(2a+b)+b. The result is 150.",
+    "source": "original",
+    "created_at": "2026-05-27T10:21:59.474864"
+  },
+  {
+    "subject_name": "Logical Reasoning",
+    "order_index": 17,
+    "level_number": 3,
+    "id": "1bc5b1aa-4901-40b8-90ab-c2a7ffeab480",
+    "level_id": "67a0fd33-14c7-420f-8c1c-b7105616f93d",
+    "question_text": "Each box has one of 4 labels. How many boxes guarantee at least 45 with the same label?",
+    "option_a": "177",
+    "option_b": "178",
+    "option_c": "180",
+    "option_d": "176",
+    "correct_options": [
+      "A"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 60,
+    "explanation": "At most n−1 per label can avoid this. One additional box guarantees the threshold. The result is 177.",
+    "source": "original",
+    "created_at": "2026-05-27T10:21:59.53193"
+  },
+  {
+    "subject_name": "Logical Reasoning",
+    "order_index": 17,
+    "level_number": 3,
+    "id": "1c680374-6dd4-4c54-bac7-3c98de6f8f9c",
+    "level_id": "67a0fd33-14c7-420f-8c1c-b7105616f93d",
+    "question_text": "There are 74 people in a queue. Pat is 5 places ahead of the person in last place. What is Pat’s position from the front?",
+    "option_a": "70",
+    "option_b": "72",
+    "option_c": "68",
+    "option_d": "69",
+    "correct_options": [
+      "D"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 60,
+    "explanation": "The last position is the queue length. Move back by the stated gap. The result is 69.",
+    "source": "original",
+    "created_at": "2026-05-27T10:21:59.652931"
+  },
+  {
+    "subject_name": "Logical Reasoning",
+    "order_index": 17,
+    "level_number": 3,
+    "id": "2163681a-a4f3-455d-a6e8-d62fd5ac6d4a",
+    "level_id": "67a0fd33-14c7-420f-8c1c-b7105616f93d",
+    "question_text": "Each box has one of 9 labels. How many boxes guarantee at least 50 with the same label?",
+    "option_a": "443",
+    "option_b": "445",
+    "option_c": "441",
+    "option_d": "442",
+    "correct_options": [
+      "D"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 60,
+    "explanation": "At most n−1 per label can avoid this. One additional box guarantees the threshold. The result is 442.",
+    "source": "original",
+    "created_at": "2026-05-27T10:21:59.561694"
+  },
+  {
+    "subject_name": "Logical Reasoning",
+    "order_index": 17,
+    "level_number": 3,
+    "id": "2e722ddf-003e-4cd5-834e-43bd1d6591a4",
+    "level_id": "67a0fd33-14c7-420f-8c1c-b7105616f93d",
+    "question_text": "In a line of 62 students, Lee is number 42 from the front. How many students stand behind Lee?",
+    "option_a": "21",
+    "option_b": "23",
+    "option_c": "19",
+    "option_d": "20",
+    "correct_options": [
+      "D"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 60,
+    "explanation": "Subtract the inclusive position from the total. The result is 20.",
+    "source": "original",
+    "created_at": "2026-05-27T10:21:59.520958"
+  },
+  {
+    "subject_name": "Logical Reasoning",
+    "order_index": 17,
+    "level_number": 3,
+    "id": "302a5ebb-8a5b-47fd-97d9-9f9f5b7a2594",
+    "level_id": "67a0fd33-14c7-420f-8c1c-b7105616f93d",
+    "question_text": "Each box has one of 6 labels. How many boxes guarantee at least 40 with the same label?",
+    "option_a": "234",
+    "option_b": "235",
+    "option_c": "236",
+    "option_d": "238",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 60,
+    "explanation": "At most n−1 per label can avoid this. One additional box guarantees the threshold. The result is 235.",
+    "source": "original",
+    "created_at": "2026-05-27T10:21:59.511836"
+  },
+  {
+    "subject_name": "Logical Reasoning",
+    "order_index": 17,
+    "level_number": 3,
+    "id": "323e61a4-540f-465f-934a-e09543a10f34",
+    "level_id": "67a0fd33-14c7-420f-8c1c-b7105616f93d",
+    "question_text": "Starting at 63, a sequence repeatedly doubles then adds 8. What is the third term?",
+    "option_a": "279",
+    "option_b": "275",
+    "option_c": "276",
+    "option_d": "277",
+    "correct_options": [
+      "C"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 60,
+    "explanation": "Two steps give 2(2a+b)+b. The result is 276.",
+    "source": "original",
+    "created_at": "2026-05-27T10:21:59.608522"
+  },
+  {
+    "subject_name": "Logical Reasoning",
+    "order_index": 17,
+    "level_number": 3,
+    "id": "382d4971-bef9-409b-aaf6-1edb7186584f",
+    "level_id": "67a0fd33-14c7-420f-8c1c-b7105616f93d",
+    "question_text": "Each box has one of 6 labels. How many boxes guarantee at least 75 with the same label?",
+    "option_a": "448",
+    "option_b": "444",
+    "option_c": "445",
+    "option_d": "446",
+    "correct_options": [
+      "C"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 60,
+    "explanation": "At most n−1 per label can avoid this. One additional box guarantees the threshold. The result is 445.",
+    "source": "original",
+    "created_at": "2026-05-27T10:21:59.657568"
+  },
+  {
+    "subject_name": "Logical Reasoning",
+    "order_index": 17,
+    "level_number": 3,
+    "id": "3bde4c27-d942-4c68-ae8d-0771fcb5ce7d",
+    "level_id": "67a0fd33-14c7-420f-8c1c-b7105616f93d",
+    "question_text": "There are 49 people in a queue. Pat is 8 places ahead of the person in last place. What is Pat’s position from the front?",
+    "option_a": "41",
+    "option_b": "42",
+    "option_c": "44",
+    "option_d": "40",
+    "correct_options": [
+      "A"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 60,
+    "explanation": "The last position is the queue length. Move back by the stated gap. The result is 41.",
+    "source": "original",
+    "created_at": "2026-05-27T10:21:59.557929"
+  },
+  {
+    "subject_name": "Logical Reasoning",
+    "order_index": 17,
+    "level_number": 3,
+    "id": "3e01b844-0a13-4b79-80cd-afdaaa0e198d",
+    "level_id": "67a0fd33-14c7-420f-8c1c-b7105616f93d",
+    "question_text": "A clock reads 5:00. After 46 hours what hour does a 12-hour dial show?",
+    "option_a": "4",
+    "option_b": "6",
+    "option_c": "2",
+    "option_d": "3",
+    "correct_options": [
+      "D"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 60,
+    "explanation": "Add hours modulo 12 and represent zero as 12. The result is 3.",
+    "source": "original",
+    "created_at": "2026-05-27T10:21:59.535636"
+  },
+  {
+    "subject_name": "Logical Reasoning",
+    "order_index": 17,
+    "level_number": 3,
+    "id": "3ee27014-bc16-4d33-9697-52e1e22abcfc",
+    "level_id": "67a0fd33-14c7-420f-8c1c-b7105616f93d",
+    "question_text": "Starting at 68, a sequence repeatedly doubles then adds 6. What is the third term?",
+    "option_a": "289",
+    "option_b": "290",
+    "option_c": "291",
+    "option_d": "293",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 60,
+    "explanation": "Two steps give 2(2a+b)+b. The result is 290.",
+    "source": "original",
+    "created_at": "2026-05-27T10:21:59.626763"
+  },
+  {
+    "subject_name": "Logical Reasoning",
+    "order_index": 17,
+    "level_number": 3,
+    "id": "48d8ffbc-4faf-44a2-b642-70548fa87067",
+    "level_id": "67a0fd33-14c7-420f-8c1c-b7105616f93d",
+    "question_text": "Each box has one of 5 labels. How many boxes guarantee at least 60 with the same label?",
+    "option_a": "295",
+    "option_b": "296",
+    "option_c": "297",
+    "option_d": "299",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 60,
+    "explanation": "At most n−1 per label can avoid this. One additional box guarantees the threshold. The result is 296.",
+    "source": "original",
+    "created_at": "2026-05-27T10:21:59.597214"
+  },
+  {
+    "subject_name": "Logical Reasoning",
+    "order_index": 17,
+    "level_number": 3,
+    "id": "51db6482-7a97-44b0-ba6d-5f93c06941df",
+    "level_id": "67a0fd33-14c7-420f-8c1c-b7105616f93d",
+    "question_text": "Starting at 43, a sequence repeatedly doubles then adds 9. What is the third term?",
+    "option_a": "202",
+    "option_b": "198",
+    "option_c": "199",
+    "option_d": "200",
+    "correct_options": [
+      "C"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 60,
+    "explanation": "Two steps give 2(2a+b)+b. The result is 199.",
+    "source": "original",
+    "created_at": "2026-05-27T10:21:59.5248"
+  },
+  {
+    "subject_name": "Logical Reasoning",
+    "order_index": 17,
+    "level_number": 3,
+    "id": "60417aa3-a48e-4cc5-ac05-60aefbcb586d",
+    "level_id": "67a0fd33-14c7-420f-8c1c-b7105616f93d",
+    "question_text": "Each box has one of 7 labels. How many boxes guarantee at least 55 with the same label?",
+    "option_a": "382",
+    "option_b": "378",
+    "option_c": "379",
+    "option_d": "380",
+    "correct_options": [
+      "C"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 60,
+    "explanation": "At most n−1 per label can avoid this. One additional box guarantees the threshold. The result is 379.",
+    "source": "original",
+    "created_at": "2026-05-27T10:21:59.57833"
+  },
+  {
+    "subject_name": "Logical Reasoning",
+    "order_index": 17,
+    "level_number": 3,
+    "id": "66d352c5-0724-4fce-a506-883faaac5ef0",
+    "level_id": "67a0fd33-14c7-420f-8c1c-b7105616f93d",
+    "question_text": "In a line of 77 students, Lee is number 57 from the front. How many students stand behind Lee?",
+    "option_a": "20",
+    "option_b": "21",
+    "option_c": "23",
+    "option_d": "19",
+    "correct_options": [
+      "A"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 60,
+    "explanation": "Subtract the inclusive position from the total. The result is 20.",
+    "source": "original",
+    "created_at": "2026-05-27T10:21:59.586671"
+  },
+  {
+    "subject_name": "Logical Reasoning",
+    "order_index": 17,
+    "level_number": 3,
+    "id": "6d6f0642-83b8-4132-acbf-89ad619f443a",
+    "level_id": "67a0fd33-14c7-420f-8c1c-b7105616f93d",
+    "question_text": "There are 79 people in a queue. Pat is 3 places ahead of the person in last place. What is Pat’s position from the front?",
+    "option_a": "79",
+    "option_b": "75",
+    "option_c": "76",
+    "option_d": "77",
+    "correct_options": [
+      "C"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 60,
+    "explanation": "The last position is the queue length. Move back by the stated gap. The result is 76.",
+    "source": "original",
+    "created_at": "2026-05-27T10:21:59.672926"
+  },
+  {
+    "subject_name": "Logical Reasoning",
+    "order_index": 17,
+    "level_number": 3,
+    "id": "6da72784-dc4d-48f7-afe2-f116e73cc908",
+    "level_id": "67a0fd33-14c7-420f-8c1c-b7105616f93d",
+    "question_text": "A clock reads 7:00. After 41 hours what hour does a 12-hour dial show?",
+    "option_a": "12",
+    "option_b": "13",
+    "option_c": "15",
+    "option_d": "11",
+    "correct_options": [
+      "A"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 60,
+    "explanation": "Add hours modulo 12 and represent zero as 12. The result is 12.",
+    "source": "original",
+    "created_at": "2026-05-27T10:21:59.517078"
+  },
+  {
+    "subject_name": "Logical Reasoning",
+    "order_index": 17,
+    "level_number": 3,
+    "id": "7e8eaa5e-b4fb-4ef8-b6ee-4ac6d4d6cfce",
+    "level_id": "67a0fd33-14c7-420f-8c1c-b7105616f93d",
+    "question_text": "Each box has one of 3 labels. How many boxes guarantee at least 65 with the same label?",
+    "option_a": "193",
+    "option_b": "194",
+    "option_c": "196",
+    "option_d": "192",
+    "correct_options": [
+      "A"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 60,
+    "explanation": "At most n−1 per label can avoid this. One additional box guarantees the threshold. The result is 193.",
+    "source": "original",
+    "created_at": "2026-05-27T10:21:59.615609"
+  },
+  {
+    "subject_name": "Logical Reasoning",
+    "order_index": 17,
+    "level_number": 3,
+    "id": "82b66ca7-6a82-444b-b9b1-407b1a4033c2",
+    "level_id": "67a0fd33-14c7-420f-8c1c-b7105616f93d",
+    "question_text": "Starting at 78, a sequence repeatedly doubles then adds 9. What is the third term?",
+    "option_a": "340",
+    "option_b": "342",
+    "option_c": "338",
+    "option_d": "339",
+    "correct_options": [
+      "D"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 60,
+    "explanation": "Two steps give 2(2a+b)+b. The result is 339.",
+    "source": "original",
+    "created_at": "2026-05-27T10:21:59.668935"
+  },
+  {
+    "subject_name": "Logical Reasoning",
+    "order_index": 17,
+    "level_number": 3,
+    "id": "858802f9-4f80-4eca-8d56-4103972a4cf3",
+    "level_id": "67a0fd33-14c7-420f-8c1c-b7105616f93d",
+    "question_text": "A clock reads 4:00. After 31 hours what hour does a 12-hour dial show?",
+    "option_a": "14",
+    "option_b": "10",
+    "option_c": "11",
+    "option_d": "12",
+    "correct_options": [
+      "C"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 60,
+    "explanation": "Add hours modulo 12 and represent zero as 12. The result is 11.",
+    "source": "original",
+    "created_at": "2026-05-27T10:21:59.467097"
+  },
+  {
+    "subject_name": "Logical Reasoning",
+    "order_index": 17,
+    "level_number": 3,
+    "id": "8b636962-d061-4457-a147-1969d01bab62",
+    "level_id": "67a0fd33-14c7-420f-8c1c-b7105616f93d",
+    "question_text": "In a line of 57 students, Lee is number 37 from the front. How many students stand behind Lee?",
+    "option_a": "20",
+    "option_b": "21",
+    "option_c": "23",
+    "option_d": "19",
+    "correct_options": [
+      "A"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 60,
+    "explanation": "Subtract the inclusive position from the total. The result is 20.",
+    "source": "original",
+    "created_at": "2026-05-27T10:21:59.489825"
+  },
+  {
+    "subject_name": "Logical Reasoning",
+    "order_index": 17,
+    "level_number": 3,
+    "id": "8cfb392e-d75d-487c-b628-069d6393a75b",
+    "level_id": "67a0fd33-14c7-420f-8c1c-b7105616f93d",
+    "question_text": "In a line of 97 students, Lee is number 77 from the front. How many students stand behind Lee?",
+    "option_a": "20",
+    "option_b": "21",
+    "option_c": "23",
+    "option_d": "19",
+    "correct_options": [
+      "A"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 60,
+    "explanation": "Subtract the inclusive position from the total. The result is 20.",
+    "source": "original",
+    "created_at": "2026-05-27T10:21:59.664869"
+  },
+  {
+    "subject_name": "Logical Reasoning",
+    "order_index": 17,
+    "level_number": 3,
+    "id": "93275160-dbb8-406c-87dc-0a1eb38d2da4",
+    "level_id": "67a0fd33-14c7-420f-8c1c-b7105616f93d",
+    "question_text": "Starting at 53, a sequence repeatedly doubles then adds 5. What is the third term?",
+    "option_a": "227",
+    "option_b": "228",
+    "option_c": "230",
+    "option_d": "226",
+    "correct_options": [
+      "A"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 60,
+    "explanation": "Two steps give 2(2a+b)+b. The result is 227.",
+    "source": "original",
+    "created_at": "2026-05-27T10:21:59.571418"
+  },
+  {
+    "subject_name": "Logical Reasoning",
+    "order_index": 17,
+    "level_number": 3,
+    "id": "94e46ce7-d6f6-468f-ad43-0bbedee5a27c",
+    "level_id": "67a0fd33-14c7-420f-8c1c-b7105616f93d",
+    "question_text": "A clock reads 8:00. After 56 hours what hour does a 12-hour dial show?",
+    "option_a": "3",
+    "option_b": "4",
+    "option_c": "5",
+    "option_d": "7",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 60,
+    "explanation": "Add hours modulo 12 and represent zero as 12. The result is 4.",
+    "source": "original",
+    "created_at": "2026-05-27T10:21:59.582781"
+  },
+  {
+    "subject_name": "Logical Reasoning",
+    "order_index": 17,
+    "level_number": 3,
+    "id": "9aaad127-c981-4ad7-a50b-2d8a7b5fe1da",
+    "level_id": "67a0fd33-14c7-420f-8c1c-b7105616f93d",
+    "question_text": "In a line of 67 students, Lee is number 47 from the front. How many students stand behind Lee?",
+    "option_a": "23",
+    "option_b": "19",
+    "option_c": "20",
+    "option_d": "21",
+    "correct_options": [
+      "C"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 60,
+    "explanation": "Subtract the inclusive position from the total. The result is 20.",
+    "source": "original",
+    "created_at": "2026-05-27T10:21:59.550652"
+  },
+  {
+    "subject_name": "Logical Reasoning",
+    "order_index": 17,
+    "level_number": 3,
+    "id": "a8e1ca50-873f-4390-acfc-03cac74b35d8",
+    "level_id": "67a0fd33-14c7-420f-8c1c-b7105616f93d",
+    "question_text": "Each box has one of 4 labels. How many boxes guarantee at least 80 with the same label?",
+    "option_a": "316",
+    "option_b": "317",
+    "option_c": "318",
+    "option_d": "320",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 60,
+    "explanation": "At most n−1 per label can avoid this. One additional box guarantees the threshold. The result is 317.",
+    "source": "original",
+    "created_at": "2026-05-27T10:21:59.676909"
+  },
+  {
+    "subject_name": "Logical Reasoning",
+    "order_index": 17,
+    "level_number": 3,
+    "id": "b43a65e2-7aa8-4b0d-a855-3c262436836b",
+    "level_id": "67a0fd33-14c7-420f-8c1c-b7105616f93d",
+    "question_text": "In a line of 82 students, Lee is number 62 from the front. How many students stand behind Lee?",
+    "option_a": "21",
+    "option_b": "23",
+    "option_c": "19",
+    "option_d": "20",
+    "correct_options": [
+      "D"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 60,
+    "explanation": "Subtract the inclusive position from the total. The result is 20.",
+    "source": "original",
+    "created_at": "2026-05-27T10:21:59.604944"
+  },
+  {
+    "subject_name": "Logical Reasoning",
+    "order_index": 17,
+    "level_number": 3,
+    "id": "b4f5ba92-8b66-4550-bd28-0855ac01668f",
+    "level_id": "67a0fd33-14c7-420f-8c1c-b7105616f93d",
+    "question_text": "There are 69 people in a queue. Pat is 7 places ahead of the person in last place. What is Pat’s position from the front?",
+    "option_a": "62",
+    "option_b": "63",
+    "option_c": "65",
+    "option_d": "61",
+    "correct_options": [
+      "A"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 60,
+    "explanation": "The last position is the queue length. Move back by the stated gap. The result is 62.",
+    "source": "original",
+    "created_at": "2026-05-27T10:21:59.631041"
+  },
+  {
+    "subject_name": "Logical Reasoning",
+    "order_index": 17,
+    "level_number": 3,
+    "id": "b70af4e1-83c0-45cb-b2ed-2942fbc8c275",
+    "level_id": "67a0fd33-14c7-420f-8c1c-b7105616f93d",
+    "question_text": "A clock reads 7:00. After 76 hours what hour does a 12-hour dial show?",
+    "option_a": "10",
+    "option_b": "11",
+    "option_c": "12",
+    "option_d": "14",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 60,
+    "explanation": "Add hours modulo 12 and represent zero as 12. The result is 11.",
+    "source": "original",
+    "created_at": "2026-05-27T10:21:59.660954"
+  },
+  {
+    "subject_name": "Logical Reasoning",
+    "order_index": 17,
+    "level_number": 3,
+    "id": "b90b69b1-9e58-46fa-ab5a-403731a4c38b",
+    "level_id": "67a0fd33-14c7-420f-8c1c-b7105616f93d",
+    "question_text": "Starting at 73, a sequence repeatedly doubles then adds 4. What is the third term?",
+    "option_a": "304",
+    "option_b": "305",
+    "option_c": "307",
+    "option_d": "303",
+    "correct_options": [
+      "A"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 60,
+    "explanation": "Two steps give 2(2a+b)+b. The result is 304.",
+    "source": "original",
+    "created_at": "2026-05-27T10:21:59.648909"
+  },
+  {
+    "subject_name": "Logical Reasoning",
+    "order_index": 17,
+    "level_number": 3,
+    "id": "bd681a6d-957a-46b3-9b5d-3dd58e81c591",
+    "level_id": "67a0fd33-14c7-420f-8c1c-b7105616f93d",
+    "question_text": "Starting at 58, a sequence repeatedly doubles then adds 3. What is the third term?",
+    "option_a": "242",
+    "option_b": "244",
+    "option_c": "240",
+    "option_d": "241",
+    "correct_options": [
+      "D"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 60,
+    "explanation": "Two steps give 2(2a+b)+b. The result is 241.",
+    "source": "original",
+    "created_at": "2026-05-27T10:21:59.590222"
+  },
+  {
+    "subject_name": "Logical Reasoning",
+    "order_index": 17,
+    "level_number": 3,
+    "id": "c0430da0-291f-464a-b673-62594ed32404",
+    "level_id": "67a0fd33-14c7-420f-8c1c-b7105616f93d",
+    "question_text": "There are 39 people in a queue. Pat is 5 places ahead of the person in last place. What is Pat’s position from the front?",
+    "option_a": "37",
+    "option_b": "33",
+    "option_c": "34",
+    "option_d": "35",
+    "correct_options": [
+      "C"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 60,
+    "explanation": "The last position is the queue length. Move back by the stated gap. The result is 34.",
+    "source": "original",
+    "created_at": "2026-05-27T10:21:59.501705"
+  },
+  {
+    "subject_name": "Logical Reasoning",
+    "order_index": 17,
+    "level_number": 3,
+    "id": "c7cd0d34-4b08-4c4c-8a99-c16c0f8fa0f5",
+    "level_id": "67a0fd33-14c7-420f-8c1c-b7105616f93d",
+    "question_text": "Each box has one of 8 labels. How many boxes guarantee at least 70 with the same label?",
+    "option_a": "554",
+    "option_b": "556",
+    "option_c": "552",
+    "option_d": "553",
+    "correct_options": [
+      "D"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 60,
+    "explanation": "At most n−1 per label can avoid this. One additional box guarantees the threshold. The result is 553.",
+    "source": "original",
+    "created_at": "2026-05-27T10:21:59.635339"
+  },
+  {
+    "subject_name": "Logical Reasoning",
+    "order_index": 17,
+    "level_number": 3,
+    "id": "cafaf6f7-91b8-4ede-b149-c1c6b4f9ecd5",
+    "level_id": "67a0fd33-14c7-420f-8c1c-b7105616f93d",
+    "question_text": "A clock reads 9:00. After 71 hours what hour does a 12-hour dial show?",
+    "option_a": "11",
+    "option_b": "7",
+    "option_c": "8",
+    "option_d": "9",
+    "correct_options": [
+      "C"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 60,
+    "explanation": "Add hours modulo 12 and represent zero as 12. The result is 8.",
+    "source": "original",
+    "created_at": "2026-05-27T10:21:59.639199"
+  },
+  {
+    "subject_name": "Logical Reasoning",
+    "order_index": 17,
+    "level_number": 3,
+    "id": "d2294886-8549-4b1d-98b9-0c0662bb181d",
+    "level_id": "67a0fd33-14c7-420f-8c1c-b7105616f93d",
+    "question_text": "Starting at 48, a sequence repeatedly doubles then adds 7. What is the third term?",
+    "option_a": "212",
+    "option_b": "213",
+    "option_c": "214",
+    "option_d": "216",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 60,
+    "explanation": "Two steps give 2(2a+b)+b. The result is 213.",
+    "source": "original",
+    "created_at": "2026-05-27T10:21:59.554262"
+  },
+  {
+    "subject_name": "Logical Reasoning",
+    "order_index": 17,
+    "level_number": 3,
+    "id": "d321e38f-f7ae-4f66-aa24-459e8cf00a38",
+    "level_id": "67a0fd33-14c7-420f-8c1c-b7105616f93d",
+    "question_text": "There are 64 people in a queue. Pat is 9 places ahead of the person in last place. What is Pat’s position from the front?",
+    "option_a": "54",
+    "option_b": "55",
+    "option_c": "56",
+    "option_d": "58",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 60,
+    "explanation": "The last position is the queue length. Move back by the stated gap. The result is 55.",
+    "source": "original",
+    "created_at": "2026-05-27T10:21:59.611724"
+  },
+  {
+    "subject_name": "Logical Reasoning",
+    "order_index": 17,
+    "level_number": 3,
+    "id": "d3dceddb-7349-44b1-adc5-112ef5739530",
+    "level_id": "67a0fd33-14c7-420f-8c1c-b7105616f93d",
+    "question_text": "A clock reads 3:00. After 51 hours what hour does a 12-hour dial show?",
+    "option_a": "9",
+    "option_b": "5",
+    "option_c": "6",
+    "option_d": "7",
+    "correct_options": [
+      "C"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 60,
+    "explanation": "Add hours modulo 12 and represent zero as 12. The result is 6.",
+    "source": "original",
+    "created_at": "2026-05-27T10:21:59.564768"
+  },
+  {
+    "subject_name": "Logical Reasoning",
+    "order_index": 17,
+    "level_number": 3,
+    "id": "db7ef058-e3fb-49bc-9988-624ed631fffe",
+    "level_id": "67a0fd33-14c7-420f-8c1c-b7105616f93d",
+    "question_text": "In a line of 87 students, Lee is number 67 from the front. How many students stand behind Lee?",
+    "option_a": "23",
+    "option_b": "19",
+    "option_c": "20",
+    "option_d": "21",
+    "correct_options": [
+      "C"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 60,
+    "explanation": "Subtract the inclusive position from the total. The result is 20.",
+    "source": "original",
+    "created_at": "2026-05-27T10:21:59.623007"
+  },
+  {
+    "subject_name": "Logical Reasoning",
+    "order_index": 17,
+    "level_number": 3,
+    "id": "dd1bab1d-bf0e-4030-9214-fa9cf5e9178a",
+    "level_id": "67a0fd33-14c7-420f-8c1c-b7105616f93d",
+    "question_text": "A clock reads 4:00. After 66 hours what hour does a 12-hour dial show?",
+    "option_a": "11",
+    "option_b": "13",
+    "option_c": "9",
+    "option_d": "10",
+    "correct_options": [
+      "D"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 60,
+    "explanation": "Add hours modulo 12 and represent zero as 12. The result is 10.",
+    "source": "original",
+    "created_at": "2026-05-27T10:21:59.619343"
+  },
+  {
+    "subject_name": "Logical Reasoning",
+    "order_index": 17,
+    "level_number": 3,
+    "id": "ddf924e9-4cb6-4fbd-aac9-b61d96a73125",
+    "level_id": "67a0fd33-14c7-420f-8c1c-b7105616f93d",
+    "question_text": "In a line of 72 students, Lee is number 52 from the front. How many students stand behind Lee?",
+    "option_a": "19",
+    "option_b": "20",
+    "option_c": "21",
+    "option_d": "23",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 60,
+    "explanation": "Subtract the inclusive position from the total. The result is 20.",
+    "source": "original",
+    "created_at": "2026-05-27T10:21:59.568112"
+  },
+  {
+    "subject_name": "Logical Reasoning",
+    "order_index": 17,
+    "level_number": 3,
+    "id": "e62cc9a0-0d18-42ac-9708-a9b5c2158263",
+    "level_id": "67a0fd33-14c7-420f-8c1c-b7105616f93d",
+    "question_text": "Starting at 38, a sequence repeatedly doubles then adds 4. What is the third term?",
+    "option_a": "165",
+    "option_b": "167",
+    "option_c": "163",
+    "option_d": "164",
+    "correct_options": [
+      "D"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 60,
+    "explanation": "Two steps give 2(2a+b)+b. The result is 164.",
+    "source": "original",
+    "created_at": "2026-05-27T10:21:59.493469"
+  },
+  {
+    "subject_name": "Logical Reasoning",
+    "order_index": 17,
+    "level_number": 3,
+    "id": "e67d5081-5aa7-4fd4-8860-b47afd0c2da0",
+    "level_id": "67a0fd33-14c7-420f-8c1c-b7105616f93d",
+    "question_text": "There are 54 people in a queue. Pat is 6 places ahead of the person in last place. What is Pat’s position from the front?",
+    "option_a": "49",
+    "option_b": "51",
+    "option_c": "47",
+    "option_d": "48",
+    "correct_options": [
+      "D"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 60,
+    "explanation": "The last position is the queue length. Move back by the stated gap. The result is 48.",
+    "source": "original",
+    "created_at": "2026-05-27T10:21:59.574645"
+  },
+  {
+    "subject_name": "Logical Reasoning",
+    "order_index": 17,
+    "level_number": 3,
+    "id": "e68d8cab-c69f-46e3-9417-0137713b0ff8",
+    "level_id": "67a0fd33-14c7-420f-8c1c-b7105616f93d",
+    "question_text": "A clock reads 9:00. After 36 hours what hour does a 12-hour dial show?",
+    "option_a": "8",
+    "option_b": "9",
+    "option_c": "10",
+    "option_d": "12",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 60,
+    "explanation": "Add hours modulo 12 and represent zero as 12. The result is 9.",
+    "source": "original",
+    "created_at": "2026-05-27T10:21:59.486293"
+  },
+  {
+    "subject_name": "Logical Reasoning",
+    "order_index": 17,
+    "level_number": 3,
+    "id": "f6ce9196-9037-463f-ad52-635dc32a50c8",
+    "level_id": "67a0fd33-14c7-420f-8c1c-b7105616f93d",
+    "question_text": "In a line of 52 students, Lee is number 32 from the front. How many students stand behind Lee?",
+    "option_a": "19",
+    "option_b": "20",
+    "option_c": "21",
+    "option_d": "23",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 60,
+    "explanation": "Subtract the inclusive position from the total. The result is 20.",
+    "source": "original",
+    "created_at": "2026-05-27T10:21:59.470791"
+  },
+  {
+    "subject_name": "Logical Reasoning",
+    "order_index": 17,
+    "level_number": 3,
+    "id": "fba4a289-f259-4665-bdfe-7b207fc88074",
+    "level_id": "67a0fd33-14c7-420f-8c1c-b7105616f93d",
+    "question_text": "There are 44 people in a queue. Pat is 3 places ahead of the person in last place. What is Pat’s position from the front?",
+    "option_a": "40",
+    "option_b": "41",
+    "option_c": "42",
+    "option_d": "44",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 60,
+    "explanation": "The last position is the queue length. Move back by the stated gap. The result is 41.",
+    "source": "original",
+    "created_at": "2026-05-27T10:21:59.528862"
+  }
+]

@@ -1,3 +1,4 @@
+import api from '../lib/api';
 import React, { useState, useEffect, useCallback } from "react";
 import { Link, Navigate, useSearchParams, useNavigate } from "react-router-dom";
 import { useAuthStore } from "../lib/store";
@@ -97,14 +98,8 @@ function ReviewFormModal({ onClose }) {
     setLoading(true);
     setError("");
     try {
-      const res = await fetch("/api/content/reviews", {
-        method: "POST",
-        headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({ reviewer_name: name.trim(), review_text: text.trim(), rating }),
-      });
-      const data = await res.json();
-      if (!res.ok) throw new Error(data.error || "Failed to submit");
-      setDone(true);
+      const {data}=await api.post("/content/reviews",{review_text:text.trim(),rating});
+            setDone(true);
     } catch (err) {
       setError(err.message);
     } finally {
@@ -234,7 +229,7 @@ export default function LandingPage() {
 
   // Logged-in user visiting normally → redirect to home
   // But if ?review=1 → stay here and auto-open review form
-  if (token && !reviewMode) return <Navigate to="/home" />;
+  
 
   const handleCloseForm = () => {
     setShowForm(false);
@@ -264,6 +259,7 @@ export default function LandingPage() {
     return () => clearInterval(id);
   }, [reviews]);
 
+  if (token && !reviewMode) return <Navigate to="/home" />;
   const featuredReview = reviews[current];
   const leftReview     = reviews[(current + 1) % reviews.length];
   const rightReview    = reviews[(current + 2) % reviews.length];
@@ -285,7 +281,7 @@ export default function LandingPage() {
         <div className="flex items-center gap-12">
           <span className="text-xl font-extrabold text-brand-primary tracking-widest uppercase">Gnosis</span>
           <div className="hidden md:flex gap-8 font-semibold text-brand-muted text-sm">
-            <Link to="/auth" className="hover:text-brand-text transition-colors pb-1 border-b-2 border-brand-primary text-brand-text">Home</Link>
+            <Link to="/" className="hover:text-brand-text transition-colors pb-1 border-b-2 border-brand-primary text-brand-text">Home</Link>
             <Link to="/auth" className="hover:text-brand-text transition-colors pb-1 border-b-2 border-transparent hover:border-brand-primary/50">Learning Path</Link>
             <Link to="/auth" className="hover:text-brand-text transition-colors pb-1 border-b-2 border-transparent hover:border-brand-primary/50">Arena</Link>
             <Link to="/auth" className="hover:text-brand-text transition-colors pb-1 border-b-2 border-transparent hover:border-brand-primary/50">Leaderboard</Link>
@@ -334,7 +330,7 @@ export default function LandingPage() {
                 <div className="w-10 h-10 rounded-full bg-gray-300 border-2 border-brand-bg"></div>
                 <div className="w-10 h-10 rounded-full bg-brand-primary/20 border-2 border-brand-bg flex items-center justify-center text-xs font-bold text-brand-primary">+</div>
               </div>
-              <p className="text-sm font-medium text-brand-muted">Join 45,000+ commanders worldwide</p>
+              <p className="text-sm font-medium text-brand-muted">Learn at your own pace with friends</p>
             </motion.div>
           </motion.div>
 
@@ -345,7 +341,7 @@ export default function LandingPage() {
           >
             <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[400px] h-[400px] bg-white rounded-full shadow-sm"></div>
             <img
-              src="https://lh3.googleusercontent.com/aida-public/AB6AXuAM7GOawTVMkkB-wztpXBJP5Rfz5TZHlyX8EFeTMLSniouALaSQ_4B2ayHEq78UEPBhhBLMBipPamETUxoB_Si_jkIi_TR--jjA-go_mB4q3yGLWXrJuezshIm52Uh2qdBknGvIPWqKhhbDE6bQnQBXHv2epya8a-Aag5nPRhG-5tfDfe1efu0s0MAYyy50czFBRz6xwOTxF-8_V2e0oiBuUa8KKGTyj8I9b--zMqdmXqCXZjB3Fr1qj5-81RA_vkiC80dvbrSoe3kO"
+              src="/assets/img_ae1eb6dd7f.jpg"
               alt="AI Robot Mascot" className="relative z-10 w-[350px] object-contain drop-shadow-xl"
             />
             <motion.div
@@ -392,10 +388,10 @@ export default function LandingPage() {
         </motion.h2>
         <motion.div initial="visible" animate="visible" variants={containerVariants} className="grid md:grid-cols-4 gap-6">
           {[
-            { icon: <Zap className="w-6 h-6 text-brand-accent" />, value: "2.5M+", label: "Total XP Earned" },
-            { icon: <Trophy className="w-6 h-6 text-brand-primary" />, value: "45K+", label: "Active Learners" },
-            { icon: <Star className="w-6 h-6 text-brand-accent" />, value: "250+", label: "Subjects Mastered" },
-            { icon: <Map className="w-6 h-6 text-brand-primary" />, value: "10K+", label: "Daily Battles" },
+            { icon: <Zap className="w-6 h-6 text-brand-accent" />, value: "5,000", label: "Practice questions" },
+            { icon: <Trophy className="w-6 h-6 text-brand-primary" />, value: "100", label: "Levels" },
+            { icon: <Star className="w-6 h-6 text-brand-accent" />, value: "25", label: "Subjects" },
+            { icon: <Map className="w-6 h-6 text-brand-primary" />, value: "10", label: "Players per group" },
           ].map((s, i) => (
             <motion.div key={i} variants={itemVariants} className="bg-white p-6 md:p-8 rounded-xl shadow-sm hover:shadow-md transition-shadow border border-gray-100 text-center">
               <div className="flex justify-center mb-4">{s.icon}</div>

@@ -1,0 +1,1004 @@
+[
+  {
+    "subject_name": "Linux",
+    "order_index": 16,
+    "level_number": 4,
+    "id": "02e7df77-4d1e-40b8-8099-edac93a7af13",
+    "level_id": "0938736d-80e5-4dc5-966e-4c895db79a2a",
+    "question_text": "Which file stores the user account information (usernames, IDs, shells) in Linux?",
+    "option_a": "/etc/shadow",
+    "option_b": "/etc/passwd",
+    "option_c": "/etc/users",
+    "option_d": "/root/accounts",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 35,
+    "explanation": "/etc/passwd contains basic user info. /etc/shadow contains encrypted passwords.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:58.817061"
+  },
+  {
+    "subject_name": "Linux",
+    "order_index": 16,
+    "level_number": 4,
+    "id": "102e5fc3-c636-42b7-a538-3027acb6b5bd",
+    "level_id": "0938736d-80e5-4dc5-966e-4c895db79a2a",
+    "question_text": "Which command lists all open files and the processes that opened them?",
+    "option_a": "filelist",
+    "option_b": "lsof",
+    "option_c": "ps -f",
+    "option_d": "openfiles",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 35,
+    "explanation": "lsof is invaluable for finding which app is using a locked file or port.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:58.847887"
+  },
+  {
+    "subject_name": "Linux",
+    "order_index": 16,
+    "level_number": 4,
+    "id": "177d5d40-c246-4e64-8062-c8074ff3ef62",
+    "level_id": "0938736d-80e5-4dc5-966e-4c895db79a2a",
+    "question_text": "How can you securely copy a file 'data.txt' from your local machine to a remote server?",
+    "option_a": "ftp data.txt server",
+    "option_b": "scp data.txt user@remote-ip:/path/to/dest",
+    "option_c": "ssh data.txt server",
+    "option_d": "cp data.txt /remote/server",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 40,
+    "explanation": "SCP (Secure Copy Protocol) uses SSH for data transfer and provides the same authenticity and confidentiality.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:58.81271"
+  },
+  {
+    "subject_name": "Linux",
+    "order_index": 16,
+    "level_number": 4,
+    "id": "198faf06-4d09-417f-b284-e26d1dd84289",
+    "level_id": "0938736d-80e5-4dc5-966e-4c895db79a2a",
+    "question_text": "Which command lists the dynamic dependencies (shared libraries) of a binary executable?",
+    "option_a": "liblist",
+    "option_b": "ldd",
+    "option_c": "depends",
+    "option_d": "objdump",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 30,
+    "explanation": "ldd shows which .so files a program needs to run.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:58.895113"
+  },
+  {
+    "subject_name": "Linux",
+    "order_index": 16,
+    "level_number": 4,
+    "id": "1b84eb4d-8b9a-4f50-9414-bc9e5dd28a3b",
+    "level_id": "0938736d-80e5-4dc5-966e-4c895db79a2a",
+    "question_text": "What is the 'Shell'?",
+    "option_a": "Wait command",
+    "option_b": "A command-line interpreter that acts as an interface between the user and the kernel",
+    "option_c": "A type of storage",
+    "option_d": "The physical case of the computer",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "easy",
+    "timer_seconds": 20,
+    "explanation": "The shell reads your commands and asks the kernel to run them.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:58.964494"
+  },
+  {
+    "subject_name": "Linux",
+    "order_index": 16,
+    "level_number": 4,
+    "id": "1dd94655-21cc-48ac-bf34-593f8cff7bf3",
+    "level_id": "0938736d-80e5-4dc5-966e-4c895db79a2a",
+    "question_text": "Which command-line interface is used to manage LVM physical volumes?",
+    "option_a": "pvcreate",
+    "option_b": "vgcreate",
+    "option_c": "lvcreate",
+    "option_d": "pvdisplay",
+    "correct_options": [
+      "A"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 30,
+    "explanation": "PV (Physical Volume) is the first layer of LVM, mapping to actual disks/partitions.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:58.937838"
+  },
+  {
+    "subject_name": "Linux",
+    "order_index": 16,
+    "level_number": 4,
+    "id": "1f8ee56f-5706-42b2-a5c8-de7079670305",
+    "level_id": "0938736d-80e5-4dc5-966e-4c895db79a2a",
+    "question_text": "Which command displays details about I/O statistics for devices and partitions?",
+    "option_a": "iotop",
+    "option_b": "iostat",
+    "option_c": "diskstats",
+    "option_d": "vmstat",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 35,
+    "explanation": "iostat is part of the sysstat package and helps find disk bottlenecks.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:58.890177"
+  },
+  {
+    "subject_name": "Linux",
+    "order_index": 16,
+    "level_number": 4,
+    "id": "20c7212a-6eb6-4224-9803-c362fa9116de",
+    "level_id": "0938736d-80e5-4dc5-966e-4c895db79a2a",
+    "question_text": "What is the 'VFS' (Virtual File System) layer?",
+    "option_a": "A ways to run Windows files",
+    "option_b": "A kernel abstraction layer that allows the OS to support multiple different filesystems (ext4, NTFS, NFS) seamlessly",
+    "option_c": "A type of virtual RAM",
+    "option_d": "The /tmp directory",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 40,
+    "explanation": "VFS translates standard system calls (like open/read) into filesystem-specific drivers.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:58.92571"
+  },
+  {
+    "subject_name": "Linux",
+    "order_index": 16,
+    "level_number": 4,
+    "id": "24daf6a7-636d-45c3-b7e5-63e3391164dc",
+    "level_id": "0938736d-80e5-4dc5-966e-4c895db79a2a",
+    "question_text": "Which signal is used to reload a configuration file for a background daemon without stopping it?",
+    "option_a": "SIGKILL",
+    "option_b": "SIGHUP",
+    "option_c": "SIGINT",
+    "option_d": "SIGTERM",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 30,
+    "explanation": "SIGHUP (Signal 1) is convention for re-reading config files in apps like Nginx or Apache.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:58.959873"
+  },
+  {
+    "subject_name": "Linux",
+    "order_index": 16,
+    "level_number": 4,
+    "id": "29450cd2-afb5-42e9-b570-e17e20157477",
+    "level_id": "0938736d-80e5-4dc5-966e-4c895db79a2a",
+    "question_text": "In a shell script, what does 'set -e' do?",
+    "option_a": "Enables echo",
+    "option_b": "Causes the script to exit immediately if any command returns a non-zero exit status",
+    "option_c": "Sets an environment variable",
+    "option_d": "Enters edit mode",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 30,
+    "explanation": "set -e is a best practice for building robust scripts that don't fail silently.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:58.865416"
+  },
+  {
+    "subject_name": "Linux",
+    "order_index": 16,
+    "level_number": 4,
+    "id": "304231ad-7d18-48d7-a47e-b4909a359210",
+    "level_id": "0938736d-80e5-4dc5-966e-4c895db79a2a",
+    "question_text": "What is the 'initrd' or 'initramfs'?",
+    "option_a": "The main OS files",
+    "option_b": "A temporary root filesystem loaded into memory during boot to provide needed drivers for the real root disk",
+    "option_c": "A backup BIOS",
+    "option_d": "A virus",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 45,
+    "explanation": "It allows the kernel to mount the real / so it can continue booting.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:58.994794"
+  },
+  {
+    "subject_name": "Linux",
+    "order_index": 16,
+    "level_number": 4,
+    "id": "311683d5-d64e-4322-a402-a638d74f5638",
+    "level_id": "0938736d-80e5-4dc5-966e-4c895db79a2a",
+    "question_text": "In a bash environment, what does the 'umask' command control?",
+    "option_a": "Maximum memory usage",
+    "option_b": "Default file permissions for newly created files",
+    "option_c": "The user's password mask",
+    "option_d": "Hidden directories",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 30,
+    "explanation": "umask subtracts its value from the default permissions (usually 666 for files, 777 for dirs).",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:58.831178"
+  },
+  {
+    "subject_name": "Linux",
+    "order_index": 16,
+    "level_number": 4,
+    "id": "32a0fc05-ebb9-4f7b-bd03-bd6edf45a37a",
+    "level_id": "0938736d-80e5-4dc5-966e-4c895db79a2a",
+    "question_text": "Which command is used to join lines of two files on a common field?",
+    "option_a": "merge",
+    "option_b": "join",
+    "option_c": "combine",
+    "option_d": "cat",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 30,
+    "explanation": "Like a SQL join, the join command works on sorted text files.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:58.914124"
+  },
+  {
+    "subject_name": "Linux",
+    "order_index": 16,
+    "level_number": 4,
+    "id": "345ceeb7-a7bc-465b-8e0f-d01070930e2c",
+    "level_id": "0938736d-80e5-4dc5-966e-4c895db79a2a",
+    "question_text": "How do you view a summary of a command's options directly in the CLI?",
+    "option_a": "man command",
+    "option_b": "command --help",
+    "option_c": "info command",
+    "option_d": "describe command",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 25,
+    "explanation": "Most GNU/Linux tools support the --help flag for a quick options list.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:59.010076"
+  },
+  {
+    "subject_name": "Linux",
+    "order_index": 16,
+    "level_number": 4,
+    "id": "356cbf32-b9a3-4d15-97df-8ae767d2fc4f",
+    "level_id": "0938736d-80e5-4dc5-966e-4c895db79a2a",
+    "question_text": "In a shell script, what does 'set -x' do?",
+    "option_a": "Deletes the script after run",
+    "option_b": "Prints each command before executing it (debug mode)",
+    "option_c": "Makes the script executable",
+    "option_d": "Sets an exit code",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 30,
+    "explanation": "set -x (XTREACE) is extremely helpful for debugging complex script logic.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:58.869011"
+  },
+  {
+    "subject_name": "Linux",
+    "order_index": 16,
+    "level_number": 4,
+    "id": "4eca4f2d-eefc-4168-8411-8a1c88f857bd",
+    "level_id": "0938736d-80e5-4dc5-966e-4c895db79a2a",
+    "question_text": "Which command-line utility provides a dynamic, real-time view of running processes and system resources?",
+    "option_a": "ps",
+    "option_b": "top (or htop)",
+    "option_c": "kill",
+    "option_d": "listproc",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 30,
+    "explanation": "Top shows CPU usage, memory usage, and the list of active processes, updating automatically.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:58.808609"
+  },
+  {
+    "subject_name": "Linux",
+    "order_index": 16,
+    "level_number": 4,
+    "id": "4f34d8a0-4644-49e1-a3a4-6833dd58d276",
+    "level_id": "0938736d-80e5-4dc5-966e-4c895db79a2a",
+    "question_text": "Which file lists the users allowed to run commands as root via 'sudo'?",
+    "option_a": "/etc/sudo",
+    "option_b": "/etc/sudoers",
+    "option_c": "/root/sudo",
+    "option_d": "/etc/passwd",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 30,
+    "explanation": "This file should always be edited using 'visudo' to prevent errors.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:58.972715"
+  },
+  {
+    "subject_name": "Linux",
+    "order_index": 16,
+    "level_number": 4,
+    "id": "56c14b33-0faa-479f-95e3-59b8d06ac802",
+    "level_id": "0938736d-80e5-4dc5-966e-4c895db79a2a",
+    "question_text": "In SELinux, which mode identifies violations but does NOT block them?",
+    "option_a": "Enforcing",
+    "option_b": "Permissive",
+    "option_c": "Disabled",
+    "option_d": "Warning",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 45,
+    "explanation": "Permissive mode is used for troubleshooting to see what SELinux would have blocked.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:58.90533"
+  },
+  {
+    "subject_name": "Linux",
+    "order_index": 16,
+    "level_number": 4,
+    "id": "68615ed4-7cec-4d49-8c18-9144a9ceedbc",
+    "level_id": "0938736d-80e5-4dc5-966e-4c895db79a2a",
+    "question_text": "Which command shows the swap usage summary?",
+    "option_a": "swapinfo",
+    "option_b": "swapon --show",
+    "option_c": "free",
+    "option_d": "Both B and C",
+    "correct_options": [
+      "D"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 30,
+    "explanation": "free gives an overall view, while swapon manages the specific partitions/files.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:58.886615"
+  },
+  {
+    "subject_name": "Linux",
+    "order_index": 16,
+    "level_number": 4,
+    "id": "6966c1e4-0940-4735-9cd3-372cdbda4e4e",
+    "level_id": "0938736d-80e5-4dc5-966e-4c895db79a2a",
+    "question_text": "Which of these are valid signals that can be sent to a process using the `kill` command?",
+    "option_a": "SIGTERM (15)",
+    "option_b": "SIGKILL (9)",
+    "option_c": "SIGSTOP (19)",
+    "option_d": "SIGEND",
+    "correct_options": [
+      "A",
+      "B",
+      "C"
+    ],
+    "question_type": "multi_correct",
+    "timer_seconds": 40,
+    "explanation": "SIGTERM requests a clean shutdown. SIGKILL forces an immediate exit. SIGSTOP pauses the process.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:58.820972"
+  },
+  {
+    "subject_name": "Linux",
+    "order_index": 16,
+    "level_number": 4,
+    "id": "7add50da-0f9e-4ca4-8def-959907ed67f2",
+    "level_id": "0938736d-80e5-4dc5-966e-4c895db79a2a",
+    "question_text": "What is the purpose of the 'Swap' space in Linux?",
+    "option_a": "To store fast caches",
+    "option_b": "To provide extra 'virtual' memory by using space on the hard drive when RAM is full",
+    "option_c": "To swap files between users",
+    "option_d": "To backup the OS",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 45,
+    "explanation": "Swap prevents out-of-memory crashes by moving inactive pages to disk.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:58.883488"
+  },
+  {
+    "subject_name": "Linux",
+    "order_index": 16,
+    "level_number": 4,
+    "id": "7b3be1d1-82ec-46d8-9baa-e1c9ab5657d1",
+    "level_id": "0938736d-80e5-4dc5-966e-4c895db79a2a",
+    "question_text": "What is the 'Command Prompt'?",
+    "option_a": "A ways to hack",
+    "option_b": "A sequence of characters indicating the system is ready for input",
+    "option_c": "A manual page",
+    "option_d": "The power button",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "easy",
+    "timer_seconds": 20,
+    "explanation": "The prompt (e.g. user@linux:~$ ) gives context about the current user and path.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:59.021693"
+  },
+  {
+    "subject_name": "Linux",
+    "order_index": 16,
+    "level_number": 4,
+    "id": "87b263ea-ebbb-4187-90eb-71ede85212ff",
+    "level_id": "0938736d-80e5-4dc5-966e-4c895db79a2a",
+    "question_text": "Which Linux kernel feature allows isolating system resources like networking and mounts?",
+    "option_a": "Cgroups",
+    "option_b": "Namespaces",
+    "option_c": "KVM",
+    "option_d": "LVM",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "tricky",
+    "timer_seconds": 40,
+    "explanation": "Namespaces are the underlying technology behind Docker containers.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:58.854494"
+  },
+  {
+    "subject_name": "Linux",
+    "order_index": 16,
+    "level_number": 4,
+    "id": "88ce29ae-3315-4281-9ae4-ac2b12d585de",
+    "level_id": "0938736d-80e5-4dc5-966e-4c895db79a2a",
+    "question_text": "Which command displays the Linux kernel routing table?",
+    "option_a": "route -n",
+    "option_b": "ip route show",
+    "option_c": "netstat -r",
+    "option_d": "All of the above",
+    "correct_options": [
+      "D"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 45,
+    "explanation": "While 'route' is deprecated, all these commands provide routing info.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:58.880017"
+  },
+  {
+    "subject_name": "Linux",
+    "order_index": 16,
+    "level_number": 4,
+    "id": "891deaee-5e8e-42ec-ab42-569d90f4ee24",
+    "level_id": "0938736d-80e5-4dc5-966e-4c895db79a2a",
+    "question_text": "What does a 'Here Document' (<<) allow in a shell script?",
+    "option_a": "Reading from another file",
+    "option_b": "Providing multi-line input to a command directly within the script",
+    "option_c": "Sending an email",
+    "option_d": "Running code on another server",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 40,
+    "explanation": "Here docs are great for generating configuration files from scripts.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:58.90928"
+  },
+  {
+    "subject_name": "Linux",
+    "order_index": 16,
+    "level_number": 4,
+    "id": "9cdad562-effe-46a0-a4d9-dd18529fa46e",
+    "level_id": "0938736d-80e5-4dc5-966e-4c895db79a2a",
+    "question_text": "Which Linux kernel feature is used to limit and monitor the resource usage (CPU, RAM) of processes?",
+    "option_a": "Namespaces",
+    "option_b": "Cgroups",
+    "option_c": "Swapping",
+    "option_d": "Nice value",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "tricky",
+    "timer_seconds": 40,
+    "explanation": "Control Groups (cgroups) prevent a single process from crashing the entire system by using all RAM.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:58.858447"
+  },
+  {
+    "subject_name": "Linux",
+    "order_index": 16,
+    "level_number": 4,
+    "id": "a6ac9171-9e3f-4566-b7b8-f118c5aec0f5",
+    "level_id": "0938736d-80e5-4dc5-966e-4c895db79a2a",
+    "question_text": "What is 'Chroot' (Change Root)?",
+    "option_a": "Changing the root password",
+    "option_b": "An operation that changes the apparent root directory for the current running process and its children",
+    "option_c": "Moving the /root folder",
+    "option_d": "Hacking the root user",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 45,
+    "explanation": "Chroot creates an isolated 'jail' for processes, improving security.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:58.850828"
+  },
+  {
+    "subject_name": "Linux",
+    "order_index": 16,
+    "level_number": 4,
+    "id": "aacf0a0a-3072-4c28-9a1e-feb5102181c7",
+    "level_id": "0938736d-80e5-4dc5-966e-4c895db79a2a",
+    "question_text": "Which command-line tool is used to monitor network traffic in real-time?",
+    "option_a": "netstat",
+    "option_b": "tcpdump",
+    "option_c": "ifconfig",
+    "option_d": "ping",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 45,
+    "explanation": "tcpdump is a packet sniffer that allows viewing raw network packets.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:58.837497"
+  },
+  {
+    "subject_name": "Linux",
+    "order_index": 16,
+    "level_number": 4,
+    "id": "ad4b8086-57f9-49a1-b29a-977fc7232c9e",
+    "level_id": "0938736d-80e5-4dc5-966e-4c895db79a2a",
+    "question_text": "Which command displays the current network socket connections?",
+    "option_a": "netstats",
+    "option_b": "ss",
+    "option_c": "socklist",
+    "option_d": "ip sock",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 30,
+    "explanation": "'ss' (socket statistics) is the faster, modern successor to netstat.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:58.991097"
+  },
+  {
+    "subject_name": "Linux",
+    "order_index": 16,
+    "level_number": 4,
+    "id": "b2b97fb2-8768-45f8-b12c-39356f62bf83",
+    "level_id": "0938736d-80e5-4dc5-966e-4c895db79a2a",
+    "question_text": "What is the 'Journal' in a filesystem like ext4 used for?",
+    "option_a": "Storing user logs",
+    "option_b": "Improving data recovery speed after a crash by logging changes before applying them",
+    "option_c": "Faster read speeds",
+    "option_d": "Compressing old files",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 30,
+    "explanation": "Journaling prevents filesystem corruption by ensuring transactions are either fully completed or discarded.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:58.841197"
+  },
+  {
+    "subject_name": "Linux",
+    "order_index": 16,
+    "level_number": 4,
+    "id": "b409d733-c31c-4387-880b-6f53e5dc74ca",
+    "level_id": "0938736d-80e5-4dc5-966e-4c895db79a2a",
+    "question_text": "Which command searches for the package that contains a specific file in a Debian system?",
+    "option_a": "apt-find",
+    "option_b": "dpkg -S",
+    "option_c": "apt-get search",
+    "option_d": "rpm -qf",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 30,
+    "explanation": "dpkg -S /path/to/file tells you which package installed that file.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:58.861881"
+  },
+  {
+    "subject_name": "Linux",
+    "order_index": 16,
+    "level_number": 4,
+    "id": "b6549f85-8519-4854-8ab2-43a1922ae76d",
+    "level_id": "0938736d-80e5-4dc5-966e-4c895db79a2a",
+    "question_text": "Where are global environment variables usually defined for all users?",
+    "option_a": "~/.bashrc",
+    "option_b": "/etc/environment",
+    "option_c": "/etc/profile",
+    "option_d": "Both B and C",
+    "correct_options": [
+      "D"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 35,
+    "explanation": "/etc/environment and /etc/profile set the default system-wide environment.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:58.968981"
+  },
+  {
+    "subject_name": "Linux",
+    "order_index": 16,
+    "level_number": 4,
+    "id": "bda649d3-8e84-476e-9500-8f47a05a06fc",
+    "level_id": "0938736d-80e5-4dc5-966e-4c895db79a2a",
+    "question_text": "How do you kill all processes with the same name (e.g. all 'firefox' instances)?",
+    "option_a": "killname firefox",
+    "option_b": "killall firefox",
+    "option_c": "rm firefox",
+    "option_d": "terminate firefox",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 30,
+    "explanation": "killall (or pkill) searches for processes by name rather than PID.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:58.976853"
+  },
+  {
+    "subject_name": "Linux",
+    "order_index": 16,
+    "level_number": 4,
+    "id": "c48dcfa0-f784-4f9a-afa8-598efbae81fe",
+    "level_id": "0938736d-80e5-4dc5-966e-4c895db79a2a",
+    "question_text": "Which command-line interface is used to create a volume group from physical volumes?",
+    "option_a": "vgcreate",
+    "option_b": "pvcreate",
+    "option_c": "lvcreate",
+    "option_d": "vgdisplay",
+    "correct_options": [
+      "A"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 30,
+    "explanation": "A VG (Volume Group) pools multiple Physical Volumes together.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:58.951187"
+  },
+  {
+    "subject_name": "Linux",
+    "order_index": 16,
+    "level_number": 4,
+    "id": "c6b62063-f3d5-4e32-9a6f-cf930e431bd8",
+    "level_id": "0938736d-80e5-4dc5-966e-4c895db79a2a",
+    "question_text": "Which tool allows viewing and modifying kernel parameters at runtime?",
+    "option_a": "kernel-setup",
+    "option_b": "sysctl",
+    "option_c": "proc-edit",
+    "option_d": "lsmod",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 45,
+    "explanation": "sysctl -w net.ipv4.ip_forward=1 is a common use case for enabling routing.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:58.844717"
+  },
+  {
+    "subject_name": "Linux",
+    "order_index": 16,
+    "level_number": 4,
+    "id": "c9fa48dd-c6a6-4b53-85f8-c18f2e470d52",
+    "level_id": "0938736d-80e5-4dc5-966e-4c895db79a2a",
+    "question_text": "How do you list the contents of a .tar.gz file without extracting it?",
+    "option_a": "tar -lvzf file.tar.gz",
+    "option_b": "tar -tvzf file.tar.gz",
+    "option_c": "ls -tar file.tar.gz",
+    "option_d": "cat file.tar.gz",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 30,
+    "explanation": "-t (list) allows you to see what's inside a tarball before unpacking.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:59.0141"
+  },
+  {
+    "subject_name": "Linux",
+    "order_index": 16,
+    "level_number": 4,
+    "id": "d0b60531-7960-4b8f-9a59-70e1ba57f3b1",
+    "level_id": "0938736d-80e5-4dc5-966e-4c895db79a2a",
+    "question_text": "Which utility is known for the best compression ratio but is slower than gzip?",
+    "option_a": "zip",
+    "option_b": "xz",
+    "option_c": "compress",
+    "option_d": "gzip",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 30,
+    "explanation": "xz uses the LZMA algorithm; it extracts fast but takes more CPU to compress.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:58.998769"
+  },
+  {
+    "subject_name": "Linux",
+    "order_index": 16,
+    "level_number": 4,
+    "id": "d4e8488c-9902-43ff-93dc-5439ac479d0c",
+    "level_id": "0938736d-80e5-4dc5-966e-4c895db79a2a",
+    "question_text": "To check and repair a Linux filesystem, which command is used?",
+    "option_a": "chkdsk",
+    "option_b": "fsck",
+    "option_c": "repair-fs",
+    "option_d": "fixfs",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 45,
+    "explanation": "fsck stands for File System Consistency Check.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:58.872631"
+  },
+  {
+    "subject_name": "Linux",
+    "order_index": 16,
+    "level_number": 4,
+    "id": "e21e6960-3e45-411e-a7c1-ff4ee8392e05",
+    "level_id": "0938736d-80e5-4dc5-966e-4c895db79a2a",
+    "question_text": "To clear your entire command history, use:",
+    "option_a": "history -wipe",
+    "option_b": "history -c",
+    "option_c": "rm history",
+    "option_d": "history -delete",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 25,
+    "explanation": "-c (clear) wipes the history list from the current shell session.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:59.01808"
+  },
+  {
+    "subject_name": "Linux",
+    "order_index": 16,
+    "level_number": 4,
+    "id": "eb0e7179-642b-4d71-932b-b84f280a14de",
+    "level_id": "0938736d-80e5-4dc5-966e-4c895db79a2a",
+    "question_text": "Which command is used to trace system calls and signals of a process?",
+    "option_a": "lsof",
+    "option_b": "strace",
+    "option_c": "gdb",
+    "option_d": "pstree",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 45,
+    "explanation": "strace is a powerful diagnostic tool for finding why a process hangs or fails.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:58.827653"
+  },
+  {
+    "subject_name": "Linux",
+    "order_index": 16,
+    "level_number": 4,
+    "id": "eba88393-cba1-4ce5-9b0b-08a37d3b0e2b",
+    "level_id": "0938736d-80e5-4dc5-966e-4c895db79a2a",
+    "question_text": "Which command tells you the temperature and fan speeds of your components?",
+    "option_a": "temp",
+    "option_b": "sensors",
+    "option_c": "hwinfo",
+    "option_d": "fanstat",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 30,
+    "explanation": "The 'sensors' command (from lm-sensors) provides hardware monitoring data.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:58.98076"
+  },
+  {
+    "subject_name": "Linux",
+    "order_index": 16,
+    "level_number": 4,
+    "id": "ecf34423-25fa-4a50-830b-23a14ef66a21",
+    "level_id": "0938736d-80e5-4dc5-966e-4c895db79a2a",
+    "question_text": "Which command follows the growth of a log file in real-time?",
+    "option_a": "head -f",
+    "option_b": "tail -f",
+    "option_c": "cat -w",
+    "option_d": "watch",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 30,
+    "explanation": "-f stands for 'follow'; it prints new lines as they are written to the file.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:58.984274"
+  },
+  {
+    "subject_name": "Linux",
+    "order_index": 16,
+    "level_number": 4,
+    "id": "eff25c08-d5d1-42ed-9dcc-cc1df48cdce5",
+    "level_id": "0938736d-80e5-4dc5-966e-4c895db79a2a",
+    "question_text": "What does the 'Tux' mascot represent?",
+    "option_a": "Darwin",
+    "option_b": "Linux",
+    "option_c": "GNU",
+    "option_d": "Open Source",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 25,
+    "explanation": "Tux the penguin is the official mascot of the Linux kernel.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:58.918883"
+  },
+  {
+    "subject_name": "Linux",
+    "order_index": 16,
+    "level_number": 4,
+    "id": "f0525192-8613-4f7b-a2aa-0c48aa852392",
+    "level_id": "0938736d-80e5-4dc5-966e-4c895db79a2a",
+    "question_text": "How do you find all files owned by 'user1' in the entire system?",
+    "option_a": "find / -user user1",
+    "option_b": "ls -R / | grep user1",
+    "option_c": "locate -u user1",
+    "option_d": "whoami user1",
+    "correct_options": [
+      "A"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 45,
+    "explanation": "The -user flag in find filters by owner name or UID.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:58.930309"
+  },
+  {
+    "subject_name": "Linux",
+    "order_index": 16,
+    "level_number": 4,
+    "id": "f0a37bdc-051d-472a-8aa0-e30374eae801",
+    "level_id": "0938736d-80e5-4dc5-966e-4c895db79a2a",
+    "question_text": "What is the primary benefit of using SSH keys (Private/Public) instead of passwords for login?",
+    "option_a": "Keys are shorter",
+    "option_b": "Significantly higher security (resistant to brute force) and enables automated scripting",
+    "option_c": "Keys are free",
+    "option_d": "Keys make the connection faster",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 35,
+    "explanation": "Cryptographic keys are nearly impossible to guess, and public-key authentication is the industry standard for server access.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:58.824354"
+  },
+  {
+    "subject_name": "Linux",
+    "order_index": 16,
+    "level_number": 4,
+    "id": "f684b33c-b30b-4c1d-adc0-46b059a27c89",
+    "level_id": "0938736d-80e5-4dc5-966e-4c895db79a2a",
+    "question_text": "Which command allows you to switch to another user account in the current terminal?",
+    "option_a": "switch",
+    "option_b": "su",
+    "option_c": "login",
+    "option_d": "user",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 30,
+    "explanation": "su (Substitute User) defaults to root if no name is given.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:59.002737"
+  },
+  {
+    "subject_name": "Linux",
+    "order_index": 16,
+    "level_number": 4,
+    "id": "f7e4a8f6-4bb7-41fa-8a7c-625f1e4faf9c",
+    "level_id": "0938736d-80e5-4dc5-966e-4c895db79a2a",
+    "question_text": "What is an 'Orphan' process?",
+    "option_a": "A process without a name",
+    "option_b": "A running process whose parent has finished or terminated",
+    "option_c": "A process that cannot be stopped",
+    "option_d": "A process waiting for input",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 30,
+    "explanation": "Orphans are usually adopted by the init process (PID 1).",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:58.98787"
+  },
+  {
+    "subject_name": "Linux",
+    "order_index": 16,
+    "level_number": 4,
+    "id": "f91a3c31-6227-4f4c-b24d-7bd3d8292e1c",
+    "level_id": "0938736d-80e5-4dc5-966e-4c895db79a2a",
+    "question_text": "Which utility is used to resize an ext2, ext3, or ext4 filesystem?",
+    "option_a": "fdisk",
+    "option_b": "resize2fs",
+    "option_c": "resizeext",
+    "option_d": "fs-expand",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 45,
+    "explanation": "resize2fs can enlarge or shrink a filesystem, usually done after expanding a partition/volume.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:58.834354"
+  },
+  {
+    "subject_name": "Linux",
+    "order_index": 16,
+    "level_number": 4,
+    "id": "fa10b7ca-690b-46f2-befa-d02eab09dd22",
+    "level_id": "0938736d-80e5-4dc5-966e-4c895db79a2a",
+    "question_text": "Which command is used to read or set the hardware clock (RTC)?",
+    "option_a": "date",
+    "option_b": "hwclock",
+    "option_c": "rtc",
+    "option_d": "time",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 30,
+    "explanation": "hwclock interacts directly with the CMOS/BIOS clock on the motherboard.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:58.87627"
+  },
+  {
+    "subject_name": "Linux",
+    "order_index": 16,
+    "level_number": 4,
+    "id": "ff2c93a2-b856-4cd8-88b6-84abf7d3e238",
+    "level_id": "0938736d-80e5-4dc5-966e-4c895db79a2a",
+    "question_text": "Which command is used to translate or delete characters from stdin?",
+    "option_a": "sed",
+    "option_b": "tr",
+    "option_c": "cut",
+    "option_d": "awk",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 35,
+    "explanation": "tr 'a-z' 'A-Z' converts all lowercase text to uppercase.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:59.006146"
+  }
+]

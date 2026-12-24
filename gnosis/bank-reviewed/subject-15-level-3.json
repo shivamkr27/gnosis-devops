@@ -1,0 +1,1002 @@
+[
+  {
+    "subject_name": "Kubernetes (K8s)",
+    "order_index": 15,
+    "level_number": 3,
+    "id": "0f78f0b4-7ac6-4c13-8321-9e40cd7df90b",
+    "level_id": "c6565b6b-e6a1-42b4-9cd3-5157a35acd06",
+    "question_text": "What does the taint effect 'NoExecute' do?",
+    "option_a": "Prevents new pods from being scheduled",
+    "option_b": "Evicts existing pods from the node if they do not have a matching toleration",
+    "option_c": "Stops the node",
+    "option_d": "none of the above",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 40,
+    "explanation": "Unlike 'NoSchedule', 'NoExecute' also affects pods that are already running on the node.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:57.758307"
+  },
+  {
+    "subject_name": "Kubernetes (K8s)",
+    "order_index": 15,
+    "level_number": 3,
+    "id": "127f6885-3e84-4602-924e-497d436d9400",
+    "level_id": "c6565b6b-e6a1-42b4-9cd3-5157a35acd06",
+    "question_text": "What is a 'CRD' in Kubernetes?",
+    "option_a": "Cluster Resource Detail",
+    "option_b": "Custom Resource Definition: An API resource that allows you to define your own custom objects and extend the Kubernetes API",
+    "option_c": "Container Runtime Debugger",
+    "option_d": "none of the above",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 60,
+    "explanation": "CRDs allow you to introduce new types of objects into the cluster that behave like native Kubernetes objects.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:57.726375"
+  },
+  {
+    "subject_name": "Kubernetes (K8s)",
+    "order_index": 15,
+    "level_number": 3,
+    "id": "135ace93-a24a-4a86-a481-d31669dd02b2",
+    "level_id": "c6565b6b-e6a1-42b4-9cd3-5157a35acd06",
+    "question_text": "What is 'VolumeClaimTemplate' in a StatefulSet definition?",
+    "option_a": "A ways to delete volumes",
+    "option_b": "A template that instructs Kubernetes to create a unique PVC for each replica in the StatefulSet",
+    "option_c": "A ways to name volumes",
+    "option_d": "none of the above",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 45,
+    "explanation": "This ensures that each DB pod (mysql-0, mysql-1) gets its own dedicated persistent storage.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:57.829695"
+  },
+  {
+    "subject_name": "Kubernetes (K8s)",
+    "order_index": 15,
+    "level_number": 3,
+    "id": "17a26c43-69ec-4663-84be-67cda5b922ba",
+    "level_id": "c6565b6b-e6a1-42b4-9cd3-5157a35acd06",
+    "question_text": "What is the 'Aggregated API Server' used for?",
+    "option_a": "To speed up the API",
+    "option_b": "To extend the Kubernetes API with your own custom API servers that provide their own logic (e.g. Metrics Server)",
+    "option_c": "To backup the API",
+    "option_d": "none of the above",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 60,
+    "explanation": "It allows you to add APIs that are not part of the core Kubernetes codebase.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:57.76145"
+  },
+  {
+    "subject_name": "Kubernetes (K8s)",
+    "order_index": 15,
+    "level_number": 3,
+    "id": "19a141ae-91b4-46e1-a9f2-a6620f92354e",
+    "level_id": "c6565b6b-e6a1-42b4-9cd3-5157a35acd06",
+    "question_text": "What is an 'ExternalName' Service?",
+    "option_a": "A ways to name the cluster",
+    "option_b": "A service that maps a Kubernetes service name to a DNS name (e.g. my-db.example.com) rather than to pods",
+    "option_c": "A ways to delete services",
+    "option_d": "none of the above",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 45,
+    "explanation": "Useful for accessing external resources (like a cloud DB) natively via the cluster's DNS.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:57.814758"
+  },
+  {
+    "subject_name": "Kubernetes (K8s)",
+    "order_index": 15,
+    "level_number": 3,
+    "id": "1b868f90-487e-4904-9d27-6a16a943fede",
+    "level_id": "c6565b6b-e6a1-42b4-9cd3-5157a35acd06",
+    "question_text": "What is 'Pod Topology Spread Constraints' used for?",
+    "option_a": "To spread pods across different nodes, zones, or regions to ensure high availability and resource balance",
+    "option_b": "To limit the number of pods in a namespace",
+    "option_c": "To name pods according to their location",
+    "option_d": "none of the above",
+    "correct_options": [
+      "A"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 45,
+    "explanation": "It allows you to control how Pods are spread across your cluster among failure-domains such as regions, zones, nodes, and other user-defined topology domains.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:57.719217"
+  },
+  {
+    "subject_name": "Kubernetes (K8s)",
+    "order_index": 15,
+    "level_number": 3,
+    "id": "2ef0c8d9-a812-4c28-9185-794132764ecf",
+    "level_id": "c6565b6b-e6a1-42b4-9cd3-5157a35acd06",
+    "question_text": "What is 'Pod Security Admission' (PSA)?",
+    "option_a": "Tickets for pods",
+    "option_b": "The modern replacement for Pod Security Policies (PSP) that provides three predefined isolation levels (Privileged, Baseline, Restricted) via namespace labels",
+    "option_c": "A ways to name pods",
+    "option_d": "none of the above",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 60,
+    "explanation": "PSA is built into the API server and is simpler to manage than its predecessor PSP.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:57.880371"
+  },
+  {
+    "subject_name": "Kubernetes (K8s)",
+    "order_index": 15,
+    "level_number": 3,
+    "id": "338b3b31-6c86-4c94-8063-81d06b928cd2",
+    "level_id": "c6565b6b-e6a1-42b4-9cd3-5157a35acd06",
+    "question_text": "What is 'VPA' (Vertical Pod Autoscaler)?",
+    "option_a": "A tool to scale the number of nodes",
+    "option_b": "A service that automatically adjusts the CPU and memory reservations (Requests) for your pods based on their actual usage over time",
+    "option_c": "A ways to delete small pods",
+    "option_d": "none of the above",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 45,
+    "explanation": "VPA frees you from having to guess the right CPU and memory requests for your containers.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:57.72945"
+  },
+  {
+    "subject_name": "Kubernetes (K8s)",
+    "order_index": 15,
+    "level_number": 3,
+    "id": "3d2617ef-c78e-4b6f-ac7a-2350300b78ce",
+    "level_id": "c6565b6b-e6a1-42b4-9cd3-5157a35acd06",
+    "question_text": "What is a 'LoadBalancer' service 'externalTrafficPolicy: Local'?",
+    "option_a": "A ways to use local internet",
+    "option_b": "A setting that forces the cloud Load Balancer to only send traffic to nodes that are actually running the Pod, preserving the client IP address",
+    "option_c": "A ways to delete services",
+    "option_d": "none of the above",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 60,
+    "explanation": "It avoids an extra network hop (SNAT) but can lead to uneven traffic distribution if pods aren't on every node.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:57.914589"
+  },
+  {
+    "subject_name": "Kubernetes (K8s)",
+    "order_index": 15,
+    "level_number": 3,
+    "id": "3e18c408-bbbd-447e-b849-cf6d35f6be8e",
+    "level_id": "c6565b6b-e6a1-42b4-9cd3-5157a35acd06",
+    "question_text": "What is 'Kube-bench'?",
+    "option_a": "A place to sit",
+    "option_b": "A Go tool developed by Aqua Security that checks if Kubernetes is deployed securely as per the CIS Kubernetes Benchmark",
+    "option_c": "A ways to speed up the cluster",
+    "option_d": "none of the above",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 60,
+    "explanation": "It's an industry-standard security auditing tool for K8s clusters.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:57.838026"
+  },
+  {
+    "subject_name": "Kubernetes (K8s)",
+    "order_index": 15,
+    "level_number": 3,
+    "id": "45ecd7b0-0da1-4d5a-8ab9-74673a8077e9",
+    "level_id": "c6565b6b-e6a1-42b4-9cd3-5157a35acd06",
+    "question_text": "What is 'Kustomize'?",
+    "option_a": "A tool for kids",
+    "option_b": "A configuration management tool (built into kubectl) that allows you to customize YAML manifests through overlays without changing the original files",
+    "option_c": "A ways to delete config",
+    "option_d": "none of the above",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 45,
+    "explanation": "Kustomize is great for managing environment-specific variations (dev, staging, prod).",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:57.767676"
+  },
+  {
+    "subject_name": "Kubernetes (K8s)",
+    "order_index": 15,
+    "level_number": 3,
+    "id": "4a334c5f-2321-4bcd-99ad-92cd28a46062",
+    "level_id": "c6565b6b-e6a1-42b4-9cd3-5157a35acd06",
+    "question_text": "What is the 'Gateway API' (advanced Ingress replacement)?",
+    "option_a": "A ways to login to the cloud",
+    "option_b": "A modern, expressive, and extensible set of APIs (GatewayClass, Gateway, HTTPRoute) designed to evolve beyond Ingress",
+    "option_c": "A ways to delete the cluster",
+    "option_d": "none of the above",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 40,
+    "explanation": "Gateway API provides better support for multi-tenant and complex traffic routing use cases.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:57.922138"
+  },
+  {
+    "subject_name": "Kubernetes (K8s)",
+    "order_index": 15,
+    "level_number": 3,
+    "id": "4be8b79e-241a-440c-8db8-fb26bdfffc0d",
+    "level_id": "c6565b6b-e6a1-42b4-9cd3-5157a35acd06",
+    "question_text": "What is 'RBAC'?",
+    "option_a": "Remote Backup and Control",
+    "option_b": "Role-Based Access Control: The standard way of regulating access to the Kubernetes API based on the roles of individual users or service accounts",
+    "option_c": "Randomly Based Access Control",
+    "option_d": "none of the above",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 60,
+    "explanation": "RBAC uses Roles, ClusterRoles, RoleBindings, and ClusterRoleBindings to manage permissions.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:57.783841"
+  },
+  {
+    "subject_name": "Kubernetes (K8s)",
+    "order_index": 15,
+    "level_number": 3,
+    "id": "4c663929-ff49-4fa0-b7be-38889437e05b",
+    "level_id": "c6565b6b-e6a1-42b4-9cd3-5157a35acd06",
+    "question_text": "What is 'NetworkPolicy' used for?",
+    "option_a": "Naming the network",
+    "option_b": "A resource that controls the traffic flow between pods (L3/L4), acting as a firewall inside the cluster",
+    "option_c": "Speeding up the internet",
+    "option_d": "none of the above",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 60,
+    "explanation": "By default, Kubernetes allows all pods to talk to each other. NetworkPolicies are used to implement isolation and zero-trust security.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:57.740868"
+  },
+  {
+    "subject_name": "Kubernetes (K8s)",
+    "order_index": 15,
+    "level_number": 3,
+    "id": "4c68fa49-26f8-4bff-9e04-6e7e96cea020",
+    "level_id": "c6565b6b-e6a1-42b4-9cd3-5157a35acd06",
+    "question_text": "What is a 'Service Mesh' (e.g. Istio, Linkerd)?",
+    "option_a": "A group of services",
+    "option_b": "A dedicated infrastructure layer for facilitating service-to-service communication, providing security (mTLS), observability, and advanced traffic management",
+    "option_c": "A ways to name services",
+    "option_d": "none of the above",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 60,
+    "explanation": "Service meshes typically use sidecar proxies (like Envoy) to intercept and manage all network traffic between services.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:57.733297"
+  },
+  {
+    "subject_name": "Kubernetes (K8s)",
+    "order_index": 15,
+    "level_number": 3,
+    "id": "58ba21c9-39d7-49ec-bcaf-7046fd7d7af4",
+    "level_id": "c6565b6b-e6a1-42b4-9cd3-5157a35acd06",
+    "question_text": "What is a 'Mutating Admission Webhook'?",
+    "option_a": "A ways to delete pods",
+    "option_b": "An HTTP callback that can modify (mutate) the content of a Kubernetes object request before it is saved to etcd",
+    "option_c": "A ways to name the cluster",
+    "option_d": "none of the above",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 60,
+    "explanation": "Commonly used to inject sidecar containers (like Istio's envoy) automatically into newly created pods.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:57.755098"
+  },
+  {
+    "subject_name": "Kubernetes (K8s)",
+    "order_index": 15,
+    "level_number": 3,
+    "id": "5ae68b0c-7919-4b23-8f31-8b2b0f724e42",
+    "level_id": "c6565b6b-e6a1-42b4-9cd3-5157a35acd06",
+    "question_text": "What is 'OPA' (Open Policy Agent) Gatekeeper in Kubernetes?",
+    "option_a": "A person who opens the gate",
+    "option_b": "An admission controller that enforces custom policies (written in Rego) on Kubernetes objects before they are created",
+    "option_c": "A ways to speed up the API",
+    "option_d": "none of the above",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 60,
+    "explanation": "Gatekeeper helps you enforce complex organization-wide rules (e.g. 'all pods must have an owner tag').",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:57.866238"
+  },
+  {
+    "subject_name": "Kubernetes (K8s)",
+    "order_index": 15,
+    "level_number": 3,
+    "id": "61379765-d77e-4ce5-8f47-eaf301a3e317",
+    "level_id": "c6565b6b-e6a1-42b4-9cd3-5157a35acd06",
+    "question_text": "How do you delete a StatefulSet but keep its pods running?",
+    "option_a": "kubectl delete statefulset [name] --save-pods",
+    "option_b": "kubectl delete statefulset [name] --cascade=orphan",
+    "option_c": "You cannot do it",
+    "option_d": "none of the above",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 45,
+    "explanation": "Orphaning allows you to perform maintenance on the controller without affecting active workloads.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:57.918231"
+  },
+  {
+    "subject_name": "Kubernetes (K8s)",
+    "order_index": 15,
+    "level_number": 3,
+    "id": "6afcb606-3687-4ade-8810-a276151f5698",
+    "level_id": "c6565b6b-e6a1-42b4-9cd3-5157a35acd06",
+    "question_text": "What is 'Immutable ConfigMap'?",
+    "option_a": "A config map that cannot be read",
+    "option_b": "A setting that prevents a ConfigMap or Secret from being modified after creation for safety and improved cluster performance (kubelet doesn't need to watch it)",
+    "option_c": "A ways to delete config",
+    "option_d": "none of the above",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 45,
+    "explanation": "Immutable objects are great for production where you want to ensure the configuration doesn't drift without a redeployment.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:57.896145"
+  },
+  {
+    "subject_name": "Kubernetes (K8s)",
+    "order_index": 15,
+    "level_number": 3,
+    "id": "6c1096b1-98cc-43d7-9565-0c8a8008860f",
+    "level_id": "c6565b6b-e6a1-42b4-9cd3-5157a35acd06",
+    "question_text": "What is 'CSI' (Container Storage Interface)?",
+    "option_a": "A crime scene tool",
+    "option_b": "A standard for exposing arbitrary block and file storage systems to containerized workloads",
+    "option_c": "A ways to speed up the disk",
+    "option_d": "none of the above",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 40,
+    "explanation": "CSI allows storage vendors to write plugins for Kubernetes without modifying the core K8s code.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:57.845756"
+  },
+  {
+    "subject_name": "Kubernetes (K8s)",
+    "order_index": 15,
+    "level_number": 3,
+    "id": "6c6bdff6-62eb-43c0-83f8-be94f82b7381",
+    "level_id": "c6565b6b-e6a1-42b4-9cd3-5157a35acd06",
+    "question_text": "A canary receives 5 percent of 20000 evenly routed requests. How many reach it?",
+    "option_a": "100",
+    "option_b": "5000",
+    "option_c": "19000",
+    "option_d": "1000",
+    "correct_options": [
+      "D"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 45,
+    "explanation": "Multiply the total by 0.05.",
+    "source": "original",
+    "created_at": "2026-05-27T10:21:57.751572"
+  },
+  {
+    "subject_name": "Kubernetes (K8s)",
+    "order_index": 15,
+    "level_number": 3,
+    "id": "7d309d6d-24f8-4ee9-bbe8-573ad604dfd7",
+    "level_id": "c6565b6b-e6a1-42b4-9cd3-5157a35acd06",
+    "question_text": "What is the 'Cloud Provider Interface' (CPI) or Cloud-Controller-Manager?",
+    "option_a": "A ways to pay the cloud bill",
+    "option_b": "The component that decouples Kubernetes from specific cloud provider logic, allowing users to run K8s on any cloud",
+    "option_c": "A tool to delete nodes in the cloud",
+    "option_d": "none of the above",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 60,
+    "explanation": "CPI handles things like node instance life-cycle, routing, and cloud-provider-based load balancing.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:57.86221"
+  },
+  {
+    "subject_name": "Kubernetes (K8s)",
+    "order_index": 15,
+    "level_number": 3,
+    "id": "8238f155-3276-4fe0-bbdc-750c164d4064",
+    "level_id": "c6565b6b-e6a1-42b4-9cd3-5157a35acd06",
+    "question_text": "What is 'Dynamic Voluming Provisioning'?",
+    "option_a": "Users creating volumes manually",
+    "option_b": "The ability of the cluster to automatically create storage volumes (PVs) when a user requests it via a PVC, using a 'StorageClass'",
+    "option_c": "A ways to delete volumes",
+    "option_d": "none of the above",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 45,
+    "explanation": "Without dynamic provisioning, cluster admins have to manually make calls to their cloud or storage provider to create new storage volumes.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:57.736974"
+  },
+  {
+    "subject_name": "Kubernetes (K8s)",
+    "order_index": 15,
+    "level_number": 3,
+    "id": "83f93a70-0d17-480f-a9bc-b767bc95e13e",
+    "level_id": "c6565b6b-e6a1-42b4-9cd3-5157a35acd06",
+    "question_text": "In a 'rolling update', what does 'maxUnavailable' control?",
+    "option_a": "The maximum number of users",
+    "option_b": "The maximum number of Pods that can be unavailable during the update process",
+    "option_c": "The time to wait for a pod",
+    "option_d": "none of the above",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 30,
+    "explanation": "Setting this to 0 ensures your application capacity never drops below the desired replica count during update.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:57.873383"
+  },
+  {
+    "subject_name": "Kubernetes (K8s)",
+    "order_index": 15,
+    "level_number": 3,
+    "id": "8918a0b9-578e-466b-b699-cba195159906",
+    "level_id": "c6565b6b-e6a1-42b4-9cd3-5157a35acd06",
+    "question_text": "What is 'Descheduler'?",
+    "option_a": "A ways to delete pods",
+    "option_b": "An optional component that evicts pods that no longer satisfy the scheduling constraints after they have been running (e.g. due to node changes)",
+    "option_c": "A ways to stop the scheduler",
+    "option_d": "none of the above",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 60,
+    "explanation": "It helps re-balance the cluster if it becomes skewed over time.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:57.842018"
+  },
+  {
+    "subject_name": "Kubernetes (K8s)",
+    "order_index": 15,
+    "level_number": 3,
+    "id": "8c899b17-fa55-4aeb-9267-10084b064360",
+    "level_id": "c6565b6b-e6a1-42b4-9cd3-5157a35acd06",
+    "question_text": "What is 'Dry-run' flag in kubectl?",
+    "option_a": "Running the cluster without electricity",
+    "option_b": "A flag (--dry-run=client/server) that allows you to see how K8s WOULD create an object without actually committing it to the cluster",
+    "option_c": "A ways to delete pods",
+    "option_d": "none of the above",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 45,
+    "explanation": "Dry-run is invaluable for testing YAML syntax and validation rules before applying.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:57.90363"
+  },
+  {
+    "subject_name": "Kubernetes (K8s)",
+    "order_index": 15,
+    "level_number": 3,
+    "id": "8f77bb70-9afc-44a6-bafc-82c8006cb9d5",
+    "level_id": "c6565b6b-e6a1-42b4-9cd3-5157a35acd06",
+    "question_text": "What does a Pod status of 'Terminating' for a long time often indicate?",
+    "option_a": "The pod is happy",
+    "option_b": "The pod is waiting for a 'finalizer' to complete or is stuck due to a volume not unmounting properly",
+    "option_c": "The node is deleted",
+    "option_d": "none of the above",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 40,
+    "explanation": "Check if there's an issue with the underlying storage or a custom controller.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:57.870177"
+  },
+  {
+    "subject_name": "Kubernetes (K8s)",
+    "order_index": 15,
+    "level_number": 3,
+    "id": "9b9e4c22-5e39-4dc3-bcbd-c212158ed582",
+    "level_id": "c6565b6b-e6a1-42b4-9cd3-5157a35acd06",
+    "question_text": "Can a Label Value contain spaces?",
+    "option_a": "Yes",
+    "option_b": "No, it must be alphanumeric with dashes, dots, or underscores",
+    "option_c": "Only if quoted",
+    "option_d": "none of the above",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 25,
+    "explanation": "Label values have strict character requirements to ensure compatibility with all K8s components.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:57.944223"
+  },
+  {
+    "subject_name": "Kubernetes (K8s)",
+    "order_index": 15,
+    "level_number": 3,
+    "id": "9fd7fa82-5c86-472d-b543-fffdfbf73670",
+    "level_id": "c6565b6b-e6a1-42b4-9cd3-5157a35acd06",
+    "question_text": "What is 'CRI'?",
+    "option_a": "Cloud Resource Interface",
+    "option_b": "Container Runtime Interface: A plugin interface which enables kubelet to use a wide variety of container runtimes",
+    "option_c": "Cluster Runtime Info",
+    "option_d": "none of the above",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 60,
+    "explanation": "CRI standardized how K8s talks to runtimes like containerd and CRI-O.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:57.800792"
+  },
+  {
+    "subject_name": "Kubernetes (K8s)",
+    "order_index": 15,
+    "level_number": 3,
+    "id": "a170360d-fd55-4435-b6a9-208d1bcc0852",
+    "level_id": "c6565b6b-e6a1-42b4-9cd3-5157a35acd06",
+    "question_text": "In a highly available cluster, how many manager nodes are typically required to handle the failure of one manager?",
+    "option_a": "2",
+    "option_b": "3",
+    "option_c": "5",
+    "option_d": "none of the above",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 60,
+    "explanation": "A quorum of (N/2 + 1) is needed. With 3 managers, a quorum of 2 is still possible if 1 fails.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:57.764493"
+  },
+  {
+    "subject_name": "Kubernetes (K8s)",
+    "order_index": 15,
+    "level_number": 3,
+    "id": "a22c4e95-af64-4449-8f0b-719910694c6c",
+    "level_id": "c6565b6b-e6a1-42b4-9cd3-5157a35acd06",
+    "question_text": "What is a 'Blue-Green Deployment'?",
+    "option_a": "Color coding the pods",
+    "option_b": "Running two identical production environments (Blue and Green) and switching all traffic from the old one to the new one at once",
+    "option_c": "Deploying only on Tuesdays",
+    "option_d": "none of the above",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 45,
+    "explanation": "Blue-Green allows for near-zero downtime and easy rollback by switching the router/load-balancer target.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:57.748119"
+  },
+  {
+    "subject_name": "Kubernetes (K8s)",
+    "order_index": 15,
+    "level_number": 3,
+    "id": "ba35f417-05c6-42ff-a646-5de1dbc63711",
+    "level_id": "c6565b6b-e6a1-42b4-9cd3-5157a35acd06",
+    "question_text": "What is 'Cluster Autoscaler'?",
+    "option_a": "A ways to scale the number of pods",
+    "option_b": "A component that automatically increases or decreases the number of nodes in your cluster based on whether Pods are failing to schedule due to resource exhaustion",
+    "option_c": "A ways to delete the cluster",
+    "option_d": "none of the above",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 60,
+    "explanation": "Cluster Autoscaler works with cloud providers (AWS, GCP) to resize the actual hardware fleet.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:57.936779"
+  },
+  {
+    "subject_name": "Kubernetes (K8s)",
+    "order_index": 15,
+    "level_number": 3,
+    "id": "ba3acd95-c533-48bf-83dd-d9dff6fc1198",
+    "level_id": "c6565b6b-e6a1-42b4-9cd3-5157a35acd06",
+    "question_text": "What is 'OrderedReady' pod management policy in a StatefulSet?",
+    "option_a": "Creating pods randomly",
+    "option_b": "The policy (default) of creating/updating pods one-by-one in order, waiting for 'Ready' before starting the next one",
+    "option_c": "A ways to delete pods",
+    "option_d": "none of the above",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 45,
+    "explanation": "This policy ensures that master nodes start before worker nodes in a stateful cluster.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:57.885029"
+  },
+  {
+    "subject_name": "Kubernetes (K8s)",
+    "order_index": 15,
+    "level_number": 3,
+    "id": "cc96d1e9-e93e-421f-9120-ad0f7c4dc0bf",
+    "level_id": "c6565b6b-e6a1-42b4-9cd3-5157a35acd06",
+    "question_text": "What is 'Overcommitting' in Kubernetes?",
+    "option_a": "Working too much",
+    "option_b": "The state where the total sum of pod Limits on a node exceeds the physical resources of that node",
+    "option_c": "Deploying too many pods",
+    "option_d": "none of the above",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 45,
+    "explanation": "Overcommitting is common for CPU to increase density, but dangerous for memory if it triggers OOM kills.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:57.776547"
+  },
+  {
+    "subject_name": "Kubernetes (K8s)",
+    "order_index": 15,
+    "level_number": 3,
+    "id": "ce9c37f0-5760-4401-9be4-88d195247188",
+    "level_id": "c6565b6b-e6a1-42b4-9cd3-5157a35acd06",
+    "question_text": "What is 'Helm' in the Kubernetes ecosystem?",
+    "option_a": "The driver of the cluster",
+    "option_b": "A package manager for Kubernetes that uses 'Charts' to define, install, and upgrade even the most complex applications",
+    "option_c": "A security tool",
+    "option_d": "none of the above",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 40,
+    "explanation": "Helm simplifies the deployment of common applications like databases, ingress controllers, etc.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:57.772013"
+  },
+  {
+    "subject_name": "Kubernetes (K8s)",
+    "order_index": 15,
+    "level_number": 3,
+    "id": "ced46a33-5290-4a3a-bb47-e3dec40d4f26",
+    "level_id": "c6565b6b-e6a1-42b4-9cd3-5157a35acd06",
+    "question_text": "What is 'TerminationGracePeriodSeconds' used for?",
+    "option_a": "To speed up the shutdown",
+    "option_b": "The amount of time Kubernetes waits for a container to exit gracefully (SIGTERM) after being notified to stop, before forcibly killing it (SIGKILL)",
+    "option_c": "A ways to name the end",
+    "option_d": "none of the above",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 45,
+    "explanation": "Default is 30s. If your app shuts down slowly (e.g. flushing buffers), you should increase this value.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:57.888643"
+  },
+  {
+    "subject_name": "Kubernetes (K8s)",
+    "order_index": 15,
+    "level_number": 3,
+    "id": "d55aa592-fd1b-4097-afd2-5837e44c95e8",
+    "level_id": "c6565b6b-e6a1-42b4-9cd3-5157a35acd06",
+    "question_text": "What is 'PriorityClass' in Kubernetes?",
+    "option_a": "A ways to name the best pods",
+    "option_b": "A ways to define weights (Priority) for pods so that more important pods can preempt (evict) less important pods if the cluster is full",
+    "option_c": "A ways to delete pods",
+    "option_d": "none of the above",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 60,
+    "explanation": "Pod priority ensures that mission-critical services (like the API server or DNS) always get resources.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:57.925457"
+  },
+  {
+    "subject_name": "Kubernetes (K8s)",
+    "order_index": 15,
+    "level_number": 3,
+    "id": "d84b2355-cfaf-4094-b294-505aea1155a3",
+    "level_id": "c6565b6b-e6a1-42b4-9cd3-5157a35acd06",
+    "question_text": "What characterizes 'Rolling Update' maxSurge setting?",
+    "option_a": "The maximum number of users",
+    "option_b": "The maximum number of Pods that can be created above the desired number of Pods during the update process",
+    "option_c": "A ways to delete pods",
+    "option_d": "none of the above",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 45,
+    "explanation": "If desired replicas is 4 and maxSurge is 1, Deployment can briefly run 5 pods during deployment.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:57.907296"
+  },
+  {
+    "subject_name": "Kubernetes (K8s)",
+    "order_index": 15,
+    "level_number": 3,
+    "id": "ddcdc811-bf86-4659-bd5e-2639fe5434c9",
+    "level_id": "c6565b6b-e6a1-42b4-9cd3-5157a35acd06",
+    "question_text": "What is 'Anti-affinity' used for?",
+    "option_a": "To make pods friends",
+    "option_b": "To ensure that pods are NOT scheduled on the same node (or zone) as other specific pods (e.g. don't run 2 database replicas on 1 node)",
+    "option_c": "To delete pods",
+    "option_d": "none of the above",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 45,
+    "explanation": "Anti-affinity is crucial for ensuring hardware-level high availability.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:57.821497"
+  },
+  {
+    "subject_name": "Kubernetes (K8s)",
+    "order_index": 15,
+    "level_number": 3,
+    "id": "e0173f5e-1024-4010-81be-a6f302701018",
+    "level_id": "c6565b6b-e6a1-42b4-9cd3-5157a35acd06",
+    "question_text": "What is the purpose of the 'Kube-apiserver' proxying capability?",
+    "option_a": "To hide the cluster",
+    "option_b": "To allow external users to talk to internal services (like the dashboard) without exposing them directly via a LoadBalancer",
+    "option_c": "To backup the internet",
+    "option_d": "none of the above",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 60,
+    "explanation": "You can use 'kubectl proxy' to securely access the K8s API and internal services.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:57.876713"
+  },
+  {
+    "subject_name": "Kubernetes (K8s)",
+    "order_index": 15,
+    "level_number": 3,
+    "id": "e1ba51bf-a726-46ed-a7ed-84eec17bc67c",
+    "level_id": "c6565b6b-e6a1-42b4-9cd3-5157a35acd06",
+    "question_text": "What is the role of 'Kube-aggregator'?",
+    "option_a": "To collect the logs",
+    "option_b": "To route API requests between the core API server and registered aggregated API servers",
+    "option_c": "To backup the cluster",
+    "option_d": "none of the above",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 60,
+    "explanation": "It provides a unified API entry point for the user, regardless of how many API servers are running.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:57.929155"
+  },
+  {
+    "subject_name": "Kubernetes (K8s)",
+    "order_index": 15,
+    "level_number": 3,
+    "id": "e2de2b2d-32b1-425b-b5ba-51c11f5fe772",
+    "level_id": "c6565b6b-e6a1-42b4-9cd3-5157a35acd06",
+    "question_text": "What is a 'VPC-CNI' (e.g. in AWS)?",
+    "option_a": "A ways to connect to the cloud",
+    "option_b": "A CNI plugin that gives each Pod an IP address directly from the cloud provider's Virtual Private Cloud (VPC) network range",
+    "option_c": "A tool to delete IPs",
+    "option_d": "none of the above",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 60,
+    "explanation": "VPC-CNIs provide high performance by avoiding extra layers of encapsulation (like VXLAN).",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:57.892418"
+  },
+  {
+    "subject_name": "Kubernetes (K8s)",
+    "order_index": 15,
+    "level_number": 3,
+    "id": "e45e4eea-7322-4a9a-aaa5-7e94ac1a0d0a",
+    "level_id": "c6565b6b-e6a1-42b4-9cd3-5157a35acd06",
+    "question_text": "What is 'Discovery API' in Kubernetes?",
+    "option_a": "A ways to find pods",
+    "option_b": "The part of the API server that tells clients which resource types and versions are supported by the cluster",
+    "option_c": "A ways to find users",
+    "option_d": "none of the above",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 60,
+    "explanation": "Tools like kubectl use this to know what commands are valid for your specific cluster version.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:57.825647"
+  },
+  {
+    "subject_name": "Kubernetes (K8s)",
+    "order_index": 15,
+    "level_number": 3,
+    "id": "e660ee36-188e-4583-81fd-3c95501e454b",
+    "level_id": "c6565b6b-e6a1-42b4-9cd3-5157a35acd06",
+    "question_text": "Which component is responsible for implementing the cluster IP address for a service?",
+    "option_a": "Kubelet",
+    "option_b": "Kube-proxy",
+    "option_c": "CoreDNS",
+    "option_d": "none of the above",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 45,
+    "explanation": "Kube-proxy programs the iptables or IPVS rules on every node to handle service routing.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:57.858592"
+  },
+  {
+    "subject_name": "Kubernetes (K8s)",
+    "order_index": 15,
+    "level_number": 3,
+    "id": "ecd1685e-e87b-4b46-b03f-2e7bd7598b8f",
+    "level_id": "c6565b6b-e6a1-42b4-9cd3-5157a35acd06",
+    "question_text": "What does a 'WaitForFirstConsumer' volumeBindingMode do?",
+    "option_a": "It makes the volume wait for a user",
+    "option_b": "It delays the volume allocation until a Pod using the volume is scheduled, allowing the cloud to pick a disk in the same zone as the Pod",
+    "option_c": "A ways to delete the disk",
+    "option_d": "none of the above",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 45,
+    "explanation": "This is critical for multi-zone clusters where storage exists in specific zones.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:57.932566"
+  },
+  {
+    "subject_name": "Kubernetes (K8s)",
+    "order_index": 15,
+    "level_number": 3,
+    "id": "f5d3a4d2-2526-4ac3-80e0-796f5bf6749c",
+    "level_id": "c6565b6b-e6a1-42b4-9cd3-5157a35acd06",
+    "question_text": "How do you view the 'previous' logs of a container that just crashed?",
+    "option_a": "kubectl logs [pod] --old",
+    "option_b": "kubectl logs [pod] --previous",
+    "option_c": "kubectl logs [pod] -p",
+    "option_d": "Both B and C",
+    "correct_options": [
+      "D"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 45,
+    "explanation": "This is the primary way to see why a container crashed before it was restarted.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:57.788234"
+  },
+  {
+    "subject_name": "Kubernetes (K8s)",
+    "order_index": 15,
+    "level_number": 3,
+    "id": "f5f4abb3-5a71-49f1-99bc-e6cb4cd1c85a",
+    "level_id": "c6565b6b-e6a1-42b4-9cd3-5157a35acd06",
+    "question_text": "What is a Kubernetes 'Operator'?",
+    "option_a": "A person who manages the cluster",
+    "option_b": "A method of packaging, deploying, and managing a Kubernetes application using custom resources and controllers to automate complex operational tasks",
+    "option_c": "A tool to install Kubernetes",
+    "option_d": "none of the above",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 60,
+    "explanation": "Operators follow the control loop pattern to manage the lifecycle of stateful applications like databases or message queues.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:57.722689"
+  },
+  {
+    "subject_name": "Kubernetes (K8s)",
+    "order_index": 15,
+    "level_number": 3,
+    "id": "fc20cc19-9769-47dd-997d-1c6695a88674",
+    "level_id": "c6565b6b-e6a1-42b4-9cd3-5157a35acd06",
+    "question_text": "In a highly available 'etcd' cluster, what is a 'Learner' member?",
+    "option_a": "A student in the cluster",
+    "option_b": "A non-voting member used during cluster expansion to prevent instability while the new node catches up on the log",
+    "option_c": "Aways to delete manager",
+    "option_d": "none of the above",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 60,
+    "explanation": "Learners help maintain quorum stability during heavy cluster scaling operations.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:57.899966"
+  },
+  {
+    "subject_name": "Kubernetes (K8s)",
+    "order_index": 15,
+    "level_number": 3,
+    "id": "fd4481eb-6a67-4093-b140-5022f02764e6",
+    "level_id": "c6565b6b-e6a1-42b4-9cd3-5157a35acd06",
+    "question_text": "How does 'etcd' maintain consistency across its nodes?",
+    "option_a": "Gossip protocol",
+    "option_b": "Raft consensus algorithm",
+    "option_c": "Paxos algorithm",
+    "option_d": "none of the above",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 60,
+    "explanation": "Raft ensures that all etcd members agree on every change to the cluster state.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:57.744461"
+  },
+  {
+    "subject_name": "Kubernetes (K8s)",
+    "order_index": 15,
+    "level_number": 3,
+    "id": "ffb172f4-0912-486e-b103-fe4ec2f1f04a",
+    "level_id": "c6565b6b-e6a1-42b4-9cd3-5157a35acd06",
+    "question_text": "What is 'External Secrets Operator'?",
+    "option_a": "A ways to delete secrets",
+    "option_b": "A Kubernetes operator that synchronizes secrets from external providers (like AWS Secrets Manager, HashiCorp Vault) into Kubernetes Secret objects",
+    "option_c": "A ways to name secrets",
+    "option_d": "none of the above",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 60,
+    "explanation": "It helps manage secrets at scale without including them in your Git repository.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:57.91072"
+  }
+]

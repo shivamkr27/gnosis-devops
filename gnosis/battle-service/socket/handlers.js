@@ -1,513 +1,194 @@
-const axios = require('axios');
-const { generateRoomCode, updateRoomPlayers, notifyWaitingForOpponent, sendNextQuestion, endQuiz, clearRoomTimer } = require('../helpers/room');
-
-module.exports = (io, redisClient) => {
-  io.on('connection', (socket) => {
-    console.log(`[Socket] New connection: ${socket.id}`);
-    
-    // user:identify: userId is authoritative from JWT (set in io.use middleware).
-    // We only use the event to trigger the Redis registration, ignoring client userId.
-    socket.on('user:identify', async () => {
-      const { userId, username } = socket; // from verified JWT
-      console.log(`[Socket] User identify: ${username} (${userId})`);
-      await redisClient.set('gnosis:socket:' + userId, socket.id, { EX: 3600 });
-      await redisClient.set('gnosis:online:' + userId, '1', { EX: 30 });
+const axios=require('axios');
+const crypto=require('node:crypto');
+const {persistMatch,key,serial,load,save,create}=require('../helpers/room');
+const {uuid,validChoices}=require('../../common/atomic');
+const pool=require('../db');
+const player=(userId,username,socketId='')=>({userId,username,socketId,score:0,answers:[],index:0,deadline:0});
+const roster=r=>r.players.map(({userId,username,score})=>({userId,username,score,isHost:userId===r.host_id}));
+const codeOK=c=>typeof c==='string'&&/^[0-9A-F]{6}$/.test(c);
+const text=(x,n)=>typeof x==='string'&&x.trim().length>0&&x.length<=n;
+const safeError=()=>console.error('Battle operation failed; no uncommitted results published');
+module.exports=(io,redis)=>{
+ const getSocket=id=>redis.get('gnosis:socket:'+id);
+ const later=(code,ms,fn)=>setTimeout(()=>serial(code,async()=>{
+   const room=await load(redis,code);if(room)await fn(room);
+ }).catch(safeError),ms);
+ async function settle(r){
+   if(r.status!=='settling')return;
+   try{
+     const result=await persistMatch(r);
+     r.status='complete';await save(redis,r);
+     io.to(r.code).emit('quiz:results',{top3:result.players.slice(0,3),winnerId:result.winnerId,isDraw:result.isDraw});
+     io.to(r.host_socket).emit('quiz:full_scoreboard',{allPlayers:result.players});
+   }catch{
+     safeError();
+     later(r.code,2500,settle);
+   }
+ }
+ function deliver(r,p){
+   const q=r.questions[p.index];if(!q)return;
+   const {correct_options,explanation,...question}=q;
+   const ms=Math.max(0,p.deadline-Date.now());
+   io.to(p.socketId).emit('quiz:question',{question,qIndex:p.index+1,total:r.questions.length,
+        timerSeconds:Math.ceil(ms/1000),sentAt:Date.now()});
+   later(r.code,ms+550,async fresh=>{
+     const fp=fresh.players.find(x=>x.userId===p.userId);
+     if(fresh.status==='active'&&fp&&fresh.questions[fp.index]?.id===q.id&&Date.now()>=fp.deadline)
+        await grade(fresh,fp,[]);
+   });
+ }
+ async function grade(r,p,choices){
+   const q=r.questions[p.index];
+   const selected=Date.now()>p.deadline+500?[]:[...choices].sort();
+   const correct=selected.length>0&&selected.join()===q.correct_options.slice().sort().join();
+   const xpEarned=correct?(q.question_type==='multi_correct'?15:10):0;
+   const result={questionId:q.id,correct,xpEarned,correctOptions:q.correct_options,explanation:q.explanation||''};
+   const {correct_options,...prompt}=q;
+   p.answers.push({...prompt,...result,selectedOptions:selected});
+   p.score+=xpEarned;p.index++;
+   const next=r.questions[p.index];
+   p.deadline=next?Date.now()+1500+next.timer_seconds*1000:0;
+   if(r.players.every(x=>x.index===r.questions.length))r.status='settling';
+   await save(redis,r);
+   io.to(p.socketId).emit('quiz:answer_result',result);
+   if(r.status==='settling')return settle(r);
+   if(next)later(r.code,1500,async current=>{
+     const currentPlayer=current.players.find(x=>x.userId===p.userId);
+     if(current.status==='active'&&currentPlayer&&current.questions[currentPlayer.index]?.id===next.id)deliver(current,currentPlayer);
+   });
+   else io.to(p.socketId).emit('quiz:opponent_finishing',{opponentName:'Other players',secondsRemaining:Math.max(...r.players.map(x=>r.questions.slice(x.index).reduce((n,item)=>n+item.timer_seconds,0)))});
+ }
+ async function begin(r){
+   if(r.status!=='waiting'||!r.players.length||r.players.some(p=>!p.socketId))return;
+   r.status='starting';await save(redis,r);
+   io.to(r.code).emit('quiz:starting',{totalQuestions:r.questions.length});
+   later(r.code,1000,activate);
+ }
+ async function activate(r){
+   if(r.status!=='starting')return;
+   r.status='active';
+   for(const p of r.players)p.deadline=Date.now()+r.questions[0].timer_seconds*1000;
+   await save(redis,r);r.players.forEach(p=>deliver(r,p));
+ }
+ // A surviving replica can resume starting, expired and unsettled rooms.
+ let scanning=false;
+ async function scan(){
+  if(scanning)return;
+  scanning=true;
+  try{
+   const {rows}=await pool.query("SELECT code FROM match_state WHERE body->>'status' IN ('starting','active','settling') AND updated_at<now()-interval '1 second'");
+   for(const {code} of rows)await serial(code,async()=>{
+     const r=await load(redis,code);
+     if(r.status==='settling')return settle(r);
+     if(r.status==='starting')return activate(r);
+     if(r.status==='active')for(const p of r.players)
+      if(p.deadline&&Date.now()>p.deadline+550)await grade(r,p,[]);
+   }).catch(safeError)
+  }finally{scanning=false}
+ }
+ setInterval(()=>scan().catch(safeError),1500);
+ io.on('connection',socket=>{
+   socket.emit('server:replica',require('os').hostname());
+   const id=socket.userId,username=socket.username;
+   const on=(event,fn)=>socket.on(event,input=>Promise.resolve().then(()=>fn(input||{})).catch(()=>{
+     safeError();socket.emit('quiz:error',{message:'Request failed. Please retry.'});
+   }));
+   const error=(message,event='room:error')=>socket.emit(event,{message});
+   function inRoom(event,fn){
+    on(event,input=>{
+     if(!codeOK(input.roomCode))return error('Invalid room');
+     return serial(input.roomCode,async()=>{
+       const r=await load(redis,input.roomCode);
+       if(!r)return error('Room not found');
+       return fn(r,input);
+     });
     });
-
-    socket.on('user:heartbeat', async () => {
-      const { userId } = socket; // from verified JWT
-      await redisClient.set('gnosis:online:' + userId, '1', { EX: 30 });
-      if (socket.id) {
-        await redisClient.set('gnosis:socket:' + userId, socket.id, { EX: 3600 });
-      }
-    });
-
-    socket.on('disconnect', async () => {
-      if (socket.userId) {
-        await redisClient.del('gnosis:socket:' + socket.userId);
-        await redisClient.del('gnosis:online:' + socket.userId);
-        
-        // If they were in a 1v1 room, terminate it
-        if (socket.roomCode) {
-          const roomData = await redisClient.hGetAll('gnosis:room:' + socket.roomCode);
-          if (roomData && roomData.type === '1v1' && roomData.status !== 'complete') {
-            io.to(socket.roomCode).emit('room:cancelled', { message: 'Opponent disconnected' });
-            await redisClient.del('gnosis:room:' + socket.roomCode);
-          }
-        }
-      }
-    });
-
-    socket.on('challenge:send', async ({ toUserId, toUsername, subjectId, levelId, subjectName, levelNumber }) => {
-      const targetSocketId = await redisClient.get('gnosis:socket:' + toUserId);
-      if (!targetSocketId) {
-        socket.emit('challenge:error', { message: 'User is offline' });
-        return;
-      }
-      
-      await redisClient.set(
-        'gnosis:challenge:' + toUserId,
-        JSON.stringify({
-          fromUserId: socket.userId,
-          fromUsername: socket.username,
-          subjectId, levelId, subjectName, levelNumber
-        }),
-        { EX: 60 }
-      );
-      await redisClient.set('gnosis:challenger:' + socket.userId, socket.username, { EX: 60 });
-
-      io.to(targetSocketId).emit('challenge:received', {
-        fromUserId: socket.userId,
-        fromUsername: socket.username,
-        subjectId, levelId, subjectName, levelNumber
-      });
-
-      // Also push to notification bell
-      io.to(targetSocketId).emit('notification:new', {
-        id: Date.now().toString(),
-        type: 'challenge',
-        message: `${socket.username} challenged you to a battle!`,
-        read: false,
-        source: 'local',
-        fromUserId: socket.userId
-      });
-
-      socket.emit('challenge:sent', { message: 'Challenge sent' });
-    });
-
-    socket.on('challenge:respond', async ({ accepted, fromUserId, subjectId, levelId, subjectName, levelNumber }) => {
-      const challengerSocketId = await redisClient.get('gnosis:socket:' + fromUserId);
-      
-      if (!accepted) {
-        if (challengerSocketId) {
-          io.to(challengerSocketId).emit('challenge:rejected', { by: socket.username });
-        }
-        return;
-      }
-
-      // ACCEPTED — create room
-      const roomCode = await generateRoomCode(redisClient);
-      
-      let questions = [];
-      try {
-        // FETCH 10 RANDOM QUESTIONS FROM INTERNAL POOL
-        const internalHeaders = {
-          'x-internal-service': 'battle-service',
-          'x-internal-service-secret': process.env.INTERNAL_SERVICE_SECRET
-        };
-        const res = await axios.get(`http://content-service:3002/content/levels/${levelId}/questions`, { headers: internalHeaders });
-        questions = res.data;
-
-        if (!questions || questions.length === 0) {
-           const subRes = await axios.get(`http://content-service:3002/content/subjects/${subjectId}`);
-           const firstLevelId = subRes.data.levels[0].id;
-           const fallbackRes = await axios.get(`http://content-service:3002/content/levels/${firstLevelId}/questions`, { headers: internalHeaders });
-           questions = fallbackRes.data;
-        }
-        // Take only 10
-        questions = questions.slice(0, 10);
-      } catch (err) {
-        console.error("Critical: Failed to fetch battle questions:", err.message);
-        socket.emit('challenge:error', { message: 'Failed to prepare questions. Try again.' });
-        return;
-      }
-
-      const challengerUsername = await redisClient.get('gnosis:challenger:' + fromUserId) || 'Challenger';
-
-      const players = [
-        { userId: fromUserId, username: challengerUsername, socketId: '', score: 0, answered: false },
-        { userId: socket.userId, username: socket.username, socketId: '', score: 0, answered: false }
-      ];
-
-      await redisClient.hSet('gnosis:room:' + roomCode, {
-        type: '1v1',
-        host_id: fromUserId,
-        host_socket: challengerSocketId || '',
-        subject_id: subjectId,
-        level_id: levelId || '',
-        subject_name: subjectName || 'Battle',
-        level_number: levelNumber ? levelNumber.toString() : '1',
-        status: 'waiting',
-        questions: JSON.stringify(questions),
-        current_index: '0',
-        q_sent_at: '0',
-        players: JSON.stringify(players)
-      });
-      await redisClient.expire('gnosis:room:' + roomCode, 1800);
-
-      socket.join(roomCode);
-      if (challengerSocketId) {
-        io.to(challengerSocketId).emit('challenge:accepted', { roomCode, subjectName });
-      }
-      socket.emit('challenge:accepted', { roomCode });
-    });
-
-    // ---- NOTIFICATION RELAY ----
-    // Lets frontend push a notification to another user's bell after REST calls
-    socket.on('notification:relay', async ({ toUserId, type, message, fromUserId }) => {
-      if (!toUserId || !message) return;
-      const targetSocketId = await redisClient.get('gnosis:socket:' + toUserId);
-      if (targetSocketId) {
-        io.to(targetSocketId).emit('notification:new', {
-          id: Date.now().toString(),
-          type: type || 'general',
-          message,
-          read: false,
-          source: 'local',
-          fromUserId: fromUserId || null
-        });
-      }
-    });
-
-    // ---- GROUP QUIZ EVENTS ----
-    socket.on('group:create', async ({ quizName, questions }) => {
-      const { userId: hostId, username: hostUsername } = socket; // from verified JWT
-      const roomCode = await generateRoomCode(redisClient);
-
-      await redisClient.hSet('gnosis:room:' + roomCode, {
-        type: 'group',
-        host_id: hostId,
-        host_socket: socket.id,
-        quiz_name: quizName,
-        status: 'waiting',
-        questions: JSON.stringify(questions),
-        current_index: '0',
-        q_sent_at: '0',
-        players: JSON.stringify([])
-      });
-      await redisClient.expire('gnosis:room:' + roomCode, 7200);
-
-      socket.join(roomCode);
-      socket.roomCode = roomCode;
-      socket.emit('group:created', { roomCode, quizName });
-    });
-
-    socket.on('room:host_join', async ({ roomCode }) => {
-        const { userId, username } = socket; // from verified JWT
-        socket.join(roomCode);
-        socket.roomCode = roomCode;
-
-        // Ensure host socket is updated in Redis room data if reconnected
-        await redisClient.hSet('gnosis:room:' + roomCode, 'host_socket', socket.id);
-
-        const roomData = await redisClient.hGetAll('gnosis:room:' + roomCode);
-        let players = JSON.parse(roomData.players || '[]');
-        
-        // Update host socket in players array if it's a 1v1 (host IS a player)
-        // For group quiz, add host to players array if not already present
-        const playerIndex = players.findIndex(p => p.userId === userId);
-        if (playerIndex !== -1) {
-            players[playerIndex].socketId = socket.id;
-            await updateRoomPlayers(redisClient, roomCode, players);
-        } else if (roomData.type === 'group') {
-            // Host joining group quiz — add to players array
-            players.push({ userId, username, socketId: socket.id, score: 0, answered: false });
-            await updateRoomPlayers(redisClient, roomCode, players);
-        }
-
-        socket.emit('room:joined', {
-            roomCode,
-            type: roomData.type,
-            quizName: roomData.quiz_name || roomData.subject_name || '',
-            players,
-            playerCount: players.length
-        });
-
-        // AUTO-START 1v1: Wait for both players to have active socket connections
-        if (roomData.type === '1v1' && players.length === 2 && roomData.status === 'waiting') {
-          // Give 2.5s for components to mount and register listeners, then check fresh data
-          setTimeout(async () => {
-            const currentStatus = await redisClient.hGet('gnosis:room:' + roomCode, 'status');
-            if (currentStatus !== 'waiting') return;
-            
-            // Fresh players read from Redis
-            const freshPlayers = JSON.parse(
-              await redisClient.hGet('gnosis:room:' + roomCode, 'players') || '[]'
-            );
-            const bothConnected = freshPlayers.length === 2 && 
-                                  freshPlayers.every(p => p.socketId && p.socketId !== '');
-            
-            if (bothConnected) {
-              await redisClient.hSet('gnosis:room:' + roomCode, 'status', 'active');
-              const roomDataFresh = await redisClient.hGetAll('gnosis:room:' + roomCode);
-              const qs = JSON.parse(roomDataFresh.questions || '[]');
-              io.to(roomCode).emit('quiz:starting', { 
-                message: 'Battle starting in 1 second!',
-                totalQuestions: qs.length
-              });
-              
-              setTimeout(() => {
-                sendNextQuestion(io, redisClient, roomCode);
-              }, 1000);
-            }
-          }, 2500);
-        }
-    });
-
-    socket.on('room:join', async ({ roomCode }) => {
-      const { userId, username } = socket; // from verified JWT
-      const roomData = await redisClient.hGetAll('gnosis:room:' + roomCode);
-      if (!roomData || !roomData.type) {
-        socket.emit('room:error', { message: 'Room not found' });
-        return;
-      }
-      if (roomData.status !== 'waiting' && roomData.status !== 'active') {
-        socket.emit('room:error', { message: 'Quiz already finished' });
-        return;
-      }
-      if (roomData.host_id === userId && roomData.type !== '1v1') {
-        socket.emit('room:error', { message: 'Host cannot join as participant. Please use host screen.' });
-        return;
-      }
-
-      let players = JSON.parse(roomData.players || '[]');
-      const alreadyJoined = players.find(p => p.userId === userId);
-      if (!alreadyJoined) {
-        players.push({ userId, username, socketId: socket.id, score: 0, answered: false });
-        await updateRoomPlayers(redisClient, roomCode, players);
-      } else {
-        // Update socket ID even if already in array (relevant for 1v1 where players are pre-filled)
-        const pIndex = players.findIndex(p => p.userId === userId);
-        players[pIndex].socketId = socket.id;
-        await updateRoomPlayers(redisClient, roomCode, players);
-      }
-
-      socket.join(roomCode);
-      socket.roomCode = roomCode;
-
-      const hostSocketId = roomData.host_socket;
-      if (hostSocketId && hostSocketId !== socket.id) {
-        io.to(hostSocketId).emit('room:player_joined', { 
-          players,
-          newPlayer: { userId, username }
-        });
-      }
-
-      // Update everyone else in the room
-      io.to(roomCode).emit('room:players', { players });
-
-      // AUTO-START 1v1: Wait for both players to have active socket connections
-      if (roomData.type === '1v1' && players.length === 2 && roomData.status === 'waiting') {
-        // Give 2.5s for components to mount and register listeners, then check fresh data
-        setTimeout(async () => {
-          const currentStatus = await redisClient.hGet('gnosis:room:' + roomCode, 'status');
-          if (currentStatus !== 'waiting') return;
-          
-          // Fresh players read from Redis
-          const freshPlayers = JSON.parse(
-            await redisClient.hGet('gnosis:room:' + roomCode, 'players') || '[]'
-          );
-          const bothConnected = freshPlayers.length === 2 && 
-                                freshPlayers.every(p => p.socketId && p.socketId !== '');
-          
-          if (bothConnected) {
-            await redisClient.hSet('gnosis:room:' + roomCode, 'status', 'active');
-            const roomDataFresh = await redisClient.hGetAll('gnosis:room:' + roomCode);
-            const qs = JSON.parse(roomDataFresh.questions || '[]');
-            io.to(roomCode).emit('quiz:starting', { 
-              message: 'Battle starting in 1 second!',
-              totalQuestions: qs.length
-            });
-            
-            setTimeout(() => {
-              sendNextQuestion(io, redisClient, roomCode);
-            }, 1000);
-          }
-        }, 2500);
-      }
-
-      socket.emit('room:joined', {
-        roomCode,
-        type: roomData.type,
-        quizName: roomData.quiz_name || roomData.subject_name || '',
-        players,
-        playerCount: players.length
-      });
-    });
-
-    socket.on('host:start_quiz', async ({ roomCode }) => {
-      const roomData = await redisClient.hGetAll('gnosis:room:' + roomCode);
-      if (roomData.host_socket !== socket.id) {
-        socket.emit('quiz:error', { message: 'Not the host' });
-        return;
-      }
-      const players = JSON.parse(roomData.players || '[]');
-      if (players.length < 1) { // Changed to 1 so you can test it easily
-        socket.emit('quiz:error', { message: 'Need at least 1 player' });
-        return;
-      }
-
-      await redisClient.hSet('gnosis:room:' + roomCode, 'status', 'active');
-      
-      io.to(roomCode).emit('quiz:starting', { 
-        message: 'Quiz starting in 1 second',
-        totalQuestions: JSON.parse(roomData.questions).length
-      });
-
-      setTimeout(() => {
-        sendNextQuestion(io, redisClient, roomCode);
-      }, 1000);
-    });
-
-    socket.on('host:cancel', async ({ roomCode }) => {
-      const roomData = await redisClient.hGetAll('gnosis:room:' + roomCode);
-      if (!roomData || !roomData.type) return;
-      if (roomData.host_id === socket.userId || roomData.type === '1v1') {
-        clearRoomTimer(roomCode);
-        io.to(roomCode).emit('room:cancelled', {
-          message: roomData.type === '1v1' ? 'Battle terminated' : 'Host cancelled the session'
-        });
-        await redisClient.del('gnosis:room:' + roomCode);
-      }
-    });
-
-    socket.on('room:leave', async ({ roomCode }) => {
-      const roomData = await redisClient.hGetAll('gnosis:room:' + roomCode);
-      if (!roomData || !roomData.type) return;
-      if (roomData.type === '1v1') {
-        clearRoomTimer(roomCode);
-        io.to(roomCode).emit('room:cancelled', { message: 'Opponent left the battle' });
-        await redisClient.del('gnosis:room:' + roomCode);
-      } else {
-        let players = JSON.parse(roomData.players || '[]');
-        players = players.filter(p => p.userId !== socket.userId);
-        await redisClient.hSet('gnosis:room:' + roomCode, 'players', JSON.stringify(players));
-        io.to(roomCode).emit('room:players', { players });
-        socket.leave(roomCode);
-      }
-    });
-
-    socket.on('quiz:answer', async ({ roomCode, questionId, selectedOptions }) => {
-      const roomData = await redisClient.hGetAll('gnosis:room:' + roomCode);
-      if (!roomData || roomData.status !== 'active') return;
-
-      const questions = JSON.parse(roomData.questions);
-      let players = JSON.parse(roomData.players || '[]');
-      const playerIndex = players.findIndex(p => p.userId === socket.userId);
-      if (playerIndex === -1) return;
-
-      // INDIVIDUAL FLOW: Use player's own currentIndex
-      const pCurrentIndex = players[playerIndex].currentIndex ?? 0;
-      const currentQuestion = questions[pCurrentIndex];
-      if (!currentQuestion) return;
-
-      // Guard: answer must be for the current question (only if question has ID — group quiz may not)
-      if (currentQuestion?.id && currentQuestion.id !== questionId) {
-        socket.emit('quiz:answer_rejected', { reason: 'stale_question', questionId });
-        return;
-      }
-
-      // Guard: don't allow double-answer from same player
-      if (players[playerIndex].answered) return;
-
-      // Score it
-      const normalize = (arr) => {
-        if (!arr || !Array.isArray(arr)) return [];
-        return arr.map(v => String(v).trim().toLowerCase()).sort();
-      };
-      const correctOptions = currentQuestion.correct_options || [];
-      const normalizedSelected = normalize(selectedOptions);
-      const normalizedCorrect = normalize(correctOptions);
-      const isCorrect = normalizedSelected.length === normalizedCorrect.length &&
-                        normalizedSelected.every((val, i) => val === normalizedCorrect[i]);
-
-      let xpEarned = 0;
-      if (isCorrect) {
-        const isMulti = currentQuestion.question_type === 'multi_correct';
-        xpEarned = isMulti ? 15 : 10;
-        // Speed bonus (optional)
-        // const timeTaken = Date.now() - sentAt;
-        // if (timeTaken < 5000) xpEarned += 5;
-        // else if (timeTaken < 8000) xpEarned += 2;
-      }
-
-      players[playerIndex].score += xpEarned;
-      players[playerIndex].answered = true;
-
-      socket.emit('quiz:answer_result', {
-        correct: isCorrect, xpEarned, correctOptions,
-        explanation: currentQuestion.explanation || '', questionId
-      });
-
-      // Store answer for post-battle review
-      try {
-        const answerRecord = {
-          questionId: currentQuestion.id,
-          question_text: currentQuestion.question_text,
-          option_a: currentQuestion.option_a,
-          option_b: currentQuestion.option_b,
-          option_c: currentQuestion.option_c,
-          option_d: currentQuestion.option_d,
-          question_type: currentQuestion.question_type,
-          selectedOptions: (selectedOptions || []).map(s => String(s).toUpperCase()),
-          correctOptions: (correctOptions || []).map(s => String(s).toUpperCase()),
-          correct: isCorrect,
-          explanation: currentQuestion.explanation || ''
-        };
-        const prevAnswers = await redisClient.get(`gnosis:battle_answers:${roomCode}:${socket.userId}`);
-        const answersArr = prevAnswers ? JSON.parse(prevAnswers) : [];
-        answersArr.push(answerRecord);
-        await redisClient.set(`gnosis:battle_answers:${roomCode}:${socket.userId}`, JSON.stringify(answersArr), { EX: 3600 });
-      } catch (trackErr) {
-        console.error('[Battle] Failed to track answer for review:', trackErr.message);
-      }
-
-      // INDIVIDUAL PROGRESSION: Advance only this player
-      const pNextIndex = pCurrentIndex + 1;
-      players[playerIndex].currentIndex = pNextIndex;
-      players[playerIndex].answered = false;
-
-      if (pNextIndex >= questions.length) {
-        // This player finished all questions
-        players[playerIndex].finished = true;
-      }
-
-      await updateRoomPlayers(redisClient, roomCode, players);
-
-      // Check if ALL players finished
-      const allFinished = players.every(p => p.finished);
-      if (allFinished) {
-        console.log(`[Battle] Room ${roomCode} all players finished — ending quiz`);
-        await endQuiz(io, redisClient, roomCode);
-        return;
-      }
-
-      if (players[playerIndex].finished) {
-        await notifyWaitingForOpponent(io, redisClient, roomCode, players[playerIndex].userId);
-      }
-
-      // Send next question to this player if not done
-      if (!players[playerIndex].finished) {
-        const nextQ = questions[pNextIndex];
-        const nextQClient = { ...nextQ };
-        delete nextQClient.correct_options;
-        delete nextQClient.explanation;
-
-        setTimeout(() => {
-          socket.emit('quiz:question', {
-            question: nextQClient,
-            qIndex: pNextIndex + 1,
-            total: questions.length,
-            timerSeconds: nextQ.timer_seconds || 15,
-            sentAt: Date.now()
-          });
-        }, 1500);
-      }
-    });
-
-    socket.on('disconnect', async () => {
-      if (socket.userId) {
-        await redisClient.del('gnosis:socket:' + socket.userId);
-        await redisClient.del('gnosis:online:' + socket.userId);
-      }
-      if (socket.roomCode) {
-        const roomData = await redisClient.hGetAll('gnosis:room:' + socket.roomCode);
-        if (roomData && roomData.type === '1v1' && roomData.status !== 'complete') {
-          clearRoomTimer(socket.roomCode);
-          io.to(socket.roomCode).emit('room:cancelled', { message: 'Opponent disconnected' });
-          await redisClient.del('gnosis:room:' + socket.roomCode);
-        }
-      }
-    });
-  });
+   }
+   const presence=async()=>{
+     await redis.set('gnosis:socket:'+id,socket.id,{EX:3600});
+     await redis.set('gnosis:online:'+id,'1',{EX:30});
+   };
+   on('user:identify',presence);on('user:heartbeat',presence);
+   on('notification:relay',async({toUserId,message,type})=>{
+     if(!uuid(toUserId)||!text(message,300))return;
+     const target=await getSocket(toUserId);
+     if(target)io.to(target).emit('notification:new',{id:crypto.randomUUID(),type:text(type,40)?type:'general',message,read:false,source:'local',fromUserId:id});
+   });
+   on('challenge:send',async({toUserId,subjectId,levelId})=>{
+     if(!uuid(toUserId)||toUserId===id||!uuid(subjectId))return error('Invalid challenge','challenge:error');
+     const target=await getSocket(toUserId);
+     if(!target)return error('User offline','challenge:error');
+     const {rows:[info]}=await pool.query(`SELECT s.name,l.id,l.level_number FROM subjects s JOIN levels l ON s.id=l.subject_id
+        WHERE s.id=$1 AND (l.id=$2 OR $2 IS NULL) ORDER BY l.level_number LIMIT 1`,[subjectId,uuid(levelId)?levelId:null]);
+     if(!info)return error('Invalid level','challenge:error');
+     const data={fromUserId:id,fromUsername:username,subjectId,levelId:info.id,subjectName:info.name,levelNumber:info.level_number};
+     await redis.set('gnosis:challenge:'+toUserId+':'+id,JSON.stringify(data),{EX:60});
+     io.to(target).emit('challenge:received',data);
+     io.to(target).emit('notification:new',{id:crypto.randomUUID(),type:'challenge',message:username+' challenged you',fromUserId:id,read:false});
+     socket.emit('challenge:sent',{message:'Challenge sent'});
+   });
+   on('challenge:respond',async({accepted,fromUserId})=>{
+     if(!uuid(fromUserId)||typeof accepted!=='boolean')return;
+     const invite=await redis.getDel('gnosis:challenge:'+id+':'+fromUserId);
+     const other=await getSocket(fromUserId);
+     if(!invite||!other)return error('Challenge expired','challenge:error');
+     if(!accepted)return io.to(other).emit('challenge:rejected',{by:username});
+     const d=JSON.parse(invite);
+     const {data:questions}=await axios.get(process.env.CONTENT_SERVICE_URL+'/content/levels/'+d.levelId+'/questions',
+       {timeout:5000,headers:{'x-internal-service':'battle-service','x-internal-service-secret':process.env.INTERNAL_SERVICE_SECRET}});
+     const r=await create(redis,{type:'1v1',host_id:fromUserId,host_socket:other,subject_name:d.subjectName,level_number:String(d.levelNumber),
+        players:[player(fromUserId,d.fromUsername),player(id,username)],questions});
+     io.to(other).emit('challenge:accepted',{roomCode:r.code,subjectName:d.subjectName});socket.emit('challenge:accepted',{roomCode:r.code});
+   });
+   on('group:create',async({quizName,questions})=>{
+     if(!text(quizName,100)||!Array.isArray(questions)||!questions.length||questions.length>50||
+       !questions.every(q=>q&&text(q.question_text,1000)&&['a','b','c','d'].every(k=>text(q['option_'+k],400))&&validChoices(q.correct_options)&&q.correct_options.length===1))
+         return error('Invalid group questions','battle:error');
+     const clean=questions.map(q=>({id:crypto.randomUUID(),question_text:q.question_text,option_a:q.option_a,option_b:q.option_b,
+       option_c:q.option_c,option_d:q.option_d,correct_options:q.correct_options,question_type:'easy',timer_seconds:20,explanation:''}));
+     const r=await create(redis,{type:'group',host_id:id,host_socket:socket.id,quiz_name:quizName,players:[],questions:clean});
+     socket.join(r.code);socket.roomCode=r.code;socket.emit('group:created',{roomCode:r.code,quizName});
+   });
+   async function join(r,host){
+     if(host&&r.host_id!==id)return error('Not host');
+     if(r.host_id===id)r.host_socket=socket.id;
+     let p=r.players.find(x=>x.userId===id);
+     if(!p){
+      if(r.type==='1v1'||r.status!=='waiting'||r.players.length>=10)return error('Room unavailable');
+      p=player(id,username);r.players.push(p);
+     }
+     p.socketId=socket.id;await save(redis,r);socket.join(r.code);socket.roomCode=r.code;
+     const players=roster(r);
+     socket.emit('room:joined',{roomCode:r.code,type:r.type,quizName:r.quiz_name||r.subject_name,players,playerCount:players.length});
+     io.to(r.host_socket).emit('room:player_joined',{players,newPlayer:{userId:id,username}});
+     io.to(r.code).emit('room:players',{players});
+     if(r.status==='active')deliver(r,p);
+     if(r.status==='complete'){const result=await persistMatch(r);socket.emit('quiz:results',{top3:result.players.slice(0,3),winnerId:result.winnerId,isDraw:result.isDraw})}
+     if(r.type==='1v1'&&r.players.every(p=>p.socketId))await begin(r);
+   }
+   inRoom('room:host_join',r=>join(r,true));inRoom('room:join',r=>join(r,false));
+   inRoom('host:start_quiz',r=>{
+     if(r.host_id!==id||r.host_socket!==socket.id||r.type!=='group'||!r.players.length)return error('Host and players required','quiz:error');
+     return begin(r);
+   });
+   inRoom('quiz:answer',async(r,{questionId,selectedOptions})=>{
+     const p=r.players.find(x=>x.userId===id&&x.socketId===socket.id);
+     const q=p&&r.questions[p.index];
+     if(r.status!=='active'||!q||questionId!==q.id||!validChoices(selectedOptions)||selectedOptions.length>1||Date.now()<p.deadline-q.timer_seconds*1000)
+       return socket.emit('quiz:answer_rejected',{reason:'Invalid or stale answer',questionId});
+     await grade(r,p,selectedOptions);
+   });
+   async function leave(r,cancel){
+    if(!['waiting','starting','active'].includes(r.status))return;
+    if(cancel&&r.host_id!==id)return;
+    if(r.host_id===id||r.type==='1v1'&&r.players.some(p=>p.userId===id)){
+      r.status='cancelled';await save(redis,r);io.to(r.code).emit('room:cancelled',{message:'Session cancelled'});
+    }else if(r.status==='waiting'){
+      r.players=r.players.filter(p=>p.userId!==id);await save(redis,r);io.to(r.code).emit('room:players',{players:roster(r)});
+    }
+    socket.leave(r.code);
+   }
+   inRoom('host:cancel',r=>leave(r,true));inRoom('room:leave',r=>leave(r,false));
+   on('disconnect',async()=>{if(await getSocket(id)===socket.id)await redis.del(['gnosis:socket:'+id,'gnosis:online:'+id])});
+ });
 };

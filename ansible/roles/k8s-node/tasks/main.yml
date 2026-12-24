@@ -150,7 +150,7 @@
 # ── 6. Install k9s (optional but useful) ─────────────────────────────
 - name: Install k9s
   unarchive:
-    src: "https://github.com/derailed/k9s/releases/latest/download/k9s_Linux_amd64.tar.gz"
+    src: "https://github.com/REPLACE_OWNER/k9s/releases/latest/download/k9s_Linux_amd64.tar.gz"
     dest: /usr/local/bin
     remote_src: yes
     include: k9s
@@ -166,7 +166,7 @@
 
 - name: Download node_exporter
   unarchive:
-    src: "https://github.com/prometheus/node_exporter/releases/download/v{{ node_exporter_version }}/node_exporter-{{ node_exporter_version }}.linux-amd64.tar.gz"
+    src: "https://github.com/REPLACE_OWNER/node_exporter/releases/download/v{{ node_exporter_version }}/node_exporter-{{ node_exporter_version }}.linux-amd64.tar.gz"
     dest: /tmp
     remote_src: yes
 

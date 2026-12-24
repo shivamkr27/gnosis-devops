@@ -1,0 +1,1004 @@
+[
+  {
+    "subject_name": "AWS Cloud Mastery",
+    "order_index": 1,
+    "level_number": 2,
+    "id": "01695e4b-f02b-4d6e-8448-68f0be0da59a",
+    "level_id": "fbdafa1f-e3ff-493f-8486-1605d042f2a7",
+    "question_text": "What is an AWS 'Savings Plan'?",
+    "option_a": "A ways to hide money",
+    "option_b": "A flexible pricing model that offers low prices on EC2, Lambda, and Fargate in exchange for a commitment to a consistent amount of usage (e.g. $10/hour)",
+    "option_c": "A ways to name a user",
+    "option_d": "none of the above",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 25,
+    "explanation": "Savings plans are more flexible than traditional Reserved Instances, covering multiple compute services.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:45.622547"
+  },
+  {
+    "subject_name": "AWS Cloud Mastery",
+    "order_index": 1,
+    "level_number": 2,
+    "id": "0fe8f8a5-49c4-4a9a-971d-d6d3ce04d811",
+    "level_id": "fbdafa1f-e3ff-493f-8486-1605d042f2a7",
+    "question_text": "What is 'AWS CDK'?",
+    "option_a": "A data kit",
+    "option_b": "Cloud Development Kit: an open-source software development framework to define cloud infrastructure in code (e.g. TypeScript, Python) and provision it through CloudFormation",
+    "option_c": "A ways to name a stack",
+    "option_d": "none of the above",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 25,
+    "explanation": "CDK allows developers to use familiar programming languages instead of YAML/JSON for IaC.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:45.678423"
+  },
+  {
+    "subject_name": "AWS Cloud Mastery",
+    "order_index": 1,
+    "level_number": 2,
+    "id": "13162532-ce2d-4da0-a1e4-81d991c7e169",
+    "level_id": "fbdafa1f-e3ff-493f-8486-1605d042f2a7",
+    "question_text": "What is 'S3 Lifecycle Management' used for?",
+    "option_a": "To delete old versions of files",
+    "option_b": "To automatically transition objects between different storage classes (e.g. from Standard to Glacier) based on age to optimize costs",
+    "option_c": "To rename buckets",
+    "option_d": "To encrypt files",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 30,
+    "explanation": "Lifecycle rules automate cost-saving transitions as data ages.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:45.48402"
+  },
+  {
+    "subject_name": "AWS Cloud Mastery",
+    "order_index": 1,
+    "level_number": 2,
+    "id": "13af2d57-1aaa-4141-8e5e-5c8a6ac60a16",
+    "level_id": "fbdafa1f-e3ff-493f-8486-1605d042f2a7",
+    "question_text": "Which AWS service helps you centrally manage credentials for your AWS resources and applications?",
+    "option_a": "KMS",
+    "option_b": "AWS Secrets Manager",
+    "option_c": "Inspector",
+    "option_d": "CloudTrail",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 30,
+    "explanation": "Secrets Manager is specialized for secrets that change frequently or need rotation, like DB passwords.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:45.634528"
+  },
+  {
+    "subject_name": "AWS Cloud Mastery",
+    "order_index": 1,
+    "level_number": 2,
+    "id": "18ab1177-0745-44c7-84da-76843ce5c64c",
+    "level_id": "fbdafa1f-e3ff-493f-8486-1605d042f2a7",
+    "question_text": "What is a 'Target Tracking Scaling Policy'?",
+    "option_a": "Adding a fixed number of instances",
+    "option_b": "A policy that adjusts the number of instances to maintain a specific metric (e.g. average CPU utilization at 50%)",
+    "option_c": "Scaling based on the time of day",
+    "option_d": "none of the above",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 30,
+    "explanation": "Target tracking is the easiest and most responsive way to manage auto-scaling based on load.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:45.508597"
+  },
+  {
+    "subject_name": "AWS Cloud Mastery",
+    "order_index": 1,
+    "level_number": 2,
+    "id": "2259391c-eaaa-466d-a10a-0dc5830d478c",
+    "level_id": "fbdafa1f-e3ff-493f-8486-1605d042f2a7",
+    "question_text": "What is an 'Origin Access Identity' (OAI) in CloudFront?",
+    "option_a": "A ways to name a user",
+    "option_b": "A special CloudFront user that allows you to restrict access to an S3 bucket content so it can only be accessed via CloudFront and not directly",
+    "option_c": "An encryption key",
+    "option_d": "none of the above",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 25,
+    "explanation": "OAI enhances security by forcing traffic through your CDN, where you can enforce WAF rules or signed URLs.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:45.505068"
+  },
+  {
+    "subject_name": "AWS Cloud Mastery",
+    "order_index": 1,
+    "level_number": 2,
+    "id": "2a252785-8dcb-472b-9198-3cd4abefb5a3",
+    "level_id": "fbdafa1f-e3ff-493f-8486-1605d042f2a7",
+    "question_text": "What is 'AWS App Runner'?",
+    "option_a": "A software for running marathons",
+    "option_b": "A fully managed service that makes it easy for developers to quickly deploy containerized web applications and APIs, at scale and with no prior infrastructure experience required",
+    "option_c": "A ways to name containers",
+    "option_d": "none of the above",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 25,
+    "explanation": "App Runner is an even higher-level serverless abstraction than Fargate for web apps.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:45.663063"
+  },
+  {
+    "subject_name": "AWS Cloud Mastery",
+    "order_index": 1,
+    "level_number": 2,
+    "id": "2dac2d1d-1f03-4330-9b64-c9b4d09e2df0",
+    "level_id": "fbdafa1f-e3ff-493f-8486-1605d042f2a7",
+    "question_text": "What is 'AWS Key Management Service' (KMS) Customer Master Key (CMK)?",
+    "option_a": "A key given to every user",
+    "option_b": "The logical representation of a master key which includes the metadata and the key material used to encrypt/decrypt data-encryption keys",
+    "option_c": "A ways to name a project",
+    "option_d": "none of the above",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 25,
+    "explanation": "CMKs are the foundational component for data encryption on AWS.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:45.566229"
+  },
+  {
+    "subject_name": "AWS Cloud Mastery",
+    "order_index": 1,
+    "level_number": 2,
+    "id": "373d33a1-0561-4bd6-8af4-c6de86d8afc4",
+    "level_id": "fbdafa1f-e3ff-493f-8486-1605d042f2a7",
+    "question_text": "What is 'Latency-based' routing in Route 53?",
+    "option_a": "Routing to the closest geographic region",
+    "option_b": "Routing traffic to the AWS region that provides the lowest latency for the end user",
+    "option_c": "Routing to a server with the most RAM",
+    "option_d": "none of the above",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 30,
+    "explanation": "Latency routing improves user experience by selecting the fastest responding endpoint.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:45.50154"
+  },
+  {
+    "subject_name": "AWS Cloud Mastery",
+    "order_index": 1,
+    "level_number": 2,
+    "id": "3ea8f839-514a-4400-9551-73a3883d94a6",
+    "level_id": "fbdafa1f-e3ff-493f-8486-1605d042f2a7",
+    "question_text": "What is an 'AWS Config Rule'?",
+    "option_a": "A ways to name a user",
+    "option_b": "A rule that continuously monitors your resource configurations for compliance with your desired settings and best practices",
+    "option_c": "A laws for using AWS",
+    "option_d": "none of the above",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 30,
+    "explanation": "Config Rules allow for automated auditing and remediation of non-compliant resource states.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:45.581622"
+  },
+  {
+    "subject_name": "AWS Cloud Mastery",
+    "order_index": 1,
+    "level_number": 2,
+    "id": "42fe941d-7aa0-407f-8bce-6c7c6a76f071",
+    "level_id": "fbdafa1f-e3ff-493f-8486-1605d042f2a7",
+    "question_text": "What is the difference between General Purpose SSD (gp2/gp3) and Provisioned IOPS SSD (io1/io2)?",
+    "option_a": "One is faster",
+    "option_b": "Provisioned IOPS is for mission-critical applications that require sustained IOPS performance beyond what General Purpose can provide",
+    "option_c": "gp2 is only for small files",
+    "option_d": "none of the above",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 25,
+    "explanation": "IOPS-intensive workloads like large databases need provisioned IOPS for reliability.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:45.479463"
+  },
+  {
+    "subject_name": "AWS Cloud Mastery",
+    "order_index": 1,
+    "level_number": 2,
+    "id": "4d8722e1-fd84-4457-bba0-88686e2a4c2b",
+    "level_id": "fbdafa1f-e3ff-493f-8486-1605d042f2a7",
+    "question_text": "In the 'Well-Architected Framework', what is the 'Operational Excellence' pillar focused on?",
+    "option_a": "Making the most money",
+    "option_b": "The ability to run and monitor systems to deliver business value and to continually improve supporting processes and procedures",
+    "option_c": "Designing faster chips",
+    "option_d": "none of the above",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 30,
+    "explanation": "Operational Excellence includes automation, testing, and responding to events.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:45.59991"
+  },
+  {
+    "subject_name": "AWS Cloud Mastery",
+    "order_index": 1,
+    "level_number": 2,
+    "id": "5a87df2e-14d7-4101-b2d0-1cfac102370b",
+    "level_id": "fbdafa1f-e3ff-493f-8486-1605d042f2a7",
+    "question_text": "How is Lambda pricing calculated?",
+    "option_a": "By the number of lines of code",
+    "option_b": "Based on the number of requests and the duration (amount of time the code runs for) combined with the memory allocated to the function",
+    "option_c": "By the month",
+    "option_d": "none of the above",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 25,
+    "explanation": "Lambda's pay-per-execution model makes it extremely cost-effective for bursty workloads.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:45.650159"
+  },
+  {
+    "subject_name": "AWS Cloud Mastery",
+    "order_index": 1,
+    "level_number": 2,
+    "id": "5e9f4c5c-8be8-4fbb-83d2-21d2fb3762fd",
+    "level_id": "fbdafa1f-e3ff-493f-8486-1605d042f2a7",
+    "question_text": "What handles 'S3 Transfer Acceleration'?",
+    "option_a": "Buying faster internet",
+    "option_b": "AWS Edge Locations around the world which route your data through an optimized network path to the S3 bucket",
+    "option_c": "Deleting old files",
+    "option_d": "none of the above",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 25,
+    "explanation": "Transfer acceleration significantly speeds up long-distance uploads by using the AWS global backbone.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:45.577671"
+  },
+  {
+    "subject_name": "AWS Cloud Mastery",
+    "order_index": 1,
+    "level_number": 2,
+    "id": "5f24e092-1554-4a57-aeba-609b933e963f",
+    "level_id": "fbdafa1f-e3ff-493f-8486-1605d042f2a7",
+    "question_text": "What describes 'AWS Control Tower'?",
+    "option_a": "A tower in the data center",
+    "option_b": "A service that makes it easy to set up and govern a secure, multi-account AWS environment based on best practices (Landing Zones)",
+    "option_c": "A ways to name a user",
+    "option_d": "none of the above",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 25,
+    "explanation": "Control Tower automates the creation of a 'Landing Zone' environment for large organizations.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:45.670653"
+  },
+  {
+    "subject_name": "AWS Cloud Mastery",
+    "order_index": 1,
+    "level_number": 2,
+    "id": "69059211-edba-4794-a530-3b930726d37e",
+    "level_id": "fbdafa1f-e3ff-493f-8486-1605d042f2a7",
+    "question_text": "What is an 'AMI' (Amazon Machine Image)?",
+    "option_a": "A ways to name servers",
+    "option_b": "A template that contains the software configuration (operating system, application server, and applications) required to launch an EC2 instance",
+    "option_c": "An encryption key",
+    "option_d": "none of the above",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 25,
+    "explanation": "AMIs are the 'blueprints' for creating repeatable virtual machines.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:45.682325"
+  },
+  {
+    "subject_name": "AWS Cloud Mastery",
+    "order_index": 1,
+    "level_number": 2,
+    "id": "6baa8269-1498-469a-b6b9-db898afeb62e",
+    "level_id": "fbdafa1f-e3ff-493f-8486-1605d042f2a7",
+    "question_text": "What is 'Amazon FSx for Windows File Server'?",
+    "option_a": "A ways to host websites",
+    "option_b": "A fully managed, highly reliable, and scalable file storage that is accessible over the industry-standard Service Message Block (SMB) protocol",
+    "option_c": "A backup tool for Windows",
+    "option_d": "none of the above",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 25,
+    "explanation": "FSx is designed specifically for workloads that require native Windows file compatibility and features.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:45.59204"
+  },
+  {
+    "subject_name": "AWS Cloud Mastery",
+    "order_index": 1,
+    "level_number": 2,
+    "id": "6e47f3b4-3029-4715-8818-65e2adcfcb05",
+    "level_id": "fbdafa1f-e3ff-493f-8486-1605d042f2a7",
+    "question_text": "What is 'AWS CodePipeline'?",
+    "option_a": "A ways to name some code",
+    "option_b": "A fully managed continuous delivery service that helps you automate your release pipelines for fast and reliable application and infrastructure updates",
+    "option_c": "A tool to delete old builds",
+    "option_d": "none of the above",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 25,
+    "explanation": "CodePipeline orchestrates the flow from source to build to deploy.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:45.658922"
+  },
+  {
+    "subject_name": "AWS Cloud Mastery",
+    "order_index": 1,
+    "level_number": 2,
+    "id": "723b132e-43a3-4e24-8289-0152b735d3c3",
+    "level_id": "fbdafa1f-e3ff-493f-8486-1605d042f2a7",
+    "question_text": "What does S3 'Versioning' provide?",
+    "option_a": "Encryption for files",
+    "option_b": "The ability to keep multiple variants of an object in the same bucket, allowing for recovery from accidental deletion or overwrite",
+    "option_c": "A ways to name files",
+    "option_d": "Lower storage costs",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 30,
+    "explanation": "Versioning is a critical feature for data protection and compliance.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:45.524401"
+  },
+  {
+    "subject_name": "AWS Cloud Mastery",
+    "order_index": 1,
+    "level_number": 2,
+    "id": "76424895-0b99-401a-9440-79b7f1672ea1",
+    "level_id": "fbdafa1f-e3ff-493f-8486-1605d042f2a7",
+    "question_text": "What is an 'SCP' (Service Control Policy) in AWS Organizations?",
+    "option_a": "A ways to name a user",
+    "option_b": "A policy that defines the maximum permissions available for members of an organization, allowing for central governance and prevention of unauthorized service use",
+    "option_c": "A ways to backup data",
+    "option_d": "none of the above",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 30,
+    "explanation": "SCPs allow administrators to restrict whole accounts from using specific sensitive services (like preventing any use of RDS).",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:45.569872"
+  },
+  {
+    "subject_name": "AWS Cloud Mastery",
+    "order_index": 1,
+    "level_number": 2,
+    "id": "76c4f6a1-1762-4283-b4bb-01190cc3d897",
+    "level_id": "fbdafa1f-e3ff-493f-8486-1605d042f2a7",
+    "question_text": "When would you use an Amazon RDS 'Read Replica'?",
+    "option_a": "To provide high availability",
+    "option_b": "To offload read-intensive workloads from the primary database instance and improve scaling",
+    "option_c": "To backup the database",
+    "option_d": "none of the above",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 25,
+    "explanation": "Read replicas allow you to scale out read performance by distributing traffic among multiple copies.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:45.497908"
+  },
+  {
+    "subject_name": "AWS Cloud Mastery",
+    "order_index": 1,
+    "level_number": 2,
+    "id": "83a878be-4dcb-4931-8cf5-bbedebaf3e53",
+    "level_id": "fbdafa1f-e3ff-493f-8486-1605d042f2a7",
+    "question_text": "How can you restrict access to one specific object in an S3 bucket?",
+    "option_a": "Bucket Policy only",
+    "option_b": "Object ACL (Access Control List)",
+    "option_c": "Naming the file differently",
+    "option_d": "Changing the bucket name",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 25,
+    "explanation": "ACLs can be used at the object level for individual permission management, though bucket policies are generally preferred for bulk management.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:45.544463"
+  },
+  {
+    "subject_name": "AWS Cloud Mastery",
+    "order_index": 1,
+    "level_number": 2,
+    "id": "87f44d8f-d073-4f64-97c4-1b7207520ed1",
+    "level_id": "fbdafa1f-e3ff-493f-8486-1605d042f2a7",
+    "question_text": "Which of these are characteristics of Amazon SQS?",
+    "option_a": "Standard queues provide 'at-least-once' delivery",
+    "option_b": "FIFO queues provide 'exactly-once' processing",
+    "option_c": "It is synchronous",
+    "option_d": "It is highly scalable",
+    "correct_options": [
+      "A",
+      "B",
+      "D"
+    ],
+    "question_type": "multi_correct",
+    "timer_seconds": 35,
+    "explanation": "SQS is an asynchronous messaging service with scalable standard and specialized FIFO options.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:45.554462"
+  },
+  {
+    "subject_name": "AWS Cloud Mastery",
+    "order_index": 1,
+    "level_number": 2,
+    "id": "90dd5067-316e-4645-8766-bad5a05a5057",
+    "level_id": "fbdafa1f-e3ff-493f-8486-1605d042f2a7",
+    "question_text": "What is 'DynamoDB DAX'?",
+    "option_a": "A backup tool",
+    "option_b": "A fully managed, highly available, in-memory cache for DynamoDB that delivers up to 10x performance improvement",
+    "option_c": "A ways to name tables",
+    "option_d": "none of the above",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 30,
+    "explanation": "DAX (DynamoDB Accelerator) provides microsecond latency for read-intensive data.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:45.520769"
+  },
+  {
+    "subject_name": "AWS Cloud Mastery",
+    "order_index": 1,
+    "level_number": 2,
+    "id": "93093b74-9e72-475c-8c92-533563d492cb",
+    "level_id": "fbdafa1f-e3ff-493f-8486-1605d042f2a7",
+    "question_text": "What is the benefit of 'S3 Object Lock'?",
+    "option_a": "It hides the file from others",
+    "option_b": "It prevents objects from being deleted or overwritten for a fixed amount of time or indefinitely (WORM model)",
+    "option_c": "A ways to name a file",
+    "option_d": "none of the above",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 25,
+    "explanation": "Object Lock is essential for regulatory compliance (e.g. SEC Rule 17a-4) that requires data immutability.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:45.674228"
+  },
+  {
+    "subject_name": "AWS Cloud Mastery",
+    "order_index": 1,
+    "level_number": 2,
+    "id": "959398b7-60f2-41c9-9a73-0253b3cae2d1",
+    "level_id": "fbdafa1f-e3ff-493f-8486-1605d042f2a7",
+    "question_text": "What is a 'CloudWatch Dashboard'?",
+    "option_a": "A ways to name a user",
+    "option_b": "A customizable home page for your metrics that allows you to see graph-based data for various resources in a single view",
+    "option_c": "A tool to delete logs",
+    "option_d": "none of the above",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 30,
+    "explanation": "Dashboards provide a central visualization hub for system health and performance.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:45.595506"
+  },
+  {
+    "subject_name": "AWS Cloud Mastery",
+    "order_index": 1,
+    "level_number": 2,
+    "id": "99aef808-2ac7-4174-9191-a3092f37b9b3",
+    "level_id": "fbdafa1f-e3ff-493f-8486-1605d042f2a7",
+    "question_text": "What is the difference between S3 'Standard' and S3 'Standard-IA'?",
+    "option_a": "Standard is faster",
+    "option_b": "Standard-IA (Infrequent Access) has a lower storage cost but charges a fee for data retrieval",
+    "option_c": "one is for small files",
+    "option_d": "none of the above",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 25,
+    "explanation": "IA is designed for data that is needed immediately but accessed less frequently (e.g. monthly backups).",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:45.614888"
+  },
+  {
+    "subject_name": "AWS Cloud Mastery",
+    "order_index": 1,
+    "level_number": 2,
+    "id": "9a2ab08c-1710-4ca7-be81-f07fc317da66",
+    "level_id": "fbdafa1f-e3ff-493f-8486-1605d042f2a7",
+    "question_text": "What is 'VPC Peering'?",
+    "option_a": "A ways to see other VPCs",
+    "option_b": "A networking connection between two VPCs that enables you to route traffic between them using private IPv4 or IPv6 addresses",
+    "option_c": "A ways to delete a VPC",
+    "option_d": "none of the above",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 25,
+    "explanation": "Peering allows private communication between resources in different VPCs within the same or different AWS accounts.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:45.573873"
+  },
+  {
+    "subject_name": "AWS Cloud Mastery",
+    "order_index": 1,
+    "level_number": 2,
+    "id": "9e35b3c6-f1fc-457b-83b6-37e3c37a70d8",
+    "level_id": "fbdafa1f-e3ff-493f-8486-1605d042f2a7",
+    "question_text": "What is 'Amazon Neptune'?",
+    "option_a": "A planetary database",
+    "option_b": "A fast, reliable, fully managed graph database service that makes it easy to build and run applications that work with highly connected datasets",
+    "option_c": "A backup tool",
+    "option_d": "none of the above",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 25,
+    "explanation": "Neptune is optimized for graph use cases like social networks or fraud detection.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:45.688402"
+  },
+  {
+    "subject_name": "AWS Cloud Mastery",
+    "order_index": 1,
+    "level_number": 2,
+    "id": "a32c8c8e-506d-4fa1-b990-7383f6d3de52",
+    "level_id": "fbdafa1f-e3ff-493f-8486-1605d042f2a7",
+    "question_text": "What are the four main elements of an IAM Policy statement?",
+    "option_a": "ID, User, Group, Role",
+    "option_b": "Effect, Action, Resource, Condition",
+    "option_c": "Name, Date, Size, Type",
+    "option_d": "Principal, Target, Method, Logic",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 25,
+    "explanation": "These elements define 'who' can do 'what' on 'which' resource under 'what' conditions.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:45.471214"
+  },
+  {
+    "subject_name": "AWS Cloud Mastery",
+    "order_index": 1,
+    "level_number": 2,
+    "id": "ac8c38e2-6a6c-4f9d-974f-c719c030d162",
+    "level_id": "fbdafa1f-e3ff-493f-8486-1605d042f2a7",
+    "question_text": "Which S3 feature allows you to replicate data across different AWS regions for disaster recovery?",
+    "option_a": "Same-Region Replication (SRR)",
+    "option_b": "Cross-Region Replication (CRR)",
+    "option_c": "Object Lock",
+    "option_d": "Versioning",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 30,
+    "explanation": "CRR helps meet compliance requirements and minimizes latency for users in different continents.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:45.667181"
+  },
+  {
+    "subject_name": "AWS Cloud Mastery",
+    "order_index": 1,
+    "level_number": 2,
+    "id": "be187de9-894a-40af-abc1-c6f92d2c116d",
+    "level_id": "fbdafa1f-e3ff-493f-8486-1605d042f2a7",
+    "question_text": "Which EC2 instance family is best suited for compute-intensive applications like batch processing or high-performance web servers?",
+    "option_a": "T (General Purpose)",
+    "option_b": "C (Compute Optimized)",
+    "option_c": "R (Memory Optimized)",
+    "option_d": "I (Storage Optimized)",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 30,
+    "explanation": "C-series instances are designed for applications that benefit from high-performance processors.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:45.475271"
+  },
+  {
+    "subject_name": "AWS Cloud Mastery",
+    "order_index": 1,
+    "level_number": 2,
+    "id": "c170d76d-7e98-4df7-909f-c0602c8640d9",
+    "level_id": "fbdafa1f-e3ff-493f-8486-1605d042f2a7",
+    "question_text": "What is an AWS 'Edge Location'?",
+    "option_a": "A ways to name a region",
+    "option_b": "A global network of data centers (different from Regions/AZs) used by services like CloudFront and Route 53 to deliver content with lower latency",
+    "option_c": "A data center at the edge of town",
+    "option_d": "none of the above",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 25,
+    "explanation": "Edge locations are the points-of-presence for Content Delivery Networks.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:45.630542"
+  },
+  {
+    "subject_name": "AWS Cloud Mastery",
+    "order_index": 1,
+    "level_number": 2,
+    "id": "c2a23d83-0da6-43de-9c03-0b0eb0898830",
+    "level_id": "fbdafa1f-e3ff-493f-8486-1605d042f2a7",
+    "question_text": "What is the purpose of a 'NAT Gateway'?",
+    "option_a": "To allow public subnet instances to access the internet",
+    "option_b": "To allow private subnet instances to access the internet (e.g. for updates) while preventing the internet from initiating a connection to those instances",
+    "option_c": "To translate IPv6 to IPv4",
+    "option_d": "none of the above",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 25,
+    "explanation": "NAT Gateways are essential for maintaining the security of private workloads while still allowing them outbound access.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:45.512045"
+  },
+  {
+    "subject_name": "AWS Cloud Mastery",
+    "order_index": 1,
+    "level_number": 2,
+    "id": "c6ca98e8-04d4-43e4-a041-feea22d87831",
+    "level_id": "fbdafa1f-e3ff-493f-8486-1605d042f2a7",
+    "question_text": "What is the 'Cold Start' problem in Lambda?",
+    "option_a": "The server room is literally cold",
+    "option_b": "The latency experienced when a function is triggered after being idle, as AWS must spin up a new execution environment",
+    "option_c": "The code won't compile",
+    "option_d": "none of the above",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 30,
+    "explanation": "Cold starts can impact user-facing application performance for infrequently called functions.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:45.549971"
+  },
+  {
+    "subject_name": "AWS Cloud Mastery",
+    "order_index": 1,
+    "level_number": 2,
+    "id": "cc5fbcd7-4ee6-48b0-8e78-3b4687e00a89",
+    "level_id": "fbdafa1f-e3ff-493f-8486-1605d042f2a7",
+    "question_text": "What is 'AWS Transit Gateway'?",
+    "option_a": "A hub that connects VPCs and on-premises networks through a central point",
+    "option_b": "A ways to name a router",
+    "option_c": "A backup service",
+    "option_d": "none of the above",
+    "correct_options": [
+      "A"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 25,
+    "explanation": "Transit Gateway simplifies networking by removing the need for complex VPC peering meshes at scale.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:45.642628"
+  },
+  {
+    "subject_name": "AWS Cloud Mastery",
+    "order_index": 1,
+    "level_number": 2,
+    "id": "d0c35892-ea1c-488f-b410-aca9ce12f69f",
+    "level_id": "fbdafa1f-e3ff-493f-8486-1605d042f2a7",
+    "question_text": "How does Amazon Aurora differ from standard RDS MySQL?",
+    "option_a": "It's free",
+    "option_b": "It is cloud-native, uses a purpose-built distributed storage system, and can scale up to 15 read replicas with very low lag",
+    "option_c": "It is slower",
+    "option_d": "It doesn't support SQL",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 30,
+    "explanation": "Aurora is AWS's proprietary relational engine built for performance and scale in the cloud.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:45.562589"
+  },
+  {
+    "subject_name": "AWS Cloud Mastery",
+    "order_index": 1,
+    "level_number": 2,
+    "id": "dced5701-49b3-494e-9dc0-449dfd8ec7fd",
+    "level_id": "fbdafa1f-e3ff-493f-8486-1605d042f2a7",
+    "question_text": "What is the primary difference between a 'Security Group' and a 'Network ACL' (NACL)?",
+    "option_a": "One is for users, one is for groups",
+    "option_b": "Security Groups are stateful (returning traffic is allowed) and at the instance level; NACLs are stateless and at the subnet level",
+    "option_c": "NACLs are faster",
+    "option_d": "none of the above",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 30,
+    "explanation": "Security groups provide fine-grained control for specific instances, while NACLs provide a broader security layer for the entire subnet.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:45.488743"
+  },
+  {
+    "subject_name": "AWS Cloud Mastery",
+    "order_index": 1,
+    "level_number": 2,
+    "id": "e0fca76b-6ec1-4477-b6fd-95864161b1df",
+    "level_id": "fbdafa1f-e3ff-493f-8486-1605d042f2a7",
+    "question_text": "Inside a CloudFormation template, what is the 'Parameters' section used for?",
+    "option_a": "To define the resources",
+    "option_b": "To enable you to input custom values to your template each time you create or update a stack",
+    "option_c": "To output the results",
+    "option_d": "To define the license",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 25,
+    "explanation": "Parameters make templates reusable across different environments and configurations.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:45.528399"
+  },
+  {
+    "subject_name": "AWS Cloud Mastery",
+    "order_index": 1,
+    "level_number": 2,
+    "id": "e2d7e661-4c28-447b-8e7e-69feccf3b5d8",
+    "level_id": "fbdafa1f-e3ff-493f-8486-1605d042f2a7",
+    "question_text": "In Amazon RDS, what is the purpose of 'Multi-AZ' deployment?",
+    "option_a": "To provide high availability and automatic failover by maintaining a synchronous standby instance in a different AZ",
+    "option_b": "To increase read performance",
+    "option_c": "To decrease costs",
+    "option_d": "To move the database to a new region",
+    "correct_options": [
+      "A"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 30,
+    "explanation": "Multi-AZ is for fault tolerance; Read Replicas are for performance scaling.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:45.493475"
+  },
+  {
+    "subject_name": "AWS Cloud Mastery",
+    "order_index": 1,
+    "level_number": 2,
+    "id": "e85da774-3bfd-41da-93f3-226ec57ab6ee",
+    "level_id": "fbdafa1f-e3ff-493f-8486-1605d042f2a7",
+    "question_text": "What characterizes 'Amazon GuardDuty' findings?",
+    "option_a": "They are always false",
+    "option_b": "They provide information about the severity, the resources involved, and the type of potential security issue detected using machine learning",
+    "option_c": "They are only for S3",
+    "option_d": "none of the above",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 30,
+    "explanation": "GuardDuty results are ranked from 'Low' to 'High' to help security teams prioritize response.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:45.654906"
+  },
+  {
+    "subject_name": "AWS Cloud Mastery",
+    "order_index": 1,
+    "level_number": 2,
+    "id": "ec4c0d0a-505f-475f-8a3b-9c9be151af84",
+    "level_id": "fbdafa1f-e3ff-493f-8486-1605d042f2a7",
+    "question_text": "What is 'AWS Application Migration Service' (MGN)?",
+    "option_a": "A tool to move photos",
+    "option_b": "The primary service for lift-and-shift migrations to AWS, using block-level data replication from source to target",
+    "option_c": "A ways to delete apps",
+    "option_d": "none of the above",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 25,
+    "explanation": "MGN automates the migration of on-premises servers to EC2.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:45.626413"
+  },
+  {
+    "subject_name": "AWS Cloud Mastery",
+    "order_index": 1,
+    "level_number": 2,
+    "id": "ee250882-aa57-4539-86e1-6f9e4f7e4658",
+    "level_id": "fbdafa1f-e3ff-493f-8486-1605d042f2a7",
+    "question_text": "What is a Route 53 'Alias' record?",
+    "option_a": "A ways to name a user",
+    "option_b": "An AWS-specific routing record that points to internal AWS resources (like ELB, S3 websites) without incurring additional DNS query costs",
+    "option_c": "A nickname for a server",
+    "option_d": "A CNAME record",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 25,
+    "explanation": "Alias records are more efficient and flexible than standard CNAME records for AWS-integrated DNS.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:45.558664"
+  },
+  {
+    "subject_name": "AWS Cloud Mastery",
+    "order_index": 1,
+    "level_number": 2,
+    "id": "f0cb6230-8f08-485b-a341-730d17548785",
+    "level_id": "fbdafa1f-e3ff-493f-8486-1605d042f2a7",
+    "question_text": "What is the purpose of 'AWS CodeBuild'?",
+    "option_a": "To write code",
+    "option_b": "A fully managed continuous integration service that compiles source code, runs tests, and produces software packages that are ready to deploy",
+    "option_c": "To rename files",
+    "option_d": "none of the above",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 25,
+    "explanation": "CodeBuild is the 'build' stage of the AWS developer toolset, allowing for pay-as-you-go compilation.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:45.585278"
+  },
+  {
+    "subject_name": "AWS Cloud Mastery",
+    "order_index": 1,
+    "level_number": 2,
+    "id": "f2321221-a084-4c8b-82b9-1fe99516891e",
+    "level_id": "fbdafa1f-e3ff-493f-8486-1605d042f2a7",
+    "question_text": "What is 'Redshift Spectrum'?",
+    "option_a": "A ways to name colors",
+    "option_b": "A feature that allows you to run SQL queries against data stored directly in S3 without first loading it into Redshift tables",
+    "option_c": "A tool to delete data",
+    "option_d": "none of the above",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 30,
+    "explanation": "Spectrum bridges the gap between structured data warehouses and unstructured data lakes.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:45.646345"
+  },
+  {
+    "subject_name": "AWS Cloud Mastery",
+    "order_index": 1,
+    "level_number": 2,
+    "id": "f954bdfd-9b59-4070-9f91-7208ce44bcd7",
+    "level_id": "fbdafa1f-e3ff-493f-8486-1605d042f2a7",
+    "question_text": "What defines 'DynamoDB Provisioned Throughput'?",
+    "option_a": "The size of the table",
+    "option_b": "The amount of read and write units (RCU/WCU) you specify for the table, which governs its performance limit",
+    "option_c": "The number of users",
+    "option_d": "none of the above",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 30,
+    "explanation": "Provisioning ensures your table can handle the expected traffic, though on-demand mode is also available.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:45.618826"
+  },
+  {
+    "subject_name": "AWS Cloud Mastery",
+    "order_index": 1,
+    "level_number": 2,
+    "id": "fa247d35-5fcd-4703-9eb1-6b98efbb2dfc",
+    "level_id": "fbdafa1f-e3ff-493f-8486-1605d042f2a7",
+    "question_text": "What is a 'Customer Gateway' in a Site-to-Site VPN?",
+    "option_a": "An AWS router",
+    "option_b": "The technical representation of the on-premises VPN device in your AWS network configuration",
+    "option_c": "A ways to name a user",
+    "option_d": "none of the above",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 25,
+    "explanation": "A Customer Gateway provides the endpoint information for the AWS side of the VPN tunnel.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:45.638787"
+  },
+  {
+    "subject_name": "AWS Cloud Mastery",
+    "order_index": 1,
+    "level_number": 2,
+    "id": "fdbfe39f-8e1c-4bff-94e3-d2de1af6f92a",
+    "level_id": "fbdafa1f-e3ff-493f-8486-1605d042f2a7",
+    "question_text": "What is the primary goal of the 'Cost Optimization' pillar of the Well-Architected Framework?",
+    "option_a": "To hire fewer people",
+    "option_b": "To deliver systems that achieve business outcomes at the lowest price point",
+    "option_c": "To delete old code",
+    "option_d": "To avoid paying for AWS",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 25,
+    "explanation": "Cost optimization is about right-sizing and leveraging lower-cost architectures.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:45.610935"
+  },
+  {
+    "subject_name": "AWS Cloud Mastery",
+    "order_index": 1,
+    "level_number": 2,
+    "id": "fde755b5-3187-40ba-801d-098232eb60da",
+    "level_id": "fbdafa1f-e3ff-493f-8486-1605d042f2a7",
+    "question_text": "Which IAM entity should be used for granting temporary permissions to an AWS service (like EC2) to access other services (like S3)?",
+    "option_a": "IAM User",
+    "option_b": "IAM Group",
+    "option_c": "IAM Role",
+    "option_d": "Access Key",
+    "correct_options": [
+      "C"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 25,
+    "explanation": "Roles eliminate the need for hardcoded credentials on instances by providing temporary tokens.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:45.516074"
+  },
+  {
+    "subject_name": "AWS Cloud Mastery",
+    "order_index": 1,
+    "level_number": 2,
+    "id": "fef4c944-bff9-4562-92fb-7da8dd537a73",
+    "level_id": "fbdafa1f-e3ff-493f-8486-1605d042f2a7",
+    "question_text": "What characterizes 'Blue/Green Deployment' in AWS?",
+    "option_a": "Two versions of the logo",
+    "option_b": "A strategy where you maintain two identical production environments and use routing to switch traffic from one (Blue) to the other (Green) for a risk-free release",
+    "option_c": "Updating the OS",
+    "option_d": "none of the above",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 30,
+    "explanation": "Blue/green deployments are easily implemented using Route 53 or ELB weighting.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:45.588529"
+  }
+]

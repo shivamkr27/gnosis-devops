@@ -1,0 +1,1002 @@
+[
+  {
+    "subject_name": "CI/CD & GitOps",
+    "order_index": 2,
+    "level_number": 1,
+    "id": "021bdbb3-d871-42fe-a27e-3d5f62437add",
+    "level_id": "4dc3acfe-a14e-4f5b-8ff2-5d2a347f7f06",
+    "question_text": "Which command is used to record changes to the repository history?",
+    "option_a": "git commit",
+    "option_b": "git record",
+    "option_c": "git save",
+    "option_d": "git update",
+    "correct_options": [
+      "A"
+    ],
+    "question_type": "easy",
+    "timer_seconds": 15,
+    "explanation": "The 'git commit' command captures a snapshot of the project's currently staged changes.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:46.186717"
+  },
+  {
+    "subject_name": "CI/CD & GitOps",
+    "order_index": 2,
+    "level_number": 1,
+    "id": "057c471c-4d42-4149-81aa-62f09c0754c3",
+    "level_id": "4dc3acfe-a14e-4f5b-8ff2-5d2a347f7f06",
+    "question_text": "What is a 'Main' or 'Master' branch?",
+    "option_a": "A secondary branch for testing",
+    "option_b": "The default branch in a repository, usually representing the stable version of the code",
+    "option_c": "A branch for only the boss",
+    "option_d": "none of the above",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "easy",
+    "timer_seconds": 20,
+    "explanation": "Most CI/CD pipelines trigger production deployments when changes are merged into this branch.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:46.273713"
+  },
+  {
+    "subject_name": "CI/CD & GitOps",
+    "order_index": 2,
+    "level_number": 1,
+    "id": "08b8f3c0-70bc-4355-82eb-fef2d3a0eb99",
+    "level_id": "4dc3acfe-a14e-4f5b-8ff2-5d2a347f7f06",
+    "question_text": "What is the primary goal of Continuous Integration (CI)?",
+    "option_a": "To write code faster",
+    "option_b": "To integrate code changes into a shared repository frequently and automatically test them",
+    "option_c": "To delete old code",
+    "option_d": "To manage servers",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "easy",
+    "timer_seconds": 15,
+    "explanation": "CI aims to find bugs early by merging and testing small changes frequently.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:46.124542"
+  },
+  {
+    "subject_name": "CI/CD & GitOps",
+    "order_index": 2,
+    "level_number": 1,
+    "id": "1089819a-b0f5-4f9a-b67e-e352679f5949",
+    "level_id": "4dc3acfe-a14e-4f5b-8ff2-5d2a347f7f06",
+    "question_text": "Which technology is commonly used to package applications for consistent deployment in pipelines?",
+    "option_a": "Word",
+    "option_b": "Docker (Containers)",
+    "option_c": "Zip files",
+    "option_d": "PDF",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 25,
+    "explanation": "Containers ensure that the application runs the same way in dev, test, and production.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:46.179722"
+  },
+  {
+    "subject_name": "CI/CD & GitOps",
+    "order_index": 2,
+    "level_number": 1,
+    "id": "132877f0-fa98-4e7e-ab9e-6b8b7790be48",
+    "level_id": "4dc3acfe-a14e-4f5b-8ff2-5d2a347f7f06",
+    "question_text": "What is a 'Commit' in version control?",
+    "option_a": "Deleting the code",
+    "option_b": "A snapshot of changes saved to the repository history",
+    "option_c": "Sending an email",
+    "option_d": "A ways to name a file",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 20,
+    "explanation": "Committing saves your staged changes with a descriptive message and a unique ID.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:46.176484"
+  },
+  {
+    "subject_name": "CI/CD & GitOps",
+    "order_index": 2,
+    "level_number": 1,
+    "id": "171f1729-5e32-41db-9677-ccbca14e993f",
+    "level_id": "4dc3acfe-a14e-4f5b-8ff2-5d2a347f7f06",
+    "question_text": "What is 'Rolling Update'?",
+    "option_a": "Updating while driving a car",
+    "option_b": "A deployment strategy that replaces old versions of an app with new ones gradually to maintain availability",
+    "option_c": "Deleting everything and starting over",
+    "option_d": "none of the above",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "easy",
+    "timer_seconds": 15,
+    "explanation": "Rolling updates ensure that some instances of the app are always online during the update process.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:46.266929"
+  },
+  {
+    "subject_name": "CI/CD & GitOps",
+    "order_index": 2,
+    "level_number": 1,
+    "id": "2424d648-2e90-40dc-837c-d2b73ac1cfcb",
+    "level_id": "4dc3acfe-a14e-4f5b-8ff2-5d2a347f7f06",
+    "question_text": "What is an 'Image Registry' (e.g., Docker Hub)?",
+    "option_a": "A place to register your name",
+    "option_b": "A centralized server for storing and sharing container images",
+    "option_c": "A tool to edit photos",
+    "option_d": "none of the above",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "easy",
+    "timer_seconds": 15,
+    "explanation": "Registries allow pipelines to 'push' images after building and 'pull' them during deployment.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:46.277331"
+  },
+  {
+    "subject_name": "CI/CD & GitOps",
+    "order_index": 2,
+    "level_number": 1,
+    "id": "2dd32500-42e8-47f0-9754-9b7bf59d6a1a",
+    "level_id": "4dc3acfe-a14e-4f5b-8ff2-5d2a347f7f06",
+    "question_text": "Which command is used to initialize a new Git repository?",
+    "option_a": "git start",
+    "option_b": "git init",
+    "option_c": "git create",
+    "option_d": "git new",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "easy",
+    "timer_seconds": 15,
+    "explanation": "'git init' creates a new .git subdirectory in your current directory.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:46.190034"
+  },
+  {
+    "subject_name": "CI/CD & GitOps",
+    "order_index": 2,
+    "level_number": 1,
+    "id": "3727642b-2672-411c-85ab-9a10645b384a",
+    "level_id": "4dc3acfe-a14e-4f5b-8ff2-5d2a347f7f06",
+    "question_text": "What does 'Semantic Versioning' (SemVer) typically look like?",
+    "option_a": "Version 1, Version 2, Version 3",
+    "option_b": "Major.Minor.Patch (e.g., 1.2.3)",
+    "option_c": "Draft, Final, Finalv2",
+    "option_d": "none of the above",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "easy",
+    "timer_seconds": 15,
+    "explanation": "SemVer helps developers communicate the scope of changes in a release.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:46.234092"
+  },
+  {
+    "subject_name": "CI/CD & GitOps",
+    "order_index": 2,
+    "level_number": 1,
+    "id": "3d7eec42-52bc-41e1-a6ef-e5ba0727cece",
+    "level_id": "4dc3acfe-a14e-4f5b-8ff2-5d2a347f7f06",
+    "question_text": "What is 'Code Coverage'?",
+    "option_a": "The size of the code files",
+    "option_b": "A metric that shows what percentage of your source code is executed when running your tests",
+    "option_c": "Writing code for the whole company",
+    "option_d": "none of the above",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "easy",
+    "timer_seconds": 20,
+    "explanation": "Higher code coverage generally indicates that more of the logic has been verified by tests.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:46.237393"
+  },
+  {
+    "subject_name": "CI/CD & GitOps",
+    "order_index": 2,
+    "level_number": 1,
+    "id": "4b3445fa-d40e-4384-8277-d7deaccaa30d",
+    "level_id": "4dc3acfe-a14e-4f5b-8ff2-5d2a347f7f06",
+    "question_text": "Which tool is used most commonly for source code version control today?",
+    "option_a": "SVN",
+    "option_b": "Git",
+    "option_c": "Mercurial",
+    "option_d": "CVS",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "easy",
+    "timer_seconds": 20,
+    "explanation": "Git is the industry standard for distributed version control.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:46.119629"
+  },
+  {
+    "subject_name": "CI/CD & GitOps",
+    "order_index": 2,
+    "level_number": 1,
+    "id": "4dcd00f6-a2c6-4c7e-9264-7ac04d11a63e",
+    "level_id": "4dc3acfe-a14e-4f5b-8ff2-5d2a347f7f06",
+    "question_text": "What is a 'Secret' in a CI/CD pipeline (e.g., API keys, passwords)?",
+    "option_a": "A hidden folder",
+    "option_b": "Sensitive information that should be encrypted and protected, not stored in plain text code",
+    "option_c": "A surprise feature",
+    "option_d": "A way to hide files from the boss",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "easy",
+    "timer_seconds": 20,
+    "explanation": "Secrets must be managed securely (e.g., in GitHub Secrets or vault) to prevent leaks.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:46.212597"
+  },
+  {
+    "subject_name": "CI/CD & GitOps",
+    "order_index": 2,
+    "level_number": 1,
+    "id": "5676680c-eaba-4a95-9c79-778695d0153b",
+    "level_id": "4dc3acfe-a14e-4f5b-8ff2-5d2a347f7f06",
+    "question_text": "Which of these is a popular open-source automation server used for CI/CD pipelines?",
+    "option_a": "Jenkins",
+    "option_b": "Photoshop",
+    "option_c": "Excel",
+    "option_d": "Slack",
+    "correct_options": [
+      "A"
+    ],
+    "question_type": "easy",
+    "timer_seconds": 20,
+    "explanation": "Jenkins is a widely used tool for automating various stages of software development.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:46.129604"
+  },
+  {
+    "subject_name": "CI/CD & GitOps",
+    "order_index": 2,
+    "level_number": 1,
+    "id": "5721231c-5d94-4783-a076-49f98382c125",
+    "level_id": "4dc3acfe-a14e-4f5b-8ff2-5d2a347f7f06",
+    "question_text": "What is 'Manual Approval' in a pipeline?",
+    "option_a": "A step where the server stops and waits for a human to click 'Approve' before proceeding",
+    "option_b": "Approving a new employee",
+    "option_c": "Writing a letter to the boss",
+    "option_d": "none of the above",
+    "correct_options": [
+      "A"
+    ],
+    "question_type": "easy",
+    "timer_seconds": 15,
+    "explanation": "Manual gates are common for production deployments to ensure final human verification.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:46.286229"
+  },
+  {
+    "subject_name": "CI/CD & GitOps",
+    "order_index": 2,
+    "level_number": 1,
+    "id": "5e662f79-9e58-47e9-89eb-95bbaed821ab",
+    "level_id": "4dc3acfe-a14e-4f5b-8ff2-5d2a347f7f06",
+    "question_text": "What is 'Downtime'?",
+    "option_a": "Time to sleep",
+    "option_b": "A period when a service is unavailable to users",
+    "option_c": "The time spent writing code",
+    "option_d": "none of the above",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "easy",
+    "timer_seconds": 20,
+    "explanation": "CI/CD aims to minimize downtime through automated and safe deployment techniques.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:46.31968"
+  },
+  {
+    "subject_name": "CI/CD & GitOps",
+    "order_index": 2,
+    "level_number": 1,
+    "id": "627c10ac-3087-4541-b844-1223c2a1ea89",
+    "level_id": "4dc3acfe-a14e-4f5b-8ff2-5d2a347f7f06",
+    "question_text": "Which of these is a popular cloud-based CI/CD service?",
+    "option_a": "GitHub Actions",
+    "option_b": "Microsoft Word",
+    "option_c": "Adobe Reader",
+    "option_d": "none of the above",
+    "correct_options": [
+      "A"
+    ],
+    "question_type": "easy",
+    "timer_seconds": 15,
+    "explanation": "GitHub Actions, GitLab CI, and CircleCI are popular hosted automation platforms.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:46.282323"
+  },
+  {
+    "subject_name": "CI/CD & GitOps",
+    "order_index": 2,
+    "level_number": 1,
+    "id": "69c81fcd-0224-4b6d-ab89-1d83df21a292",
+    "level_id": "4dc3acfe-a14e-4f5b-8ff2-5d2a347f7f06",
+    "question_text": "Which command is used to delete a local branch?",
+    "option_a": "git branch -d [name]",
+    "option_b": "git remove [name]",
+    "option_c": "git delete [name]",
+    "option_d": "git kill [name]",
+    "correct_options": [
+      "A"
+    ],
+    "question_type": "easy",
+    "timer_seconds": 15,
+    "explanation": "'git branch -d' safely deletes a branch if it has been merged.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:46.297156"
+  },
+  {
+    "subject_name": "CI/CD & GitOps",
+    "order_index": 2,
+    "level_number": 1,
+    "id": "6a6de450-3d50-4754-a707-5e95fd394d69",
+    "level_id": "4dc3acfe-a14e-4f5b-8ff2-5d2a347f7f06",
+    "question_text": "Which command is used to download an existing Git repository from a server?",
+    "option_a": "git download",
+    "option_b": "git copy",
+    "option_c": "git clone",
+    "option_d": "git get",
+    "correct_options": [
+      "C"
+    ],
+    "question_type": "easy",
+    "timer_seconds": 15,
+    "explanation": "'git clone' creates a local copy of a remote repository.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:46.196729"
+  },
+  {
+    "subject_name": "CI/CD & GitOps",
+    "order_index": 2,
+    "level_number": 1,
+    "id": "6d57e85a-b534-4cf0-99d8-485be1574981",
+    "level_id": "4dc3acfe-a14e-4f5b-8ff2-5d2a347f7f06",
+    "question_text": "What is a 'Runner' or 'Agent' in a CI/CD system?",
+    "option_a": "A person running in the office",
+    "option_b": "The machine or container that actually executes the steps defined in a job",
+    "option_c": "A way to speed up the internet",
+    "option_d": "none of the above",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "easy",
+    "timer_seconds": 15,
+    "explanation": "Runners provide the environment where your scripts and tests run.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:46.230463"
+  },
+  {
+    "subject_name": "CI/CD & GitOps",
+    "order_index": 2,
+    "level_number": 1,
+    "id": "6e4a7472-3a55-42be-85d4-8fee0d7dd224",
+    "level_id": "4dc3acfe-a14e-4f5b-8ff2-5d2a347f7f06",
+    "question_text": "What is 'Linting' in a CI pipeline?",
+    "option_a": "Cleaning a computer screen",
+    "option_b": "Automatically checking code for stylistic or programmatic errors",
+    "option_c": "Deleting unused files",
+    "option_d": "Sending emails",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "easy",
+    "timer_seconds": 15,
+    "explanation": "Linters help maintain code quality and consistency across a team.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:46.203331"
+  },
+  {
+    "subject_name": "CI/CD & GitOps",
+    "order_index": 2,
+    "level_number": 1,
+    "id": "6ed2bed0-35b1-4715-abbc-03102721b3ed",
+    "level_id": "4dc3acfe-a14e-4f5b-8ff2-5d2a347f7f06",
+    "question_text": "Which command is used to see the history of commits in Git?",
+    "option_a": "git log",
+    "option_b": "git history",
+    "option_c": "git show",
+    "option_d": "git list",
+    "correct_options": [
+      "A"
+    ],
+    "question_type": "easy",
+    "timer_seconds": 15,
+    "explanation": "'git log' shows the author, date, and message for all commits in the current branch.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:46.247673"
+  },
+  {
+    "subject_name": "CI/CD & GitOps",
+    "order_index": 2,
+    "level_number": 1,
+    "id": "70aeedf1-31d3-4ac2-976c-c298b0f23500",
+    "level_id": "4dc3acfe-a14e-4f5b-8ff2-5d2a347f7f06",
+    "question_text": "What is the 'Source of Truth' in GitOps?",
+    "option_a": "The developer's memory",
+    "option_b": "The Git repository",
+    "option_c": "The cloud console",
+    "option_d": "The Slack channel",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "easy",
+    "timer_seconds": 20,
+    "explanation": "In GitOps, the desired state of the system is entirely defined in Git.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:46.215811"
+  },
+  {
+    "subject_name": "CI/CD & GitOps",
+    "order_index": 2,
+    "level_number": 1,
+    "id": "7d027bb2-36ae-4be9-aee2-f8313279a8d6",
+    "level_id": "4dc3acfe-a14e-4f5b-8ff2-5d2a347f7f06",
+    "question_text": "What is an 'Environment Variable' in a CI pipeline?",
+    "option_a": "A variable about the weather",
+    "option_b": "A value that can be passed to the build/test environment to configure behavior without changing code",
+    "option_c": "A folder in the cloud",
+    "option_d": "none of the above",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "easy",
+    "timer_seconds": 15,
+    "explanation": "Environment variables are used for configuring database URLs, feature flags, and secrets.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:46.251463"
+  },
+  {
+    "subject_name": "CI/CD & GitOps",
+    "order_index": 2,
+    "level_number": 1,
+    "id": "81c0d848-de53-432b-994a-dc6dec28b41a",
+    "level_id": "4dc3acfe-a14e-4f5b-8ff2-5d2a347f7f06",
+    "question_text": "Which Git command creates a new branch?",
+    "option_a": "git branch [name]",
+    "option_b": "git merge [name]",
+    "option_c": "git status",
+    "option_d": "git remote",
+    "correct_options": [
+      "A"
+    ],
+    "question_type": "easy",
+    "timer_seconds": 15,
+    "explanation": "Git branch is used to list, create, or delete branches.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:46.168704"
+  },
+  {
+    "subject_name": "CI/CD & GitOps",
+    "order_index": 2,
+    "level_number": 1,
+    "id": "84c7831e-05ed-46de-9a1a-8d8428ab0fd3",
+    "level_id": "4dc3acfe-a14e-4f5b-8ff2-5d2a347f7f06",
+    "question_text": "Which command displays the current state of the working directory and staging area?",
+    "option_a": "git status",
+    "option_b": "git show",
+    "option_c": "git info",
+    "option_d": "git list",
+    "correct_options": [
+      "A"
+    ],
+    "question_type": "easy",
+    "timer_seconds": 15,
+    "explanation": "'git status' shows which changes have been staged, which haven't, and which files aren't being tracked by Git.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:46.193487"
+  },
+  {
+    "subject_name": "CI/CD & GitOps",
+    "order_index": 2,
+    "level_number": 1,
+    "id": "8fc38001-eacf-47a1-ab44-15159821f27d",
+    "level_id": "4dc3acfe-a14e-4f5b-8ff2-5d2a347f7f06",
+    "question_text": "Which command is used to move changes from your local repository to a remote server?",
+    "option_a": "git pull",
+    "option_b": "git push",
+    "option_c": "git fetch",
+    "option_d": "git commit",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "easy",
+    "timer_seconds": 15,
+    "explanation": "Git push 'pushes' your committed changes to the upstream remote repository.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:46.134245"
+  },
+  {
+    "subject_name": "CI/CD & GitOps",
+    "order_index": 2,
+    "level_number": 1,
+    "id": "94bcb421-b265-4563-aa8d-d4f91ee08b3b",
+    "level_id": "4dc3acfe-a14e-4f5b-8ff2-5d2a347f7f06",
+    "question_text": "What does IaC stand for?",
+    "option_a": "Internet as Code",
+    "option_b": "Infrastructure as Code",
+    "option_c": "Interface as Code",
+    "option_d": "Information and Communication",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 25,
+    "explanation": "Infrastructure as Code allows managing servers and networks using configuration files (like Terraform).",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:46.173203"
+  },
+  {
+    "subject_name": "CI/CD & GitOps",
+    "order_index": 2,
+    "level_number": 1,
+    "id": "953800ee-8719-4af3-8fec-5e35cfe2b0ad",
+    "level_id": "4dc3acfe-a14e-4f5b-8ff2-5d2a347f7f06",
+    "question_text": "What is a 'Conflict' in Git?",
+    "option_a": "Two developers fighting",
+    "option_b": "When two sets of changes are made to the same part of a file and Git cannot merge them automatically",
+    "option_c": "A bug in the compiler",
+    "option_d": "none of the above",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "easy",
+    "timer_seconds": 15,
+    "explanation": "Conflicts must be resolved manually by the developer to decide which changes to keep.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:46.254978"
+  },
+  {
+    "subject_name": "CI/CD & GitOps",
+    "order_index": 2,
+    "level_number": 1,
+    "id": "95b2ef6a-7b53-4a2f-a040-563e960c59c3",
+    "level_id": "4dc3acfe-a14e-4f5b-8ff2-5d2a347f7f06",
+    "question_text": "What is 'Staging' in the context of deployment?",
+    "option_a": "The production server",
+    "option_b": "A pre-production environment that mimics production for final testing",
+    "option_c": "The developer's laptop",
+    "option_d": "The trash can",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "easy",
+    "timer_seconds": 20,
+    "explanation": "Staging allows teams to verify that everything works correctly in a realistic environment before going live.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:46.155374"
+  },
+  {
+    "subject_name": "CI/CD & GitOps",
+    "order_index": 2,
+    "level_number": 1,
+    "id": "9d719702-0597-4b1f-8440-2381f8f85b73",
+    "level_id": "4dc3acfe-a14e-4f5b-8ff2-5d2a347f7f06",
+    "question_text": "What is a 'Changelog'?",
+    "option_a": "A list of users who changed logs",
+    "option_b": "A document that lists the changes made in each version of the software",
+    "option_c": "A tool to delete logs",
+    "option_d": "none of the above",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "easy",
+    "timer_seconds": 15,
+    "explanation": "Changelogs help users and developers understand what's new or fixed in a release.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:46.293143"
+  },
+  {
+    "subject_name": "CI/CD & GitOps",
+    "order_index": 2,
+    "level_number": 1,
+    "id": "9df8c2db-8029-4705-81ad-2395cf6f65be",
+    "level_id": "4dc3acfe-a14e-4f5b-8ff2-5d2a347f7f06",
+    "question_text": "Which command is used to combine changes from one branch into another?",
+    "option_a": "git combine",
+    "option_b": "git merge",
+    "option_c": "git add",
+    "option_d": "git init",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "easy",
+    "timer_seconds": 15,
+    "explanation": "Git merge integrates histories from two branches together.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:46.182927"
+  },
+  {
+    "subject_name": "CI/CD & GitOps",
+    "order_index": 2,
+    "level_number": 1,
+    "id": "a0ef1ff7-5344-4097-842a-c445120f2b7b",
+    "level_id": "4dc3acfe-a14e-4f5b-8ff2-5d2a347f7f06",
+    "question_text": "What is a 'Pull Request' (PR) or 'Merge Request' (MR)?",
+    "option_a": "Requesting a new laptop",
+    "option_b": "A way to propose changes to a repository and ask for a code review before merging",
+    "option_c": "Asking for more RAM",
+    "option_d": "Requesting to leave work early",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "easy",
+    "timer_seconds": 20,
+    "explanation": "PRs are the standard way for teams to collaborate and review code in Git-based platforms.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:46.209321"
+  },
+  {
+    "subject_name": "CI/CD & GitOps",
+    "order_index": 2,
+    "level_number": 1,
+    "id": "a8363d13-1ffe-4ab3-9947-6a37d91a054e",
+    "level_id": "4dc3acfe-a14e-4f5b-8ff2-5d2a347f7f06",
+    "question_text": "What is a 'Pipeline'?",
+    "option_a": "A physical water pipe",
+    "option_b": "A series of automated steps code must pass through to be built, tested, and deployed",
+    "option_c": "A list of programmer names",
+    "option_d": "none of the above",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "easy",
+    "timer_seconds": 15,
+    "explanation": "Pipelines define the 'factory line' for software creation.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:46.313353"
+  },
+  {
+    "subject_name": "CI/CD & GitOps",
+    "order_index": 2,
+    "level_number": 1,
+    "id": "a8ce27be-b45a-4c62-bbc0-26b707adcddb",
+    "level_id": "4dc3acfe-a14e-4f5b-8ff2-5d2a347f7f06",
+    "question_text": "What is a 'Tag' in Git used for?",
+    "option_a": "A sticker for the monitor",
+    "option_b": "A permanent label used to mark specific points in the repository history, usually for releases (e.g., v1.0)",
+    "option_c": "A way to name a file",
+    "option_d": "none of the above",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "easy",
+    "timer_seconds": 15,
+    "explanation": "Tags are like 'bookmarks' that don't change as more commits are added.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:46.244209"
+  },
+  {
+    "subject_name": "CI/CD & GitOps",
+    "order_index": 2,
+    "level_number": 1,
+    "id": "b1a92cf2-a60e-4681-a535-fe8d01aa39a0",
+    "level_id": "4dc3acfe-a14e-4f5b-8ff2-5d2a347f7f06",
+    "question_text": "In a pipeline, what is a compiled result of code called?",
+    "option_a": "Source file",
+    "option_b": "Artifact",
+    "option_c": "Snippet",
+    "option_d": "Log",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "easy",
+    "timer_seconds": 20,
+    "explanation": "An artifact is a deployable package (like a .jar, .war, or Docker image) produced during the build stage.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:46.139121"
+  },
+  {
+    "subject_name": "CI/CD & GitOps",
+    "order_index": 2,
+    "level_number": 1,
+    "id": "c145948a-8b3c-493b-a1cf-68f3f46b0476",
+    "level_id": "4dc3acfe-a14e-4f5b-8ff2-5d2a347f7f06",
+    "question_text": "What is an 'Orchestrator' in a CI/CD context?",
+    "option_a": "A musical conductor",
+    "option_b": "A system that manages the execution and flow of multiple jobs or services (e.g., Kubernetes or Jenkins)",
+    "option_c": "A tool to write code",
+    "option_d": "none of the above",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "easy",
+    "timer_seconds": 20,
+    "explanation": "Orchestrators coordinate complex workflows across many machines.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:46.240496"
+  },
+  {
+    "subject_name": "CI/CD & GitOps",
+    "order_index": 2,
+    "level_number": 1,
+    "id": "c1b8536a-e9d9-41ae-a302-793a54ba15cc",
+    "level_id": "4dc3acfe-a14e-4f5b-8ff2-5d2a347f7f06",
+    "question_text": "What is 'Pipeline as Code'?",
+    "option_a": "Writing the pipeline instructions in a text file (like YAML or Groovy) inside the repository",
+    "option_b": "Writing the code inside a pipe",
+    "option_c": "Deleting the pipeline",
+    "option_d": "none of the above",
+    "correct_options": [
+      "A"
+    ],
+    "question_type": "easy",
+    "timer_seconds": 15,
+    "explanation": "Pipeline as code allows the automation steps to be versioned and reviewed just like application code.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:46.258536"
+  },
+  {
+    "subject_name": "CI/CD & GitOps",
+    "order_index": 2,
+    "level_number": 1,
+    "id": "c49c6084-3d0d-4648-90f0-b0f5cbb62b95",
+    "level_id": "4dc3acfe-a14e-4f5b-8ff2-5d2a347f7f06",
+    "question_text": "What is a 'Job' in a CI/CD automation server?",
+    "option_a": "A way to get paid",
+    "option_b": "A specific task or set of steps (like build, test, deploy) defined in a pipeline",
+    "option_c": "The name of the server",
+    "option_d": "none of the above",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "easy",
+    "timer_seconds": 15,
+    "explanation": "Jobs are the building blocks of a full automation workflow.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:46.223598"
+  },
+  {
+    "subject_name": "CI/CD & GitOps",
+    "order_index": 2,
+    "level_number": 1,
+    "id": "c84acc6c-ea5d-465e-b983-34b0ce635955",
+    "level_id": "4dc3acfe-a14e-4f5b-8ff2-5d2a347f7f06",
+    "question_text": "Which command is used to update your local branch with changes from the remote server?",
+    "option_a": "git download",
+    "option_b": "git pull",
+    "option_c": "git update",
+    "option_d": "git get",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "easy",
+    "timer_seconds": 15,
+    "explanation": "'git pull' fetches changes from the remote and merges them into your current branch.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:46.270304"
+  },
+  {
+    "subject_name": "CI/CD & GitOps",
+    "order_index": 2,
+    "level_number": 1,
+    "id": "c932ec2d-8562-45b6-a115-49c0593b9836",
+    "level_id": "4dc3acfe-a14e-4f5b-8ff2-5d2a347f7f06",
+    "question_text": "Which test should accompany a fix for a previously observed rounding defect?",
+    "option_a": "Only a performance benchmark",
+    "option_b": "A screenshot of the home page",
+    "option_c": "A repeatable check using the failing boundary input",
+    "option_d": "Only a fresh install",
+    "correct_options": [
+      "C"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 45,
+    "explanation": "A regression test detects recurrence of the specific defect.",
+    "source": "original",
+    "created_at": "2026-05-27T10:21:46.289645"
+  },
+  {
+    "subject_name": "CI/CD & GitOps",
+    "order_index": 2,
+    "level_number": 1,
+    "id": "cd81b833-c001-49b8-a483-6e7854773d7d",
+    "level_id": "4dc3acfe-a14e-4f5b-8ff2-5d2a347f7f06",
+    "question_text": "What happens if a test fails in a CI pipeline?",
+    "option_a": "The pipeline continues to deployment",
+    "option_b": "The pipeline stops (breaks) and notifies the developers",
+    "option_c": "The code is automatically deleted",
+    "option_d": "Nothing",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "easy",
+    "timer_seconds": 20,
+    "explanation": "A primary role of CI is to act as a gatekeeper, preventing faulty code from progressing.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:46.161242"
+  },
+  {
+    "subject_name": "CI/CD & GitOps",
+    "order_index": 2,
+    "level_number": 1,
+    "id": "cdcfb38f-0d38-49b1-a8d9-3f6bcb7ecb9e",
+    "level_id": "4dc3acfe-a14e-4f5b-8ff2-5d2a347f7f06",
+    "question_text": "What type of test checks if a single function or class works as expected?",
+    "option_a": "Integration Test",
+    "option_b": "Unit Test",
+    "option_c": "Stress Test",
+    "option_d": "User Acceptance Test",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "easy",
+    "timer_seconds": 20,
+    "explanation": "Unit tests focus on the smallest testable parts of an application in isolation.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:46.145415"
+  },
+  {
+    "subject_name": "CI/CD & GitOps",
+    "order_index": 2,
+    "level_number": 1,
+    "id": "d7cde602-a2f0-4d72-8867-dbb441044e2d",
+    "level_id": "4dc3acfe-a14e-4f5b-8ff2-5d2a347f7f06",
+    "question_text": "What is an 'Integration Test'?",
+    "option_a": "Testing one line of code",
+    "option_b": "Testing how different parts of an application work together",
+    "option_c": "Testing the user's internet",
+    "option_d": "none of the above",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "easy",
+    "timer_seconds": 20,
+    "explanation": "Integration tests verify that components (like the API and Database) interact correctly.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:46.262667"
+  },
+  {
+    "subject_name": "CI/CD & GitOps",
+    "order_index": 2,
+    "level_number": 1,
+    "id": "dc5a1ed6-5112-4972-9a1f-fa4f4c3694dd",
+    "level_id": "4dc3acfe-a14e-4f5b-8ff2-5d2a347f7f06",
+    "question_text": "Which file is used to specify which files Git should ignore and not track?",
+    "option_a": ".gitconfig",
+    "option_b": ".gitignore",
+    "option_c": ".gitattributes",
+    "option_d": "gitignore.txt",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "easy",
+    "timer_seconds": 15,
+    "explanation": ".gitignore prevents temporary files, logs, and sensitive data from being committed accidentally.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:46.226922"
+  },
+  {
+    "subject_name": "CI/CD & GitOps",
+    "order_index": 2,
+    "level_number": 1,
+    "id": "e4309ba7-759e-41cf-baa5-483429692543",
+    "level_id": "4dc3acfe-a14e-4f5b-8ff2-5d2a347f7f06",
+    "question_text": "What is 'Shift Left' security?",
+    "option_a": "Moving computer monitors to the left",
+    "option_b": "Integrating security practices earlier in the software development lifecycle (further to the 'left' on the timeline)",
+    "option_c": "Only hiring security experts from the left",
+    "option_d": "none of the above",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "easy",
+    "timer_seconds": 20,
+    "explanation": "Shift-left reduces the cost and risk of security issues by catching them during development.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:46.301006"
+  },
+  {
+    "subject_name": "CI/CD & GitOps",
+    "order_index": 2,
+    "level_number": 1,
+    "id": "e9687c7e-c149-4da1-8d91-ec75a01cdaba",
+    "level_id": "4dc3acfe-a14e-4f5b-8ff2-5d2a347f7f06",
+    "question_text": "Which command is used to add specific files to the staging area?",
+    "option_a": "git add [file]",
+    "option_b": "git stage [file]",
+    "option_c": "git commit [file]",
+    "option_d": "git include [file]",
+    "correct_options": [
+      "A"
+    ],
+    "question_type": "easy",
+    "timer_seconds": 15,
+    "explanation": "'git add' marks changes in a file to be included in the next commit.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:46.305816"
+  },
+  {
+    "subject_name": "CI/CD & GitOps",
+    "order_index": 2,
+    "level_number": 1,
+    "id": "f00e6719-c333-4a21-933e-606249c55cc6",
+    "level_id": "4dc3acfe-a14e-4f5b-8ff2-5d2a347f7f06",
+    "question_text": "What is the name of the process that automatically tries to build and test code whenever a developer pushes a change?",
+    "option_a": "Manual Testing",
+    "option_b": "Continuous Integration",
+    "option_c": "Code Backup",
+    "option_d": "File Sharing",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "easy",
+    "timer_seconds": 15,
+    "explanation": "CI ensures that the software is always in a buildable and testable state.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:46.199951"
+  },
+  {
+    "subject_name": "CI/CD & GitOps",
+    "order_index": 2,
+    "level_number": 1,
+    "id": "f2a9e88b-7366-486f-bd75-108990209817",
+    "level_id": "4dc3acfe-a14e-4f5b-8ff2-5d2a347f7f06",
+    "question_text": "Which file is typically used to define a pipeline in GitHub Actions?",
+    "option_a": "Jenkinsfile",
+    "option_b": "A YAML file in .github/workflows directory",
+    "option_c": "pom.xml",
+    "option_d": "package.json",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 25,
+    "explanation": "GitHub Actions uses YAML files located in a specific directory to define workflow automation.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:46.150984"
+  },
+  {
+    "subject_name": "CI/CD & GitOps",
+    "order_index": 2,
+    "level_number": 1,
+    "id": "f4326185-ccc9-4770-b112-57737027bf24",
+    "level_id": "4dc3acfe-a14e-4f5b-8ff2-5d2a347f7f06",
+    "question_text": "What does CD stand for in the context of a DevOps pipeline?",
+    "option_a": "Continuous Design",
+    "option_b": "Continuous Deployment",
+    "option_c": "Code Delivery",
+    "option_d": "Centralized Database",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "easy",
+    "timer_seconds": 20,
+    "explanation": "CD stands for Continuous Delivery or Continuous Deployment, focusing on automated software release processes.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:46.11338"
+  },
+  {
+    "subject_name": "CI/CD & GitOps",
+    "order_index": 2,
+    "level_number": 1,
+    "id": "fd3ae7b9-5f98-49d6-b070-6205b29c8fd8",
+    "level_id": "4dc3acfe-a14e-4f5b-8ff2-5d2a347f7f06",
+    "question_text": "Which environment is usually where users interact with the final version of the application?",
+    "option_a": "Development",
+    "option_b": "Production",
+    "option_c": "Staging",
+    "option_d": "QA",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "easy",
+    "timer_seconds": 20,
+    "explanation": "Production is the live environment where the app is 'served' to customers.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:46.22007"
+  }
+]

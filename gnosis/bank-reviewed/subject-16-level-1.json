@@ -1,0 +1,1004 @@
+[
+  {
+    "subject_name": "Linux",
+    "order_index": 16,
+    "level_number": 1,
+    "id": "005974b5-a297-46ad-a7e4-1ecc2542b6ee",
+    "level_id": "d45bd642-445b-49b2-be28-7590e2847a58",
+    "question_text": "Which command is used to change file permissions?",
+    "option_a": "chown",
+    "option_b": "chmod",
+    "option_c": "chgrp",
+    "option_d": "permit",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "easy",
+    "timer_seconds": 20,
+    "explanation": "chmod (change mode) is used to set rwx permissions.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:21.385572"
+  },
+  {
+    "subject_name": "Linux",
+    "order_index": 16,
+    "level_number": 1,
+    "id": "0393c9ec-92e4-4890-bf3b-661f8bc254a8",
+    "level_id": "d45bd642-445b-49b2-be28-7590e2847a58",
+    "question_text": "How do you clear the current terminal screen?",
+    "option_a": "clean",
+    "option_b": "clear",
+    "option_c": "wipe",
+    "option_d": "reset",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "easy",
+    "timer_seconds": 20,
+    "explanation": "The 'clear' command wipes the text from the terminal window.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:21.323411"
+  },
+  {
+    "subject_name": "Linux",
+    "order_index": 16,
+    "level_number": 1,
+    "id": "07d996ec-9953-4496-b4f1-edabffc32ad4",
+    "level_id": "d45bd642-445b-49b2-be28-7590e2847a58",
+    "question_text": "How do you view the list of commands you previously typed?",
+    "option_a": "log",
+    "option_b": "past",
+    "option_c": "history",
+    "option_d": "prev",
+    "correct_options": [
+      "C"
+    ],
+    "question_type": "easy",
+    "timer_seconds": 20,
+    "explanation": "The 'history' command displays the shell's command history buffer.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:21.37184"
+  },
+  {
+    "subject_name": "Linux",
+    "order_index": 16,
+    "level_number": 1,
+    "id": "07e7cbb0-2d01-4b76-9548-843873ced700",
+    "level_id": "d45bd642-445b-49b2-be28-7590e2847a58",
+    "question_text": "Which command shows the amount of free disk space on the system?",
+    "option_a": "du",
+    "option_b": "df",
+    "option_c": "free",
+    "option_d": "disk",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 30,
+    "explanation": "df stands for 'disk free'.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:21.444071"
+  },
+  {
+    "subject_name": "Linux",
+    "order_index": 16,
+    "level_number": 1,
+    "id": "0843c0a0-94c6-451a-b98c-0328dc9c508c",
+    "level_id": "d45bd642-445b-49b2-be28-7590e2847a58",
+    "question_text": "What character is used to pipe the output of one command into another?",
+    "option_a": ">",
+    "option_b": "<",
+    "option_c": "|",
+    "option_d": "&",
+    "correct_options": [
+      "C"
+    ],
+    "question_type": "easy",
+    "timer_seconds": 15,
+    "explanation": "The pipe character | connects the stdout of command A to the stdin of command B.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:21.365416"
+  },
+  {
+    "subject_name": "Linux",
+    "order_index": 16,
+    "level_number": 1,
+    "id": "09f9f1f4-4108-4fd9-9e20-95c2eb121ee2",
+    "level_id": "d45bd642-445b-49b2-be28-7590e2847a58",
+    "question_text": "In the permission string '-rwxr-xr-x', what does the first 'rwx' represent?",
+    "option_a": "Permissions for the User (Owner)",
+    "option_b": "Permissions for the Group",
+    "option_c": "Permissions for Others",
+    "option_d": "System permissions",
+    "correct_options": [
+      "A"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 25,
+    "explanation": "Linux permissions are grouped into three sets: Owner, Group, and Others.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:58.142885"
+  },
+  {
+    "subject_name": "Linux",
+    "order_index": 16,
+    "level_number": 1,
+    "id": "0c8952d8-44b5-4f7d-8f50-0c9d814c614f",
+    "level_id": "d45bd642-445b-49b2-be28-7590e2847a58",
+    "question_text": "To view the manual or help page for a command, use:",
+    "option_a": "help",
+    "option_b": "info",
+    "option_c": "man",
+    "option_d": "guide",
+    "correct_options": [
+      "C"
+    ],
+    "question_type": "easy",
+    "timer_seconds": 20,
+    "explanation": "'man' command displays the reference manual for most Linux commands.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:21.311285"
+  },
+  {
+    "subject_name": "Linux",
+    "order_index": 16,
+    "level_number": 1,
+    "id": "16c16099-f13f-4553-b522-c7ca7d603283",
+    "level_id": "d45bd642-445b-49b2-be28-7590e2847a58",
+    "question_text": "Which command is used to change the owner of a file?",
+    "option_a": "chmod",
+    "option_b": "chown",
+    "option_c": "usermod",
+    "option_d": "owner",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 25,
+    "explanation": "chown (change owner) modifies file ownership settings.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:21.389417"
+  },
+  {
+    "subject_name": "Linux",
+    "order_index": 16,
+    "level_number": 1,
+    "id": "1a2e3bbe-99ab-407f-8abd-9e9971dff9ce",
+    "level_id": "d45bd642-445b-49b2-be28-7590e2847a58",
+    "question_text": "How can you view just the last 10 lines of a file?",
+    "option_a": "last 10 file",
+    "option_b": "tail file",
+    "option_c": "head file",
+    "option_d": "bottom file",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 25,
+    "explanation": "'tail' shows the end of a file.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:21.345098"
+  },
+  {
+    "subject_name": "Linux",
+    "order_index": 16,
+    "level_number": 1,
+    "id": "20411e7b-7537-4aa0-bc6c-e92e9cca4207",
+    "level_id": "d45bd642-445b-49b2-be28-7590e2847a58",
+    "question_text": "What does '>>' mean in shell redirection?",
+    "option_a": "Overwrite a file",
+    "option_b": "Append output to the end of a file",
+    "option_c": "Filter out errors",
+    "option_d": "Read from a file",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 20,
+    "explanation": ">> adds data to an existing file without deleting previous content.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:21.410625"
+  },
+  {
+    "subject_name": "Linux",
+    "order_index": 16,
+    "level_number": 1,
+    "id": "214aba91-6813-4fc0-ac8a-83562250d7d9",
+    "level_id": "d45bd642-445b-49b2-be28-7590e2847a58",
+    "question_text": "Which command tells you the name of the user you are currently logged in as?",
+    "option_a": "me",
+    "option_b": "id",
+    "option_c": "whoami",
+    "option_d": "user",
+    "correct_options": [
+      "C"
+    ],
+    "question_type": "easy",
+    "timer_seconds": 20,
+    "explanation": "The 'whoami' command prints the effective username.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:21.329598"
+  },
+  {
+    "subject_name": "Linux",
+    "order_index": 16,
+    "level_number": 1,
+    "id": "2a12cdfd-d90d-4438-b81f-06f0d367291b",
+    "level_id": "d45bd642-445b-49b2-be28-7590e2847a58",
+    "question_text": "What is the username of the Linux 'Superuser' with full system access?",
+    "option_a": "admin",
+    "option_b": "master",
+    "option_c": "root",
+    "option_d": "system",
+    "correct_options": [
+      "C"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 25,
+    "explanation": "The 'root' user has unrestricted access to all files and commands.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:21.318802"
+  },
+  {
+    "subject_name": "Linux",
+    "order_index": 16,
+    "level_number": 1,
+    "id": "2ae7ff2d-4235-4ffe-98a1-c0f38cac6bd7",
+    "level_id": "d45bd642-445b-49b2-be28-7590e2847a58",
+    "question_text": "Which command is standard for creating or extracting compressed archive files (.tar.gz)?",
+    "option_a": "zip",
+    "option_b": "tar",
+    "option_c": "rar",
+    "option_d": "gzip",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 35,
+    "explanation": "'tar' (tape archive) is used to bundle files together.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:21.425035"
+  },
+  {
+    "subject_name": "Linux",
+    "order_index": 16,
+    "level_number": 1,
+    "id": "2b527de6-e195-4f4f-a02f-6ee4c092a0e2",
+    "level_id": "d45bd642-445b-49b2-be28-7590e2847a58",
+    "question_text": "Which tool is commonly used to install software on Debian-based systems like Ubuntu?",
+    "option_a": "yum",
+    "option_b": "apt",
+    "option_c": "rpm",
+    "option_d": "brew",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 35,
+    "explanation": "APT (Advanced Package Tool) handles software installation and updates.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:21.397666"
+  },
+  {
+    "subject_name": "Linux",
+    "order_index": 16,
+    "level_number": 1,
+    "id": "4734cb32-228d-449f-8ae4-1c351624a2cd",
+    "level_id": "d45bd642-445b-49b2-be28-7590e2847a58",
+    "question_text": "What does '~' (tilde) represent in Linux directory paths?",
+    "option_a": "The root directory",
+    "option_b": "The parent directory",
+    "option_c": "The user's home directory",
+    "option_d": "A hidden folder",
+    "correct_options": [
+      "C"
+    ],
+    "question_type": "easy",
+    "timer_seconds": 20,
+    "explanation": "~ is shorthand for /home/username.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:21.333297"
+  },
+  {
+    "subject_name": "Linux",
+    "order_index": 16,
+    "level_number": 1,
+    "id": "55976bed-6f57-478d-800b-f65148e0e533",
+    "level_id": "d45bd642-445b-49b2-be28-7590e2847a58",
+    "question_text": "Which command is used to copy a file?",
+    "option_a": "mv",
+    "option_b": "cp",
+    "option_c": "rm",
+    "option_d": "cat",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "easy",
+    "timer_seconds": 20,
+    "explanation": "'cp' stands for Copy.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:21.294501"
+  },
+  {
+    "subject_name": "Linux",
+    "order_index": 16,
+    "level_number": 1,
+    "id": "59a638c3-e9f4-4a17-aaaf-68610fdcaeec",
+    "level_id": "d45bd642-445b-49b2-be28-7590e2847a58",
+    "question_text": "What command takes you directly to your home directory?",
+    "option_a": "cd",
+    "option_b": "cd ~",
+    "option_c": "cd /home",
+    "option_d": "Both A and B",
+    "correct_options": [
+      "D"
+    ],
+    "question_type": "easy",
+    "timer_seconds": 15,
+    "explanation": "Typing 'cd' alone defaults to your home directory.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:21.429105"
+  },
+  {
+    "subject_name": "Linux",
+    "order_index": 16,
+    "level_number": 1,
+    "id": "5a49e713-8cac-416f-b69b-ac8d7d914e92",
+    "level_id": "d45bd642-445b-49b2-be28-7590e2847a58",
+    "question_text": "To delete a file in Linux, the command is:",
+    "option_a": "del",
+    "option_b": "erase",
+    "option_c": "rm",
+    "option_d": "trash",
+    "correct_options": [
+      "C"
+    ],
+    "question_type": "easy",
+    "timer_seconds": 20,
+    "explanation": "'rm' stands for Remove.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:21.302335"
+  },
+  {
+    "subject_name": "Linux",
+    "order_index": 16,
+    "level_number": 1,
+    "id": "5b29cb68-37a5-4ddd-a87c-182b2042a110",
+    "level_id": "d45bd642-445b-49b2-be28-7590e2847a58",
+    "question_text": "Which command displays the contents of a file on the screen?",
+    "option_a": "show",
+    "option_b": "read",
+    "option_c": "cat",
+    "option_d": "print",
+    "correct_options": [
+      "C"
+    ],
+    "question_type": "easy",
+    "timer_seconds": 20,
+    "explanation": "'cat' (concatenate) prints the entire file to stdout.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:21.306571"
+  },
+  {
+    "subject_name": "Linux",
+    "order_index": 16,
+    "level_number": 1,
+    "id": "5ba8af81-d38f-4f67-b86e-a64024b1704a",
+    "level_id": "d45bd642-445b-49b2-be28-7590e2847a58",
+    "question_text": "What command moves you up one level in the directory tree?",
+    "option_a": "cd .",
+    "option_b": "cd ..",
+    "option_c": "cd /",
+    "option_d": "cd ~",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "easy",
+    "timer_seconds": 20,
+    "explanation": "'..' represents the parent directory.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:21.35254"
+  },
+  {
+    "subject_name": "Linux",
+    "order_index": 16,
+    "level_number": 1,
+    "id": "61f2e1d8-5361-4790-8080-1036e2981194",
+    "level_id": "d45bd642-445b-49b2-be28-7590e2847a58",
+    "question_text": "How do you quit the 'vi' editor without saving changes?",
+    "option_a": ":q!",
+    "option_b": ":wq",
+    "option_c": ":x",
+    "option_d": "EXIT",
+    "correct_options": [
+      "A"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 25,
+    "explanation": ":q! forces the editor to quit even if changes were made.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:21.381853"
+  },
+  {
+    "subject_name": "Linux",
+    "order_index": 16,
+    "level_number": 1,
+    "id": "64953aa4-8da7-4798-8256-e51e73955d29",
+    "level_id": "d45bd642-445b-49b2-be28-7590e2847a58",
+    "question_text": "To determine what type of data a file contains, use:",
+    "option_a": "cat",
+    "option_b": "file",
+    "option_c": "type",
+    "option_d": "whatis",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "easy",
+    "timer_seconds": 20,
+    "explanation": "The 'file' command uses magic numbers to identify file types.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:21.419723"
+  },
+  {
+    "subject_name": "Linux",
+    "order_index": 16,
+    "level_number": 1,
+    "id": "68399947-2563-4f2a-9304-15d65c5a00d5",
+    "level_id": "d45bd642-445b-49b2-be28-7590e2847a58",
+    "question_text": "Which command lists files and includes detailed info like size and permissions?",
+    "option_a": "ls -a",
+    "option_b": "ls -l",
+    "option_c": "ls -h",
+    "option_d": "ls -R",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "easy",
+    "timer_seconds": 20,
+    "explanation": "-l stands for 'long format' listing.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:21.40581"
+  },
+  {
+    "subject_name": "Linux",
+    "order_index": 16,
+    "level_number": 1,
+    "id": "6a281517-b3b3-43ee-a3b4-d782394f134f",
+    "level_id": "d45bd642-445b-49b2-be28-7590e2847a58",
+    "question_text": "To remove an empty directory, use:",
+    "option_a": "del",
+    "option_b": "rm",
+    "option_c": "rmdir",
+    "option_d": "removedir",
+    "correct_options": [
+      "C"
+    ],
+    "question_type": "easy",
+    "timer_seconds": 20,
+    "explanation": "'rmdir' only works on empty directories.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:21.348749"
+  },
+  {
+    "subject_name": "Linux",
+    "order_index": 16,
+    "level_number": 1,
+    "id": "6ea799c2-0160-4dd8-8257-c6b4ab50c2ff",
+    "level_id": "d45bd642-445b-49b2-be28-7590e2847a58",
+    "question_text": "Which command is used to move or rename a file?",
+    "option_a": "cp",
+    "option_b": "mv",
+    "option_c": "rn",
+    "option_d": "rm",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "easy",
+    "timer_seconds": 20,
+    "explanation": "'mv' stands for Move; it is also used for renaming.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:21.298655"
+  },
+  {
+    "subject_name": "Linux",
+    "order_index": 16,
+    "level_number": 1,
+    "id": "707c6984-6843-4e14-8256-fd1efc2b41c2",
+    "level_id": "d45bd642-445b-49b2-be28-7590e2847a58",
+    "question_text": "The most common default shell in Linux distributions is:",
+    "option_a": "cmd",
+    "option_b": "zsh",
+    "option_c": "bash",
+    "option_d": "ksh",
+    "correct_options": [
+      "C"
+    ],
+    "question_type": "easy",
+    "timer_seconds": 20,
+    "explanation": "Bash (Bourne Again SHell) is the standard interactive shell for most distros.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:21.315053"
+  },
+  {
+    "subject_name": "Linux",
+    "order_index": 16,
+    "level_number": 1,
+    "id": "73033a92-5fc4-45d5-bb0a-b8735e06396d",
+    "level_id": "d45bd642-445b-49b2-be28-7590e2847a58",
+    "question_text": "To find where a command's executable file is stored, use:",
+    "option_a": "where",
+    "option_b": "which",
+    "option_c": "locate",
+    "option_d": "find",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 30,
+    "explanation": "'which ls' would show /usr/bin/ls.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:21.454645"
+  },
+  {
+    "subject_name": "Linux",
+    "order_index": 16,
+    "level_number": 1,
+    "id": "889ef7a2-c6ff-4e9b-b28f-7dc34e7eafde",
+    "level_id": "d45bd642-445b-49b2-be28-7590e2847a58",
+    "question_text": "Which command is used to check connectivity to another host?",
+    "option_a": "check",
+    "option_b": "ping",
+    "option_c": "net",
+    "option_d": "test",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "easy",
+    "timer_seconds": 20,
+    "explanation": "ping sends ICMP ECHO_REQUEST packets to network hosts.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:21.37527"
+  },
+  {
+    "subject_name": "Linux",
+    "order_index": 16,
+    "level_number": 1,
+    "id": "8c0abd6a-a5d1-4ef6-a015-e20e3bd48269",
+    "level_id": "d45bd642-445b-49b2-be28-7590e2847a58",
+    "question_text": "Which command shows a live, updating view of system processes?",
+    "option_a": "ps",
+    "option_b": "top",
+    "option_c": "list",
+    "option_d": "cpu",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 30,
+    "explanation": "'top' provides a real-time summary of CPU/Memory usage and active tasks.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:21.401473"
+  },
+  {
+    "subject_name": "Linux",
+    "order_index": 16,
+    "level_number": 1,
+    "id": "97989b2a-539d-4c75-96b7-920a98d42832",
+    "level_id": "d45bd642-445b-49b2-be28-7590e2847a58",
+    "question_text": "Which command is used to list the contents of a directory in Linux?",
+    "option_a": "dir",
+    "option_b": "ls",
+    "option_c": "list",
+    "option_d": "show",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "easy",
+    "timer_seconds": 20,
+    "explanation": "The 'ls' command lists all files and directories in the current folder.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:58.136712"
+  },
+  {
+    "subject_name": "Linux",
+    "order_index": 16,
+    "level_number": 1,
+    "id": "98a9c40d-19ff-4f41-86a4-afd1e43fced4",
+    "level_id": "d45bd642-445b-49b2-be28-7590e2847a58",
+    "question_text": "In the 'vi' editor, which key do you press to enter 'Insert Mode'?",
+    "option_a": "s",
+    "option_b": "i",
+    "option_c": "x",
+    "option_d": "ESC",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 25,
+    "explanation": "'i' enters insert mode at the current cursor position.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:21.378397"
+  },
+  {
+    "subject_name": "Linux",
+    "order_index": 16,
+    "level_number": 1,
+    "id": "99d71fc0-5577-426b-bce0-cfb0e7d85c2c",
+    "level_id": "d45bd642-445b-49b2-be28-7590e2847a58",
+    "question_text": "Files that start with a '.' in Linux are:",
+    "option_a": "System errors",
+    "option_b": "Hidden files",
+    "option_c": "Temporary files",
+    "option_d": "Executables",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 25,
+    "explanation": "A leading dot hides files from a standard 'ls' command.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:21.393631"
+  },
+  {
+    "subject_name": "Linux",
+    "order_index": 16,
+    "level_number": 1,
+    "id": "9bd0f7b3-e0c3-4da4-9b0f-5364f45a8e1a",
+    "level_id": "d45bd642-445b-49b2-be28-7590e2847a58",
+    "question_text": "To create a new, empty file, you can use the command:",
+    "option_a": "new",
+    "option_b": "create",
+    "option_c": "touch",
+    "option_d": "make",
+    "correct_options": [
+      "C"
+    ],
+    "question_type": "easy",
+    "timer_seconds": 20,
+    "explanation": "The 'touch' command creates an empty file if it doesn't exist or updates the timestamp if it does.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:21.284174"
+  },
+  {
+    "subject_name": "Linux",
+    "order_index": 16,
+    "level_number": 1,
+    "id": "a3bca09e-5485-4095-8bfb-a2012acff6a0",
+    "level_id": "d45bd642-445b-49b2-be28-7590e2847a58",
+    "question_text": "How do you create a new directory named 'my_folder'?",
+    "option_a": "newdir my_folder",
+    "option_b": "mkdir my_folder",
+    "option_c": "cd my_folder",
+    "option_d": "touch my_folder",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "easy",
+    "timer_seconds": 20,
+    "explanation": "'mkdir' stands for Make Directory.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:21.289171"
+  },
+  {
+    "subject_name": "Linux",
+    "order_index": 16,
+    "level_number": 1,
+    "id": "a77398af-5bec-491b-8723-8fa7664b8f32",
+    "level_id": "d45bd642-445b-49b2-be28-7590e2847a58",
+    "question_text": "Linux was created by:",
+    "option_a": "Bill Gates",
+    "option_b": "Steve Jobs",
+    "option_c": "Linus Torvalds",
+    "option_d": "Dennis Ritchie",
+    "correct_options": [
+      "C"
+    ],
+    "question_type": "easy",
+    "timer_seconds": 25,
+    "explanation": "Linus Torvalds released the first Linux kernel in 1991.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:21.355676"
+  },
+  {
+    "subject_name": "Linux",
+    "order_index": 16,
+    "level_number": 1,
+    "id": "aacb6c85-c982-4ce5-9b2e-7ee25bd126ab",
+    "level_id": "d45bd642-445b-49b2-be28-7590e2847a58",
+    "question_text": "The '*' wildcard character in the shell matches:",
+    "option_a": "A single character",
+    "option_b": "Any number of characters (including zero)",
+    "option_c": "Only numbers",
+    "option_d": "Only hidden files",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 25,
+    "explanation": "rm *.txt deletes all files ending in .txt.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:21.439811"
+  },
+  {
+    "subject_name": "Linux",
+    "order_index": 16,
+    "level_number": 1,
+    "id": "ab2005a1-9b45-4cd9-98f6-d810b804ea83",
+    "level_id": "d45bd642-445b-49b2-be28-7590e2847a58",
+    "question_text": "Which command is used to search for a pattern inside files?",
+    "option_a": "find",
+    "option_b": "search",
+    "option_c": "grep",
+    "option_d": "lookup",
+    "correct_options": [
+      "C"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 35,
+    "explanation": "grep (global regular expression print) is the standard text-searching tool.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:21.361929"
+  },
+  {
+    "subject_name": "Linux",
+    "order_index": 16,
+    "level_number": 1,
+    "id": "abbbee7d-13e8-4fb9-85c0-c28778dac7d4",
+    "level_id": "d45bd642-445b-49b2-be28-7590e2847a58",
+    "question_text": "Which command is used to display the value of an environment variable?",
+    "option_a": "show",
+    "option_b": "echo",
+    "option_c": "print",
+    "option_d": "val",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 25,
+    "explanation": "echo $PATH displays the system search path.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:21.461428"
+  },
+  {
+    "subject_name": "Linux",
+    "order_index": 16,
+    "level_number": 1,
+    "id": "bf2ef56b-3f40-4877-8203-21b7df6e2c29",
+    "level_id": "d45bd642-445b-49b2-be28-7590e2847a58",
+    "question_text": "Which command is used to display the current working directory path?",
+    "option_a": "path",
+    "option_b": "cwd",
+    "option_c": "pwd",
+    "option_d": "whereami",
+    "correct_options": [
+      "C"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 25,
+    "explanation": "'pwd' stands for 'Print Working Directory'.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:58.156287"
+  },
+  {
+    "subject_name": "Linux",
+    "order_index": 16,
+    "level_number": 1,
+    "id": "c3bb2803-3444-47e5-a72e-3f06d010011d",
+    "level_id": "d45bd642-445b-49b2-be28-7590e2847a58",
+    "question_text": "Which command allows you to view a file page by page (scrolling down)?",
+    "option_a": "cat",
+    "option_b": "more",
+    "option_c": "page",
+    "option_d": "view",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 25,
+    "explanation": "'more' (and 'less') are pagers used to view long text files.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:21.338023"
+  },
+  {
+    "subject_name": "Linux",
+    "order_index": 16,
+    "level_number": 1,
+    "id": "d25ec534-b5e3-4684-b98f-29cb2cdf1f5a",
+    "level_id": "d45bd642-445b-49b2-be28-7590e2847a58",
+    "question_text": "How can you view just the first 10 lines of a file?",
+    "option_a": "first 10 file",
+    "option_b": "tail file",
+    "option_c": "head file",
+    "option_d": "top file",
+    "correct_options": [
+      "C"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 25,
+    "explanation": "'head' shows the beginning of a file.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:21.341833"
+  },
+  {
+    "subject_name": "Linux",
+    "order_index": 16,
+    "level_number": 1,
+    "id": "d42c65ea-7617-4895-8b48-a95e7309c64d",
+    "level_id": "d45bd642-445b-49b2-be28-7590e2847a58",
+    "question_text": "Which command is commonly used to safely shut down the system?",
+    "option_a": "stop",
+    "option_b": "off",
+    "option_c": "shutdown",
+    "option_d": "kill",
+    "correct_options": [
+      "C"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 30,
+    "explanation": "'shutdown' allows you to notify users and bring the system down cleanly.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:21.358821"
+  },
+  {
+    "subject_name": "Linux",
+    "order_index": 16,
+    "level_number": 1,
+    "id": "d9f2bf1e-a493-47cb-b7c1-54fa9627d3e8",
+    "level_id": "d45bd642-445b-49b2-be28-7590e2847a58",
+    "question_text": "What is the absolute root of the Linux file system represented by?",
+    "option_a": "~",
+    "option_b": "/",
+    "option_c": "..",
+    "option_d": "/root",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 25,
+    "explanation": "The forward slash / is the highest level directory.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:21.43281"
+  },
+  {
+    "subject_name": "Linux",
+    "order_index": 16,
+    "level_number": 1,
+    "id": "e0b831b1-4b8e-4c62-ab65-7ec796be0ea2",
+    "level_id": "d45bd642-445b-49b2-be28-7590e2847a58",
+    "question_text": "Which command shows disk usage of a specific file or directory?",
+    "option_a": "df",
+    "option_b": "du",
+    "option_c": "usage",
+    "option_d": "size",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 30,
+    "explanation": "du stands for 'disk usage'.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:21.44937"
+  },
+  {
+    "subject_name": "Linux",
+    "order_index": 16,
+    "level_number": 1,
+    "id": "e4394e0e-6a84-436b-907e-7a9bb256d99f",
+    "level_id": "d45bd642-445b-49b2-be28-7590e2847a58",
+    "question_text": "What does the '>' operator do?",
+    "option_a": "Appends output to a file",
+    "option_b": "Redirects output to a new file (overwriting existing content)",
+    "option_c": "Compares two numbers",
+    "option_d": "Deletes a file",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 20,
+    "explanation": "ls > files.txt saves the output of ls into files.txt.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:21.368705"
+  },
+  {
+    "subject_name": "Linux",
+    "order_index": 16,
+    "level_number": 1,
+    "id": "e8f9d61a-f7f7-435b-acc0-38ef4e70f70c",
+    "level_id": "d45bd642-445b-49b2-be28-7590e2847a58",
+    "question_text": "Which command lists currently running processes for the current user?",
+    "option_a": "list",
+    "option_b": "ps",
+    "option_c": "top",
+    "option_d": "proc",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 25,
+    "explanation": "ps (process status) gives a snapshot of current tasks.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:21.436493"
+  },
+  {
+    "subject_name": "Linux",
+    "order_index": 16,
+    "level_number": 1,
+    "id": "edd646f3-2402-4d64-8d53-557d63c85ed5",
+    "level_id": "d45bd642-445b-49b2-be28-7590e2847a58",
+    "question_text": "Which command is used to change your current directory?",
+    "option_a": "go",
+    "option_b": "cd",
+    "option_c": "move",
+    "option_d": "ch",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "easy",
+    "timer_seconds": 20,
+    "explanation": "'cd' stands for Change Directory.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:21.277856"
+  },
+  {
+    "subject_name": "Linux",
+    "order_index": 16,
+    "level_number": 1,
+    "id": "f04b1221-4890-4907-965a-4339a76a3c36",
+    "level_id": "d45bd642-445b-49b2-be28-7590e2847a58",
+    "question_text": "What does the command 'chmod 755 filename' do?",
+    "option_a": "Sets permissions to read-only for everyone",
+    "option_b": "Sets full permissions for owner, and Read+Execute for group and others",
+    "option_c": "Deletes the file",
+    "option_d": "Changes the file owner to user 755",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 30,
+    "explanation": "7 (4+2+1 = rwx), 5 (4+1 = r-x). So Owner has rwx, others have r-x.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:58.151811"
+  },
+  {
+    "subject_name": "Linux",
+    "order_index": 16,
+    "level_number": 1,
+    "id": "f9fc37a4-a0d5-4cd9-9c92-ee01993068c2",
+    "level_id": "d45bd642-445b-49b2-be28-7590e2847a58",
+    "question_text": "Which command is used to display network interface information?",
+    "option_a": "ip config",
+    "option_b": "ifconfig (or ip addr)",
+    "option_c": "netstat",
+    "option_d": "network",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 25,
+    "explanation": "ifconfig is the traditional tool, while 'ip addr' is the modern replacement.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:21.415126"
+  },
+  {
+    "subject_name": "Linux",
+    "order_index": 16,
+    "level_number": 1,
+    "id": "faf31b3f-93ec-4b18-8717-57bc18229851",
+    "level_id": "d45bd642-445b-49b2-be28-7590e2847a58",
+    "question_text": "Which of the following are common Linux distributors (Distros)?",
+    "option_a": "Ubuntu",
+    "option_b": "CentOS",
+    "option_c": "FreeBSD",
+    "option_d": "Debian",
+    "correct_options": [
+      "A",
+      "B",
+      "D"
+    ],
+    "question_type": "multi_correct",
+    "timer_seconds": 35,
+    "explanation": "Ubuntu, CentOS, and Debian are famous Linux distributions. FreeBSD is a Unix-like OS but based on Berkeley Software Distribution, not the Linux kernel.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:58.166422"
+  }
+]

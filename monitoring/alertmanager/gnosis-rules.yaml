@@ -32,7 +32,7 @@ spec:
             description: |
               Container {{ $labels.container }} in pod {{ $labels.pod }} restarting
               more than once per minute. Immediate action required.
-            runbook: "https://github.com/shivamkr27/gnosis-devops/wiki/runbook-crashloop"
+            runbook: "https://example.invalid/team/gnosis/wiki/runbook-crashloop"
 
         - alert: GnosisPodNotReady
           expr: |

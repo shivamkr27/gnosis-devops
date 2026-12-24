@@ -1,0 +1,1002 @@
+[
+  {
+    "subject_name": "Operating Systems (OS)",
+    "order_index": 19,
+    "level_number": 4,
+    "id": "07c15992-19a2-4acb-bff1-9617c8f580bb",
+    "level_id": "ad289718-5cc4-4761-abeb-462ec9a4aa8d",
+    "question_text": "What is 'Memory-Mapped I/O' (MMIO)?",
+    "option_a": "Drawing the RAM on a map",
+    "option_b": "Assigning specific physical memory addresses to hardware device registers, allowing the CPU to communicate with devices using standard memory instructions",
+    "option_c": "A network for database servers",
+    "option_d": "None of the above",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 60,
+    "explanation": "MMIO simplifies hardware communication compared to using special I/O instructions (like x86 'IN' and 'OUT').",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:01.554335"
+  },
+  {
+    "subject_name": "Operating Systems (OS)",
+    "order_index": 19,
+    "level_number": 4,
+    "id": "0f6c29b9-2fd1-4883-8449-d86eca3a0eb9",
+    "level_id": "ad289718-5cc4-4761-abeb-462ec9a4aa8d",
+    "question_text": "What is the 'TLB Shootdown' problem?",
+    "option_a": "A bug in the CPU",
+    "option_b": "The need to invalidate TLB entries on ALL processors in a multi-core system after changing a page table entry on one processor",
+    "option_c": "Deleting the BIOS logs",
+    "option_d": "None of the above",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 60,
+    "explanation": "TLB shootdowns require inter-processor interrupts (IPIs) and can be a major performance bottleneck.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:01.583621"
+  },
+  {
+    "subject_name": "Operating Systems (OS)",
+    "order_index": 19,
+    "level_number": 4,
+    "id": "272d0758-3d89-4a5b-aa3c-11db68812106",
+    "level_id": "ad289718-5cc4-4761-abeb-462ec9a4aa8d",
+    "question_text": "What is 'Live Migration' in cloud datacenters?",
+    "option_a": "Moving the physical server while it is on",
+    "option_b": "Moving a running virtual machine from one physical server to another with zero downtime for the applications inside",
+    "option_c": "A social media feature",
+    "option_d": "None of the above",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 60,
+    "explanation": "Live migration is used for load balancing and maintenance without interrupting user service.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:01.620745"
+  },
+  {
+    "subject_name": "Operating Systems (OS)",
+    "order_index": 19,
+    "level_number": 4,
+    "id": "28a44a45-15a0-4064-8773-50f07483037d",
+    "level_id": "ad289718-5cc4-4761-abeb-462ec9a4aa8d",
+    "question_text": "What is 'Asynchronous I/O' (AIO)?",
+    "option_a": "I/O that skips the cable",
+    "option_b": "A technique allowing a process to request an I/O operation and immediately continue its work, being notified later when the transfer completes",
+    "option_c": "I/O that is always slow",
+    "option_d": "None of the above",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 60,
+    "explanation": "AIO is essential for modern high-performance IO-bound applications like databases.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:01.652503"
+  },
+  {
+    "subject_name": "Operating Systems (OS)",
+    "order_index": 19,
+    "level_number": 4,
+    "id": "2ba562d2-7d15-4434-ac92-5f4ba172431b",
+    "level_id": "ad289718-5cc4-4761-abeb-462ec9a4aa8d",
+    "question_text": "What is 'Copy-on-Write' (COW) file systems (e.g., Btrfs, ZFS)?",
+    "option_a": "Copying data only when you write it",
+    "option_b": "A filesystem architecture where existing data is never overwritten; changes always create a new version of the data elsewhere on disk",
+    "option_c": "A way to duplicate files for free",
+    "option_d": "None of the above",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 60,
+    "explanation": "COW filesystems provide instant snapshots, crash resilience, and easy data rollback.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:01.541018"
+  },
+  {
+    "subject_name": "Operating Systems (OS)",
+    "order_index": 19,
+    "level_number": 4,
+    "id": "2c811604-f4db-417a-9acf-ecaa49028c49",
+    "level_id": "ad289718-5cc4-4761-abeb-462ec9a4aa8d",
+    "question_text": "What is 'Nanokernel'?",
+    "option_a": "A kernel for nanotechnology",
+    "option_b": "An extremely small kernel where even hardware interrupts are handled outside the main kernel in a separate thin layer",
+    "option_c": "A kernel with only one line of code",
+    "option_d": "None of the above",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 60,
+    "explanation": "Nanokernels represent the extreme end of the microkernel design philosophy.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:01.628636"
+  },
+  {
+    "subject_name": "Operating Systems (OS)",
+    "order_index": 19,
+    "level_number": 4,
+    "id": "3b8a9db0-f661-44a3-9248-187d4b36d0d9",
+    "level_id": "ad289718-5cc4-4761-abeb-462ec9a4aa8d",
+    "question_text": "How does 'ASLR' (Address Space Layout Randomization) improve OS security?",
+    "option_a": "By changing the password every hour",
+    "option_b": "By randomly arranging the address space positions of key data areas (stack, heap, libraries), making it harder for attackers to predict memory locations for exploits",
+    "option_c": "By encrypting the motherboard",
+    "option_d": "None of the above",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 60,
+    "explanation": "ASLR is a standard defense against many types of buffer overflow and ROP (Return-Oriented Programming) attacks.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:01.500594"
+  },
+  {
+    "subject_name": "Operating Systems (OS)",
+    "order_index": 19,
+    "level_number": 4,
+    "id": "3bad8867-a910-446b-9b95-3e5114917a8b",
+    "level_id": "ad289718-5cc4-4761-abeb-462ec9a4aa8d",
+    "question_text": "What is 'IOMMU' (Input-Output Memory Management Unit)?",
+    "option_a": "The RAM for the CPU",
+    "option_b": "A hardware device that translates I/O addresses (e.g., from a network card) to physical memory addresses, providing better isolation and security",
+    "option_c": "A way to backup the computer",
+    "option_d": "None of the above",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 60,
+    "explanation": "IOMMU enables features like 'DMA Remapping' and is crucial for secure virtualization (VT-d, IOMMU).",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:01.656351"
+  },
+  {
+    "subject_name": "Operating Systems (OS)",
+    "order_index": 19,
+    "level_number": 4,
+    "id": "3f656475-833d-476e-b313-f6b9ab520dbc",
+    "level_id": "ad289718-5cc4-4761-abeb-462ec9a4aa8d",
+    "question_text": "What is 'RCU' (Read-Copy-Update) primarily used for in the Linux kernel?",
+    "option_a": "Copying files to backup",
+    "option_b": "A lock-free mechanism for high-performance reading of data that is rarely updated (e.g., routing tables)",
+    "option_c": "Deleting old user data",
+    "option_d": "None of the above",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 60,
+    "explanation": "RCU allows readers to proceed without any locks, making read-heavy tasks horizontally scalable across many CPUs.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:01.647093"
+  },
+  {
+    "subject_name": "Operating Systems (OS)",
+    "order_index": 19,
+    "level_number": 4,
+    "id": "40269e9e-3be5-482a-869b-e4a60e0ff3b6",
+    "level_id": "ad289718-5cc4-4761-abeb-462ec9a4aa8d",
+    "question_text": "What is 'Hot-Plugging' hardware?",
+    "option_a": "Hardware that is too hot",
+    "option_b": "The ability to add or remove hardware (like disks/NICs) while the system is running without needing to reboot",
+    "option_c": "Replacing hardware every hour",
+    "option_d": "None of the above",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 60,
+    "explanation": "Hot-plugging is vital for servers that cannot afford downtime for maintenance.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:01.577418"
+  },
+  {
+    "subject_name": "Operating Systems (OS)",
+    "order_index": 19,
+    "level_number": 4,
+    "id": "41babe5d-5e06-463a-86ec-6a25ab035649",
+    "level_id": "ad289718-5cc4-4761-abeb-462ec9a4aa8d",
+    "question_text": "In Unix/Linux, what does the 'SUID' (Set User ID) permission bit do?",
+    "option_a": "Gives the user a new name",
+    "option_b": "Allows a user to run an executable with the permissions of the file's owner (often root) rather than their own permissions",
+    "option_c": "Sets the password to root",
+    "option_d": "None of the above",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 60,
+    "explanation": "SUID is used for programs like 'passwd' that need extra privilege to update system files, but it's a security risk if bugged.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:01.571107"
+  },
+  {
+    "subject_name": "Operating Systems (OS)",
+    "order_index": 19,
+    "level_number": 4,
+    "id": "42963a36-5ee1-4b21-9400-6402e156fe27",
+    "level_id": "ad289718-5cc4-4761-abeb-462ec9a4aa8d",
+    "question_text": "What is a 'Wait-Free' algorithm in multithreading?",
+    "option_a": "An algorithm with no code",
+    "option_b": "An algorithm that guarantees every thread will finish in a finite number of steps, regardless of the speed or stalling of other threads",
+    "option_c": "An algorithm that never waits for input",
+    "option_d": "None of the above",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 60,
+    "explanation": "Wait-free algorithms are the strongest form of non-blocking synchronization.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:01.580507"
+  },
+  {
+    "subject_name": "Operating Systems (OS)",
+    "order_index": 19,
+    "level_number": 4,
+    "id": "49903af3-dd3b-4ee2-b706-b55bae2e5261",
+    "level_id": "ad289718-5cc4-4761-abeb-462ec9a4aa8d",
+    "question_text": "What is a 'Fsync()' call used for?",
+    "option_a": "Syncing a phone to a cloud",
+    "option_b": "Forcing the OS to flush all dirty data for a specific file to physical storage safely, ensuring durability in databases",
+    "option_c": "Syncing time across servers",
+    "option_d": "None of the above",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 60,
+    "explanation": "Without fsync, a database might successfully write to memory but lose data during a power failure if the OS hasn't written to disk yet.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:01.599544"
+  },
+  {
+    "subject_name": "Operating Systems (OS)",
+    "order_index": 19,
+    "level_number": 4,
+    "id": "49dad871-dafd-4d62-b551-bbd828da9899",
+    "level_id": "ad289718-5cc4-4761-abeb-462ec9a4aa8d",
+    "question_text": "What is 'Translation Lookaside Buffer' (TLB) 'Flush'?",
+    "option_a": "Cleaning the RAM with water",
+    "option_b": "The process of clearing the CPU's address translation cache (e.g., during a context switch to a process with a different address space)",
+    "option_c": "A way to increase memory speed",
+    "option_d": "None of the above",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 60,
+    "explanation": "Flushing the TLB prevents old translations from the previous process from being used by the new one.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:01.558259"
+  },
+  {
+    "subject_name": "Operating Systems (OS)",
+    "order_index": 19,
+    "level_number": 4,
+    "id": "4cd31ec2-a7fb-4e38-8950-baa4aeba5ae0",
+    "level_id": "ad289718-5cc4-4761-abeb-462ec9a4aa8d",
+    "question_text": "What is 'Earliest Deadline First' (EDF) scheduling?",
+    "option_a": "A dynamic priority scheme where priorities are assigned according to the deadline of the current task (closer deadline = higher priority)",
+    "option_b": "Finishing the oldest task first",
+    "option_c": "Deleting tasks that miss their deadline",
+    "option_d": "None of the above",
+    "correct_options": [
+      "A"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 60,
+    "explanation": "EDF is an optimal dynamic scheduling algorithm for both periodic and aperiodic tasks.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:01.489233"
+  },
+  {
+    "subject_name": "Operating Systems (OS)",
+    "order_index": 19,
+    "level_number": 4,
+    "id": "5168f650-054f-4bf2-b588-f49a08f6506e",
+    "level_id": "ad289718-5cc4-4761-abeb-462ec9a4aa8d",
+    "question_text": "What is a 'Return-Oriented Programming' (ROP) attack?",
+    "option_a": "A bug in computer programming classes",
+    "option_b": "An advanced exploit technique where an attacker pieces together existing snippets of executable code (gadgets) to bypass security like DEP",
+    "option_c": "When a program returns the wrong value",
+    "option_d": "None of the above",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 60,
+    "explanation": "ROP is Used to bypass 'No-Execute' (NX/DEP) protections by using the program's own code against it.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:01.531126"
+  },
+  {
+    "subject_name": "Operating Systems (OS)",
+    "order_index": 19,
+    "level_number": 4,
+    "id": "5c490f44-55f4-4f5f-b3ac-920ef7fd5236",
+    "level_id": "ad289718-5cc4-4761-abeb-462ec9a4aa8d",
+    "question_text": "What is a 'Unikernel'?",
+    "option_a": "A tiny OS for a single user",
+    "option_b": "A specialized, minimal software image where the application code is compiled directly with only the necessary OS library functions, running on a hypervisor",
+    "option_c": "A kernel with only one file",
+    "option_d": "none of the above",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 60,
+    "explanation": "Unikernels offer extremely small attack surfaces and ultra-fast boot times for cloud services.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:01.596011"
+  },
+  {
+    "subject_name": "Operating Systems (OS)",
+    "order_index": 19,
+    "level_number": 4,
+    "id": "5e940cfc-8781-43ee-afdf-1da60c219bcd",
+    "level_id": "ad289718-5cc4-4761-abeb-462ec9a4aa8d",
+    "question_text": "What is 'Deduplication' in storage systems (like ZFS)?",
+    "option_a": "Deleting half of all files",
+    "option_b": "A feature that identifies and eliminates duplicate blocks of data, storing only one copy to save massive disk space",
+    "option_c": "A security scan",
+    "option_d": "None of the above",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 60,
+    "explanation": "Deduplication is highly effective in virtualized environments where many similar OS instances are stored.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:01.568066"
+  },
+  {
+    "subject_name": "Operating Systems (OS)",
+    "order_index": 19,
+    "level_number": 4,
+    "id": "6e3b0e7e-6d31-41d4-a51a-9188ee7e9a5c",
+    "level_id": "ad289718-5cc4-4761-abeb-462ec9a4aa8d",
+    "question_text": "What is 'Mandatory Access Control' (MAC) compared to DAC?",
+    "option_a": "Users choose who sees their files (DAC) vs the OS enforcing policy regardless of user wishes (MAC)",
+    "option_b": "MAC is for Apple computers only",
+    "option_c": "There is no difference",
+    "option_d": "MAC is a hardware lock",
+    "correct_options": [
+      "A"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 60,
+    "explanation": "MAC (used in SELinux) is more secure because users cannot accidentally (or maliciously) grant access to sensitive data.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:01.517905"
+  },
+  {
+    "subject_name": "Operating Systems (OS)",
+    "order_index": 19,
+    "level_number": 4,
+    "id": "6ea7dd0c-abda-422f-9e6a-b5a8d729f40c",
+    "level_id": "ad289718-5cc4-4761-abeb-462ec9a4aa8d",
+    "question_text": "What is 'Vectored I/O' (Scatter-Gather)?",
+    "option_a": "Using many mice at once",
+    "option_b": "A technique allowing a single system call to read/write multiple data buffers from/to a single stream in one operation",
+    "option_c": "A type of fiber optic signal",
+    "option_d": "None of the above",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 60,
+    "explanation": "Scatter-gather (e.g., writev in Unix) reduces the number of expensive system calls required for complex data transfers.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:01.527933"
+  },
+  {
+    "subject_name": "Operating Systems (OS)",
+    "order_index": 19,
+    "level_number": 4,
+    "id": "82e823e0-415d-48f0-9a92-c9e5b619d163",
+    "level_id": "ad289718-5cc4-4761-abeb-462ec9a4aa8d",
+    "question_text": "What is a 'Message Queue' in System V IPC?",
+    "option_a": "A list of emails",
+    "option_b": "A linked list of messages stored within the kernel, allowing processes to exchange data even if they are not running at the same time (asynchronous)",
+    "option_c": "A way to send messages to the user",
+    "option_d": "None of the above",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 60,
+    "explanation": "Message queues provide structured communication with persistence independent of process lifetimes.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:01.510906"
+  },
+  {
+    "subject_name": "Operating Systems (OS)",
+    "order_index": 19,
+    "level_number": 4,
+    "id": "840785d3-f1b6-498e-ad84-e1974d0b6276",
+    "level_id": "ad289718-5cc4-4761-abeb-462ec9a4aa8d",
+    "question_text": "What is a 'Log-structured File System' (LFS)?",
+    "option_a": "A system that only writes log files",
+    "option_b": "A filesystem that treats the disk as a circular log and only appends new data and metadata to the end, improving write performance significantly",
+    "option_c": "A filesystem with reverse names",
+    "option_d": "None of the above",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 60,
+    "explanation": "LFS is optimized for workloads with heavy writes and can offer massive benefits for flash-based storage.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:01.514396"
+  },
+  {
+    "subject_name": "Operating Systems (OS)",
+    "order_index": 19,
+    "level_number": 4,
+    "id": "85186959-a282-468a-95d8-eade16517321",
+    "level_id": "ad289718-5cc4-4761-abeb-462ec9a4aa8d",
+    "question_text": "What is 'ZFS' (Zettabyte File System)?",
+    "option_a": "A filesystem for tiny memory devices",
+    "option_b": "A highly advanced combined filesystem and volume manager that provides massive scalability, built-in RAID (RAID-Z), and data integrity checking",
+    "option_c": "A way to sort files by name",
+    "option_d": "None of the above",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 60,
+    "explanation": "ZFS is known for its 'self-healing' properties and protection against silent data corruption.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:01.616603"
+  },
+  {
+    "subject_name": "Operating Systems (OS)",
+    "order_index": 19,
+    "level_number": 4,
+    "id": "85d0b3d4-117a-4d43-a751-b961e8935bab",
+    "level_id": "ad289718-5cc4-4761-abeb-462ec9a4aa8d",
+    "question_text": "What is an 'Evil Maid' attack in the context of disk encryption?",
+    "option_a": "A physical bug in the charger",
+    "option_b": "An attack where someone with physical access to an unattended device installs malware to capture encryption keys (e.g., during boot)",
+    "option_c": "A virus that deletes the BIOS",
+    "option_d": "None of the above",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 60,
+    "explanation": "Evil Maid attacks target the unencrypted portion of the boot process (or the user directly).",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:01.544562"
+  },
+  {
+    "subject_name": "Operating Systems (OS)",
+    "order_index": 19,
+    "level_number": 4,
+    "id": "8bdefbfc-26b6-42bd-b406-5cb11d32697a",
+    "level_id": "ad289718-5cc4-4761-abeb-462ec9a4aa8d",
+    "question_text": "What is 'Address Space Isolation' (ASI) such as KPTI?",
+    "option_a": "Isolating neighbors in a building",
+    "option_b": "A hardening feature that separates kernel and user memory mapping to prevent 'Spectre' and 'Meltdown' side-channel attacks",
+    "option_c": "A way to hide the IP address",
+    "option_d": "None of the above",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 60,
+    "explanation": "KPTI (Kernel Page Table Isolation) reduces vulnerability but adds some context switch overhead.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:01.587362"
+  },
+  {
+    "subject_name": "Operating Systems (OS)",
+    "order_index": 19,
+    "level_number": 4,
+    "id": "8efc4c99-e08f-4269-9abd-9b37abc82501",
+    "level_id": "ad289718-5cc4-4761-abeb-462ec9a4aa8d",
+    "question_text": "What are 'Linux Namespaces' and 'Cgroups' in the context of Docker containers?",
+    "option_a": "The file paths for Docker files",
+    "option_b": "Namespaces provide isolation (process view, networking); Cgroups provide resource limitation (CPU, RAM, I/O)",
+    "option_c": "A way to install Docker on Windows",
+    "option_d": "None of the above",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 60,
+    "explanation": "These two kernel features are the fundamental building blocks of modern containerization.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:01.497069"
+  },
+  {
+    "subject_name": "Operating Systems (OS)",
+    "order_index": 19,
+    "level_number": 4,
+    "id": "8fed4ff6-50d2-43b4-8051-ed6ec46fcf33",
+    "level_id": "ad289718-5cc4-4761-abeb-462ec9a4aa8d",
+    "question_text": "What is 'Remote Procedure Call' (RPC)?",
+    "option_a": "Calling a friend for code help",
+    "option_b": "A technique that allows a program to execute a subroutine in another address space (commonly on another computer) as if it were a local call",
+    "option_c": "Sending a text to the server",
+    "option_d": "None of the above",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 60,
+    "explanation": "RPC is the foundation for distributed application communication (e.g., gRPC).",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:01.564703"
+  },
+  {
+    "subject_name": "Operating Systems (OS)",
+    "order_index": 19,
+    "level_number": 4,
+    "id": "91c7572e-3f68-4464-92d2-a4ff5e950ee0",
+    "level_id": "ad289718-5cc4-4761-abeb-462ec9a4aa8d",
+    "question_text": "How does the 'Deadline' I/O scheduler in Linux work?",
+    "option_a": "It deletes packets that are late",
+    "option_b": "It maintains separate read and write queues with expiration times to prevent individual requests from being starved",
+    "option_c": "It only writes at night",
+    "option_d": "None of the above",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 60,
+    "explanation": "Deadline scheduler prioritizes reads over writes and ensures every request is eventually serviced.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:01.537279"
+  },
+  {
+    "subject_name": "Operating Systems (OS)",
+    "order_index": 19,
+    "level_number": 4,
+    "id": "9b00227f-97ae-4d62-a138-6292694ad139",
+    "level_id": "ad289718-5cc4-4761-abeb-462ec9a4aa8d",
+    "question_text": "What is the primary used of the 'Epoll' or 'Kqueue' system call?",
+    "option_a": "Counting the number of users",
+    "option_b": "Efficiently monitoring thousands of network sockets for I/O readiness, crucial for high-concurrency servers",
+    "option_c": "Deleting the database",
+    "option_d": "None of the above",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 60,
+    "explanation": "Epoll is the standard for building scalable web servers (like Nginx) on Linux.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:01.574269"
+  },
+  {
+    "subject_name": "Operating Systems (OS)",
+    "order_index": 19,
+    "level_number": 4,
+    "id": "9f1429f5-3bb7-4c9f-8281-756ac25d74cc",
+    "level_id": "ad289718-5cc4-4761-abeb-462ec9a4aa8d",
+    "question_text": "What is 'Location Transparency' in a Distributed Operating System?",
+    "option_a": "Knowing exactly where every server is",
+    "option_b": "The ability of users and applications to access resources (files/processes) without knowledge of their physical location on the network",
+    "option_c": "Making the screen transparent",
+    "option_d": "None of the above",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 60,
+    "explanation": "Transparency is a key design goal for making a group of computers appear as a single system.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:01.507801"
+  },
+  {
+    "subject_name": "Operating Systems (OS)",
+    "order_index": 19,
+    "level_number": 4,
+    "id": "a17778a6-bc9c-43be-b29d-83d7c8c56808",
+    "level_id": "ad289718-5cc4-4761-abeb-462ec9a4aa8d",
+    "question_text": "What is 'Busy-Waiting' (Polling)?",
+    "option_a": "A process staying in a tight loop checking for an event, consuming 100% CPU",
+    "option_b": "A server that is too busy",
+    "option_c": "Waiting for the fan to spin",
+    "option_d": "None of the above",
+    "correct_options": [
+      "A"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 60,
+    "explanation": "Polling is wasteful on general systems but sometimes used in specialized low-latency high-performance code.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:01.612276"
+  },
+  {
+    "subject_name": "Operating Systems (OS)",
+    "order_index": 19,
+    "level_number": 4,
+    "id": "a6baa3e7-3aaa-4ab1-bcf6-2eb2081edfc8",
+    "level_id": "ad289718-5cc4-4761-abeb-462ec9a4aa8d",
+    "question_text": "Which property describes an OS that can process its own source code and build its next version?",
+    "option_a": "Secure",
+    "option_b": "Self-hosting",
+    "option_c": "Efficient",
+    "option_d": "Fast",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 60,
+    "explanation": "Self-hosting is a milestone for OS development where the system is mature enough to sustain its own development.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:01.669399"
+  },
+  {
+    "subject_name": "Operating Systems (OS)",
+    "order_index": 19,
+    "level_number": 4,
+    "id": "ab7519d8-fdd2-43a9-9cb2-96ddd9bd2eba",
+    "level_id": "ad289718-5cc4-4761-abeb-462ec9a4aa8d",
+    "question_text": "What is the primary goal of the 'Completely Fair Scheduler' (CFS) used in modern Linux kernels?",
+    "option_a": "To give everyone 1 second of CPU time",
+    "option_b": "To model an 'ideal, multi-tasking CPU' by tracking 'vruntime' (virtual runtime) for each task and always picking the one with the least vruntime",
+    "option_c": "To prioritize background tasks over user tasks",
+    "option_d": "None of the above",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 60,
+    "explanation": "CFS uses a Red-Black Tree to efficiently manage and select tasks based on their virtual runtime balance.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:01.481054"
+  },
+  {
+    "subject_name": "Operating Systems (OS)",
+    "order_index": 19,
+    "level_number": 4,
+    "id": "ad4e13dc-1267-4a3c-9ecf-6274d18fa47c",
+    "level_id": "ad289718-5cc4-4761-abeb-462ec9a4aa8d",
+    "question_text": "What is 'Lock Elision' using Intel TSX?",
+    "option_a": "Removing all locks from code",
+    "option_b": "A hardware feature that speculatively executes a critical section without acquiring the lock, only rolling back if a conflict occurs",
+    "option_c": "Encrypting the locks",
+    "option_d": "none of the above",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 60,
+    "explanation": "Lock elision using 'Transactional Synchronization Extensions' can greatly speed up multi-threaded code.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:01.550747"
+  },
+  {
+    "subject_name": "Operating Systems (OS)",
+    "order_index": 19,
+    "level_number": 4,
+    "id": "af796c9c-4897-44c9-85fe-3adf11b51ce9",
+    "level_id": "ad289718-5cc4-4761-abeb-462ec9a4aa8d",
+    "question_text": "What is 'GlusterFS' or 'Ceph'?",
+    "option_a": "A video game network",
+    "option_b": "Scale-out distributed filesystems designed for cloud computing and large clusters, treating many nodes as a single storage pool",
+    "option_c": "A security scan for files",
+    "option_d": "None of the above",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 60,
+    "explanation": "These systems provide block, file, and object storage in a unified, distributed way.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:01.633693"
+  },
+  {
+    "subject_name": "Operating Systems (OS)",
+    "order_index": 19,
+    "level_number": 4,
+    "id": "ba632518-5e0f-495f-988c-a9b1807c2c22",
+    "level_id": "ad289718-5cc4-4761-abeb-462ec9a4aa8d",
+    "question_text": "In distributed systems, what is 'Migration Transparency'?",
+    "option_a": "Seeing the birds fly",
+    "option_b": "The ability to move a running process (or file) from one machine to another without disturbing its operation or the user's perception",
+    "option_c": "When code moves to the cloud",
+    "option_d": "None of the above",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 60,
+    "explanation": "Migration transparency is essential for dynamic load balancing in large clusters.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:01.534072"
+  },
+  {
+    "subject_name": "Operating Systems (OS)",
+    "order_index": 19,
+    "level_number": 4,
+    "id": "c46b1c2c-018a-495d-9fb4-00889a9c28ce",
+    "level_id": "ad289718-5cc4-4761-abeb-462ec9a4aa8d",
+    "question_text": "How do you identify a specific IPC object (Semaphore/Shared Memory) in a Unix system?",
+    "option_a": "By using its file path",
+    "option_b": "By its unique 'Key' and 'ID' generated via systems calls like ftok() or shmget()",
+    "option_c": "By using the user's password",
+    "option_d": "none of the above",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 60,
+    "explanation": "IPC keys allow unrelated processes to find and connect to the same shared resource.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:01.607743"
+  },
+  {
+    "subject_name": "Operating Systems (OS)",
+    "order_index": 19,
+    "level_number": 4,
+    "id": "c4b4b47a-1e24-42de-bdb9-c76f7ecdc691",
+    "level_id": "ad289718-5cc4-4761-abeb-462ec9a4aa8d",
+    "question_text": "A payroll clerk changes teams. Which action removes access inherited solely through the payroll role?",
+    "option_a": "Rotate the database backup",
+    "option_b": "Restart the browser",
+    "option_c": "Revoke the role assignment",
+    "option_d": "Change the screen name",
+    "correct_options": [
+      "C"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 45,
+    "explanation": "Role assignment connects an identity to the permissions of that role.",
+    "source": "original",
+    "created_at": "2026-05-27T10:22:01.59142"
+  },
+  {
+    "subject_name": "Operating Systems (OS)",
+    "order_index": 19,
+    "level_number": 4,
+    "id": "c81b5b2e-4b85-4b12-9fb4-c5696744f3b9",
+    "level_id": "ad289718-5cc4-4761-abeb-462ec9a4aa8d",
+    "question_text": "What is 'Processor Affinity' (CPU Pinning)?",
+    "option_a": "A processor liking a process",
+    "option_b": "The BIOS/OS attempting to keep a process on the same processor core during its lifetime to maximize cache hit rates",
+    "option_c": "Multiple CPUs sharing the same RAM",
+    "option_d": "None of the above",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 60,
+    "explanation": "Migrating processes between cores constantly destroys cache performance (Cold Cache problem).",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:01.524725"
+  },
+  {
+    "subject_name": "Operating Systems (OS)",
+    "order_index": 19,
+    "level_number": 4,
+    "id": "cb04842e-a130-4d93-b52a-f6c26e8a965a",
+    "level_id": "ad289718-5cc4-4761-abeb-462ec9a4aa8d",
+    "question_text": "What is 'Loadable Kernel Modules' (LKM) in Linux?",
+    "option_a": "Installing apps from the internet",
+    "option_b": "The ability of a kernel to add or remove code (like drivers) at runtime without needing to reboot the system",
+    "option_c": "A way to use more RAM for the OS",
+    "option_d": "none of the above",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 60,
+    "explanation": "LKMs give monolithic kernels the flexibility and modularity typically associated with microkernels.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:01.561456"
+  },
+  {
+    "subject_name": "Operating Systems (OS)",
+    "order_index": 19,
+    "level_number": 4,
+    "id": "cef57519-0609-40f1-b286-3abdb290e2e8",
+    "level_id": "ad289718-5cc4-4761-abeb-462ec9a4aa8d",
+    "question_text": "What is 'NUMA' (Non-Uniform Memory Access)?",
+    "option_a": "A bug in the memory controller",
+    "option_b": "A memory design for multi-processor systems where memory access time depends on the memory's location relative to the processor (local vs remote)",
+    "option_c": "A way to speed up the BIOS",
+    "option_d": "None of the above",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 60,
+    "explanation": "NUMA-aware operating systems try to keep a process and its data on the same NUMA node for performance.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:01.50376"
+  },
+  {
+    "subject_name": "Operating Systems (OS)",
+    "order_index": 19,
+    "level_number": 4,
+    "id": "d3d11128-81b3-4ddb-9a63-4d7a42c1f256",
+    "level_id": "ad289718-5cc4-4761-abeb-462ec9a4aa8d",
+    "question_text": "In Windows, what is 'Priority Boosting'?",
+    "option_a": "Buying a faster CPU",
+    "option_b": "Temporarily increasing a thread's priority (e.g., when it completes I/O or is the focus window) to improve responsiveness",
+    "option_c": "Deleting low-priority tasks",
+    "option_d": "None of the above",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 60,
+    "explanation": "Priority boosting makes the interactive foreground experience feel much smoother.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:01.638773"
+  },
+  {
+    "subject_name": "Operating Systems (OS)",
+    "order_index": 19,
+    "level_number": 4,
+    "id": "d515e609-64c1-4785-9e88-cc468dca5bf2",
+    "level_id": "ad289718-5cc4-4761-abeb-462ec9a4aa8d",
+    "question_text": "In Real-time systems, what characterizes 'Rate Monotonic' (RM) scheduling?",
+    "option_a": "The scheduler changes rates every minute",
+    "option_b": "A static priority policy where tasks with shorter logic periods (higher rates) are assigned higher priorities",
+    "option_c": "The OS decides at random",
+    "option_d": "None of the above",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 60,
+    "explanation": "RM is optimal for static priority schedules with periodic tasks.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:01.48527"
+  },
+  {
+    "subject_name": "Operating Systems (OS)",
+    "order_index": 19,
+    "level_number": 4,
+    "id": "e26f65f0-fa69-4dda-a7aa-6721fcfa11d7",
+    "level_id": "ad289718-5cc4-4761-abeb-462ec9a4aa8d",
+    "question_text": "In virtualization, what is the 'Hypervisor' (VMM)?",
+    "option_a": "A high-speed monitor",
+    "option_b": "The software layer that creates and runs virtual machines, managing the translation of guest OS requests to physical hardware",
+    "option_c": "A tool to backup the computer",
+    "option_d": "A network security tool",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 60,
+    "explanation": "Hypervisors are either Bare-metal (Type 1) or Hosted (Type 2).",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:01.493509"
+  },
+  {
+    "subject_name": "Operating Systems (OS)",
+    "order_index": 19,
+    "level_number": 4,
+    "id": "e3793b4d-28c4-4ef9-b8f3-b01d34baf539",
+    "level_id": "ad289718-5cc4-4761-abeb-462ec9a4aa8d",
+    "question_text": "What does a 'Socket' represent in the OS?",
+    "option_a": "A physical ethernet port",
+    "option_b": "An endpoint of a two-way communication link between two programs running on a network",
+    "option_c": "A place for the fan",
+    "option_d": "None of the above",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 60,
+    "explanation": "Sockets allow apps to interact with the networking stack via standard descriptor APIs.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:01.660972"
+  },
+  {
+    "subject_name": "Operating Systems (OS)",
+    "order_index": 19,
+    "level_number": 4,
+    "id": "e5dd6d7c-7147-4585-8c87-d03e40aedd00",
+    "level_id": "ad289718-5cc4-4761-abeb-462ec9a4aa8d",
+    "question_text": "What is the 'No-Execute' (NX) bit in CPU paging?",
+    "option_a": "A bit that prevents the CPU from running",
+    "option_b": "A hardware feature that marks certain memory regions (like the stack) as non-executable to prevent malicious code execution",
+    "option_c": "A way to turn off the computer",
+    "option_d": "None of the above",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 60,
+    "explanation": "NX (also known as DEP on Windows) is a core defense against stack overflow attacks.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:01.624448"
+  },
+  {
+    "subject_name": "Operating Systems (OS)",
+    "order_index": 19,
+    "level_number": 4,
+    "id": "e6b223a7-fc17-4a2d-9ba3-1adca2dea868",
+    "level_id": "ad289718-5cc4-4761-abeb-462ec9a4aa8d",
+    "question_text": "What is 'Reworking-Set' locking?",
+    "option_a": "Changing the locks on the doors",
+    "option_b": "None of the above",
+    "option_c": "Locking the entire working set of pages for a process",
+    "option_d": "A way to use more memory",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 60,
+    "explanation": "This is a distractor; I meant 'Read-Copy-Update' (RCU) - a synchronization mechanism used in the Linux kernel.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:01.642692"
+  },
+  {
+    "subject_name": "Operating Systems (OS)",
+    "order_index": 19,
+    "level_number": 4,
+    "id": "e9ae962d-8d0c-4535-b823-aeef67e20198",
+    "level_id": "ad289718-5cc4-4761-abeb-462ec9a4aa8d",
+    "question_text": "What is 'Kernel Panic'?",
+    "option_a": "When the programmer is scared",
+    "option_b": "A safety measure taken by the OS kernel upon detecting a fatal internal error it cannot safely recover from",
+    "option_c": "When the fan is too loud",
+    "option_d": "A blue screen only on Windows",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 60,
+    "explanation": "In Unix/Linux it's a Panic; in Windows, it's a BSOD (Blue Screen of Death).",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:01.547606"
+  },
+  {
+    "subject_name": "Operating Systems (OS)",
+    "order_index": 19,
+    "level_number": 4,
+    "id": "f5038973-7fea-4a1c-b651-aad968064aae",
+    "level_id": "ad289718-5cc4-4761-abeb-462ec9a4aa8d",
+    "question_text": "What is 'Superpages' optimization?",
+    "option_a": "A page that covers the whole RAM",
+    "option_b": "The use of extremely large page frames (e.g., 2MB or 1GB) to reduce TLB misses for memory-intensive applications",
+    "option_c": "Pages for high-priority tasks",
+    "option_d": "None of the above",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 60,
+    "explanation": "Superpages (or Huge Pages) significantly improve performance for databases and large scientific calculations.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:01.521318"
+  },
+  {
+    "subject_name": "Operating Systems (OS)",
+    "order_index": 19,
+    "level_number": 4,
+    "id": "f8dd9f96-bc6a-4f11-8ca2-244727ba1538",
+    "level_id": "ad289718-5cc4-4761-abeb-462ec9a4aa8d",
+    "question_text": "In computer security, what is 'Side-Channel' analysis?",
+    "option_a": "Listening to the radio",
+    "option_b": "Attacking a system by analyzing physical implementation details (like power consumption or timing) rather than exploiting a logical bug",
+    "option_c": "A way to use a different network port",
+    "option_d": "None of the above",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 60,
+    "explanation": "Side-channel attacks (like Spectre) can leak sensitive data without ever breaking the OS's access controls.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:01.603102"
+  }
+]

@@ -1,0 +1,1004 @@
+[
+  {
+    "subject_name": "Software Engineering",
+    "order_index": 22,
+    "level_number": 4,
+    "id": "00c9895a-f812-4e77-b927-bd77319e00fe",
+    "level_id": "540ba5ec-3404-4d89-b816-909db6a046af",
+    "question_text": "What does a 'Clean Room' software engineering approach emphasize?",
+    "option_a": "Developing code in a sterile laboratory",
+    "option_b": "Mathematical verification and statistical quality control to achieve zero-defect software",
+    "option_c": "Deleting the database",
+    "option_d": "Writing code without using libraries",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 45,
+    "explanation": "It relies on formal methods and discourages unit testing by the developer, focusing instead on correctness proofs.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:03.972453"
+  },
+  {
+    "subject_name": "Software Engineering",
+    "order_index": 22,
+    "level_number": 4,
+    "id": "05b99abd-249e-410f-88ff-ed49618f8f53",
+    "level_id": "540ba5ec-3404-4d89-b816-909db6a046af",
+    "question_text": "What is 'Semantic Versioning' (SemVer)?",
+    "option_a": "Dictionary ordering of code",
+    "option_b": "A versioning scheme (MAJOR.MINOR.PATCH) where version numbers convey meaning about the underlying changes",
+    "option_c": "Adding comments to versions",
+    "option_d": "Giving versions names like 'Apple' or 'Banana'",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 50,
+    "explanation": "MAJOR changes indicate breaking changes; MINOR for new features; PATCH for backwards-compatible bug fixes.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:04.083411"
+  },
+  {
+    "subject_name": "Software Engineering",
+    "order_index": 22,
+    "level_number": 4,
+    "id": "05e0148a-7f78-4de6-9088-ef1702fe5b9d",
+    "level_id": "540ba5ec-3404-4d89-b816-909db6a046af",
+    "question_text": "What is the COCOMO model primarily used for?",
+    "option_a": "Measuring network speed",
+    "option_b": "Software cost and effort estimation based on the size of the project (KLOC)",
+    "option_c": "Testing security",
+    "option_d": "Drawing DFDs",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 45,
+    "explanation": "COCOMO stands for COnstructive COst MOdel.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:03.999092"
+  },
+  {
+    "subject_name": "Software Engineering",
+    "order_index": 22,
+    "level_number": 4,
+    "id": "0d49f473-15b4-44c3-a195-10471d6d5438",
+    "level_id": "540ba5ec-3404-4d89-b816-909db6a046af",
+    "question_text": "What is 'Bang Metric'?",
+    "option_a": "A measure of how loud the code is",
+    "option_b": "A function-oriented size metric developed by DeMarco to measure the deliverable 'bang' of a system based on its specification",
+    "option_c": "The speed of the CPU",
+    "option_d": "A way to count bugs",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 50,
+    "explanation": "It counts data primitives, state transitions, etc., from a system specification.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:04.097171"
+  },
+  {
+    "subject_name": "Software Engineering",
+    "order_index": 22,
+    "level_number": 4,
+    "id": "0ed60247-6d4f-4625-9636-db5968df585c",
+    "level_id": "540ba5ec-3404-4d89-b816-909db6a046af",
+    "question_text": "At which CMM level does an organization focus on continuous process improvement through both incremental and innovative technological changes?",
+    "option_a": "Level 3: Defined",
+    "option_b": "Level 4: Managed",
+    "option_c": "Level 5: Optimizing",
+    "option_d": "Level 2: Repeatable",
+    "correct_options": [
+      "C"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 50,
+    "explanation": "Level 5 organizations collect and analyze data to drive continuous improvement.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:03.957142"
+  },
+  {
+    "subject_name": "Software Engineering",
+    "order_index": 22,
+    "level_number": 4,
+    "id": "12c73b15-6124-4636-9e1d-9fdbc14f49ed",
+    "level_id": "540ba5ec-3404-4d89-b816-909db6a046af",
+    "question_text": "What is 'Software Rejuvenation' in the context of long-running systems?",
+    "option_a": "Hiring young developers",
+    "option_b": "Proactively restarting a system or its components to clean up resource leaks (memory, sockets) before failure occurs",
+    "option_c": "Rewriting the system in Java",
+    "option_d": "Deleting the old database",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 50,
+    "explanation": "It's a preventive measure to improve availability in systems known to have 'software aging'.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:04.02514"
+  },
+  {
+    "subject_name": "Software Engineering",
+    "order_index": 22,
+    "level_number": 4,
+    "id": "1a784555-0a96-4008-944f-9b4b38580553",
+    "level_id": "540ba5ec-3404-4d89-b816-909db6a046af",
+    "question_text": "What is the 'Sidecar' pattern in microservices?",
+    "option_a": "A motorcycle feature",
+    "option_b": "Deploying a helper container (the sidecar) alongside the main application container to handle cross-cutting concerns like logging or networking",
+    "option_c": "Running a backup server in another city",
+    "option_d": "A UI theme",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 50,
+    "explanation": "The sidecar extends the main container's capabilities without modifying it.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:04.030999"
+  },
+  {
+    "subject_name": "Software Engineering",
+    "order_index": 22,
+    "level_number": 4,
+    "id": "22726d01-455a-4708-92cb-0ff1d101c863",
+    "level_id": "540ba5ec-3404-4d89-b816-909db6a046af",
+    "question_text": "What is 'Fuzz Testing' (Fuzzing)?",
+    "option_a": "Testing for extra white space",
+    "option_b": "An automated testing technique that involves providing invalid, unexpected, or random data as inputs to a computer program",
+    "option_c": "Testing the team's loyalty",
+    "option_d": "A round of unit testing",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 45,
+    "explanation": "Fuzzing is often used to find security vulnerabilities and memory leaks.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:04.076092"
+  },
+  {
+    "subject_name": "Software Engineering",
+    "order_index": 22,
+    "level_number": 4,
+    "id": "22e040bf-2b57-4a0a-8958-157d292ac09b",
+    "level_id": "540ba5ec-3404-4d89-b816-909db6a046af",
+    "question_text": "What is the 'YAGNI' principle?",
+    "option_a": "You Always Get New Items",
+    "option_b": "You Ain't Gonna Need It (don't add functionality until it's actually required)",
+    "option_c": "Your App Gets No Interest",
+    "option_d": "Yet Another Great Network interface",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 45,
+    "explanation": "It discourages over-engineering and premature optimization.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:04.125658"
+  },
+  {
+    "subject_name": "Software Engineering",
+    "order_index": 22,
+    "level_number": 4,
+    "id": "29c279d9-0f42-4f15-823c-25c7a9194adb",
+    "level_id": "540ba5ec-3404-4d89-b816-909db6a046af",
+    "question_text": "What is 'Mutation Testing' designed to evaluate?",
+    "option_a": "Potential virus spread",
+    "option_b": "The effectiveness of the test suite (by injecting small faults into the code and seeing if tests catch them)",
+    "option_c": "The hardware durability",
+    "option_d": "The speed of the compiler",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 45,
+    "explanation": "If a code change (mutation) survives, it means the tests didn't cover that specific logic/path.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:03.988464"
+  },
+  {
+    "subject_name": "Software Engineering",
+    "order_index": 22,
+    "level_number": 4,
+    "id": "29cb8b6e-7060-440e-b2be-4224f81fb31a",
+    "level_id": "540ba5ec-3404-4d89-b816-909db6a046af",
+    "question_text": "What is 'Preventive Maintenance'?",
+    "option_a": "Fixing bugs after they crash the server",
+    "option_b": "Activity aimed at detecting and correcting latent faults in the software before they become effective faults",
+    "option_c": "Updating colors",
+    "option_d": "Buying a firewall",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 45,
+    "explanation": "It's about anticipating future problems and fixing them now (e.g., refactoring or updating libraries).",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:04.052729"
+  },
+  {
+    "subject_name": "Software Engineering",
+    "order_index": 22,
+    "level_number": 4,
+    "id": "2f7abc34-0729-4dd2-812d-bb05b0a93e21",
+    "level_id": "540ba5ec-3404-4d89-b816-909db6a046af",
+    "question_text": "What is the 'Law of Demeter' (Principle of Least Knowledge)?",
+    "option_a": "All users are the same",
+    "option_b": "A design heuristic where an object should only talk to its 'friends' (immediate neighbors) and never reaching through them ('talk to strangers')",
+    "option_c": "Code must be open source",
+    "option_d": "Complexity doubles every two years",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 45,
+    "explanation": "It helps in achieving loose coupling and encapsulation.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:04.020649"
+  },
+  {
+    "subject_name": "Software Engineering",
+    "order_index": 22,
+    "level_number": 4,
+    "id": "2faad565-d33a-4dd2-96e6-91de54f09eeb",
+    "level_id": "540ba5ec-3404-4d89-b816-909db6a046af",
+    "question_text": "What is 'All-Pairs Testing'?",
+    "option_a": "Testing two developers at once",
+    "option_b": "A combinatorial testing method that ensures all possible discrete pairs of input parameters are tested at least once",
+    "option_c": "Testing the front and back end simultaneously",
+    "option_d": "Testing even-numbered bugs only",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 45,
+    "explanation": "It significantly reduces the number of test cases while still catching most interaction bugs.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:04.104144"
+  },
+  {
+    "subject_name": "Software Engineering",
+    "order_index": 22,
+    "level_number": 4,
+    "id": "33268cd5-60f3-4715-a2ef-b465083b91a8",
+    "level_id": "540ba5ec-3404-4d89-b816-909db6a046af",
+    "question_text": "In the context of 'AI Engineering', what is 'Data Drift'?",
+    "option_a": "Moving data to a new server",
+    "option_b": "The phenomenon where the distribution of input data changes over time, potentially impacting a model's prediction accuracy",
+    "option_c": "Losing data",
+    "option_d": "Slow database queries",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 45,
+    "explanation": "Monitoring for drift is a critical part of the MLOps lifecycle.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:04.056666"
+  },
+  {
+    "subject_name": "Software Engineering",
+    "order_index": 22,
+    "level_number": 4,
+    "id": "393ad24b-2d97-4639-b381-89be8170f359",
+    "level_id": "540ba5ec-3404-4d89-b816-909db6a046af",
+    "question_text": "How can a lost read projection be reconstructed from an intact event store?",
+    "option_a": "Replay events in stream order",
+    "option_b": "Discard all events",
+    "option_c": "Replay only failed commands",
+    "option_d": "Sort events by payload size",
+    "correct_options": [
+      "A"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 45,
+    "explanation": "Ordered replay applies every recorded change.",
+    "source": "original",
+    "created_at": "2026-05-27T10:22:03.984315"
+  },
+  {
+    "subject_name": "Software Engineering",
+    "order_index": 22,
+    "level_number": 4,
+    "id": "4521e001-c9a7-4d0c-bf2a-d5cdf52705e9",
+    "level_id": "540ba5ec-3404-4d89-b816-909db6a046af",
+    "question_text": "In Function Point analysis, which of these is NOT a parameter considered?",
+    "option_a": "External Inputs",
+    "option_b": "Internal Logical Files",
+    "option_c": "Lines of Code (LOC)",
+    "option_d": "External Interface Files",
+    "correct_options": [
+      "C"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 45,
+    "explanation": "Function Points focus on the functional size, independent of the programming language or LOC.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:03.95393"
+  },
+  {
+    "subject_name": "Software Engineering",
+    "order_index": 22,
+    "level_number": 4,
+    "id": "488ebf71-49f9-44ce-b2d4-62624e9c6877",
+    "level_id": "540ba5ec-3404-4d89-b816-909db6a046af",
+    "question_text": "Which type of maintenance is performed to keep a system up-to-date with a changing environment (e.g., a new OS update)?",
+    "option_a": "Corrective Maintenance",
+    "option_b": "Adaptive Maintenance",
+    "option_c": "Perfective Maintenance",
+    "option_d": "Preventive Maintenance",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 30,
+    "explanation": "Adaptive maintenance is about modifying the software to work in a new or changed environment.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:03.934671"
+  },
+  {
+    "subject_name": "Software Engineering",
+    "order_index": 22,
+    "level_number": 4,
+    "id": "5104907f-5796-4920-9e4d-fa0aa75a8d8a",
+    "level_id": "540ba5ec-3404-4d89-b816-909db6a046af",
+    "question_text": "Which design pattern is used to separate an abstraction from its implementation so that the two can vary independently?",
+    "option_a": "Adapter",
+    "option_b": "Bridge",
+    "option_c": "Composite",
+    "option_d": "Decorator",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 50,
+    "explanation": "Bridge is structural, focusing on composition over inheritance.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:04.087338"
+  },
+  {
+    "subject_name": "Software Engineering",
+    "order_index": 22,
+    "level_number": 4,
+    "id": "53193ba9-80db-4076-81cc-8386a9f2380d",
+    "level_id": "540ba5ec-3404-4d89-b816-909db6a046af",
+    "question_text": "What is 'Agile Unified Process' (AUP)?",
+    "option_a": "Agile but slow",
+    "option_b": "A simplified version of IBM's Rational Unified Process (RUP) that incorporates Agile values (Focus on modeling, implementation, and test)",
+    "option_c": "A type of database join",
+    "option_d": "Coding without documentation",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 45,
+    "explanation": "AUP keeps the RUP structure but simplifies the complexity and overhead.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:04.038003"
+  },
+  {
+    "subject_name": "Software Engineering",
+    "order_index": 22,
+    "level_number": 4,
+    "id": "5c9f7136-f8e6-4a00-b35c-0bd5c295b8e8",
+    "level_id": "540ba5ec-3404-4d89-b816-909db6a046af",
+    "question_text": "What is 'CQRS' (Command Query Responsibility Segregation)?",
+    "option_a": "A way to write SQL",
+    "option_b": "A pattern that separates the data model for updates (commands) from the model for reads (queries)",
+    "option_c": "A type of firewall",
+    "option_d": "A bug tracking tool",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 50,
+    "explanation": "CQRS is often used in high-performance systems and paired with Event Sourcing.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:04.003863"
+  },
+  {
+    "subject_name": "Software Engineering",
+    "order_index": 22,
+    "level_number": 4,
+    "id": "5d654f6d-71db-44a3-b6d5-b2b06fae3398",
+    "level_id": "540ba5ec-3404-4d89-b816-909db6a046af",
+    "question_text": "What is 'Model Inversion Attack' in ML Security?",
+    "option_a": "Flipping the weight of neural nets",
+    "option_b": "An attack where an adversary uses model outputs to infer information about the sensitive training data",
+    "option_c": "Deleting the model",
+    "option_d": "Making the model slow",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 50,
+    "explanation": "Providing privacy guarantees (like Differential Privacy) can help mitigate this.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:04.065295"
+  },
+  {
+    "subject_name": "Software Engineering",
+    "order_index": 22,
+    "level_number": 4,
+    "id": "66653253-5d70-4641-846a-843b932d1c0d",
+    "level_id": "540ba5ec-3404-4d89-b816-909db6a046af",
+    "question_text": "What does 'Cyclomatic Complexity' measure in a program?",
+    "option_a": "The number of lines of code",
+    "option_b": "The number of independent paths through the source code (logical complexity)",
+    "option_c": "The number of cycles in the hardware clock",
+    "option_d": "The total file size in kilobytes",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 45,
+    "explanation": "High cyclomatic complexity indicates the code is hard to test and maintain due to many branches and decision points.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:03.927155"
+  },
+  {
+    "subject_name": "Software Engineering",
+    "order_index": 22,
+    "level_number": 4,
+    "id": "6bc2abfe-5704-4900-a0d3-06fded2efcf9",
+    "level_id": "540ba5ec-3404-4d89-b816-909db6a046af",
+    "question_text": "What is 'Model Checking'?",
+    "option_a": "Checking a fashion model's portfolio",
+    "option_b": "An automated technique for verifying that a finite-state model of a system satisfies a formal specification (often using temporal logic)",
+    "option_c": "Testing a database schema",
+    "option_d": "Drawing UML diagrams",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 55,
+    "explanation": "Model checking is used extensively in hardware and safety-critical software verification.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:03.981113"
+  },
+  {
+    "subject_name": "Software Engineering",
+    "order_index": 22,
+    "level_number": 4,
+    "id": "79af55b5-045d-426c-95ea-1369ef3975b6",
+    "level_id": "540ba5ec-3404-4d89-b816-909db6a046af",
+    "question_text": "What is 'Shared Nothing' architecture?",
+    "option_a": "Removing the internet",
+    "option_b": "A distributed computing architecture where each node is independent, self-sufficient, and shares no central disk or memory",
+    "option_c": "A system where users don't share data",
+    "option_d": "Deleting the database",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 50,
+    "explanation": "It is highly scalable as there are no single points of contention.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:04.043955"
+  },
+  {
+    "subject_name": "Software Engineering",
+    "order_index": 22,
+    "level_number": 4,
+    "id": "7c976afd-16d4-4f4d-a965-e7563ed2d233",
+    "level_id": "540ba5ec-3404-4d89-b816-909db6a046af",
+    "question_text": "In Site Reliability Engineering (SRE), what is an 'Error Budget'?",
+    "option_a": "Money to pay for bugs",
+    "option_b": "The maximum amount of time a technical system is allowed to be down, used to balance innovation speed with stability",
+    "option_c": "The number of bugs a developer can make",
+    "option_d": "The cost of testing",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 45,
+    "explanation": "If the budget is exhausted, releases must stop until stability is restored.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:03.992913"
+  },
+  {
+    "subject_name": "Software Engineering",
+    "order_index": 22,
+    "level_number": 4,
+    "id": "82181a43-13ee-4112-8d68-de3737d53d89",
+    "level_id": "540ba5ec-3404-4d89-b816-909db6a046af",
+    "question_text": "What is the 'Brooks' Law' regarding project management?",
+    "option_a": "Always hire more people",
+    "option_b": "Adding manpower to a late software project makes it later",
+    "option_c": "Documentation must be 100 pages long",
+    "option_d": "The fastest coder wins",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 45,
+    "explanation": "Due to communication overhead and ramp-up time for new members.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:04.108328"
+  },
+  {
+    "subject_name": "Software Engineering",
+    "order_index": 22,
+    "level_number": 4,
+    "id": "8453c992-a3f4-4691-a432-0a5060c8d1d3",
+    "level_id": "540ba5ec-3404-4d89-b816-909db6a046af",
+    "question_text": "What is the 'Service Mesh' pattern primarily used for in microservices?",
+    "option_a": "Storing data as a mesh",
+    "option_b": "Managing service-to-service communication, often using a sidecar proxy to handle reliability, security, and observability",
+    "option_c": "A type of firewall",
+    "option_d": "Increasing CPU speed",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 50,
+    "explanation": "Istio and Linkerd are common implementations of the service mesh pattern.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:03.947445"
+  },
+  {
+    "subject_name": "Software Engineering",
+    "order_index": 22,
+    "level_number": 4,
+    "id": "980d4227-f430-435c-ac57-03f0473c794d",
+    "level_id": "540ba5ec-3404-4d89-b816-909db6a046af",
+    "question_text": "What is the 'Fan-Out' of a module?",
+    "option_a": "The number of users who like the module",
+    "option_b": "The number of modules called by (control flows out from) the given module",
+    "option_c": "The number of lines in a print function",
+    "option_d": "A type of design pattern",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 50,
+    "explanation": "High fan-out can indicate that a module is too complex and depends on too many other components.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:03.978226"
+  },
+  {
+    "subject_name": "Software Engineering",
+    "order_index": 22,
+    "level_number": 4,
+    "id": "9c2b8c3d-31c8-4bfa-ad22-50545f297fd5",
+    "level_id": "540ba5ec-3404-4d89-b816-909db6a046af",
+    "question_text": "What is 'Coupling' in software design, and what is the ideal state?",
+    "option_a": "The internal strength of a module; Ideal is high coupling",
+    "option_b": "The measure of interdependence between modules; Ideal is low coupling",
+    "option_c": "The number of users; Ideal is many users",
+    "option_d": "The file size; Ideal is small files",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 45,
+    "explanation": "Low coupling makes modules independent, making the system easier to maintain and change.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:03.944239"
+  },
+  {
+    "subject_name": "Software Engineering",
+    "order_index": 22,
+    "level_number": 4,
+    "id": "a427c06f-51e4-4e93-a6e3-71d71037f8da",
+    "level_id": "540ba5ec-3404-4d89-b816-909db6a046af",
+    "question_text": "What is the 'Basis Set' in path testing?",
+    "option_a": "A set of elementary school books",
+    "option_b": "The set of linearly independent paths through a program (determined by cyclomatic complexity)",
+    "option_c": "A list of users",
+    "option_d": "The database connection string",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 50,
+    "explanation": "Achieving 100% basis path coverage ensures that every statement and branch has been executed at least once.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:04.100625"
+  },
+  {
+    "subject_name": "Software Engineering",
+    "order_index": 22,
+    "level_number": 4,
+    "id": "a486a2cf-ffdf-4547-b34e-63bd32933ac6",
+    "level_id": "540ba5ec-3404-4d89-b816-909db6a046af",
+    "question_text": "What does MTTR stand for in reliability engineering?",
+    "option_a": "Maximum Time To Repair",
+    "option_b": "Mean Time To Recover (or Repair)",
+    "option_c": "Median Task Time Record",
+    "option_d": "Minutes To Total Resolution",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 45,
+    "explanation": "MTTR is a key metric for how quickly a system can be restored after a failure.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:03.963341"
+  },
+  {
+    "subject_name": "Software Engineering",
+    "order_index": 22,
+    "level_number": 4,
+    "id": "a754fa23-e97e-470c-a378-45cfa6aa9711",
+    "level_id": "540ba5ec-3404-4d89-b816-909db6a046af",
+    "question_text": "What does 'Z notation' use as its primary mathematical foundation?",
+    "option_a": "Boolean algebra only",
+    "option_b": "Zermelo-Fraenkel set theory and first-order predicate logic",
+    "option_c": "Calculus",
+    "option_d": "Geometry",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 50,
+    "explanation": "Z is a formal specification language used to describe and model computing systems.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:04.008481"
+  },
+  {
+    "subject_name": "Software Engineering",
+    "order_index": 22,
+    "level_number": 4,
+    "id": "ade8871f-c0c8-470b-a139-f52bc6f9b035",
+    "level_id": "540ba5ec-3404-4d89-b816-909db6a046af",
+    "question_text": "What is 'Change Control' in SCM?",
+    "option_a": "Changing the color of the UI",
+    "option_b": "The process of formally submitting, evaluating, approving, and coordinating changes to a baseline configuration",
+    "option_c": "Deleting the project history",
+    "option_d": "Forcing users to update",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 45,
+    "explanation": "Change control prevents 'scope creep' and ensures that changes don't introduce regressions.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:03.969421"
+  },
+  {
+    "subject_name": "Software Engineering",
+    "order_index": 22,
+    "level_number": 4,
+    "id": "af004f2d-c744-4ed2-b8b6-13856dabfb30",
+    "level_id": "540ba5ec-3404-4d89-b816-909db6a046af",
+    "question_text": "Which design pattern allows you to compose objects into tree structures to represent part-whole hierarchies?",
+    "option_a": "Flyweight",
+    "option_b": "Composite",
+    "option_c": "Proxy",
+    "option_d": "Facade",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 50,
+    "explanation": "The Composite pattern lets clients treat individual objects and compositions of objects uniformly.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:04.093714"
+  },
+  {
+    "subject_name": "Software Engineering",
+    "order_index": 22,
+    "level_number": 4,
+    "id": "b0e3432c-eccb-4962-9435-83f1be37bb38",
+    "level_id": "540ba5ec-3404-4d89-b816-909db6a046af",
+    "question_text": "In the SOLID acronym, what does the 'L' stand for, and what does it prescribe?",
+    "option_a": "Logical Consistency; Programs should be logical",
+    "option_b": "Liskov Substitution Principle; Objects of a superclass should be replaceable with objects of its subclasses without breaking the application",
+    "option_c": "Layered Architecture; Apps should have at least 3 layers",
+    "option_d": "Loop Invariants; Loops must be well-defined",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 40,
+    "explanation": "Liskov Substitution ensures that inheritance is used correctly such that subclasses are truly 'is-a' types of their parents.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:03.930679"
+  },
+  {
+    "subject_name": "Software Engineering",
+    "order_index": 22,
+    "level_number": 4,
+    "id": "bff67257-245f-49c5-ae78-fd9b4fe3628f",
+    "level_id": "540ba5ec-3404-4d89-b816-909db6a046af",
+    "question_text": "What is 'Least Privilege' in secure coding design?",
+    "option_a": "Paying developers a low salary",
+    "option_b": "Granting an entity only the minimum levels of access necessary to perform its functions",
+    "option_c": "Using free open source software",
+    "option_d": "Hiding the code from users",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 45,
+    "explanation": "It minimizes the potential damage from a compromised component.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:04.119038"
+  },
+  {
+    "subject_name": "Software Engineering",
+    "order_index": 22,
+    "level_number": 4,
+    "id": "c5834fcd-380a-47a7-97d4-fc3d2269dbd7",
+    "level_id": "540ba5ec-3404-4d89-b816-909db6a046af",
+    "question_text": "A program has 8 distinct operators and 12 distinct operands. What is its Halstead vocabulary?",
+    "option_a": "20",
+    "option_b": "96",
+    "option_c": "4",
+    "option_d": "12",
+    "correct_options": [
+      "A"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 45,
+    "explanation": "Vocabulary adds the two distinct counts.",
+    "source": "original",
+    "created_at": "2026-05-27T10:22:03.95067"
+  },
+  {
+    "subject_name": "Software Engineering",
+    "order_index": 22,
+    "level_number": 4,
+    "id": "c737b2be-5ba5-4939-8bfe-65947f23cf31",
+    "level_id": "540ba5ec-3404-4d89-b816-909db6a046af",
+    "question_text": "What is 'Hexagonal Architecture' (Ports and Adapters)?",
+    "option_a": "A building with 6 sides",
+    "option_b": "An architecture that separates the core business logic from external dependencies (DB, UI, APIs) using interfaces (ports) and implementations (adapters)",
+    "option_c": "A system with exactly 6 layers",
+    "option_d": "A way to draw flowcharts",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 45,
+    "explanation": "It allows the application to be tested in isolation and swap out technologies easily.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:03.960396"
+  },
+  {
+    "subject_name": "Software Engineering",
+    "order_index": 22,
+    "level_number": 4,
+    "id": "cd9f2412-93a7-45d7-835f-4a2a4be9a495",
+    "level_id": "540ba5ec-3404-4d89-b816-909db6a046af",
+    "question_text": "What is 'ADR' in software documentation?",
+    "option_a": "Automatic Data Recovery",
+    "option_b": "Architecture Decision Record",
+    "option_c": "Advanced Deployment Report",
+    "option_d": "Authorized Developer Registry",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 40,
+    "explanation": "ADRs capture the 'why' behind an architectural choice, providing context for future maintainers.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:04.115604"
+  },
+  {
+    "subject_name": "Software Engineering",
+    "order_index": 22,
+    "level_number": 4,
+    "id": "d1514dd7-48bb-42d2-be41-5d51b88c29ff",
+    "level_id": "540ba5ec-3404-4d89-b816-909db6a046af",
+    "question_text": "How is Availability (A) mathematically calculated?",
+    "option_a": "MTBF / (MTBF + MTTR)",
+    "option_b": "MTTR / MTBF",
+    "option_c": "MTBF - MTTR",
+    "option_d": "MTBF + MTTR",
+    "correct_options": [
+      "A"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 45,
+    "explanation": "Availability represents the proportion of time a system is functional.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:03.966475"
+  },
+  {
+    "subject_name": "Software Engineering",
+    "order_index": 22,
+    "level_number": 4,
+    "id": "d7144340-1564-40a1-8f82-27da4cdea8f3",
+    "level_id": "540ba5ec-3404-4d89-b816-909db6a046af",
+    "question_text": "What is 'Scrum of Scrums' designated for?",
+    "option_a": "A very large meeting room",
+    "option_b": "Scaling Agile development by coordinating multiple Scrum teams working on the same product",
+    "option_c": "Deleting the Scrum Master role",
+    "option_d": "Testing the Scrum process itself",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 50,
+    "explanation": "It helps in managing dependencies across disparate but related teams.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:04.129086"
+  },
+  {
+    "subject_name": "Software Engineering",
+    "order_index": 22,
+    "level_number": 4,
+    "id": "da2cd562-f786-4666-9231-1a42b453660b",
+    "level_id": "540ba5ec-3404-4d89-b816-909db6a046af",
+    "question_text": "Which of these are SOLID design principles?",
+    "option_a": "Single Responsibility Principle",
+    "option_b": "Open-Closed Principle",
+    "option_c": "Interface Segregation Principle",
+    "option_d": "Least Privilege Principle",
+    "correct_options": [
+      "A",
+      "B",
+      "C"
+    ],
+    "question_type": "multi_correct",
+    "timer_seconds": 45,
+    "explanation": "SOLID stands for Single Responsibility, Open-Closed, Liskov Substitution, Interface Segregation, and Dependency Inversion.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:03.938242"
+  },
+  {
+    "subject_name": "Software Engineering",
+    "order_index": 22,
+    "level_number": 4,
+    "id": "dc12ace8-c2c3-4a32-ad11-c772964d82fe",
+    "level_id": "540ba5ec-3404-4d89-b816-909db6a046af",
+    "question_text": "What is the 'Fan-In' of a module?",
+    "option_a": "The number of lines of code",
+    "option_b": "The number of modules that call (control flows into) the given module",
+    "option_c": "The number of internal variables",
+    "option_d": "The speed of the cooling system",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 50,
+    "explanation": "High fan-in suggests high reuse but also that the module might be a central point of failure.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:03.975217"
+  },
+  {
+    "subject_name": "Software Engineering",
+    "order_index": 22,
+    "level_number": 4,
+    "id": "de12825e-79cc-49e4-a6fa-84a0bbde1de9",
+    "level_id": "540ba5ec-3404-4d89-b816-909db6a046af",
+    "question_text": "What is 'Fluent Interface' in API design?",
+    "option_a": "An interface that speaks many languages",
+    "option_b": "An API designed to be highly readable through method chaining (e.g., obj.doThis().thenThat())",
+    "option_c": "A fast UI",
+    "option_d": "A type of network port",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 45,
+    "explanation": "It aims to make the code read like a sentence.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:04.07241"
+  },
+  {
+    "subject_name": "Software Engineering",
+    "order_index": 22,
+    "level_number": 4,
+    "id": "e6a18575-e571-43f4-927c-f25165fdf1c3",
+    "level_id": "540ba5ec-3404-4d89-b816-909db6a046af",
+    "question_text": "What is 'Statistical Software Quality Assurance'?",
+    "option_a": "Calculating the average number of bugs",
+    "option_b": "Using statistical methods to analyze defects and identify the 'Vital Few' causes (Pareto analysis)",
+    "option_c": "Counting users every day",
+    "option_d": "Measuring CPU cycles",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 45,
+    "explanation": "The 80/20 rule states that 80% of defects can be traced to 20% of causes.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:04.132198"
+  },
+  {
+    "subject_name": "Software Engineering",
+    "order_index": 22,
+    "level_number": 4,
+    "id": "f00597d8-6f15-4031-9dba-df42e1563efa",
+    "level_id": "540ba5ec-3404-4d89-b816-909db6a046af",
+    "question_text": "What is 'Win-Win' Requirements Negotiation?",
+    "option_a": "Winning against the client",
+    "option_b": "A collaborative approach (like Boehm's Spiral) where stakeholders identify their 'win conditions' and negotiate towards a mutually beneficial set of requirements",
+    "option_c": "Ignoring the budget",
+    "option_d": "Getting double the work for double the price",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 45,
+    "explanation": "It focuses on reconciling conflicting stakeholder goals early.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:04.079414"
+  },
+  {
+    "subject_name": "Software Engineering",
+    "order_index": 22,
+    "level_number": 4,
+    "id": "f06c6cf6-ff8f-45fd-a66b-d5b5da7e637e",
+    "level_id": "540ba5ec-3404-4d89-b816-909db6a046af",
+    "question_text": "What is 'Software Aging'?",
+    "option_a": "The hardware getting old",
+    "option_b": "The progressive accumulation of errors (like memory leaks or fragmentation) in a system that eventually leads to performance degradation or failure",
+    "option_c": "Developers getting old",
+    "option_d": "Obsolete documentation",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 45,
+    "explanation": "Software rejuvenation is used to combat software aging.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:04.048994"
+  },
+  {
+    "subject_name": "Software Engineering",
+    "order_index": 22,
+    "level_number": 4,
+    "id": "f10eeb0c-3866-40c2-b923-db326b0b20a4",
+    "level_id": "540ba5ec-3404-4d89-b816-909db6a046af",
+    "question_text": "What is the 'Six Sigma' goal in terms of defects per million opportunities (DPMO)?",
+    "option_a": "100",
+    "option_b": "3.4",
+    "option_c": "0",
+    "option_d": "1000",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 45,
+    "explanation": "Six Sigma aim for near-perfect quality by reducing process variation.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:04.016078"
+  },
+  {
+    "subject_name": "Software Engineering",
+    "order_index": 22,
+    "level_number": 4,
+    "id": "f8588ad5-7cb5-4450-ae82-6145843636e1",
+    "level_id": "540ba5ec-3404-4d89-b816-909db6a046af",
+    "question_text": "What is 'Cohesion' in software design?",
+    "option_a": "The degree to which different modules depend on each other",
+    "option_b": "The degree to which the elements inside a module belong together",
+    "option_c": "The speed of the network",
+    "option_d": "A physical property of magnets",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 35,
+    "explanation": "High cohesion means a module does one thing and does it well. Low coupling is usually paired with high cohesion for good design.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:03.941274"
+  },
+  {
+    "subject_name": "Software Engineering",
+    "order_index": 22,
+    "level_number": 4,
+    "id": "fc400790-9e55-47b2-8852-1f61e74c0a85",
+    "level_id": "540ba5ec-3404-4d89-b816-909db6a046af",
+    "question_text": "What does a 'Death March' project refer to in software engineering management?",
+    "option_a": "A project for a cemetery",
+    "option_b": "A project whose schedule or scope is significantly beyond what is achievable, leading to burnout and guaranteed failure",
+    "option_c": "A project that was canceled early",
+    "option_d": "A training session on security",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 50,
+    "explanation": "Coined by Edward Yourdon, it describes high-pressure environments with unrealistic expectations.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:04.112161"
+  }
+]

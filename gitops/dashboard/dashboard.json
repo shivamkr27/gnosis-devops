@@ -1,0 +1,14 @@
+{
+    "apiVersion":  "v1",
+    "kind":  "ConfigMap",
+    "metadata":  {
+                     "labels":  {
+                                    "app.kubernetes.io/part-of":  "gnosis"
+                                },
+                     "name":  "grafana-config-2",
+                     "namespace":  "monitoring"
+                 },
+    "data":  {
+                 "config":  "{\"title\":\"Gnosis local health\",\"uid\":\"gnosis-local\",\"schemaVersion\":39,\"refresh\":\"15s\",\"time\":{\"from\":\"now-15m\",\"to\":\"now\"},\"panels\":[{\"id\":1,\"type\":\"timeseries\",\"title\":\"CPU cores\",\"gridPos\":{\"x\":0,\"y\":0,\"w\":12,\"h\":9},\"datasource\":{\"uid\":\"prom\",\"type\":\"prometheus\"},\"targets\":[{\"expr\":\"sum by(container) (rate(container_cpu_usage_seconds_total{namespace=\\\"gnosis\\\",container!=\\\"\\\",container!=\\\"POD\\\"}[2m]))\",\"refId\":\"A\"}],\"fieldConfig\":{\"defaults\":{\"unit\":\"cores\"}}},{\"id\":2,\"type\":\"timeseries\",\"title\":\"Working memory\",\"gridPos\":{\"x\":12,\"y\":0,\"w\":12,\"h\":9},\"datasource\":{\"uid\":\"prom\",\"type\":\"prometheus\"},\"targets\":[{\"expr\":\"sum by(container)(container_memory_working_set_bytes{namespace=\\\"gnosis\\\",container!=\\\"\\\",container!=\\\"POD\\\"})\",\"refId\":\"A\"}],\"fieldConfig\":{\"defaults\":{\"unit\":\"bytes\"}}},{\"id\":3,\"type\":\"timeseries\",\"title\":\"Scrape health\",\"gridPos\":{\"x\":0,\"y\":9,\"w\":12,\"h\":9},\"datasource\":{\"uid\":\"prom\",\"type\":\"prometheus\"},\"targets\":[{\"expr\":\"up\",\"refId\":\"A\"}],\"fieldConfig\":{\"defaults\":{\"unit\":\"short\"}}},{\"id\":4,\"type\":\"timeseries\",\"title\":\"Firing alerts\",\"gridPos\":{\"x\":12,\"y\":9,\"w\":12,\"h\":9},\"datasource\":{\"uid\":\"prom\",\"type\":\"prometheus\"},\"targets\":[{\"expr\":\"ALERTS{alertstate=\\\"firing\\\"}\",\"refId\":\"A\"}],\"fieldConfig\":{\"defaults\":{\"unit\":\"short\"}}}]}"
+             }
+}

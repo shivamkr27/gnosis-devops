@@ -1,4 +1,6 @@
-@import url('https://fonts.googleapis.com/css2?family=Sora:wght@400;600;700&display=swap');
+@import '@fontsource/sora/latin-400.css';
+@import '@fontsource/sora/latin-600.css';
+@import '@fontsource/sora/latin-700.css';
 
 @tailwind base;
 @tailwind components;
@@ -20,3 +22,5 @@
 .card-hover {
   @apply transition-all duration-300 hover:shadow-soft hover:-translate-y-1 hover:border-b-4 hover:border-b-secondary;
 }
+
+html.large-text {font-size: 112.5%}

@@ -1,0 +1,1004 @@
+[
+  {
+    "subject_name": "Software Engineering",
+    "order_index": 22,
+    "level_number": 3,
+    "id": "05117349-7dcb-4d7a-8bd6-02cc26a00827",
+    "level_id": "ae3963f3-5c4f-48d6-8d58-f3ae872afb9d",
+    "question_text": "In the MVC (Model-View-Controller) architecture, what is the 'Model' responsible for?",
+    "option_a": "Rendering the user interface",
+    "option_b": "Handling user input and business logic",
+    "option_c": "Managing data and business rules",
+    "option_d": "Connecting to the internet",
+    "correct_options": [
+      "C"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 30,
+    "explanation": "The Model represents the data and logic. The View is the UI. The Controller handles the input and interaction.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:03.746806"
+  },
+  {
+    "subject_name": "Software Engineering",
+    "order_index": 22,
+    "level_number": 3,
+    "id": "0da74bd1-759e-4378-aef4-3d7c219c9e1e",
+    "level_id": "ae3963f3-5c4f-48d6-8d58-f3ae872afb9d",
+    "question_text": "What is the 'Six Sigma' goal in software quality?",
+    "option_a": "6 bugs per version",
+    "option_b": "3.4 defects per million opportunities",
+    "option_c": "6 developers per team",
+    "option_d": "Completing projects in 6 weeks",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 35,
+    "explanation": "Six Sigma is a disciplined, data-driven approach for eliminating defects.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:03.871611"
+  },
+  {
+    "subject_name": "Software Engineering",
+    "order_index": 22,
+    "level_number": 3,
+    "id": "111f0d56-c8df-4431-91ff-85aac9cc53b2",
+    "level_id": "ae3963f3-5c4f-48d6-8d58-f3ae872afb9d",
+    "question_text": "What is 'Domain Driven Design' (DDD)?",
+    "option_a": "A way to design domain names for websites",
+    "option_b": "An approach to software development for complex needs by connecting the implementation to an evolving model of core business concepts",
+    "option_c": "A testing strategy for databases",
+    "option_d": "A way to automate code comments",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 40,
+    "explanation": "DDD focuses on the 'Ubiquitous Language' and 'Bounded Contexts' within a business domain.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:03.798066"
+  },
+  {
+    "subject_name": "Software Engineering",
+    "order_index": 22,
+    "level_number": 3,
+    "id": "1236268f-bfca-4cc6-9ef8-1aabe75c7c95",
+    "level_id": "ae3963f3-5c4f-48d6-8d58-f3ae872afb9d",
+    "question_text": "Which of these describes 'Logical Cohesion'?",
+    "option_a": "Parts are grouped because they are technically related but do different things based on a switch/parameter",
+    "option_b": "Parts are grouped to perform one single function",
+    "option_c": "Parts are grouped because they run at the same time",
+    "option_d": "Parts are grouped alphabetically",
+    "correct_options": [
+      "A"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 40,
+    "explanation": "Logical cohesion is generally frowned upon as it makes the module harder to understand and test.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:03.861044"
+  },
+  {
+    "subject_name": "Software Engineering",
+    "order_index": 22,
+    "level_number": 3,
+    "id": "22ab9afb-646f-48dc-94fa-d7ff3c0a432c",
+    "level_id": "ae3963f3-5c4f-48d6-8d58-f3ae872afb9d",
+    "question_text": "What is the primary objective of the 'Observer' pattern?",
+    "option_a": "To hide data from users",
+    "option_b": "To define a one-to-many dependency so that when one object changes state, all its dependents are notified automatically",
+    "option_c": "To convert one interface to another",
+    "option_d": "To optimize database queries",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 35,
+    "explanation": "Observer is used for implementing distributed event-handling systems.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:03.743296"
+  },
+  {
+    "subject_name": "Software Engineering",
+    "order_index": 22,
+    "level_number": 3,
+    "id": "2688587f-e06b-460f-80ee-afc862e23b55",
+    "level_id": "ae3963f3-5c4f-48d6-8d58-f3ae872afb9d",
+    "question_text": "What does GIGO stand for in Software Engineering?",
+    "option_a": "Global Incident Group Organizer",
+    "option_b": "Garbage In, Garbage Out",
+    "option_c": "Generic Integration Graphical Object",
+    "option_d": "Git Input Group Output",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "easy",
+    "timer_seconds": 20,
+    "explanation": "If the input to a system is flawed, the output will also be flawed regardless of process quality.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:03.893984"
+  },
+  {
+    "subject_name": "Software Engineering",
+    "order_index": 22,
+    "level_number": 3,
+    "id": "28a3f938-06c4-4516-a224-e5145a6f777f",
+    "level_id": "ae3963f3-5c4f-48d6-8d58-f3ae872afb9d",
+    "question_text": "What is the 'Circuit Breaker' pattern used for in distributed systems?",
+    "option_a": "To turn off the power in the server room",
+    "option_b": "To prevent a failure in one service from cascading to others by failing fast when a service is known to be down",
+    "option_c": "To speed up database connections",
+    "option_d": "To encrypt inter-service traffic",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 45,
+    "explanation": "It helps systems remain resilient by avoiding calls to failing downstream services.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:03.819141"
+  },
+  {
+    "subject_name": "Software Engineering",
+    "order_index": 22,
+    "level_number": 3,
+    "id": "345acfcd-979a-46ed-bded-aaca74611bb8",
+    "level_id": "ae3963f3-5c4f-48d6-8d58-f3ae872afb9d",
+    "question_text": "Which pattern defines a family of algorithms, encapsulates each one, and makes them interchangeable at runtime?",
+    "option_a": "State",
+    "option_b": "Strategy",
+    "option_c": "Template Method",
+    "option_d": "Visitor",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 40,
+    "explanation": "Strategy allows the algorithm to vary independently from clients that use it.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:03.815455"
+  },
+  {
+    "subject_name": "Software Engineering",
+    "order_index": 22,
+    "level_number": 3,
+    "id": "36175ef2-eeaf-475f-856b-d3766544890c",
+    "level_id": "ae3963f3-5c4f-48d6-8d58-f3ae872afb9d",
+    "question_text": "What does the 'L' in SOLID principles stand for?",
+    "option_a": "Layered Architecture",
+    "option_b": "Liskov Substitution Principle",
+    "option_c": "Logical Consistency",
+    "option_d": "Low Coupling",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 40,
+    "explanation": "Objects in a program should be replaceable with instances of their subtypes without altering correctness.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:03.784576"
+  },
+  {
+    "subject_name": "Software Engineering",
+    "order_index": 22,
+    "level_number": 3,
+    "id": "3ac3f6d1-5aef-4645-a6c1-a1e52b03572a",
+    "level_id": "ae3963f3-5c4f-48d6-8d58-f3ae872afb9d",
+    "question_text": "Which pattern is used to 'flatten' a complex interface of a subsystem into a simpler one for the client?",
+    "option_a": "Proxy",
+    "option_b": "Facade",
+    "option_c": "Flyweight",
+    "option_d": "Chain of Responsibility",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 40,
+    "explanation": "Facade provides a simplified high-level interface to a set of interfaces in a subsystem.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:03.811094"
+  },
+  {
+    "subject_name": "Software Engineering",
+    "order_index": 22,
+    "level_number": 3,
+    "id": "3b548f38-d213-4883-a991-f56b5ae832bb",
+    "level_id": "ae3963f3-5c4f-48d6-8d58-f3ae872afb9d",
+    "question_text": "What is 'Big Bang Integration'?",
+    "option_a": "Testing only the center of the universe",
+    "option_b": "A method where all modules are integrated simultaneously to create the entire system",
+    "option_c": "A fast compiler",
+    "option_d": "A very loud bug",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "tricky",
+    "timer_seconds": 40,
+    "explanation": "It is generally discouraged because it makes it extremely hard to isolate faults when everything fails at once.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:03.908832"
+  },
+  {
+    "subject_name": "Software Engineering",
+    "order_index": 22,
+    "level_number": 3,
+    "id": "3f55cb5e-1159-4687-a7f9-d9135678e3a7",
+    "level_id": "ae3963f3-5c4f-48d6-8d58-f3ae872afb9d",
+    "question_text": "What does the 'D' in SOLID principles stand for?",
+    "option_a": "Data Driven Design",
+    "option_b": "Dependency Inversion Principle",
+    "option_c": "Deployment Automation",
+    "option_d": "Detailed Analysis",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 40,
+    "explanation": "Depend upon abstractions, not concretions.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:03.791442"
+  },
+  {
+    "subject_name": "Software Engineering",
+    "order_index": 22,
+    "level_number": 3,
+    "id": "4330cac6-92db-4656-943e-dfc65e8fe804",
+    "level_id": "ae3963f3-5c4f-48d6-8d58-f3ae872afb9d",
+    "question_text": "What is 'Threat Modeling' in the design phase?",
+    "option_a": "Fighting with developers",
+    "option_b": "A process of identifying, enumerating, and prioritizing potential vulnerabilities and mitigations",
+    "option_c": "Using AI to generate bugs",
+    "option_d": "A type of performance test",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 40,
+    "explanation": "Techniques like STRIDE help in building secure software from the ground up.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:03.922283"
+  },
+  {
+    "subject_name": "Software Engineering",
+    "order_index": 22,
+    "level_number": 3,
+    "id": "43dee9ab-2cfa-43d3-be7e-33cafc178473",
+    "level_id": "ae3963f3-5c4f-48d6-8d58-f3ae872afb9d",
+    "question_text": "What is 'Extreme Programming' (XP)?",
+    "option_a": "Coding while skydiving",
+    "option_b": "An Agile framework that focuses on high technical quality through practices like pair programming and CI",
+    "option_c": "A framework for supercomputers",
+    "option_d": "Programming for gamers",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 45,
+    "explanation": "XP values include Communication, Simplicity, Feedback, and Courage.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:03.901178"
+  },
+  {
+    "subject_name": "Software Engineering",
+    "order_index": 22,
+    "level_number": 3,
+    "id": "4cc9df5e-a99b-4f6f-b9af-2394c18e68c1",
+    "level_id": "ae3963f3-5c4f-48d6-8d58-f3ae872afb9d",
+    "question_text": "What is 'Serverless' computing primarily focused on for the developer?",
+    "option_a": "Managing physical servers",
+    "option_b": "Writing business logic without worrying about the underlying server infrastructure",
+    "option_c": "Removing all databases",
+    "option_d": "Using peer-to-peer networks",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 30,
+    "explanation": "Cloud providers automatically manage the allocation of machine resources.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:03.84717"
+  },
+  {
+    "subject_name": "Software Engineering",
+    "order_index": 22,
+    "level_number": 3,
+    "id": "4ee28886-0485-4f4f-a554-ce96a09bacc5",
+    "level_id": "ae3963f3-5c4f-48d6-8d58-f3ae872afb9d",
+    "question_text": "Which of these is a key principle of 'The Twelve-Factor App' methodology?",
+    "option_a": "Storing config in code",
+    "option_b": "Treating logs as event streams",
+    "option_c": "Manual deployment",
+    "option_d": "Sharing state in memory",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 30,
+    "explanation": "Twelve-factor apps are designed for portability and resilience on modern cloud platforms.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:03.8377"
+  },
+  {
+    "subject_name": "Software Engineering",
+    "order_index": 22,
+    "level_number": 3,
+    "id": "557dfd2f-81cf-4d4a-b09b-23d2f926799a",
+    "level_id": "ae3963f3-5c4f-48d6-8d58-f3ae872afb9d",
+    "question_text": "What does the 'S' in SOLID principles stand for?",
+    "option_a": "Systematic Design",
+    "option_b": "Single Responsibility Principle",
+    "option_c": "Secure Coding",
+    "option_d": "Scalable Infrastructure",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 35,
+    "explanation": "SRP states that a class should have one, and only one, reason to change.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:03.773927"
+  },
+  {
+    "subject_name": "Software Engineering",
+    "order_index": 22,
+    "level_number": 3,
+    "id": "5cfdf37e-6070-49c2-992b-366c6e4992c9",
+    "level_id": "ae3963f3-5c4f-48d6-8d58-f3ae872afb9d",
+    "question_text": "What is 'CQRS' in architecture?",
+    "option_a": "Code Quality Review System",
+    "option_b": "Command Query Responsibility Segregation (separating read and write operations)",
+    "option_c": "Centralized Query Reporting Service",
+    "option_d": "Complex Queue Routing Strategy",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 45,
+    "explanation": "CQRS uses different data models for reading and writing data.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:03.801446"
+  },
+  {
+    "subject_name": "Software Engineering",
+    "order_index": 22,
+    "level_number": 3,
+    "id": "63f7098a-62e4-40e7-afbb-aeddfb8a9d7c",
+    "level_id": "ae3963f3-5c4f-48d6-8d58-f3ae872afb9d",
+    "question_text": "What is 'Inversion of Control' (IoC)?",
+    "option_a": "Giving users control of the server",
+    "option_b": "A design principle where a custom-written portion of a computer program receives the flow of control from a generic framework",
+    "option_c": "Turning the monitor upside down",
+    "option_d": "Removing the main function",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 45,
+    "explanation": "Dependency Injection is a common implementation of IoC.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:03.828416"
+  },
+  {
+    "subject_name": "Software Engineering",
+    "order_index": 22,
+    "level_number": 3,
+    "id": "65958b69-03e1-4136-ba59-e3c26bc6d3d6",
+    "level_id": "ae3963f3-5c4f-48d6-8d58-f3ae872afb9d",
+    "question_text": "What does the 'I' in SOLID principles stand for?",
+    "option_a": "Infrastructure Integration",
+    "option_b": "Interface Segregation Principle",
+    "option_c": "Internal Consistency",
+    "option_d": "Implicit Logic",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 40,
+    "explanation": "Many client-specific interfaces are better than one general-purpose interface.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:03.787942"
+  },
+  {
+    "subject_name": "Software Engineering",
+    "order_index": 22,
+    "level_number": 3,
+    "id": "7ed5c5b0-1890-428a-a3dd-e3fc99515af6",
+    "level_id": "ae3963f3-5c4f-48d6-8d58-f3ae872afb9d",
+    "question_text": "What is 'Integration Testing' in a microservices environment?",
+    "option_a": "Testing that a single function works",
+    "option_b": "Testing that multiple services work together correctly, often focusing on network calls and data contracts",
+    "option_c": "Compiling the code",
+    "option_d": "Testing the UI layout",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 40,
+    "explanation": "It's more complex than monolithic integration due to networking and service dependencies.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:03.879262"
+  },
+  {
+    "subject_name": "Software Engineering",
+    "order_index": 22,
+    "level_number": 3,
+    "id": "83988aaf-d197-43a6-8fd3-250c5186a5ac",
+    "level_id": "ae3963f3-5c4f-48d6-8d58-f3ae872afb9d",
+    "question_text": "A suite kills 45 of 50 non-equivalent mutants. What is its mutation score?",
+    "option_a": "10 percent",
+    "option_b": "50 percent",
+    "option_c": "90 percent",
+    "option_d": "45 percent",
+    "correct_options": [
+      "C"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 45,
+    "explanation": "Divide killed mutants by non-equivalent mutants.",
+    "source": "original",
+    "created_at": "2026-05-27T10:22:03.822279"
+  },
+  {
+    "subject_name": "Software Engineering",
+    "order_index": 22,
+    "level_number": 3,
+    "id": "87808083-1021-4bac-a2b7-5b8071535822",
+    "level_id": "ae3963f3-5c4f-48d6-8d58-f3ae872afb9d",
+    "question_text": "What is the primary difference between Continuous Delivery and Continuous Deployment?",
+    "option_a": "There is no difference",
+    "option_b": "Continuous Delivery requires manual approval to go to production; Continuous Deployment is fully automated",
+    "option_c": "Delivery is for software; Deployment is for hardware",
+    "option_d": "Deployment happens before Testing",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "tricky",
+    "timer_seconds": 40,
+    "explanation": "Continuous Delivery ensures code is always *releasable*, while Deployment automatically pushes it.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:03.794858"
+  },
+  {
+    "subject_name": "Software Engineering",
+    "order_index": 22,
+    "level_number": 3,
+    "id": "8f7cda07-f1c6-43c9-b219-a967b36e7d89",
+    "level_id": "ae3963f3-5c4f-48d6-8d58-f3ae872afb9d",
+    "question_text": "What is the purpose of an 'API Gateway' in a microservices architecture?",
+    "option_a": "To connect the office to the internet",
+    "option_b": "To act as a single entry point for client requests, handling routing, composition, and policy enforcement",
+    "option_c": "To store the database",
+    "option_d": "To write front-end code",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 40,
+    "explanation": "API Gateways centralize cross-cutting concerns like authentication and rate limiting.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:03.804437"
+  },
+  {
+    "subject_name": "Software Engineering",
+    "order_index": 22,
+    "level_number": 3,
+    "id": "92cd2477-35c9-4e06-866a-4902b3005ee3",
+    "level_id": "ae3963f3-5c4f-48d6-8d58-f3ae872afb9d",
+    "question_text": "In clean architecture (by Robert C. Martin), what sits at the center 'Circle'?",
+    "option_a": "Database",
+    "option_b": "Entities (Enterprise Business Rules)",
+    "option_c": "Web Framework",
+    "option_d": "External UI",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 45,
+    "explanation": "The core should be independent of frameworks, UI, and external agencies.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:03.843879"
+  },
+  {
+    "subject_name": "Software Engineering",
+    "order_index": 22,
+    "level_number": 3,
+    "id": "983efd06-859f-4c36-8cd3-f45f7afe5b28",
+    "level_id": "ae3963f3-5c4f-48d6-8d58-f3ae872afb9d",
+    "question_text": "What is 'Self-documenting code'?",
+    "option_a": "Code that writes its own README",
+    "option_b": "Code written with clear naming conventions and structure that is easy to understand without external docs",
+    "option_c": "Code with many comments",
+    "option_d": "Code that generates a PDF",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 30,
+    "explanation": "While useful, it rarely replaces the need for high-level architectural documentation.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:03.897361"
+  },
+  {
+    "subject_name": "Software Engineering",
+    "order_index": 22,
+    "level_number": 3,
+    "id": "9c77f54a-b124-4f46-b732-71e2f9ca8916",
+    "level_id": "ae3963f3-5c4f-48d6-8d58-f3ae872afb9d",
+    "question_text": "Which testing is done without executing the code?",
+    "option_a": "Dynamic Testing",
+    "option_b": "Static Testing",
+    "option_c": "Stress Testing",
+    "option_d": "Load Testing",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 25,
+    "explanation": "Static testing includes code reviews, walkthroughs, and static analysis tools.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:03.905138"
+  },
+  {
+    "subject_name": "Software Engineering",
+    "order_index": 22,
+    "level_number": 3,
+    "id": "9cad0f5c-969b-4f3c-947f-f29da5f9406e",
+    "level_id": "ae3963f3-5c4f-48d6-8d58-f3ae872afb9d",
+    "question_text": "What is 'Formal Specification' in software engineering?",
+    "option_a": "Writing requirements in a Word document",
+    "option_b": "The use of mathematical notation to describe software requirements and behavior with high precision",
+    "option_c": "A meeting with the CEO",
+    "option_d": "A list of bug reports",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 40,
+    "explanation": "Formal methods (like Z notation) are used in safety-critical systems to mathematically prove properties.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:03.83155"
+  },
+  {
+    "subject_name": "Software Engineering",
+    "order_index": 22,
+    "level_number": 3,
+    "id": "a799c9af-e1a7-4610-9280-5a99bef35b2b",
+    "level_id": "ae3963f3-5c4f-48d6-8d58-f3ae872afb9d",
+    "question_text": "What is 'Chaos Engineering'?",
+    "option_a": "Programming without a plan",
+    "option_b": "The discipline of experimenting on a system in order to build confidence in the system's capability to withstand turbulent conditions in production",
+    "option_c": "Deleting the database to see what happens",
+    "option_d": "Hiring inexperienced developers on purpose",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 30,
+    "explanation": "Netflix's 'Chaos Monkey' is a famous tool that kills server instances to test resilience.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:03.875258"
+  },
+  {
+    "subject_name": "Software Engineering",
+    "order_index": 22,
+    "level_number": 3,
+    "id": "a868e793-6b5a-42ce-92ce-753128697079",
+    "level_id": "ae3963f3-5c4f-48d6-8d58-f3ae872afb9d",
+    "question_text": "In MVC, which component is responsible for rendering the User Interface?",
+    "option_a": "Model",
+    "option_b": "View",
+    "option_c": "Controller",
+    "option_d": "Router",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 25,
+    "explanation": "The View is where the output is presented to the user.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:03.767464"
+  },
+  {
+    "subject_name": "Software Engineering",
+    "order_index": 22,
+    "level_number": 3,
+    "id": "afb7b154-0f1f-4741-89be-c4d598289c63",
+    "level_id": "ae3963f3-5c4f-48d6-8d58-f3ae872afb9d",
+    "question_text": "What is 'Property-based testing'?",
+    "option_a": "Testing for memory leaks",
+    "option_b": "Defining properties that should hold true for any valid input and letting a tool generate many random inputs to verify them",
+    "option_c": "Testing private properties of a class",
+    "option_d": "Testing CSS properties",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 40,
+    "explanation": "Example tools include Hypothesis for Python or QuickCheck for Haskell.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:03.850402"
+  },
+  {
+    "subject_name": "Software Engineering",
+    "order_index": 22,
+    "level_number": 3,
+    "id": "afca0a80-460e-4083-a582-50dc6f83aad5",
+    "level_id": "ae3963f3-5c4f-48d6-8d58-f3ae872afb9d",
+    "question_text": "What does the 'O' in SOLID principles stand for?",
+    "option_a": "Object Oriented",
+    "option_b": "Open-Closed Principle",
+    "option_c": "Operational Efficiency",
+    "option_d": "Optimal Performance",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 35,
+    "explanation": "Objects should be open for extension but closed for modification.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:03.781146"
+  },
+  {
+    "subject_name": "Software Engineering",
+    "order_index": 22,
+    "level_number": 3,
+    "id": "afdd49cf-2c25-430a-8b20-bff7b46fa112",
+    "level_id": "ae3963f3-5c4f-48d6-8d58-f3ae872afb9d",
+    "question_text": "What is one major drawback of a Microservices architecture compared to a Monolith?",
+    "option_a": "It's impossible to scale",
+    "option_b": "Increased operational complexity (deployment, monitoring, inter-service communication overhead)",
+    "option_c": "Single point of failure for the whole system",
+    "option_d": "Code is harder to read",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "tricky",
+    "timer_seconds": 40,
+    "explanation": "While microservices offer scalability and independence, they introduce significant networking and infrastructure overhead.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:03.750367"
+  },
+  {
+    "subject_name": "Software Engineering",
+    "order_index": 22,
+    "level_number": 3,
+    "id": "b11f81d3-9c91-4395-b829-5b7a80649995",
+    "level_id": "ae3963f3-5c4f-48d6-8d58-f3ae872afb9d",
+    "question_text": "In the Basic COCOMO model, what determines the effort estimation?",
+    "option_a": "The number of users",
+    "option_b": "Size of the software in KLOC (Kilo Lines of Code)",
+    "option_c": "The budget of the client",
+    "option_d": "The level of experience of developers",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 40,
+    "explanation": "Basic COCOMO uses a simple formula based primarily on code size.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:03.867545"
+  },
+  {
+    "subject_name": "Software Engineering",
+    "order_index": 22,
+    "level_number": 3,
+    "id": "bd6118cd-eb4d-41d3-8842-819b85c201e4",
+    "level_id": "ae3963f3-5c4f-48d6-8d58-f3ae872afb9d",
+    "question_text": "What is 'Observability' in modern software engineering?",
+    "option_a": "Watching the developer code",
+    "option_b": "The ability to understand a system's internal state purely from its external outputs (trance, logs, metrics)",
+    "option_c": "Using a webcam",
+    "option_d": "Writing documentation for users",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 30,
+    "explanation": "Observability is critical for managing complex, distributed cloud systems.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:03.919087"
+  },
+  {
+    "subject_name": "Software Engineering",
+    "order_index": 22,
+    "level_number": 3,
+    "id": "c077463a-6597-45da-a046-81d23a191783",
+    "level_id": "ae3963f3-5c4f-48d6-8d58-f3ae872afb9d",
+    "question_text": "What is 'TDD' (Test-Driven Development)?",
+    "option_a": "Testing after deployment",
+    "option_b": "A process where you write a failing test first, then write the code to make it pass, and finally refactor",
+    "option_c": "Testing only the UI",
+    "option_d": "Developing tests for third-party libraries",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 40,
+    "explanation": "TDD leads to better design and high test coverage by forcing developers to think about requirements first.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:03.825224"
+  },
+  {
+    "subject_name": "Software Engineering",
+    "order_index": 22,
+    "level_number": 3,
+    "id": "c15f6dca-1b35-4899-a2c3-397cc5fb8c76",
+    "level_id": "ae3963f3-5c4f-48d6-8d58-f3ae872afb9d",
+    "question_text": "What is 'Hexagonal Architecture' (also known as Ports and Adapters)?",
+    "option_a": "Building software for 6-sided screens",
+    "option_b": "An architecture pattern that aims at creating loosely coupled application components that can be easily connected to their software environment by means of ports and adapters",
+    "option_c": "A system with 6 core modules",
+    "option_d": "A way to draw flowcharts",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 45,
+    "explanation": "It emphasizes independence from the UI and Database, similar to Clean Architecture.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:03.857343"
+  },
+  {
+    "subject_name": "Software Engineering",
+    "order_index": 22,
+    "level_number": 3,
+    "id": "c3f4bfbb-09ac-4fdf-8080-923927ceca35",
+    "level_id": "ae3963f3-5c4f-48d6-8d58-f3ae872afb9d",
+    "question_text": "Which design pattern is used to add new functionality to an existing object without altering its structure?",
+    "option_a": "Adapter",
+    "option_b": "Decorator",
+    "option_c": "Bridge",
+    "option_d": "Composite",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 40,
+    "explanation": "Decorator provides a flexible alternative to sub-classing for extending functionality.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:03.80753"
+  },
+  {
+    "subject_name": "Software Engineering",
+    "order_index": 22,
+    "level_number": 3,
+    "id": "c43ac64f-0921-48b6-9e0e-fec1d94c8201",
+    "level_id": "ae3963f3-5c4f-48d6-8d58-f3ae872afb9d",
+    "question_text": "What is 'Code Coverage' really measuring?",
+    "option_a": "What percentage of requirements are met",
+    "option_b": "What percentage of the source code is executed when a particular test suite runs",
+    "option_c": "The amount of comments in code",
+    "option_d": "The speed of testing",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "tricky",
+    "timer_seconds": 45,
+    "explanation": "While useful, 100% coverage doesn't guarantee a bug-free system.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:03.86433"
+  },
+  {
+    "subject_name": "Software Engineering",
+    "order_index": 22,
+    "level_number": 3,
+    "id": "c48f59e5-8f78-45c6-b8c6-e1e38c86819a",
+    "level_id": "ae3963f3-5c4f-48d6-8d58-f3ae872afb9d",
+    "question_text": "What does 'Canary Deployment' refer to?",
+    "option_a": "Testing on birds",
+    "option_b": "Rolling out a new version to a small subset of users before rolling it out to everyone",
+    "option_c": "Deploying code at high altitudes",
+    "option_d": "Using yellow icons",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 30,
+    "explanation": "Canary releases provide a safety net by testing the new code on real traffic at a small scale.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:03.85362"
+  },
+  {
+    "subject_name": "Software Engineering",
+    "order_index": 22,
+    "level_number": 3,
+    "id": "cbd2cd88-1438-4d00-befc-365a6dc5972a",
+    "level_id": "ae3963f3-5c4f-48d6-8d58-f3ae872afb9d",
+    "question_text": "Which of these are 'Creational' design patterns?",
+    "option_a": "Builder",
+    "option_b": "Adapter",
+    "option_c": "Prototype",
+    "option_d": "Singleton",
+    "correct_options": [
+      "A",
+      "C",
+      "D"
+    ],
+    "question_type": "multi_correct",
+    "timer_seconds": 40,
+    "explanation": "Builder, Prototype, and Singleton are creational. Adapter is structural.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:03.75529"
+  },
+  {
+    "subject_name": "Software Engineering",
+    "order_index": 22,
+    "level_number": 3,
+    "id": "d2a1ef6a-df5f-4cea-b6cb-6748714bb72d",
+    "level_id": "ae3963f3-5c4f-48d6-8d58-f3ae872afb9d",
+    "question_text": "What is the 'Principle of Least Astonishment'?",
+    "option_a": "Always surprise the user",
+    "option_b": "Software should act in a way that is consistent with the expectations of its users",
+    "option_c": "Code should be written as fast as possible",
+    "option_d": "Never use advanced features",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 30,
+    "explanation": "This principle applies to both UI/UX and API design.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:03.912375"
+  },
+  {
+    "subject_name": "Software Engineering",
+    "order_index": 22,
+    "level_number": 3,
+    "id": "d9fd8213-406b-4afc-b71a-a2039061fd6a",
+    "level_id": "ae3963f3-5c4f-48d6-8d58-f3ae872afb9d",
+    "question_text": "What is the 'Unified Process' (UP)?",
+    "option_a": "A process of joining two companies",
+    "option_b": "An iterative and incremental software development process framework, often associated with UML",
+    "option_c": "A type of database indexing",
+    "option_d": "A way to compile code for multiple OS",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 40,
+    "explanation": "The Rational Unified Process (RUP) is the most popular refinement of UP.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:03.915722"
+  },
+  {
+    "subject_name": "Software Engineering",
+    "order_index": 22,
+    "level_number": 3,
+    "id": "dd496fb0-b189-4c0b-b856-4423c7d1e8c1",
+    "level_id": "ae3963f3-5c4f-48d6-8d58-f3ae872afb9d",
+    "question_text": "Which design pattern ensures that a class has only one instance and provides a global access point to it?",
+    "option_a": "Factory",
+    "option_b": "Observer",
+    "option_c": "Singleton",
+    "option_d": "Strategy",
+    "correct_options": [
+      "C"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 25,
+    "explanation": "Singleton is a creational pattern that limits object instantiation to a single object.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:03.739608"
+  },
+  {
+    "subject_name": "Software Engineering",
+    "order_index": 22,
+    "level_number": 3,
+    "id": "e6011522-fefa-430d-8549-1e3fc8090575",
+    "level_id": "ae3963f3-5c4f-48d6-8d58-f3ae872afb9d",
+    "question_text": "What is the primary role of a 'Controller' in MVC architecture?",
+    "option_a": "Displaying data",
+    "option_b": "Managing data and business logic",
+    "option_c": "Handling user input and updating the Model/View accordingly",
+    "option_d": "Storing information in a database",
+    "correct_options": [
+      "C"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 30,
+    "explanation": "The Controller acts as an interface between the View and the Model.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:03.760837"
+  },
+  {
+    "subject_name": "Software Engineering",
+    "order_index": 22,
+    "level_number": 3,
+    "id": "e74fac24-3a4d-4d42-9948-4c6e8a2aef90",
+    "level_id": "ae3963f3-5c4f-48d6-8d58-f3ae872afb9d",
+    "question_text": "What is a 'Hotfix'?",
+    "option_a": "A coffee break",
+    "option_b": "An urgent software patch to fix a critical bug in a production environment",
+    "option_c": "A fast computer",
+    "option_d": "A training session",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 30,
+    "explanation": "Hotfixes are usually pushed outside the regular release cycle.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:03.882856"
+  },
+  {
+    "subject_name": "Software Engineering",
+    "order_index": 22,
+    "level_number": 3,
+    "id": "e8311693-09ca-41ef-a125-3c1dac6ebb48",
+    "level_id": "ae3963f3-5c4f-48d6-8d58-f3ae872afb9d",
+    "question_text": "Which design pattern is most appropriate for creating an undo mechanism?",
+    "option_a": "Singleton",
+    "option_b": "Memento",
+    "option_c": "Factory",
+    "option_d": "Proxy",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 40,
+    "explanation": "Memento captures and externalizes an object's internal state so the object can be restored to this state later.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:03.886603"
+  },
+  {
+    "subject_name": "Software Engineering",
+    "order_index": 22,
+    "level_number": 3,
+    "id": "ebcc79ad-59cd-4fd6-aa27-e7932b0dccac",
+    "level_id": "ae3963f3-5c4f-48d6-8d58-f3ae872afb9d",
+    "question_text": "What is 'Technical Debt'?",
+    "option_a": "Money owed to cloud providers",
+    "option_b": "The implied cost of additional rework caused by choosing an easy (but limited) solution now instead of a better approach that would take longer",
+    "option_c": "The cost of buying new laptops for developers",
+    "option_d": "A type of bank loan",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 45,
+    "explanation": "If not 'repaid' via refactoring, technical debt makes future changes progressively harder.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:03.834749"
+  },
+  {
+    "subject_name": "Software Engineering",
+    "order_index": 22,
+    "level_number": 3,
+    "id": "fad132dc-4c41-418d-8042-25d326807583",
+    "level_id": "ae3963f3-5c4f-48d6-8d58-f3ae872afb9d",
+    "question_text": "What is the 'Law of Demeter'?",
+    "option_a": "Every developer must have a degree",
+    "option_b": "A design heuristic where a given object should have limited knowledge about other objects: 'only talk to your immediate friends'",
+    "option_c": "Complexity doubles every two years",
+    "option_d": "Tests must be done before coding",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "tricky",
+    "timer_seconds": 40,
+    "explanation": "This principle helps in maintaining low coupling in object-oriented systems.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:03.840666"
+  },
+  {
+    "subject_name": "Software Engineering",
+    "order_index": 22,
+    "level_number": 3,
+    "id": "fca99ae4-6eae-4235-8627-90eb0882a651",
+    "level_id": "ae3963f3-5c4f-48d6-8d58-f3ae872afb9d",
+    "question_text": "Which pattern involves providing a placeholder for another object to control access to it?",
+    "option_a": "Decorator",
+    "option_b": "Proxy",
+    "option_c": "Flyweight",
+    "option_d": "Composite",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 40,
+    "explanation": "Proxies can handle lazy loading, security, or remote object interaction.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:03.890361"
+  }
+]

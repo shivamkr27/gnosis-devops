@@ -1,0 +1,1004 @@
+[
+  {
+    "subject_name": "DBMS",
+    "order_index": 7,
+    "level_number": 1,
+    "id": "0422117a-0883-4a96-a008-90fffff63086",
+    "level_id": "ba7d66af-196a-4f95-90ec-98e9bb92e65e",
+    "question_text": "Which SQL aggregate function finds the highest value in a column?",
+    "option_a": "TOP()",
+    "option_b": "MAX()",
+    "option_c": "HIGH()",
+    "option_d": "GREATEST()",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 25,
+    "explanation": "MAX() returns the maximum value ignoring NULLs.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:50.606615"
+  },
+  {
+    "subject_name": "DBMS",
+    "order_index": 7,
+    "level_number": 1,
+    "id": "07ad69f9-b78d-46af-bd54-65269edca586",
+    "level_id": "ba7d66af-196a-4f95-90ec-98e9bb92e65e",
+    "question_text": "Which level of the 3-Schema architecture describes how data is actually stored on the hardware?",
+    "option_a": "External level",
+    "option_b": "Conceptual level",
+    "option_c": "Internal (Physical) level",
+    "option_d": "User level",
+    "correct_options": [
+      "C"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 30,
+    "explanation": "The internal level deals with byte layouts, blocks, and indexes on disk.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:50.536449"
+  },
+  {
+    "subject_name": "DBMS",
+    "order_index": 7,
+    "level_number": 1,
+    "id": "09729206-0e59-4e5c-a27d-7efa6d6023f3",
+    "level_id": "ba7d66af-196a-4f95-90ec-98e9bb92e65e",
+    "question_text": "Which data model uses a parent-child structure like a tree?",
+    "option_a": "Relational Model",
+    "option_b": "Hierarchical Model",
+    "option_c": "Network Model",
+    "option_d": "Object-Oriented Model",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 25,
+    "explanation": "The legacy hierarchical model organizes data in a strict tree hierarchy.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:50.512786"
+  },
+  {
+    "subject_name": "DBMS",
+    "order_index": 7,
+    "level_number": 1,
+    "id": "13e4e1dd-d7c7-4628-ac37-ebe26f7d8cec",
+    "level_id": "ba7d66af-196a-4f95-90ec-98e9bb92e65e",
+    "question_text": "Which relationship mapping has 'many' on both sides?",
+    "option_a": "1:1",
+    "option_b": "1:N",
+    "option_c": "M:N",
+    "option_d": "N:1",
+    "correct_options": [
+      "C"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 25,
+    "explanation": "Many-to-Many relationships usually require an associative (bridge) table in implementation.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:50.568236"
+  },
+  {
+    "subject_name": "DBMS",
+    "order_index": 7,
+    "level_number": 1,
+    "id": "1b5093b5-b0ba-4ebb-acb9-a6e0ea78507d",
+    "level_id": "ba7d66af-196a-4f95-90ec-98e9bb92e65e",
+    "question_text": "Which SQL clause is used to filter the results of an aggregate function?",
+    "option_a": "WHERE",
+    "option_b": "HAVING",
+    "option_c": "FILTER",
+    "option_d": "GROUP BY",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "easy",
+    "timer_seconds": 15,
+    "explanation": "HAVING is applied after the GROUP BY clause to filter groups.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:50.476997"
+  },
+  {
+    "subject_name": "DBMS",
+    "order_index": 7,
+    "level_number": 1,
+    "id": "2621c345-38b2-4069-ab38-5ceda8f3a4a1",
+    "level_id": "ba7d66af-196a-4f95-90ec-98e9bb92e65e",
+    "question_text": "In an ER diagram, how is a 'Total Participation' constraint represented?",
+    "option_a": "Single line",
+    "option_b": "Double line",
+    "option_c": "Dashed line",
+    "option_d": "None of the above",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 25,
+    "explanation": "Double lines between an entity and a relationship indicate that every entity instance must participate.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:50.53323"
+  },
+  {
+    "subject_name": "DBMS",
+    "order_index": 7,
+    "level_number": 1,
+    "id": "34245eed-1c10-49c8-83a7-3a27203b333f",
+    "level_id": "ba7d66af-196a-4f95-90ec-98e9bb92e65e",
+    "question_text": "What is a 'Database View'?",
+    "option_a": "The physical screen showing data",
+    "option_b": "A virtual table based on the result-set of an SQL statement, which doesn't store data itself",
+    "option_c": "A copy of the whole table",
+    "option_d": "A user's login history",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 25,
+    "explanation": "Views provide security and simplify complex queries by abstracting the underlying tables.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:50.553992"
+  },
+  {
+    "subject_name": "DBMS",
+    "order_index": 7,
+    "level_number": 1,
+    "id": "426ee40c-dee1-4d16-a71f-070d17ded20d",
+    "level_id": "ba7d66af-196a-4f95-90ec-98e9bb92e65e",
+    "question_text": "What type of relationship exists between 'Students' and 'Courses' in a typical university system?",
+    "option_a": "One-to-One",
+    "option_b": "One-to-Many",
+    "option_c": "Many-to-Many",
+    "option_d": "Many-to-One",
+    "correct_options": [
+      "C"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 25,
+    "explanation": "A student can enroll in many courses, and a course can have many students, making it a many-to-many relationship.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:50.43203"
+  },
+  {
+    "subject_name": "DBMS",
+    "order_index": 7,
+    "level_number": 1,
+    "id": "4f3698f3-f8d5-4c6e-8fbd-b1bf603439ba",
+    "level_id": "ba7d66af-196a-4f95-90ec-98e9bb92e65e",
+    "question_text": "What is the primary advantage of a DBMS over a traditional file system?",
+    "option_a": "Reduces data redundancy",
+    "option_b": "Allows manual data entry",
+    "option_c": "Uses more disk space",
+    "option_d": "Does not require a schema",
+    "correct_options": [
+      "A"
+    ],
+    "question_type": "easy",
+    "timer_seconds": 15,
+    "explanation": "DBMS centralizes data, minimizing duplication and inconsistency.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:50.4476"
+  },
+  {
+    "subject_name": "DBMS",
+    "order_index": 7,
+    "level_number": 1,
+    "id": "5258742f-0420-427c-82d2-a7971226fabc",
+    "level_id": "ba7d66af-196a-4f95-90ec-98e9bb92e65e",
+    "question_text": "Which function is used to calculate the total number of records in a table?",
+    "option_a": "SUM()",
+    "option_b": "COUNT()",
+    "option_c": "TOTAL()",
+    "option_d": "AVG()",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "easy",
+    "timer_seconds": 20,
+    "explanation": "COUNT(*) returns the number of rows that match specified criteria.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:50.51615"
+  },
+  {
+    "subject_name": "DBMS",
+    "order_index": 7,
+    "level_number": 1,
+    "id": "5536bf8a-a5b6-423a-b339-27d95ef19e3d",
+    "level_id": "ba7d66af-196a-4f95-90ec-98e9bb92e65e",
+    "question_text": "Which relational algebra operator is used to select specific columns (attributes) from a relation?",
+    "option_a": "Selection (σ)",
+    "option_b": "Projection (π)",
+    "option_c": "Join (⨝)",
+    "option_d": "Union (∪)",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 30,
+    "explanation": "Projection focuses on columns, while Selection focuses on rows (tuples).",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:50.495238"
+  },
+  {
+    "subject_name": "DBMS",
+    "order_index": 7,
+    "level_number": 1,
+    "id": "5e50dacd-9eeb-4d39-a4d2-a172bd1962fc",
+    "level_id": "ba7d66af-196a-4f95-90ec-98e9bb92e65e",
+    "question_text": "What is the main goal of database normalization?",
+    "option_a": "To make the database bigger",
+    "option_b": "To eliminate data redundancy and anomalies (Insert, Update, Delete)",
+    "option_c": "To encrypt the data",
+    "option_d": "None of the above",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "easy",
+    "timer_seconds": 20,
+    "explanation": "Normalization organizes data into multiple related tables for efficiency.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:50.498549"
+  },
+  {
+    "subject_name": "DBMS",
+    "order_index": 7,
+    "level_number": 1,
+    "id": "61b0d7be-eb7d-4de1-b19e-14ea92ad2377",
+    "level_id": "ba7d66af-196a-4f95-90ec-98e9bb92e65e",
+    "question_text": "What is a 'Tuple' in a relational database?",
+    "option_a": "A column",
+    "option_b": "A row (record)",
+    "option_c": "A table name",
+    "option_d": "A data type",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "easy",
+    "timer_seconds": 15,
+    "explanation": "A tuple represents a single instance of an entity in a relation.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:50.454674"
+  },
+  {
+    "subject_name": "DBMS",
+    "order_index": 7,
+    "level_number": 1,
+    "id": "6406d598-9439-46ae-b054-5e23f0ce1160",
+    "level_id": "ba7d66af-196a-4f95-90ec-98e9bb92e65e",
+    "question_text": "In a relational model, the number of columns in a table is called its:",
+    "option_a": "Cardinality",
+    "option_b": "Degree",
+    "option_c": "Dimension",
+    "option_d": "Domain",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "easy",
+    "timer_seconds": 15,
+    "explanation": "The degree is the count of attributes. Cardinality is the count of tuples (rows).",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:50.505496"
+  },
+  {
+    "subject_name": "DBMS",
+    "order_index": 7,
+    "level_number": 1,
+    "id": "677c2dad-8b5c-4bfd-9ce3-24172e92c865",
+    "level_id": "ba7d66af-196a-4f95-90ec-98e9bb92e65e",
+    "question_text": "Which SQL operator is used to check for a range of values?",
+    "option_a": "IN",
+    "option_b": "BETWEEN",
+    "option_c": "RANGE",
+    "option_d": "LIKE",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 30,
+    "explanation": "BETWEEN is inclusive of the start and end values.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:50.529915"
+  },
+  {
+    "subject_name": "DBMS",
+    "order_index": 7,
+    "level_number": 1,
+    "id": "6d82b304-085e-4b51-a778-63b0c43c70ed",
+    "level_id": "ba7d66af-196a-4f95-90ec-98e9bb92e65e",
+    "question_text": "Which operation in relational algebra combines two relations into a single relation containing all possible combinations of tuples?",
+    "option_a": "Union",
+    "option_b": "Intersection",
+    "option_c": "Cartesian Product (X)",
+    "option_d": "Join",
+    "correct_options": [
+      "C"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 40,
+    "explanation": "The Cartesian Product results in a table with row_count1 * row_count2 tuples.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:50.547764"
+  },
+  {
+    "subject_name": "DBMS",
+    "order_index": 7,
+    "level_number": 1,
+    "id": "711401c8-6e71-41ab-a7cf-ca3715efead4",
+    "level_id": "ba7d66af-196a-4f95-90ec-98e9bb92e65e",
+    "question_text": "Which of these is a TCL (Transaction Control Language) command?",
+    "option_a": "SELECT",
+    "option_b": "GRANT",
+    "option_c": "COMMIT",
+    "option_d": "DELETE",
+    "correct_options": [
+      "C"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 35,
+    "explanation": "COMMIT and ROLLBACK are used to manage changes perfectly made by DML statements.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:50.501964"
+  },
+  {
+    "subject_name": "DBMS",
+    "order_index": 7,
+    "level_number": 1,
+    "id": "76410a08-19cc-4468-835a-f3983aa67743",
+    "level_id": "ba7d66af-196a-4f95-90ec-98e9bb92e65e",
+    "question_text": "Which command is used to add a new column to an existing table?",
+    "option_a": "ADD COLUMN",
+    "option_b": "ALTER TABLE ... ADD",
+    "option_c": "UPDATE TABLE ... NEW",
+    "option_d": "None of the above",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 30,
+    "explanation": "ALTER TABLE is the DDL command for structural changes.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:50.55714"
+  },
+  {
+    "subject_name": "DBMS",
+    "order_index": 7,
+    "level_number": 1,
+    "id": "7f4c49e5-2c9b-45fe-b683-dcf175288225",
+    "level_id": "ba7d66af-196a-4f95-90ec-98e9bb92e65e",
+    "question_text": "What does 'Referential Integrity' ensure?",
+    "option_a": "That a table has a primary key",
+    "option_b": "That values in a foreign key column must match values in the referenced primary key column",
+    "option_c": "That data is encrypted",
+    "option_d": "That only users can see the data",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 35,
+    "explanation": "Referential integrity maintains consistent relationships between tables.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:50.469057"
+  },
+  {
+    "subject_name": "DBMS",
+    "order_index": 7,
+    "level_number": 1,
+    "id": "83148029-8687-41ea-8742-ab7c89b47cfa",
+    "level_id": "ba7d66af-196a-4f95-90ec-98e9bb92e65e",
+    "question_text": "What is a 'Self Join'?",
+    "option_a": "Joining two different databases",
+    "option_b": "A regular join where a table is joined with itself to compare rows within the same table",
+    "option_c": "Automatic join by the OS",
+    "option_d": "None of the above",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 45,
+    "explanation": "Self joins often use table aliases to differentiate the 'left' and 'right' instances of the same table.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:50.55104"
+  },
+  {
+    "subject_name": "DBMS",
+    "order_index": 7,
+    "level_number": 1,
+    "id": "8358c805-b849-43de-afd3-43de339f88f5",
+    "level_id": "ba7d66af-196a-4f95-90ec-98e9bb92e65e",
+    "question_text": "In SQL, what is the default sort order for ORDER BY?",
+    "option_a": "Descending (DESC)",
+    "option_b": "Ascending (ASC)",
+    "option_c": "Random",
+    "option_d": "By primary key",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 30,
+    "explanation": "Values are sorted from lowest to highest by default.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:50.519319"
+  },
+  {
+    "subject_name": "DBMS",
+    "order_index": 7,
+    "level_number": 1,
+    "id": "84a24ee6-4673-41e7-8b45-d6f9bd847393",
+    "level_id": "ba7d66af-196a-4f95-90ec-98e9bb92e65e",
+    "question_text": "Which key uniquely identifies a record in a table and cannot contain NULL values?",
+    "option_a": "Foreign Key",
+    "option_b": "Primary Key",
+    "option_c": "Composite Key",
+    "option_d": "Candidate Key",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "easy",
+    "timer_seconds": 20,
+    "explanation": "The Primary Key is a unique identifier that enforces entity integrity.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:50.44404"
+  },
+  {
+    "subject_name": "DBMS",
+    "order_index": 7,
+    "level_number": 1,
+    "id": "871d5264-7ecd-4cae-8c2d-bab0b3681c11",
+    "level_id": "ba7d66af-196a-4f95-90ec-98e9bb92e65e",
+    "question_text": "Which JOIN returns all records from the left table and the matched records from the right table?",
+    "option_a": "INNER JOIN",
+    "option_b": "RIGHT JOIN",
+    "option_c": "LEFT JOIN",
+    "option_d": "FULL OUTER JOIN",
+    "correct_options": [
+      "C"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 30,
+    "explanation": "A LEFT JOIN (or LEFT OUTER JOIN) returns all rows from the left table, even if there are no matches in the right table.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:50.436131"
+  },
+  {
+    "subject_name": "DBMS",
+    "order_index": 7,
+    "level_number": 1,
+    "id": "8b5273c8-30a6-430a-ae13-f53edd100e3d",
+    "level_id": "ba7d66af-196a-4f95-90ec-98e9bb92e65e",
+    "question_text": "In an ER diagram, how is a 'Derived Attribute' represented?",
+    "option_a": "Solid Ellipse",
+    "option_b": "Dashed Ellipse",
+    "option_c": "Double Ellipse",
+    "option_d": "Triangle",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 25,
+    "explanation": "Derived attributes (like 'Age' calculated from 'DOB') are shown with dashed ellipses.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:50.450852"
+  },
+  {
+    "subject_name": "DBMS",
+    "order_index": 7,
+    "level_number": 1,
+    "id": "90b10f0b-2f7b-401f-aa34-889f3f53e25d",
+    "level_id": "ba7d66af-196a-4f95-90ec-98e9bb92e65e",
+    "question_text": "Which of these are DDL (Data Definition Language) commands?",
+    "option_a": "CREATE",
+    "option_b": "DROP",
+    "option_c": "SELECT",
+    "option_d": "ALTER",
+    "correct_options": [
+      "A",
+      "B",
+      "D"
+    ],
+    "question_type": "multi_correct",
+    "timer_seconds": 35,
+    "explanation": "CREATE, DROP, and ALTER are DDL commands because they define/modify the structure. SELECT is a DQL (Data Query Language) command.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:50.440219"
+  },
+  {
+    "subject_name": "DBMS",
+    "order_index": 7,
+    "level_number": 1,
+    "id": "9a028500-b5b1-42ea-a0bc-7e697f8d2344",
+    "level_id": "ba7d66af-196a-4f95-90ec-98e9bb92e65e",
+    "question_text": "What is the 'Metadata' in a database?",
+    "option_a": "The data that is encrypted",
+    "option_b": "Data about data, stored in the Data Dictionary (Schema definitions, constraints, etc.)",
+    "option_c": "Old data that is archived",
+    "option_d": "None of the above",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 30,
+    "explanation": "Metadata governs how the actual data is understood and managed by the system.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:50.597086"
+  },
+  {
+    "subject_name": "DBMS",
+    "order_index": 7,
+    "level_number": 1,
+    "id": "9d13e609-c4e6-4729-8c3a-053482fe4ef8",
+    "level_id": "ba7d66af-196a-4f95-90ec-98e9bb92e65e",
+    "question_text": "In an ER diagram, what shape represents an 'Entity'?",
+    "option_a": "Ellipse",
+    "option_b": "Rectangle",
+    "option_c": "Diamond",
+    "option_d": "Triangle",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "easy",
+    "timer_seconds": 20,
+    "explanation": "In Entity-Relationship modeling, rectangles represent entities, ellipses represent attributes, and diamonds represent relationships.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:50.423883"
+  },
+  {
+    "subject_name": "DBMS",
+    "order_index": 7,
+    "level_number": 1,
+    "id": "a7d826e3-d174-4045-af20-3a10ba2b2305",
+    "level_id": "ba7d66af-196a-4f95-90ec-98e9bb92e65e",
+    "question_text": "In SQL, which operator is used for pattern matching using wildcards?",
+    "option_a": "EQUALS",
+    "option_b": "LIKE",
+    "option_c": "MATCH",
+    "option_d": "BETWEEN",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 30,
+    "explanation": "The LIKE operator is used in a WHERE clause to search for a specified pattern in a column.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:50.465657"
+  },
+  {
+    "subject_name": "DBMS",
+    "order_index": 7,
+    "level_number": 1,
+    "id": "afde10a2-ca6a-40f9-9fe6-98ee20d62511",
+    "level_id": "ba7d66af-196a-4f95-90ec-98e9bb92e65e",
+    "question_text": "Which SQL command is used to change existing data in a table?",
+    "option_a": "MODIFY",
+    "option_b": "UPDATE",
+    "option_c": "CHANGE",
+    "option_d": "ALTER",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "easy",
+    "timer_seconds": 20,
+    "explanation": "The UPDATE command modifies values within existing rows.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:50.462174"
+  },
+  {
+    "subject_name": "DBMS",
+    "order_index": 7,
+    "level_number": 1,
+    "id": "b26ac0b6-b140-43b3-8b40-1c285cc2fe88",
+    "level_id": "ba7d66af-196a-4f95-90ec-98e9bb92e65e",
+    "question_text": "What is a 'Candidate Key'?",
+    "option_a": "A key that is not yet used",
+    "option_b": "Any set of attributes that can uniquely identify a tuple in a relation",
+    "option_c": "The key that the user likes best",
+    "option_d": "A key that only has numbers",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 25,
+    "explanation": "Candidate keys are minimal superkeys that are eligible to become the Primary Key.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:50.484458"
+  },
+  {
+    "subject_name": "DBMS",
+    "order_index": 7,
+    "level_number": 1,
+    "id": "b4ff5f2b-2984-4ba1-bbf7-77d7c75c8027",
+    "level_id": "ba7d66af-196a-4f95-90ec-98e9bb92e65e",
+    "question_text": "What is a 'Weak Entity'?",
+    "option_a": "An entity with few attributes",
+    "option_b": "An entity that cannot be uniquely identified by its own attributes alone and depends on a strong entity",
+    "option_c": "An entity that is not and primary key",
+    "option_d": "A table with no rows",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 40,
+    "explanation": "Weak entities are identified by using the primary key of an identifying owner entity.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:50.473193"
+  },
+  {
+    "subject_name": "DBMS",
+    "order_index": 7,
+    "level_number": 1,
+    "id": "b8fd5193-0b6b-4e2a-86b2-17cfc37090fd",
+    "level_id": "ba7d66af-196a-4f95-90ec-98e9bb92e65e",
+    "question_text": "What does 'NULL' represent in a database?",
+    "option_a": "Zero",
+    "option_b": "An empty string",
+    "option_c": "Unknown or missing data",
+    "option_d": "A space character",
+    "correct_options": [
+      "C"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 40,
+    "explanation": "NULL is a marker, not a value. It indicates the absence of data.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:50.522602"
+  },
+  {
+    "subject_name": "DBMS",
+    "order_index": 7,
+    "level_number": 1,
+    "id": "ba3793f5-2b0d-43da-8d5e-645875e853a8",
+    "level_id": "ba7d66af-196a-4f95-90ec-98e9bb92e65e",
+    "question_text": "What is a 'Super Key'?",
+    "option_a": "A key with special powers",
+    "option_b": "Any set of one or more attributes that can uniquely identify tuples in a relation",
+    "option_c": "The primary key only",
+    "option_d": "None of the above",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 30,
+    "explanation": "Every candidate key is a super key, but not every super key is a candidate key (some are redundant).",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:50.526142"
+  },
+  {
+    "subject_name": "DBMS",
+    "order_index": 7,
+    "level_number": 1,
+    "id": "bae29547-5ac1-4cd9-89c6-73ff21baddfb",
+    "level_id": "ba7d66af-196a-4f95-90ec-98e9bb92e65e",
+    "question_text": "What is an 'Alternate Key'?",
+    "option_a": "A key that changes daily",
+    "option_b": "Any candidate key that was NOT chosen as the primary key",
+    "option_c": "A foreign key",
+    "option_d": "None of the above",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 40,
+    "explanation": "Alternate keys are valid unique identifiers that are not the main primary key.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:50.543724"
+  },
+  {
+    "subject_name": "DBMS",
+    "order_index": 7,
+    "level_number": 1,
+    "id": "c32be3b3-718a-4803-942f-ba9cd4a9812c",
+    "level_id": "ba7d66af-196a-4f95-90ec-98e9bb92e65e",
+    "question_text": "What is 'Physical Data Independence'?",
+    "option_a": "Deleting the hard drive",
+    "option_b": "The ability to change the physical storage structure without needing to change the conceptual schema",
+    "option_c": "Changing the programming language",
+    "option_d": "None of the above",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 40,
+    "explanation": "This allows the DBA to improve performance (e.g., adding an index) without breaking existing apps.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:50.575951"
+  },
+  {
+    "subject_name": "DBMS",
+    "order_index": 7,
+    "level_number": 1,
+    "id": "c4e14b2a-cc4a-4443-a574-6638331b1fc2",
+    "level_id": "ba7d66af-196a-4f95-90ec-98e9bb92e65e",
+    "question_text": "Which SQL keyword is used to remove duplicate rows from the result set?",
+    "option_a": "UNIQUE",
+    "option_b": "DIFFERENT",
+    "option_c": "DISTINCT",
+    "option_d": "FILTER",
+    "correct_options": [
+      "C"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 25,
+    "explanation": "The DISTINCT keyword is used to return only unique values in a SELECT statement.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:50.427934"
+  },
+  {
+    "subject_name": "DBMS",
+    "order_index": 7,
+    "level_number": 1,
+    "id": "c5f3034f-3aca-4bbd-9bd9-ad9cbc4998ac",
+    "level_id": "ba7d66af-196a-4f95-90ec-98e9bb92e65e",
+    "question_text": "In ER modeling, what is a 'Multivalued Attribute'?",
+    "option_a": "An attribute with many names",
+    "option_b": "An attribute that can have more than one value for a single entity (e.g., Phone Numbers)",
+    "option_c": "A primary key",
+    "option_d": "None of the above",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 30,
+    "explanation": "Multivalued attributes are represented by double ellipses in ER diagrams.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:50.488103"
+  },
+  {
+    "subject_name": "DBMS",
+    "order_index": 7,
+    "level_number": 1,
+    "id": "c90831ae-d867-4f65-b1e6-6a6ba5bb9537",
+    "level_id": "ba7d66af-196a-4f95-90ec-98e9bb92e65e",
+    "question_text": "Which SQL command is used to add new rows into a table?",
+    "option_a": "ADD RECORD",
+    "option_b": "INSERT INTO",
+    "option_c": "CREATE",
+    "option_d": "UPDATE",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "easy",
+    "timer_seconds": 20,
+    "explanation": "INSERT INTO is one of the core DML commands.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:50.571446"
+  },
+  {
+    "subject_name": "DBMS",
+    "order_index": 7,
+    "level_number": 1,
+    "id": "d0b121be-540d-4041-a218-ef0a9e1ae09b",
+    "level_id": "ba7d66af-196a-4f95-90ec-98e9bb92e65e",
+    "question_text": "What does the SQL 'CASCADE' constraint do during a DELETE operation?",
+    "option_a": "Stops the deletion",
+    "option_b": "Automatically deletes related offspring records in child tables",
+    "option_c": "Asks for confirmation",
+    "option_d": "None of the above",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 30,
+    "explanation": "ON DELETE CASCADE maintains referential integrity by cleaning up dependent records.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:50.509215"
+  },
+  {
+    "subject_name": "DBMS",
+    "order_index": 7,
+    "level_number": 1,
+    "id": "d0c591c5-7aff-49d5-a1c3-8d71d0226710",
+    "level_id": "ba7d66af-196a-4f95-90ec-98e9bb92e65e",
+    "question_text": "What is the 'Three-Schema Architecture' primarily used for?",
+    "option_a": "To speed up queries",
+    "option_b": "To achieve data independence",
+    "option_c": "To provide three copies of the database",
+    "option_d": "None of the above",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 25,
+    "explanation": "It separates the physical view from the logical and external views, protecting apps from storage changes.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:50.480676"
+  },
+  {
+    "subject_name": "DBMS",
+    "order_index": 7,
+    "level_number": 1,
+    "id": "d15b88d6-2b4d-46de-90cf-ebfaf1d33221",
+    "level_id": "ba7d66af-196a-4f95-90ec-98e9bb92e65e",
+    "question_text": "Which SQL keyword is used to sort the result-set?",
+    "option_a": "SORT BY",
+    "option_b": "ARRANGE BY",
+    "option_c": "ORDER BY",
+    "option_d": "GROUP BY",
+    "correct_options": [
+      "C"
+    ],
+    "question_type": "easy",
+    "timer_seconds": 20,
+    "explanation": "ORDER BY allows sorting by one or more columns.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:50.540005"
+  },
+  {
+    "subject_name": "DBMS",
+    "order_index": 7,
+    "level_number": 1,
+    "id": "d1a285aa-9adc-4d59-a668-6ad9042491cc",
+    "level_id": "ba7d66af-196a-4f95-90ec-98e9bb92e65e",
+    "question_text": "Which relational algebra operation is equivalent to a 'Cartesian Product followed by a selection'?",
+    "option_a": "Intersection",
+    "option_b": "Join",
+    "option_c": "Union",
+    "option_d": "Difference",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 45,
+    "explanation": "A join uses a condition to filter the cross product of two relations.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:50.580855"
+  },
+  {
+    "subject_name": "DBMS",
+    "order_index": 7,
+    "level_number": 1,
+    "id": "e064107c-71d0-4c0e-9a40-a65b45db2cec",
+    "level_id": "ba7d66af-196a-4f95-90ec-98e9bb92e65e",
+    "question_text": "Which SQL command is used to remove all records from a table without deleting the table structure?",
+    "option_a": "DELETE",
+    "option_b": "TRUNCATE",
+    "option_c": "REMOVE",
+    "option_d": "DROP",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "easy",
+    "timer_seconds": 20,
+    "explanation": "TRUNCATE is a DDL operation that removes all data but keeps the schema.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:50.49195"
+  },
+  {
+    "subject_name": "DBMS",
+    "order_index": 7,
+    "level_number": 1,
+    "id": "e2487808-a3d1-4893-b97f-4e72bb76fd2f",
+    "level_id": "ba7d66af-196a-4f95-90ec-98e9bb92e65e",
+    "question_text": "A table is in 1st Normal Form (1NF) if:",
+    "option_a": "It has no primary key",
+    "option_b": "All its attributes contain only atomic (indivisible) values",
+    "option_c": "It is sorted",
+    "option_d": "None of the above",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 30,
+    "explanation": "1NF requires no multivalued or composite attributes.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:50.561155"
+  },
+  {
+    "subject_name": "DBMS",
+    "order_index": 7,
+    "level_number": 1,
+    "id": "ecb0a0fb-dfb8-4a3d-960f-5c35e7b76350",
+    "level_id": "ba7d66af-196a-4f95-90ec-98e9bb92e65e",
+    "question_text": "What does 'Entity Integrity' rule state?",
+    "option_a": "No data can be deleted",
+    "option_b": "Primary key attributes cannot be NULL",
+    "option_c": "Everything must be a number",
+    "option_d": "None of the above",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 30,
+    "explanation": "Since PK identifies a row, it must have a value.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:50.564795"
+  },
+  {
+    "subject_name": "DBMS",
+    "order_index": 7,
+    "level_number": 1,
+    "id": "eec84077-dca4-483f-a588-66b4dd45f6b7",
+    "level_id": "ba7d66af-196a-4f95-90ec-98e9bb92e65e",
+    "question_text": "What does 'SQL' stand for?",
+    "option_a": "System Query Logic",
+    "option_b": "Structured Query Language",
+    "option_c": "Simple Queue Layout",
+    "option_d": "Shared Query Level",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "easy",
+    "timer_seconds": 15,
+    "explanation": "SQL is the standard language for relational database interaction.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:50.611853"
+  },
+  {
+    "subject_name": "DBMS",
+    "order_index": 7,
+    "level_number": 1,
+    "id": "f0b3de4b-f53a-4506-ac90-c8dc84598fba",
+    "level_id": "ba7d66af-196a-4f95-90ec-98e9bb92e65e",
+    "question_text": "Which key is used to establish a relationship between two tables?",
+    "option_a": "Primary Key",
+    "option_b": "Foreign Key",
+    "option_c": "Candidate Key",
+    "option_d": "Super Key",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 25,
+    "explanation": "A Foreign Key in one table points to the Primary Key of another table.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:50.458477"
+  },
+  {
+    "subject_name": "DBMS",
+    "order_index": 7,
+    "level_number": 1,
+    "id": "f813591f-3547-4a11-be88-f766825c116e",
+    "level_id": "ba7d66af-196a-4f95-90ec-98e9bb92e65e",
+    "question_text": "Who is the person responsible for the overall management of a database system?",
+    "option_a": "Software Engineer",
+    "option_b": "Database Administrator (DBA)",
+    "option_c": "System Analyst",
+    "option_d": "Project Manager",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 30,
+    "explanation": "The DBA handles installation, configuration, security, and performance tuning.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:50.585918"
+  },
+  {
+    "subject_name": "DBMS",
+    "order_index": 7,
+    "level_number": 1,
+    "id": "fa12540d-f89c-4410-a097-a32113c5f8ed",
+    "level_id": "ba7d66af-196a-4f95-90ec-98e9bb92e65e",
+    "question_text": "Which wildcard character represents 'any sequence of characters' in SQL LIKE?",
+    "option_a": "_ (underscore)",
+    "option_b": "% (percent sign)",
+    "option_c": "* (asterisk)",
+    "option_d": "# (hash)",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 30,
+    "explanation": "Underscore represents a single character; percent represents zero or more characters.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:50.590223"
+  },
+  {
+    "subject_name": "DBMS",
+    "order_index": 7,
+    "level_number": 1,
+    "id": "fb33383e-c6d7-4ba1-981d-4ec1d1c6c3c1",
+    "level_id": "ba7d66af-196a-4f95-90ec-98e9bb92e65e",
+    "question_text": "Which Relational Algebra operation is NOT part of the 'Fundamental' set?",
+    "option_a": "Selection",
+    "option_b": "Projection",
+    "option_c": "Join",
+    "option_d": "Union",
+    "correct_options": [
+      "C"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 45,
+    "explanation": "Join can be expressed using fundamental operations like Cartesian product and Selection.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:50.601665"
+  }
+]

@@ -1,0 +1,1004 @@
+[
+  {
+    "subject_name": "Software Engineering",
+    "order_index": 22,
+    "level_number": 2,
+    "id": "037436a7-0832-41ed-8c18-a80755a645d2",
+    "level_id": "bba76a44-b730-47b8-ab47-f8ccb1d4009b",
+    "question_text": "Which testing technique involves diving the input domain into classes of data from which test cases can be derived?",
+    "option_a": "Equivalence Partitioning",
+    "option_b": "Boundary Value Analysis",
+    "option_c": "Cause-Effect Graphing",
+    "option_d": "Orthogonal Array Testing",
+    "correct_options": [
+      "A"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 30,
+    "explanation": "Equivalence Partitioning reduces the number of test cases by grouping inputs that should behave similarly.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:03.53519"
+  },
+  {
+    "subject_name": "Software Engineering",
+    "order_index": 22,
+    "level_number": 2,
+    "id": "04cdd5d7-0848-4f71-a179-ccb76bd183b4",
+    "level_id": "bba76a44-b730-47b8-ab47-f8ccb1d4009b",
+    "question_text": "What is 'Requirement Elicitation'?",
+    "option_a": "Deleting requirements",
+    "option_b": "The practice of gathering/discovering requirements from stakeholders",
+    "option_c": "Writing requirements into code",
+    "option_d": "Testing requirements",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 30,
+    "explanation": "Techniques include interviews, surveys, workshops, and observation.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:03.588283"
+  },
+  {
+    "subject_name": "Software Engineering",
+    "order_index": 22,
+    "level_number": 2,
+    "id": "0a21b702-7a55-494e-8253-14fc398e6823",
+    "level_id": "bba76a44-b730-47b8-ab47-f8ccb1d4009b",
+    "question_text": "Which metric provides an indication of the complexity of a program by counting decision points?",
+    "option_a": "Size metric",
+    "option_b": "Cyclomatic Complexity (McCabe metric)",
+    "option_c": "Performance metric",
+    "option_d": "Usage metric",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 30,
+    "explanation": "It's calculated as V(G) = E - N + 2P where E is edges and N is nodes.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:03.569347"
+  },
+  {
+    "subject_name": "Software Engineering",
+    "order_index": 22,
+    "level_number": 2,
+    "id": "12069891-64be-4b62-a2f3-ec6c12b21a77",
+    "level_id": "bba76a44-b730-47b8-ab47-f8ccb1d4009b",
+    "question_text": "What is a 'Baseline' in Software Configuration Management?",
+    "option_a": "The bottom border of a window",
+    "option_b": "A formally reviewed and agreed-upon version of a software artifact",
+    "option_c": "Minimum requirements",
+    "option_d": "The first line of code",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 35,
+    "explanation": "Baselines serve as the starting point for further development and change control.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:03.558543"
+  },
+  {
+    "subject_name": "Software Engineering",
+    "order_index": 22,
+    "level_number": 2,
+    "id": "16bd2396-4d4a-4098-909e-72b1b30459df",
+    "level_id": "bba76a44-b730-47b8-ab47-f8ccb1d4009b",
+    "question_text": "What is a 'Legacy System'?",
+    "option_a": "A brand new system",
+    "option_b": "An old system that is still in use and critical but hard to maintain/upgrade",
+    "option_c": "A system left in a will",
+    "option_d": "A computer for gaming",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "easy",
+    "timer_seconds": 20,
+    "explanation": "Legacy systems often use outdated technology but hold vital business data.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:03.657806"
+  },
+  {
+    "subject_name": "Software Engineering",
+    "order_index": 22,
+    "level_number": 2,
+    "id": "16cc1923-170e-4d10-8c6d-5b61c8a95202",
+    "level_id": "bba76a44-b730-47b8-ab47-f8ccb1d4009b",
+    "question_text": "What is 'Top-Down Integration'?",
+    "option_a": "Testing from the database up to the UI",
+    "option_b": "Testing from the main control module downwards using stubs to simulate lower modules",
+    "option_c": "Testing the hardest parts first",
+    "option_d": "Letting managers test the software",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 30,
+    "explanation": "Top-down starts with high-level logic and uses 'stubs' (placeholders) for components not yet implemented.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:03.518254"
+  },
+  {
+    "subject_name": "Software Engineering",
+    "order_index": 22,
+    "level_number": 2,
+    "id": "197fe995-0c2e-47da-81e5-c4a01ee1b5c5",
+    "level_id": "bba76a44-b730-47b8-ab47-f8ccb1d4009b",
+    "question_text": "What is 'Stress Testing'?",
+    "option_a": "Testing under normal conditions",
+    "option_b": "Testing the software beyond its operational limits to see how it fails (break point)",
+    "option_c": "Testing the team's mental health",
+    "option_d": "Testing only the UI",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 35,
+    "explanation": "Stress testing identifies the upper bound of the system's capacity.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:03.622144"
+  },
+  {
+    "subject_name": "Software Engineering",
+    "order_index": 22,
+    "level_number": 2,
+    "id": "1c03852c-c0ba-469e-8036-a5de7f771870",
+    "level_id": "bba76a44-b730-47b8-ab47-f8ccb1d4009b",
+    "question_text": "Which of the following are characteristics of 'White-Box' testing?",
+    "option_a": "Knowledge of internal code/logic",
+    "option_b": "Focus on data flow and control flow",
+    "option_c": "Testing based ONLY on functional requirements",
+    "option_d": "Code coverage measurement",
+    "correct_options": [
+      "A",
+      "B",
+      "D"
+    ],
+    "question_type": "multi_correct",
+    "timer_seconds": 40,
+    "explanation": "White-box testing looks inside the 'box' (at the code). Black-box testing ignores internal structure.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:03.527879"
+  },
+  {
+    "subject_name": "Software Engineering",
+    "order_index": 22,
+    "level_number": 2,
+    "id": "22908934-efa6-4683-8ec8-a9ac49b930cc",
+    "level_id": "bba76a44-b730-47b8-ab47-f8ccb1d4009b",
+    "question_text": "What is a 'Burndown Chart'?",
+    "option_a": "A list of developers to fire",
+    "option_b": "A graphical representation of work left to do versus time",
+    "option_c": "A thermal map of the server room",
+    "option_d": "A chart of bugs found",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 25,
+    "explanation": "It helps the team visualize if they will complete the sprint backlog on time.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:03.662187"
+  },
+  {
+    "subject_name": "Software Engineering",
+    "order_index": 22,
+    "level_number": 2,
+    "id": "28ece927-cc90-4154-aeae-6b2a5e0b7fed",
+    "level_id": "bba76a44-b730-47b8-ab47-f8ccb1d4009b",
+    "question_text": "What is the primary goal of Regression Testing?",
+    "option_a": "Searching for new features",
+    "option_b": "Verifying that recent changes have not broken existing functionality",
+    "option_c": "Finding the root cause of a crash",
+    "option_d": "Testing for performance regressions",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 30,
+    "explanation": "Regression testing ensures that software fixes or additions didn't introduce new bugs in old code.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:03.531456"
+  },
+  {
+    "subject_name": "Software Engineering",
+    "order_index": 22,
+    "level_number": 2,
+    "id": "2c56bdaa-9996-4215-841e-9404cd327d5b",
+    "level_id": "bba76a44-b730-47b8-ab47-f8ccb1d4009b",
+    "question_text": "In the V-Model, which phase is directly linked with the 'User Acceptance Testing' (UAT) phase?",
+    "option_a": "Unit Design",
+    "option_b": "High Level Design",
+    "option_c": "Requirements Analysis",
+    "option_d": "System Analysis",
+    "correct_options": [
+      "C"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 35,
+    "explanation": "The V-model maps each development phase to a corresponding test phase. Requirements are verified by UAT.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:03.523558"
+  },
+  {
+    "subject_name": "Software Engineering",
+    "order_index": 22,
+    "level_number": 2,
+    "id": "2cb0c891-24fa-45a0-b2b1-6cef36ceaa3f",
+    "level_id": "bba76a44-b730-47b8-ab47-f8ccb1d4009b",
+    "question_text": "Who is the primary audience for the SRS (Software Requirements Specification)?",
+    "option_a": "Developers and Clients",
+    "option_b": "Only End users",
+    "option_c": "Only QA",
+    "option_d": "Only Sales",
+    "correct_options": [
+      "A"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 25,
+    "explanation": "It serves as the contract between the customer and the developers.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:03.580404"
+  },
+  {
+    "subject_name": "Software Engineering",
+    "order_index": 22,
+    "level_number": 2,
+    "id": "3d70cd03-a034-431f-99a4-d4d5bde4491b",
+    "level_id": "bba76a44-b730-47b8-ab47-f8ccb1d4009b",
+    "question_text": "In the Capability Maturity Model (CMM), what is Level 1?",
+    "option_a": "Initial (Ad-hoc and chaotic processes)",
+    "option_b": "Repeatable",
+    "option_c": "Defined",
+    "option_d": "Managed",
+    "correct_options": [
+      "A"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 40,
+    "explanation": "Level 1 indicates that success depends solely on individual effort and heroics.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:03.573085"
+  },
+  {
+    "subject_name": "Software Engineering",
+    "order_index": 22,
+    "level_number": 2,
+    "id": "40dc1a1c-9e9a-494e-8d35-525f34aa8b7e",
+    "level_id": "bba76a44-b730-47b8-ab47-f8ccb1d4009b",
+    "question_text": "What is 'Throwaway Prototyping'?",
+    "option_a": "A prototype that is meant to be recycled",
+    "option_b": "A prototype developed quickly to explore requirements and then discarded",
+    "option_c": "A prototype that becomes the final product",
+    "option_d": "A bug in the SDLC",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 35,
+    "explanation": "This contrasts with 'Evolutionary Prototyping', where the code is progressively refined into the product.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:03.653038"
+  },
+  {
+    "subject_name": "Software Engineering",
+    "order_index": 22,
+    "level_number": 2,
+    "id": "558202b7-d30d-484b-b7c6-7a2a60bab2c3",
+    "level_id": "bba76a44-b730-47b8-ab47-f8ccb1d4009b",
+    "question_text": "What is 'Halstead complexity' based on?",
+    "option_a": "Decision points",
+    "option_b": "The number of operators and operands in the source code",
+    "option_c": "The size of comments",
+    "option_d": "Execution time",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 35,
+    "explanation": "Halstead metrics attempt to measure software's volume, difficulty, and effort.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:03.6722"
+  },
+  {
+    "subject_name": "Software Engineering",
+    "order_index": 22,
+    "level_number": 2,
+    "id": "55c3fd23-b374-4893-8cc9-6d20db98438c",
+    "level_id": "bba76a44-b730-47b8-ab47-f8ccb1d4009b",
+    "question_text": "What is a 'Spike' in Agile development?",
+    "option_a": "A sudden increase in user traffic",
+    "option_b": "A time-boxed task focused on research or prototyping to reduce uncertainty",
+    "option_c": "A person who is late",
+    "option_d": "A bug in the database",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 30,
+    "explanation": "Spikes are used to clarify requirements or explore technical solutions.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:03.648079"
+  },
+  {
+    "subject_name": "Software Engineering",
+    "order_index": 22,
+    "level_number": 2,
+    "id": "5611c470-971a-4ea9-8400-a3eaa1166b2a",
+    "level_id": "bba76a44-b730-47b8-ab47-f8ccb1d4009b",
+    "question_text": "What is the primary goal of the 'Design phase' in SDLC?",
+    "option_a": "To write code",
+    "option_b": "To transform requirements into a complete technical representation of the system",
+    "option_c": "To find bugs",
+    "option_d": "To train users",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 30,
+    "explanation": "Design bridges the 'what' (SRD) to the 'how' (Code).",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:03.731045"
+  },
+  {
+    "subject_name": "Software Engineering",
+    "order_index": 22,
+    "level_number": 2,
+    "id": "56fa4fbc-d089-4b65-aeab-2492982dc5a2",
+    "level_id": "bba76a44-b730-47b8-ab47-f8ccb1d4009b",
+    "question_text": "What is a 'Walkthrough' in the context of software quality?",
+    "option_a": "A guided site visit",
+    "option_b": "An informal meeting where a designer leads team members through a software product to find defects",
+    "option_c": "A tutorial for users",
+    "option_d": "A type of unit test",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 30,
+    "explanation": "Walkthroughs are more informal than 'Inspections' but still help in finding logical errors.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:03.562407"
+  },
+  {
+    "subject_name": "Software Engineering",
+    "order_index": 22,
+    "level_number": 2,
+    "id": "5790b67d-88aa-4bd8-b2d5-033b80a43b15",
+    "level_id": "bba76a44-b730-47b8-ab47-f8ccb1d4009b",
+    "question_text": "What is 'Re-engineering'?",
+    "option_a": "Fixing code bugs",
+    "option_b": "Modification of a software product after it has been reverse engineered",
+    "option_c": "Hiring new engineers",
+    "option_d": "Restarting the project",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 30,
+    "explanation": "It's essentially 'Reverse Engineering' followed by 'Forward Engineering'.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:03.723876"
+  },
+  {
+    "subject_name": "Software Engineering",
+    "order_index": 22,
+    "level_number": 2,
+    "id": "646f48f9-b208-4039-8598-8def92ffc811",
+    "level_id": "bba76a44-b730-47b8-ab47-f8ccb1d4009b",
+    "question_text": "What is 'Function Point' analysis used for?",
+    "option_a": "Debugging functions",
+    "option_b": "Measuring the functional size of software by looking at inputs, outputs, queries, and files",
+    "option_c": "Testing math libraries",
+    "option_d": "Measuring CPU usage",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 40,
+    "explanation": "Function points are language-independent and focus on the external user view.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:03.55536"
+  },
+  {
+    "subject_name": "Software Engineering",
+    "order_index": 22,
+    "level_number": 2,
+    "id": "67f59ae2-93a8-4ca2-81d1-613c150808c9",
+    "level_id": "bba76a44-b730-47b8-ab47-f8ccb1d4009b",
+    "question_text": "Which formal review process involves a moderator, a scribe, and checklists to find defects?",
+    "option_a": "Walkthrough",
+    "option_b": "Inspection (Fagan inspection)",
+    "option_c": "Peer Desk Check",
+    "option_d": "Ad-hoc Review",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 35,
+    "explanation": "Inspection is the most structured form of technical review.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:03.565723"
+  },
+  {
+    "subject_name": "Software Engineering",
+    "order_index": 22,
+    "level_number": 2,
+    "id": "6d1af317-6a4b-411f-857a-3885121ee1a2",
+    "level_id": "bba76a44-b730-47b8-ab47-f8ccb1d4009b",
+    "question_text": "What does MTTF stand for?",
+    "option_a": "Mean Time To Failure",
+    "option_b": "Maximum Time To Finish",
+    "option_c": "Median Time To Fix",
+    "option_d": "Main Task Tracking Factor",
+    "correct_options": [
+      "A"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 35,
+    "explanation": "MTTF is used for non-repairable systems, indicating average lifespan.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:03.601828"
+  },
+  {
+    "subject_name": "Software Engineering",
+    "order_index": 22,
+    "level_number": 2,
+    "id": "7360aabb-0650-4c3c-af7b-7dd7881ea5d7",
+    "level_id": "bba76a44-b730-47b8-ab47-f8ccb1d4009b",
+    "question_text": "Which testing technique focuses on the edges of input ranges, such as 0, 1, 99, and 100 for a range of 1-100?",
+    "option_a": "Equivalence Partitioning",
+    "option_b": "Boundary Value Analysis",
+    "option_c": "Error Guessing",
+    "option_d": "Path Testing",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 30,
+    "explanation": "BVA is highly effective since errors most frequently occur at the boundaries of input domains.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:03.53872"
+  },
+  {
+    "subject_name": "Software Engineering",
+    "order_index": 22,
+    "level_number": 2,
+    "id": "7af8d9d1-4496-4de6-94f6-1db1eda6f0d6",
+    "level_id": "bba76a44-b730-47b8-ab47-f8ccb1d4009b",
+    "question_text": "What does LOC stand for when measuring software size?",
+    "option_a": "Levels of Code",
+    "option_b": "Lines of Code",
+    "option_c": "Logic of Components",
+    "option_d": "Library of Classes",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 35,
+    "explanation": "LOC is a traditional but controversial metric for measuring the size of a software project.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:03.54202"
+  },
+  {
+    "subject_name": "Software Engineering",
+    "order_index": 22,
+    "level_number": 2,
+    "id": "7ce4033d-5c29-436c-bc8a-6458e2353375",
+    "level_id": "bba76a44-b730-47b8-ab47-f8ccb1d4009b",
+    "question_text": "Which design pattern ensures a class only has one instance and provides a global point of access to it?",
+    "option_a": "Factory",
+    "option_b": "Observer",
+    "option_c": "Singleton",
+    "option_d": "Strategy",
+    "correct_options": [
+      "C"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 40,
+    "explanation": "Singleton is useful for managing global state like a logging service or DB connection.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:03.584345"
+  },
+  {
+    "subject_name": "Software Engineering",
+    "order_index": 22,
+    "level_number": 2,
+    "id": "7dd2736b-7b80-41fe-9153-c822d992901a",
+    "level_id": "bba76a44-b730-47b8-ab47-f8ccb1d4009b",
+    "question_text": "What is the primary role of the 'Scribe' in a formal inspection?",
+    "option_a": "To moderate the meeting",
+    "option_b": "To document all defects and issues raised during the meeting",
+    "option_c": "To write the code",
+    "option_d": "To test the software",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 25,
+    "explanation": "The scribe ensures that all discovered flaws are tracked and addressed later.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:03.692694"
+  },
+  {
+    "subject_name": "Software Engineering",
+    "order_index": 22,
+    "level_number": 2,
+    "id": "830dbac1-9788-428c-8563-70d177e61314",
+    "level_id": "bba76a44-b730-47b8-ab47-f8ccb1d4009b",
+    "question_text": "In UML, what does 'Composition' represent?",
+    "option_a": "A 'is-a' relationship",
+    "option_b": "A whole-part relationship where the child is destroyed when the parent is destroyed",
+    "option_c": "Independent modules",
+    "option_d": "A list of strings",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 40,
+    "explanation": "In composition, the lifetime of the 'part' is strictly managed by the 'whole'.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:03.548624"
+  },
+  {
+    "subject_name": "Software Engineering",
+    "order_index": 22,
+    "level_number": 2,
+    "id": "86303dd3-6a3f-47d5-a0aa-e0fbcc63ba4f",
+    "level_id": "bba76a44-b730-47b8-ab47-f8ccb1d4009b",
+    "question_text": "Maintenance that involves enhancing or adding new features requested by users is called:",
+    "option_a": "Adaptive Maintenance",
+    "option_b": "Perfective Maintenance",
+    "option_c": "Corrective Maintenance",
+    "option_d": "Preventive Maintenance",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 35,
+    "explanation": "Perfective maintenance aims to improve the software based on user feedback.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:03.596884"
+  },
+  {
+    "subject_name": "Software Engineering",
+    "order_index": 22,
+    "level_number": 2,
+    "id": "86982295-a9eb-4e15-90e1-177ee0d952e2",
+    "level_id": "bba76a44-b730-47b8-ab47-f8ccb1d4009b",
+    "question_text": "A 'Black box' represents a system where:",
+    "option_a": "The logic is secret",
+    "option_b": "Internal workings are hidden and only inputs/outputs are visible",
+    "option_c": "It is broken",
+    "option_d": "The code is written in Python",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 25,
+    "explanation": "Encapsulation and abstraction are key software engineering concepts that use black box reasoning.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:03.734377"
+  },
+  {
+    "subject_name": "Software Engineering",
+    "order_index": 22,
+    "level_number": 2,
+    "id": "87ed274c-2805-43f9-9348-eb9301963e34",
+    "level_id": "bba76a44-b730-47b8-ab47-f8ccb1d4009b",
+    "question_text": "What is 'Estimation by Analogy'?",
+    "option_a": "Randomly guessing",
+    "option_b": "Estimating a new project's cost/effort based on data from a similar previous project",
+    "option_c": "Counting lines of code",
+    "option_d": "Asking the client to estimate",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 30,
+    "explanation": "It relies on historical data and expert judgment.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:03.686453"
+  },
+  {
+    "subject_name": "Software Engineering",
+    "order_index": 22,
+    "level_number": 2,
+    "id": "893ceb64-0455-4157-983e-6c15b6e66238",
+    "level_id": "bba76a44-b730-47b8-ab47-f8ccb1d4009b",
+    "question_text": "In UML, what does an 'Aggregation' relationship represent between two classes?",
+    "option_a": "A 'is-a' relationship",
+    "option_b": "A 'part-of' relationship where the child can exist independently of the parent",
+    "option_c": "A 'part-of' relationship where the child CANNOT exist without the parent",
+    "option_d": "A data dependency",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 40,
+    "explanation": "Aggregation is a 'weak' whole-part relationship, unlike Composition (which is strong).",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:03.545247"
+  },
+  {
+    "subject_name": "Software Engineering",
+    "order_index": 22,
+    "level_number": 2,
+    "id": "8a02de86-75ad-4d9c-ae66-18fda96bdcc9",
+    "level_id": "bba76a44-b730-47b8-ab47-f8ccb1d4009b",
+    "question_text": "Explicitly in Scrum, who is responsible for removing impediments to the team's progress?",
+    "option_a": "Product Owner",
+    "option_b": "Scrum Master",
+    "option_c": "Development Team",
+    "option_d": "CEO",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 30,
+    "explanation": "The Scrum Master is a servant-leader who helps the team stay focused by clearing 'roadblocks'.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:03.551936"
+  },
+  {
+    "subject_name": "Software Engineering",
+    "order_index": 22,
+    "level_number": 2,
+    "id": "8b1d37d3-d4ad-45d1-a185-17d638832265",
+    "level_id": "bba76a44-b730-47b8-ab47-f8ccb1d4009b",
+    "question_text": "What is the primary objective of a 'Feasibility Study'?",
+    "option_a": "To hire developers",
+    "option_b": "To determine if the project is technically and financially viable to pursue",
+    "option_c": "To write code",
+    "option_d": "To market the product",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 30,
+    "explanation": "The study should result in a GO/NO-GO decision relative to the project.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:03.626541"
+  },
+  {
+    "subject_name": "Software Engineering",
+    "order_index": 22,
+    "level_number": 2,
+    "id": "8d9c6dfc-21c4-468e-8cb7-906350ce28bb",
+    "level_id": "bba76a44-b730-47b8-ab47-f8ccb1d4009b",
+    "question_text": "In Software Engineering, what is the 'Silver Bullet' problem coined by Fred Brooks?",
+    "option_a": "A bug that cannot be killed",
+    "option_b": "The idea that there is no single tool or technique that can provide an order-of-magnitude improvement in productivity",
+    "option_c": "A fast developer",
+    "option_d": "The need for expensive hardware",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 35,
+    "explanation": "Brooks argued that the essential complexity of software is inherently difficult to solve.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:03.701348"
+  },
+  {
+    "subject_name": "Software Engineering",
+    "order_index": 22,
+    "level_number": 2,
+    "id": "905e8dbf-7404-494a-9e97-a98d336251f9",
+    "level_id": "bba76a44-b730-47b8-ab47-f8ccb1d4009b",
+    "question_text": "Software is: Programs + Documentation + ______?",
+    "option_a": "Marketing",
+    "option_b": "Data/Configuration",
+    "option_c": "The box",
+    "option_d": "Hardware",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "easy",
+    "timer_seconds": 15,
+    "explanation": "The 'Data' or configuration part is essential for the system to function correctly.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:03.715725"
+  },
+  {
+    "subject_name": "Software Engineering",
+    "order_index": 22,
+    "level_number": 2,
+    "id": "949ff5dc-1d8e-4c16-b212-10c628c32e9d",
+    "level_id": "bba76a44-b730-47b8-ab47-f8ccb1d4009b",
+    "question_text": "Which type of coupling is considered the worst (tightest)?",
+    "option_a": "Data Coupling",
+    "option_b": "Content Coupling",
+    "option_c": "Control Coupling",
+    "option_d": "Stamp Coupling",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 40,
+    "explanation": "Content coupling occurs when one module modifies the internal data of another.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:03.613898"
+  },
+  {
+    "subject_name": "Software Engineering",
+    "order_index": 22,
+    "level_number": 2,
+    "id": "97836114-ee27-439f-bbe2-e239929c2baa",
+    "level_id": "bba76a44-b730-47b8-ab47-f8ccb1d4009b",
+    "question_text": "In Scrum, which role is not part of the 'Scrum Team' trio?",
+    "option_a": "Product Owner",
+    "option_b": "Project Manager",
+    "option_c": "Scrum Master",
+    "option_d": "Developers",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 30,
+    "explanation": "Scrum intentionally avoids a traditional hierarchical Project Manager role.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:03.667587"
+  },
+  {
+    "subject_name": "Software Engineering",
+    "order_index": 22,
+    "level_number": 2,
+    "id": "a9c30531-1d5d-434c-87ae-ecaa9c5584f6",
+    "level_id": "bba76a44-b730-47b8-ab47-f8ccb1d4009b",
+    "question_text": "Testing that evaluates the system from the perspective of its intended users in a realistic environment is called:",
+    "option_a": "Operational Testing",
+    "option_b": "Scenario Testing",
+    "option_c": "Alpha testing",
+    "option_d": "Stress testing",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 30,
+    "explanation": "Scenario testing uses world-real stories to uncover defects with business processes.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:03.704854"
+  },
+  {
+    "subject_name": "Software Engineering",
+    "order_index": 22,
+    "level_number": 2,
+    "id": "af825e0b-2bbc-4a90-bcfe-99589d521d05",
+    "level_id": "bba76a44-b730-47b8-ab47-f8ccb1d4009b",
+    "question_text": "What is 'Earned Value Management' (EVM)?",
+    "option_a": "Paying developers based on value",
+    "option_b": "A technique that combines schedule, costs, and scope to measure project performance and progress",
+    "option_c": "A way to calculate bonuses",
+    "option_d": "A type of database indexing",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 40,
+    "explanation": "EVM provides early warnings of project performance issues.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:03.709027"
+  },
+  {
+    "subject_name": "Software Engineering",
+    "order_index": 22,
+    "level_number": 2,
+    "id": "b19b2d8d-f988-4741-b30b-026435ff6d78",
+    "level_id": "bba76a44-b730-47b8-ab47-f8ccb1d4009b",
+    "question_text": "Which testing level focuses on testing individual components or pieces of code in isolation?",
+    "option_a": "System Testing",
+    "option_b": "Unit Testing",
+    "option_c": "Acceptance Testing",
+    "option_d": "Integration Testing",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 25,
+    "explanation": "Unit testing verifies that each small part of the application works correctly on its own.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:03.512342"
+  },
+  {
+    "subject_name": "Software Engineering",
+    "order_index": 22,
+    "level_number": 2,
+    "id": "b870a2df-b877-49c9-86fa-42a9dafa02dd",
+    "level_id": "bba76a44-b730-47b8-ab47-f8ccb1d4009b",
+    "question_text": "What is 'Fan-out'?",
+    "option_a": "The number of modules calling this module",
+    "option_b": "The number of modules that a specific module calls",
+    "option_c": "The amount of data moving out",
+    "option_d": "A type of design pattern",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 35,
+    "explanation": "Very high fan-out might indicate that a module is too complex and should be split.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:03.682746"
+  },
+  {
+    "subject_name": "Software Engineering",
+    "order_index": 22,
+    "level_number": 2,
+    "id": "b91cc793-9bde-49d4-bfd5-618fcdb03e34",
+    "level_id": "bba76a44-b730-47b8-ab47-f8ccb1d4009b",
+    "question_text": "What does a 'Stub' substitute for in integration testing?",
+    "option_a": "A user",
+    "option_b": "A module being called (lower-level)",
+    "option_c": "A module that calls (higher-level)",
+    "option_d": "A database server",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 35,
+    "explanation": "Stubs are 'below' the module being tested.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:03.712384"
+  },
+  {
+    "subject_name": "Software Engineering",
+    "order_index": 22,
+    "level_number": 2,
+    "id": "b9e8c716-46d1-4f31-ad10-a8886423ae20",
+    "level_id": "bba76a44-b730-47b8-ab47-f8ccb1d4009b",
+    "question_text": "In requirements management, what does 'Traceability' mean?",
+    "option_a": "Drawing requirements",
+    "option_b": "The ability to track a requirement from its origin to its implementation and testing",
+    "option_c": "Measuring the size of a requirement",
+    "option_d": "Hiding requirements from developers",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 40,
+    "explanation": "A traceability matrix ensures that every requirement is covered by at least one test case.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:03.59164"
+  },
+  {
+    "subject_name": "Software Engineering",
+    "order_index": 22,
+    "level_number": 2,
+    "id": "d47ff9fa-32ca-4d4a-9e9d-4c7dafcd49b6",
+    "level_id": "bba76a44-b730-47b8-ab47-f8ccb1d4009b",
+    "question_text": "What is the highest level of maturity in the Capability Maturity Model Integration (CMMI)?",
+    "option_a": "Optimized",
+    "option_b": "Optimizing",
+    "option_c": "Continuous Improvement",
+    "option_d": "Managed",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 40,
+    "explanation": "At Level 5 (Optimizing), focus is continually on improving process performance.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:03.576973"
+  },
+  {
+    "subject_name": "Software Engineering",
+    "order_index": 22,
+    "level_number": 2,
+    "id": "dad3f125-5998-4794-827d-2a0e6e44cf5f",
+    "level_id": "bba76a44-b730-47b8-ab47-f8ccb1d4009b",
+    "question_text": "What is 'Reverse Engineering'?",
+    "option_a": "Building software from top to bottom",
+    "option_b": "Analyzing a system to create representations of it at a higher level of abstraction",
+    "option_c": "Writing code backwards",
+    "option_d": "Deleting the compiled file",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 25,
+    "explanation": "Often implies recovering design info or source code from binaries.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:03.719399"
+  },
+  {
+    "subject_name": "Software Engineering",
+    "order_index": 22,
+    "level_number": 2,
+    "id": "db248bf9-a972-472f-9381-f05b55f273b3",
+    "level_id": "bba76a44-b730-47b8-ab47-f8ccb1d4009b",
+    "question_text": "Which ISO standard specifically defines software quality attributes (like portability, reliability)?",
+    "option_a": "ISO 9001",
+    "option_b": "ISO 9126",
+    "option_c": "ISO 27001",
+    "option_d": "ISO 14001",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 40,
+    "explanation": "ISO 9126 (and its successor ISO/IEC 25010) categorizes software qualities.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:03.697354"
+  },
+  {
+    "subject_name": "Software Engineering",
+    "order_index": 22,
+    "level_number": 2,
+    "id": "e6358105-25f3-44af-a886-923a041dfd6c",
+    "level_id": "bba76a44-b730-47b8-ab47-f8ccb1d4009b",
+    "question_text": "Which type of cohesion is considered the best (strongest)?",
+    "option_a": "Logical Cohesion",
+    "option_b": "Functional Cohesion",
+    "option_c": "Sequential Cohesion",
+    "option_d": "Temporal Cohesion",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 40,
+    "explanation": "Functional cohesion means every part of the module contributes to a single, well-defined task.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:03.610014"
+  },
+  {
+    "subject_name": "Software Engineering",
+    "order_index": 22,
+    "level_number": 2,
+    "id": "f146cf64-0684-4e46-957a-9f4d9b438792",
+    "level_id": "bba76a44-b730-47b8-ab47-f8ccb1d4009b",
+    "question_text": "According to McCall's quality model, 'Usability', 'Integrity', and 'Reliability' are part of:",
+    "option_a": "Product Revision",
+    "option_b": "Product Operation",
+    "option_c": "Product Transition",
+    "option_d": "Quality Control",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 40,
+    "explanation": "Product Operation refers to qualities expected when the software is actually running.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:03.617922"
+  },
+  {
+    "subject_name": "Software Engineering",
+    "order_index": 22,
+    "level_number": 2,
+    "id": "f7a341ab-a8c4-4b7b-a1eb-dcd192e4a846",
+    "level_id": "bba76a44-b730-47b8-ab47-f8ccb1d4009b",
+    "question_text": "Which of these is the most significant cost in the total lifecycle of most software systems?",
+    "option_a": "Development",
+    "option_b": "Maintenance",
+    "option_c": "Requirements Gathering",
+    "option_d": "Packaging",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 45,
+    "explanation": "Approximately 60-80% of total software costs go towards maintaining it after release.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:03.727331"
+  },
+  {
+    "subject_name": "Software Engineering",
+    "order_index": 22,
+    "level_number": 2,
+    "id": "fa037662-8ca3-4840-856e-8163cc50da13",
+    "level_id": "bba76a44-b730-47b8-ab47-f8ccb1d4009b",
+    "question_text": "What is 'Fan-in'?",
+    "option_a": "The number of modules that call a specific module",
+    "option_b": "The number of modules called by a specific module",
+    "option_c": "The size of a module",
+    "option_d": "Fans in the computer",
+    "correct_options": [
+      "A"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 35,
+    "explanation": "High fan-in is generally good as it indicates high reuse.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:03.678192"
+  }
+]

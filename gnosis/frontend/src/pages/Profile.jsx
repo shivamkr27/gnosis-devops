@@ -1,3 +1,4 @@
+import {avatar} from '../lib/avatar';
 import React, { useEffect, useState } from "react";
 import { useParams, useNavigate } from "react-router-dom";
 import Layout from "../components/Layout";
@@ -14,6 +15,7 @@ export default function Profile() {
   const navigate = useNavigate();
   const { user, logout } = useAuthStore();
   const { imageMap } = useAppStore();
+  const [large,setLarge]=useState(localStorage.getItem("gnosisLarge")==="yes");
   const [profile, setProfile] = useState(null);
   const [progress, setProgress] = useState([]);
   const [globalRank, setGlobalRank] = useState(null);
@@ -29,10 +31,10 @@ export default function Profile() {
       if (!targetId) return;
       
       try {
-        const [progRes, contentRes, rankRes] = await Promise.all([
+        const [progRes, contentRes, rankRes, activity] = await Promise.all([
           api.get(`/progress/${targetId}`),
           api.get("/content/subjects"),
-          api.get(`/xp/leaderboard/global?currentUserId=${targetId}`),
+          api.get(`/xp/leaderboard/global?currentUserId=${targetId}`), api.get(`/progress/${targetId}/streak`),
         ]);
 
         // Event XP — separate call so profile doesn't crash if xp-service not restarted yet
@@ -68,10 +70,10 @@ export default function Profile() {
           setNearestCompetitor(leaderboard[currentIndex - 1]);
         }
 
-        setProfile(id === user?.id || !id ? user : { 
+        setProfile(id === user?.id || !id ? {...user,streak_count:activity.data.streakCount} : { 
           ...user, 
           username: (leaderboard.find(l => l.userId === id)?.username || "User"),
-          total_xp: leaderboard.find(l => l.userId === id)?.totalXp || 0
+          total_xp: leaderboard.find(l => l.userId === id)?.total_xp || 0
         });
         setProgress(merged);
         setTotalSubjects(contentRes.data.length);
@@ -85,7 +87,8 @@ export default function Profile() {
     fetchProfile();
   }, [id, user]);
 
-  if (loading || !profile)
+  if(!loading&&!profile)return <Layout><p role="alert" className="p-8">Profile unavailable. <button onClick={()=>navigate("/home")}>Back to map</button></p></Layout>;
+  if (loading)
     return (
       <Layout>
         <div className="flex justify-center items-center h-[80vh]">
@@ -154,10 +157,10 @@ export default function Profile() {
                 >
                     <div className="relative group">
                         <div className="w-32 h-32 rounded-[2.5rem] overflow-hidden border-4 border-white shadow-xl rotate-3 transform group-hover:rotate-0 transition-transform">
-                            <img src={imageMap?.avatars?.[profile.id] || `https://api.dicebear.com/7.x/avataaars/svg?seed=${profile.username}`} alt="" className="w-full h-full object-cover" />
+                            <img src={imageMap?.avatars?.[profile.id] || avatar(profile.username)} alt="" className="w-full h-full object-cover" />
                         </div>
                         <div className="absolute -bottom-2 -right-2 w-10 h-10 bg-[#A34714] rounded-2xl flex items-center justify-center text-white border-4 border-white shadow-lg">
-                            <Settings size={18} className="cursor-pointer" />
+                            <button aria-label="Display settings" onClick={()=>document.getElementById("displaySettings").showModal()}><Settings size={18}/></button><dialog id="displaySettings" className="m-auto rounded-2xl p-6 text-black backdrop:bg-black/40"><h2 className="font-bold mb-4">Display settings</h2><label><input type="checkbox" checked={large} onChange={e=>{const on=e.target.checked;setLarge(on);localStorage.setItem("gnosisLarge",on?"yes":"no");document.documentElement.classList.toggle("large-text",on)}}/> Larger text on this device</label><form method="dialog"><button className="mt-4 rounded-xl p-2 text-white bg-[#8B2500]">Done</button></form></dialog>
                         </div>
                     </div>
 
@@ -186,13 +189,13 @@ export default function Profile() {
                 >
                     <div className="flex items-start gap-4">
                         <div className="w-14 h-14 shrink-0 rounded-2xl bg-white p-2 border border-[#E6D8C4] shadow-sm flex items-center justify-center">
-                            <img src={imageMap?.tutor_avatar || "https://api.dicebear.com/7.x/bottts/svg?seed=Gnosis"} alt="Tutor" className="w-full h-full object-contain" />
+                            <img src={imageMap?.tutor_avatar || "/assets/img_ae1eb6dd7f.jpg"} alt="Tutor" className="w-full h-full object-contain" />
                         </div>
                         <div>
                             <h4 className="text-[10px] font-black uppercase tracking-widest text-[#A34714]">Tutor Gnosis says:</h4>
                             <p className="text-xs font-bold text-[#2F2C28] leading-tight italic mt-1.5">
                                 {nearestCompetitor ? (
-                                  <>You're only <span className="text-[#D57B1E] font-black">{(nearestCompetitor.totalXp - profile.total_xp) || 50} XP</span> behind <span className="font-black">@{nearestCompetitor.username}</span>! Complete more modules to overtake them.</>
+                                  <>You're only <span className="text-[#D57B1E] font-black">{Math.max(0, nearestCompetitor.total_xp - profile.total_xp)} XP</span> behind <span className="font-black">@{nearestCompetitor.username}</span>! Complete more modules to overtake them.</>
                                 ) : (
                                   <>You're at the top! Complete more modules to maintain your lead and stay legendary.</>
                                 )}

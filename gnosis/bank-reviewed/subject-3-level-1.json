@@ -1,0 +1,1004 @@
+[
+  {
+    "subject_name": "COA",
+    "order_index": 3,
+    "level_number": 1,
+    "id": "031317a6-391d-4186-8e06-d5b89c485cc4",
+    "level_id": "5ed6277e-7537-4509-9264-6b0d6d9b4c0e",
+    "question_text": "What is the hexadecimal equivalent of binary 1111?",
+    "option_a": "E",
+    "option_b": "F",
+    "option_c": "10",
+    "option_d": "A",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 25,
+    "explanation": "Binary 1111 is 15 in decimal, which is F in hexadecimal.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:46.957281"
+  },
+  {
+    "subject_name": "COA",
+    "order_index": 3,
+    "level_number": 1,
+    "id": "0911cd53-4bfa-461d-a883-85380050a1f8",
+    "level_id": "5ed6277e-7537-4509-9264-6b0d6d9b4c0e",
+    "question_text": "Which of the following are considered 'Universal Gates'?",
+    "option_a": "AND",
+    "option_b": "NAND",
+    "option_c": "NOR",
+    "option_d": "XOR",
+    "correct_options": [
+      "B",
+      "C"
+    ],
+    "question_type": "multi_correct",
+    "timer_seconds": 30,
+    "explanation": "NAND and NOR gates are universal because any other logic function can be realized using only those gates.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:46.934071"
+  },
+  {
+    "subject_name": "COA",
+    "order_index": 3,
+    "level_number": 1,
+    "id": "09a7c7d7-002b-436c-ac91-8866a80f1362",
+    "level_id": "5ed6277e-7537-4509-9264-6b0d6d9b4c0e",
+    "question_text": "In which stage of the instruction cycle is the instruction decoded?",
+    "option_a": "Fetch",
+    "option_b": "Decode",
+    "option_c": "Execute",
+    "option_d": "Store",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 25,
+    "explanation": "Decoding determines which operation the instruction is meant to perform.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:46.953234"
+  },
+  {
+    "subject_name": "COA",
+    "order_index": 3,
+    "level_number": 1,
+    "id": "09faa765-cf58-445a-ac6c-bf9d15a635f8",
+    "level_id": "5ed6277e-7537-4509-9264-6b0d6d9b4c0e",
+    "question_text": "Harvard architecture differs from Von Neumann by having ________.",
+    "option_a": "More CPUs",
+    "option_b": "Separate data and instruction memories",
+    "option_c": "Larger registers",
+    "option_d": "Wireless memory",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 30,
+    "explanation": "Harvard architecture allows simultaneous fetching of data and instructions.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:47.106228"
+  },
+  {
+    "subject_name": "COA",
+    "order_index": 3,
+    "level_number": 1,
+    "id": "0dd2360d-da48-4ed7-8a24-48f314087ab8",
+    "level_id": "5ed6277e-7537-4509-9264-6b0d6d9b4c0e",
+    "question_text": "Which bus is used to specify a physical address in memory?",
+    "option_a": "Data Bus",
+    "option_b": "Control Bus",
+    "option_c": "Address Bus",
+    "option_d": "Expansion Bus",
+    "correct_options": [
+      "C"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 25,
+    "explanation": "The Address Bus carries the address of the data that the CPU wants to access.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:46.96556"
+  },
+  {
+    "subject_name": "COA",
+    "order_index": 3,
+    "level_number": 1,
+    "id": "0e391965-6ba8-46b7-839d-c5af822ef1f2",
+    "level_id": "5ed6277e-7537-4509-9264-6b0d6d9b4c0e",
+    "question_text": "Which register holds the data being fetched from or stored into memory?",
+    "option_a": "Accumulator",
+    "option_b": "Instruction Register",
+    "option_c": "Memory Data Register (MDR)",
+    "option_d": "Flag Register",
+    "correct_options": [
+      "C"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 25,
+    "explanation": "MDR (or MBR) holds the content of the memory word currently being accessed.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:46.989491"
+  },
+  {
+    "subject_name": "COA",
+    "order_index": 3,
+    "level_number": 1,
+    "id": "12c6f4f1-6641-41f1-a069-f21c9232bd44",
+    "level_id": "5ed6277e-7537-4509-9264-6b0d6d9b4c0e",
+    "question_text": "Which gate is known as an inverter?",
+    "option_a": "OR",
+    "option_b": "AND",
+    "option_c": "NOT",
+    "option_d": "XOR",
+    "correct_options": [
+      "C"
+    ],
+    "question_type": "easy",
+    "timer_seconds": 20,
+    "explanation": "The NOT gate flips the input bit.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:46.972744"
+  },
+  {
+    "subject_name": "COA",
+    "order_index": 3,
+    "level_number": 1,
+    "id": "1b259177-f6e1-4b80-b352-20e9b4636b8f",
+    "level_id": "5ed6277e-7537-4509-9264-6b0d6d9b4c0e",
+    "question_text": "Which signals are handled by the Control Bus?",
+    "option_a": "Read/Write signals",
+    "option_b": "Data bits",
+    "option_c": "Memory addresses",
+    "option_d": "File contents",
+    "correct_options": [
+      "A"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 25,
+    "explanation": "The Control Bus carries synchronization and operational signals like 'Clock', 'Read', 'Write'.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:47.082457"
+  },
+  {
+    "subject_name": "COA",
+    "order_index": 3,
+    "level_number": 1,
+    "id": "1f00b614-abe0-4c17-9746-8121dddaa7fa",
+    "level_id": "5ed6277e-7537-4509-9264-6b0d6d9b4c0e",
+    "question_text": "What is a main characteristic of RISC architecture?",
+    "option_a": "Complex instructions",
+    "option_b": "Large instruction set",
+    "option_c": "Small, simple instruction set",
+    "option_d": "Variable length instructions",
+    "correct_options": [
+      "C"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 30,
+    "explanation": "Reduced Instruction Set Computer (RISC) focuses on simplified instructions for faster execution.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:47.01458"
+  },
+  {
+    "subject_name": "COA",
+    "order_index": 3,
+    "level_number": 1,
+    "id": "2049f3c4-46d2-4ec2-8065-cafdbbf28b92",
+    "level_id": "5ed6277e-7537-4509-9264-6b0d6d9b4c0e",
+    "question_text": "Which gate is known as the 'All or Nothing' gate for its 0 output?",
+    "option_a": "OR",
+    "option_b": "NAND",
+    "option_c": "AND",
+    "option_d": "NOR",
+    "correct_options": [
+      "D"
+    ],
+    "question_type": "easy",
+    "timer_seconds": 20,
+    "explanation": "A NOR gate outputs 1 ONLY if all inputs are 0.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:47.094011"
+  },
+  {
+    "subject_name": "COA",
+    "order_index": 3,
+    "level_number": 1,
+    "id": "2c953b39-ce1a-4587-b683-3f1a09cd722f",
+    "level_id": "5ed6277e-7537-4509-9264-6b0d6d9b4c0e",
+    "question_text": "How many bits are in one byte?",
+    "option_a": "4",
+    "option_b": "8",
+    "option_c": "16",
+    "option_d": "32",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "easy",
+    "timer_seconds": 20,
+    "explanation": "A byte is a unit of digital information that most commonly consists of eight bits.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:46.96208"
+  },
+  {
+    "subject_name": "COA",
+    "order_index": 3,
+    "level_number": 1,
+    "id": "30f3e885-515a-4394-928d-e48267a9eae1",
+    "level_id": "5ed6277e-7537-4509-9264-6b0d6d9b4c0e",
+    "question_text": "What type of computers are primarily used for scientific research and weather forecasting?",
+    "option_a": "Mainframes",
+    "option_b": "Microcomputers",
+    "option_c": "Supercomputers",
+    "option_d": "Workstations",
+    "correct_options": [
+      "C"
+    ],
+    "question_type": "easy",
+    "timer_seconds": 20,
+    "explanation": "Supercomputers have extremely high calculation speeds.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:47.007196"
+  },
+  {
+    "subject_name": "COA",
+    "order_index": 3,
+    "level_number": 1,
+    "id": "353f4985-6ac6-47df-9307-9dabebd2583b",
+    "level_id": "5ed6277e-7537-4509-9264-6b0d6d9b4c0e",
+    "question_text": "Which logic gate returns 1 only if all its inputs are 1?",
+    "option_a": "OR",
+    "option_b": "AND",
+    "option_c": "XOR",
+    "option_d": "NAND",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "easy",
+    "timer_seconds": 20,
+    "explanation": "The AND gate requires every input to be true for the output to be true.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:46.917207"
+  },
+  {
+    "subject_name": "COA",
+    "order_index": 3,
+    "level_number": 1,
+    "id": "3e8e9222-6ae4-4fc1-978c-9da9f503c0ae",
+    "level_id": "5ed6277e-7537-4509-9264-6b0d6d9b4c0e",
+    "question_text": "How many outputs does a half adder have?",
+    "option_a": "1",
+    "option_b": "2",
+    "option_c": "3",
+    "option_d": "4",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "easy",
+    "timer_seconds": 20,
+    "explanation": "A half adder has two outputs: Sum and Carry.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:46.992736"
+  },
+  {
+    "subject_name": "COA",
+    "order_index": 3,
+    "level_number": 1,
+    "id": "41e88e01-5318-4ce6-8e17-6193fcdcb268",
+    "level_id": "5ed6277e-7537-4509-9264-6b0d6d9b4c0e",
+    "question_text": "Who is considered the father of modern computer architecture?",
+    "option_a": "Bill Gates",
+    "option_b": "John von Neumann",
+    "option_c": "Steve Jobs",
+    "option_d": "Alan Turing",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "easy",
+    "timer_seconds": 20,
+    "explanation": "Von Neumann architecture is the basis for most modern computers.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:47.098218"
+  },
+  {
+    "subject_name": "COA",
+    "order_index": 3,
+    "level_number": 1,
+    "id": "48224f45-8180-4f4d-89b9-c4c5ab8eb5dc",
+    "level_id": "5ed6277e-7537-4509-9264-6b0d6d9b4c0e",
+    "question_text": "What does DMA stand for?",
+    "option_a": "Data Memory Access",
+    "option_b": "Direct Memory Access",
+    "option_c": "Dual Master Architecture",
+    "option_d": "Direct Module Access",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 25,
+    "explanation": "DMA allows hardware subsystems to access main memory independently of the CPU.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:46.982706"
+  },
+  {
+    "subject_name": "COA",
+    "order_index": 3,
+    "level_number": 1,
+    "id": "4854324a-c5f8-4c4d-98e8-5f65f16cf62f",
+    "level_id": "5ed6277e-7537-4509-9264-6b0d6d9b4c0e",
+    "question_text": "Which method of generating control signals uses a small memory called control store?",
+    "option_a": "Hardwired control",
+    "option_b": "Microprogrammed control",
+    "option_c": "Software control",
+    "option_d": "Direct control",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 30,
+    "explanation": "Microprogrammed control units store control sequences in a microcode memory.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:46.996571"
+  },
+  {
+    "subject_name": "COA",
+    "order_index": 3,
+    "level_number": 1,
+    "id": "48f555b2-b0f8-4efc-8279-29a79494e16a",
+    "level_id": "5ed6277e-7537-4509-9264-6b0d6d9b4c0e",
+    "question_text": "Which of these is an example of primary storage?",
+    "option_a": "USB Drive",
+    "option_b": "Magnetic Tape",
+    "option_c": "RAM",
+    "option_d": "CD-ROM",
+    "correct_options": [
+      "C"
+    ],
+    "question_type": "easy",
+    "timer_seconds": 20,
+    "explanation": "RAM is the main internal memory accessed directly by the CPU.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:47.039103"
+  },
+  {
+    "subject_name": "COA",
+    "order_index": 3,
+    "level_number": 1,
+    "id": "55365599-38b7-40a0-b9bd-2077f100fda1",
+    "level_id": "5ed6277e-7537-4509-9264-6b0d6d9b4c0e",
+    "question_text": "An instruction consists of two main parts: Opcode and ________.",
+    "option_a": "Mnemonic",
+    "option_b": "Operand",
+    "option_c": "Variable",
+    "option_d": "Comment",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 25,
+    "explanation": "Opcode specifies the operation, and Operand specifies the data or its address.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:47.003441"
+  },
+  {
+    "subject_name": "COA",
+    "order_index": 3,
+    "level_number": 1,
+    "id": "58fbc99d-18d7-4100-bf29-1c31cfb4b4de",
+    "level_id": "5ed6277e-7537-4509-9264-6b0d6d9b4c0e",
+    "question_text": "Which architecture is known for having a bottle neck between CPU and Memory?",
+    "option_a": "Harvard",
+    "option_b": "Von Neumann",
+    "option_c": "Parallel",
+    "option_d": "Distributed",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 30,
+    "explanation": "The 'Von Neumann Bottleneck' occurs because instructions and data share the same bus.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:47.035814"
+  },
+  {
+    "subject_name": "COA",
+    "order_index": 3,
+    "level_number": 1,
+    "id": "5b8e4149-971e-4d30-9abc-56d5724ed19d",
+    "level_id": "5ed6277e-7537-4509-9264-6b0d6d9b4c0e",
+    "question_text": "A full adder adds how many bits at a time?",
+    "option_a": "2",
+    "option_b": "3",
+    "option_c": "4",
+    "option_d": "1",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "easy",
+    "timer_seconds": 20,
+    "explanation": "A full adder adds two significant bits and an incoming carry bit (total 3).",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:47.032199"
+  },
+  {
+    "subject_name": "COA",
+    "order_index": 3,
+    "level_number": 1,
+    "id": "60a8b191-2e2b-4dd1-8639-91c850e14ca0",
+    "level_id": "5ed6277e-7537-4509-9264-6b0d6d9b4c0e",
+    "question_text": "What is the minimum number of variables required for a Karnaugh Map (K-map) to show 16 cells?",
+    "option_a": "2",
+    "option_b": "3",
+    "option_c": "4",
+    "option_d": "5",
+    "correct_options": [
+      "C"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 30,
+    "explanation": "A K-map with 'n' variables has 2^n cells. 2^4 = 16.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:46.925671"
+  },
+  {
+    "subject_name": "COA",
+    "order_index": 3,
+    "level_number": 1,
+    "id": "6193cc00-6337-4c46-bcc7-73485e289459",
+    "level_id": "5ed6277e-7537-4509-9264-6b0d6d9b4c0e",
+    "question_text": "A CPU flag that indicates a zero result from an arithmetic operation is called:",
+    "option_a": "Carry flag",
+    "option_b": "Sign flag",
+    "option_c": "Zero flag",
+    "option_d": "Overflow flag",
+    "correct_options": [
+      "C"
+    ],
+    "question_type": "easy",
+    "timer_seconds": 20,
+    "explanation": "The zero flag is set to 1 if the ALU result is zero.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:47.018192"
+  },
+  {
+    "subject_name": "COA",
+    "order_index": 3,
+    "level_number": 1,
+    "id": "662bbe95-d31a-43e1-b186-431641d384e2",
+    "level_id": "5ed6277e-7537-4509-9264-6b0d6d9b4c0e",
+    "question_text": "According to IEEE 754 standard, a single-precision float uses how many bits?",
+    "option_a": "16",
+    "option_b": "32",
+    "option_c": "64",
+    "option_d": "80",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 35,
+    "explanation": "Single-precision is 32-bit, double-precision is 64-bit.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:47.025494"
+  },
+  {
+    "subject_name": "COA",
+    "order_index": 3,
+    "level_number": 1,
+    "id": "68b1563b-e9ae-422f-8ce7-42ea583c6463",
+    "level_id": "5ed6277e-7537-4509-9264-6b0d6d9b4c0e",
+    "question_text": "If you connect both inputs of a NAND gate together, what gate is formed?",
+    "option_a": "AND",
+    "option_b": "OR",
+    "option_c": "NOT",
+    "option_d": "XOR",
+    "correct_options": [
+      "C"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 30,
+    "explanation": "NAND(A, A) results in NOT A.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:47.117355"
+  },
+  {
+    "subject_name": "COA",
+    "order_index": 3,
+    "level_number": 1,
+    "id": "7b946078-af7e-4bce-a6dc-b7a73dd51b99",
+    "level_id": "5ed6277e-7537-4509-9264-6b0d6d9b4c0e",
+    "question_text": "The width of the data bus determines the ________ bit size of the processor.",
+    "option_a": "Internal",
+    "option_b": "External",
+    "option_c": "Word",
+    "option_d": "Cache",
+    "correct_options": [
+      "C"
+    ],
+    "question_type": "easy",
+    "timer_seconds": 20,
+    "explanation": "Word size is often matched to the data bus width.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:47.028648"
+  },
+  {
+    "subject_name": "COA",
+    "order_index": 3,
+    "level_number": 1,
+    "id": "7d72c12d-a2dc-4fa0-a716-0ec2e1bca8f1",
+    "level_id": "5ed6277e-7537-4509-9264-6b0d6d9b4c0e",
+    "question_text": "Which register holds the memory address of the next instruction to be fetched?",
+    "option_a": "MAR",
+    "option_b": "MDR",
+    "option_c": "Program Counter (PC)",
+    "option_d": "Accumulator",
+    "correct_options": [
+      "C"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 25,
+    "explanation": "The PC keeps track of the next instruction in memory.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:46.968725"
+  },
+  {
+    "subject_name": "COA",
+    "order_index": 3,
+    "level_number": 1,
+    "id": "7e860f39-36ec-4586-aded-d8ba732fb05e",
+    "level_id": "5ed6277e-7537-4509-9264-6b0d6d9b4c0e",
+    "question_text": "In Boolean algebra, A + 0 is equal to:",
+    "option_a": "0",
+    "option_b": "1",
+    "option_c": "A",
+    "option_d": "NOT A",
+    "correct_options": [
+      "C"
+    ],
+    "question_type": "easy",
+    "timer_seconds": 25,
+    "explanation": "Adding 0 (OR with 0) to a Boolean variable does not change its value.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:47.11415"
+  },
+  {
+    "subject_name": "COA",
+    "order_index": 3,
+    "level_number": 1,
+    "id": "83b75bc7-d8b3-4fc3-a689-af0568ee4312",
+    "level_id": "5ed6277e-7537-4509-9264-6b0d6d9b4c0e",
+    "question_text": "The time taken to fetch, decode and execute an instruction is called:",
+    "option_a": "Cycle time",
+    "option_b": "Instruction time",
+    "option_c": "Access time",
+    "option_d": "Response time",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 30,
+    "explanation": "Instruction time refers to the full lifetime of one instruction in the pipeline.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:47.071087"
+  },
+  {
+    "subject_name": "COA",
+    "order_index": 3,
+    "level_number": 1,
+    "id": "8c9e8b84-0cc4-4e7c-80bf-e2a68ea48982",
+    "level_id": "5ed6277e-7537-4509-9264-6b0d6d9b4c0e",
+    "question_text": "Cache memory works on the principle of:",
+    "option_a": "Locality of reference",
+    "option_b": "Parallelism",
+    "option_c": "Virtualization",
+    "option_d": "Random distribution",
+    "correct_options": [
+      "A"
+    ],
+    "question_type": "easy",
+    "timer_seconds": 20,
+    "explanation": "Locality of reference refers to the tendency of processors to access same set of memory locations repeatedly.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:47.022095"
+  },
+  {
+    "subject_name": "COA",
+    "order_index": 3,
+    "level_number": 1,
+    "id": "9dfe7634-46fb-4ee6-b12e-99ff21fbb2b0",
+    "level_id": "5ed6277e-7537-4509-9264-6b0d6d9b4c0e",
+    "question_text": "Which part of the CPU is responsible for coordinating all activities within the processor?",
+    "option_a": "ALU",
+    "option_b": "Control Unit",
+    "option_c": "Registers",
+    "option_d": "Cache",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "easy",
+    "timer_seconds": 20,
+    "explanation": "The Control Unit (CU) directs the flow of data and instructions within the CPU.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:46.937831"
+  },
+  {
+    "subject_name": "COA",
+    "order_index": 3,
+    "level_number": 1,
+    "id": "a0df0de4-1921-4d76-9760-b321f1b08bba",
+    "level_id": "5ed6277e-7537-4509-9264-6b0d6d9b4c0e",
+    "question_text": "In Von Neumann architecture, where are instructions and data stored?",
+    "option_a": "Separate memories",
+    "option_b": "Same memory",
+    "option_c": "Registers only",
+    "option_d": "Hard drive only",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 30,
+    "explanation": "Von Neumann architecture uses a single storage system for instructions and data.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:46.979455"
+  },
+  {
+    "subject_name": "COA",
+    "order_index": 3,
+    "level_number": 1,
+    "id": "aa9d4869-2170-41f3-b183-2341fd41b63c",
+    "level_id": "5ed6277e-7537-4509-9264-6b0d6d9b4c0e",
+    "question_text": "Which memory is the fastest in a computer system?",
+    "option_a": "RAM",
+    "option_b": "Hard Disk",
+    "option_c": "Cache Memory",
+    "option_d": "Registers",
+    "correct_options": [
+      "D"
+    ],
+    "question_type": "easy",
+    "timer_seconds": 20,
+    "explanation": "Registers are located inside the CPU and provide the fastest access.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:46.948599"
+  },
+  {
+    "subject_name": "COA",
+    "order_index": 3,
+    "level_number": 1,
+    "id": "b025b469-a0b1-4a50-ac3b-cc88466362a7",
+    "level_id": "5ed6277e-7537-4509-9264-6b0d6d9b4c0e",
+    "question_text": "What is the result of binary addition 1010 + 0101?",
+    "option_a": "10000",
+    "option_b": "1111",
+    "option_c": "1100",
+    "option_d": "1011",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 25,
+    "explanation": "1010 (10) + 0101 (5) = 1111 (15).",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:47.050247"
+  },
+  {
+    "subject_name": "COA",
+    "order_index": 3,
+    "level_number": 1,
+    "id": "b380f28f-f530-4f63-abf8-39de5ea8b70f",
+    "level_id": "5ed6277e-7537-4509-9264-6b0d6d9b4c0e",
+    "question_text": "Pipelining improves CPU performance by:",
+    "option_a": "Increasing clock speed",
+    "option_b": "Decreasing instruction count",
+    "option_c": "Allowing multiple instructions to be in different stages of execution",
+    "option_d": "Reducing memory size",
+    "correct_options": [
+      "C"
+    ],
+    "question_type": "tricky",
+    "timer_seconds": 45,
+    "explanation": "Pipelining increases throughput by overlapping instruction execution phases.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:47.086628"
+  },
+  {
+    "subject_name": "COA",
+    "order_index": 3,
+    "level_number": 1,
+    "id": "bd1f578c-e69b-41b4-a693-f73260cee98f",
+    "level_id": "5ed6277e-7537-4509-9264-6b0d6d9b4c0e",
+    "question_text": "A Multiplexer (MUX) is also known as a:",
+    "option_a": "Data decoder",
+    "option_b": "Data selector",
+    "option_c": "Data encoder",
+    "option_d": "Data multiplier",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 25,
+    "explanation": "A MUX selects one of many inputs and forwards it to a single output line.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:47.042577"
+  },
+  {
+    "subject_name": "COA",
+    "order_index": 3,
+    "level_number": 1,
+    "id": "ce2db262-8b0a-43cc-bdd8-71bb5bd3ae96",
+    "level_id": "5ed6277e-7537-4509-9264-6b0d6d9b4c0e",
+    "question_text": "RAM is ________ computer memory.",
+    "option_a": "Volatile",
+    "option_b": "Non-volatile",
+    "option_c": "Secondary",
+    "option_d": "Permanent",
+    "correct_options": [
+      "A"
+    ],
+    "question_type": "easy",
+    "timer_seconds": 20,
+    "explanation": "RAM loses its data when the power is turned off.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:46.97638"
+  },
+  {
+    "subject_name": "COA",
+    "order_index": 3,
+    "level_number": 1,
+    "id": "cf272dc8-8a7a-420b-90ca-6b231a322091",
+    "level_id": "5ed6277e-7537-4509-9264-6b0d6d9b4c0e",
+    "question_text": "What is the output of XOR gate if both inputs are 1?",
+    "option_a": "0",
+    "option_b": "1",
+    "option_c": "High impedance",
+    "option_d": "Undefined",
+    "correct_options": [
+      "A"
+    ],
+    "question_type": "easy",
+    "timer_seconds": 25,
+    "explanation": "XOR gate returns 1 only if inputs are different.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:47.010876"
+  },
+  {
+    "subject_name": "COA",
+    "order_index": 3,
+    "level_number": 1,
+    "id": "d0c3b9dc-8665-4111-8991-fc06dd959f4e",
+    "level_id": "5ed6277e-7537-4509-9264-6b0d6d9b4c0e",
+    "question_text": "What is the decimal equivalent of the binary number 1011?",
+    "option_a": "9",
+    "option_b": "10",
+    "option_c": "11",
+    "option_d": "13",
+    "correct_options": [
+      "C"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 25,
+    "explanation": "1*2^3 + 0*2^2 + 1*2^1 + 1*2^0 = 8 + 0 + 2 + 1 = 11.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:46.921282"
+  },
+  {
+    "subject_name": "COA",
+    "order_index": 3,
+    "level_number": 1,
+    "id": "d355449f-45c0-415b-a000-a6252d84ede6",
+    "level_id": "5ed6277e-7537-4509-9264-6b0d6d9b4c0e",
+    "question_text": "What does ALU stand for?",
+    "option_a": "Arithmetic Logic Unit",
+    "option_b": "Advanced Logical Unit",
+    "option_c": "Array Logic Universal",
+    "option_d": "Application Layer Utility",
+    "correct_options": [
+      "A"
+    ],
+    "question_type": "easy",
+    "timer_seconds": 20,
+    "explanation": "ALU performs arithmetic and logical operations.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:46.943774"
+  },
+  {
+    "subject_name": "COA",
+    "order_index": 3,
+    "level_number": 1,
+    "id": "db5e4783-b8a0-4df0-aab0-a30204e1c372",
+    "level_id": "5ed6277e-7537-4509-9264-6b0d6d9b4c0e",
+    "question_text": "What is the 2's complement of the binary number 0110?",
+    "option_a": "1001",
+    "option_b": "1010",
+    "option_c": "1100",
+    "option_d": "0111",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 30,
+    "explanation": "1's complement of 0110 is 1001. Adding 1 gives 1010.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:46.986197"
+  },
+  {
+    "subject_name": "COA",
+    "order_index": 3,
+    "level_number": 1,
+    "id": "dc243e2d-7121-458d-b608-8240e83a9104",
+    "level_id": "5ed6277e-7537-4509-9264-6b0d6d9b4c0e",
+    "question_text": "Virtual memory is a technique used to:",
+    "option_a": "Simulate faster RAM",
+    "option_b": "Allow execution of programs larger than physical memory",
+    "option_c": "Speed up the cache",
+    "option_d": "Create more registers",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "tricky",
+    "timer_seconds": 40,
+    "explanation": "Virtual memory maps logical addresses to physical disk or RAM locations.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:47.053688"
+  },
+  {
+    "subject_name": "COA",
+    "order_index": 3,
+    "level_number": 1,
+    "id": "e095f46f-2d7f-42cf-82bb-e7baa2ccf88a",
+    "level_id": "5ed6277e-7537-4509-9264-6b0d6d9b4c0e",
+    "question_text": "1 Gigabyte (GB) is equivalent to how many Megabytes (MB) in standard binary prefix?",
+    "option_a": "100",
+    "option_b": "1000",
+    "option_c": "1024",
+    "option_d": "512",
+    "correct_options": [
+      "C"
+    ],
+    "question_type": "easy",
+    "timer_seconds": 20,
+    "explanation": "In binary, 1 GB = 1024 MB.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:46.999618"
+  },
+  {
+    "subject_name": "COA",
+    "order_index": 3,
+    "level_number": 1,
+    "id": "e8f3666b-3f7f-4481-928f-47793d808753",
+    "level_id": "5ed6277e-7537-4509-9264-6b0d6d9b4c0e",
+    "question_text": "CISC stands for:",
+    "option_a": "Complex Instruction Set Computer",
+    "option_b": "Control Instruction System Central",
+    "option_c": "Combined Instruction Software Computer",
+    "option_d": "Central Internet System Connector",
+    "correct_options": [
+      "A"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 30,
+    "explanation": "CISC focuses on complex instructions that can perform multiple steps.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:47.089974"
+  },
+  {
+    "subject_name": "COA",
+    "order_index": 3,
+    "level_number": 1,
+    "id": "ecf5e390-a89b-407e-bc4f-606f035a568d",
+    "level_id": "5ed6277e-7537-4509-9264-6b0d6d9b4c0e",
+    "question_text": "The time delay between memory request and data arrival is called:",
+    "option_a": "Cycle time",
+    "option_b": "Latency",
+    "option_c": "Bandwidth",
+    "option_d": "Refresh rate",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "easy",
+    "timer_seconds": 20,
+    "explanation": "Memory latency is the lag time from request to fulfillment.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:47.110705"
+  },
+  {
+    "subject_name": "COA",
+    "order_index": 3,
+    "level_number": 1,
+    "id": "ed9fd1e3-ab4b-4f60-accc-aca5d0d286e2",
+    "level_id": "5ed6277e-7537-4509-9264-6b0d6d9b4c0e",
+    "question_text": "In which addressing mode is the operand specified in the instruction itself?",
+    "option_a": "Direct",
+    "option_b": "Indirect",
+    "option_c": "Immediate",
+    "option_d": "Register",
+    "correct_options": [
+      "C"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 35,
+    "explanation": "Immediate addressing includes the actual constant value in the instruction.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:47.046146"
+  },
+  {
+    "subject_name": "COA",
+    "order_index": 3,
+    "level_number": 1,
+    "id": "f0d80ccd-6b29-4f55-9a38-df65c3b4f07f",
+    "level_id": "5ed6277e-7537-4509-9264-6b0d6d9b4c0e",
+    "question_text": "The register that stores the result of ALU operations is the:",
+    "option_a": "Program Counter",
+    "option_b": "Instruction Register",
+    "option_c": "Accumulator",
+    "option_d": "Stack Pointer",
+    "correct_options": [
+      "C"
+    ],
+    "question_type": "easy",
+    "timer_seconds": 20,
+    "explanation": "The Accumulator is a general-purpose register for intermediate results.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:47.07783"
+  },
+  {
+    "subject_name": "COA",
+    "order_index": 3,
+    "level_number": 1,
+    "id": "f1845541-70cc-4a90-af8c-bb3ff045aef1",
+    "level_id": "5ed6277e-7537-4509-9264-6b0d6d9b4c0e",
+    "question_text": "Which of these gates have exactly TWO inputs?",
+    "option_a": "NOT",
+    "option_b": "XOR",
+    "option_c": "Standard AND",
+    "option_d": "Three-input NOR",
+    "correct_options": [
+      "B",
+      "C"
+    ],
+    "question_type": "multi_correct",
+    "timer_seconds": 30,
+    "explanation": "XOR and standard AND are binary operations (2 inputs). NOT is unary (1 input).",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:47.058604"
+  },
+  {
+    "subject_name": "COA",
+    "order_index": 3,
+    "level_number": 1,
+    "id": "f528dc57-d9a9-4957-99ba-43f046df396a",
+    "level_id": "5ed6277e-7537-4509-9264-6b0d6d9b4c0e",
+    "question_text": "According to De Morgan's Laws, NOT (A AND B) is equivalent to:",
+    "option_a": "(NOT A) AND (NOT B)",
+    "option_b": "(NOT A) OR (NOT B)",
+    "option_c": "A OR B",
+    "option_d": "NOT (A OR B)",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "tricky",
+    "timer_seconds": 35,
+    "explanation": "De Morgan's law states that the negation of a conjunction is the disjunction of the negations.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:46.929909"
+  },
+  {
+    "subject_name": "COA",
+    "order_index": 3,
+    "level_number": 1,
+    "id": "fb60f5ab-fa91-45b0-87f8-51df0a10e941",
+    "level_id": "5ed6277e-7537-4509-9264-6b0d6d9b4c0e",
+    "question_text": "A Decoder converts 'n' input lines into ________ output lines.",
+    "option_a": "n^2",
+    "option_b": "2n",
+    "option_c": "2^n",
+    "option_d": "log n",
+    "correct_options": [
+      "C"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 30,
+    "explanation": "A decoder has n inputs and 2^n outputs.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:47.102423"
+  }
+]

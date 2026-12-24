@@ -1,0 +1,1003 @@
+[
+  {
+    "subject_name": "Microprocessors",
+    "order_index": 10,
+    "level_number": 4,
+    "id": "02d92f26-dc4d-4138-a96f-5e6b28ff5e5f",
+    "level_id": "54e127f4-11a2-49af-a256-1423b27df0d9",
+    "question_text": "How many bytes of space are occupied by the Interrupt Vector Table (IVT) in 8086?",
+    "option_a": "256 bytes",
+    "option_b": "1024 bytes",
+    "option_c": "512 bytes",
+    "option_d": "1 MB",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 40,
+    "explanation": "The IVT has 256 entries, each 4 bytes long (2 for CS, 2 for IP) = 1024 bytes.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:53.674577"
+  },
+  {
+    "subject_name": "Microprocessors",
+    "order_index": 10,
+    "level_number": 4,
+    "id": "04aec4f4-62dc-4355-b39e-8e8a7d6526ec",
+    "level_id": "54e127f4-11a2-49af-a256-1423b27df0d9",
+    "question_text": "What happens if a division operation results in a quotient that is too large for the destination register?",
+    "option_a": "Result is truncated",
+    "option_b": "Divide-by-zero (Type 0) interrupt is generated",
+    "option_c": "Carry flag is set",
+    "option_d": "Processor halts",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 45,
+    "explanation": "Division overflow in 8086 triggers an exception similar to dividing by zero.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:53.798787"
+  },
+  {
+    "subject_name": "Microprocessors",
+    "order_index": 10,
+    "level_number": 4,
+    "id": "156e6260-577c-4f91-82dd-03c1b716ed2e",
+    "level_id": "54e127f4-11a2-49af-a256-1423b27df0d9",
+    "question_text": "What is the status of the S3 and S4 signals in 8086 when the Stack segment is being accessed?",
+    "option_a": "0, 0",
+    "option_b": "1, 0",
+    "option_c": "0, 1",
+    "option_d": "1, 1",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 35,
+    "explanation": "Status S4S3: 00 (Extra), 01 (Stack), 10 (Code), 11 (Data). Note: Some documentation specifies 01 for Stack. Let's re-verify: S4S3 = 01 for SS access.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:53.708362"
+  },
+  {
+    "subject_name": "Microprocessors",
+    "order_index": 10,
+    "level_number": 4,
+    "id": "1ae95244-8c48-4cf6-b851-19e965f867a7",
+    "level_id": "54e127f4-11a2-49af-a256-1423b27df0d9",
+    "question_text": "How many bytes is the 8086 instruction queue?",
+    "option_a": "4",
+    "option_b": "6",
+    "option_c": "8",
+    "option_d": "16",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 25,
+    "explanation": "The 8086 has a 6-byte instruction queue in its BIU.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:53.704949"
+  },
+  {
+    "subject_name": "Microprocessors",
+    "order_index": 10,
+    "level_number": 4,
+    "id": "20948800-5e72-49d0-ad0a-558b881692d9",
+    "level_id": "54e127f4-11a2-49af-a256-1423b27df0d9",
+    "question_text": "The instruction queue 'Pipelining' in 8086 is used to:",
+    "option_a": "Store more data",
+    "option_b": "Fetch the next instruction while the current one is being executed",
+    "option_c": "Protect the processor from heat",
+    "option_d": "Increase the memory size",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 30,
+    "explanation": "Pipelining overlaps fetch and execute cycles, significantly increasing performance.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:53.664718"
+  },
+  {
+    "subject_name": "Microprocessors",
+    "order_index": 10,
+    "level_number": 4,
+    "id": "218d4be7-ea50-4c9e-b5eb-10fb359ed6d1",
+    "level_id": "54e127f4-11a2-49af-a256-1423b27df0d9",
+    "question_text": "Which of these features exist in 8086 but NOT in 8085?",
+    "option_a": "Pipelining (via instruction queue)",
+    "option_b": "Memory Segmentation",
+    "option_c": "Multiplexed address/data bus",
+    "option_d": "Floating point unit on same chip",
+    "correct_options": [
+      "A",
+      "B"
+    ],
+    "question_type": "multi_correct",
+    "timer_seconds": 40,
+    "explanation": "8086 introduced a 6-byte instruction queue (pipelining) and segmentation. Both use multiplexing. Early 8086 did NOT have an on-chip FPU.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:53.647707"
+  },
+  {
+    "subject_name": "Microprocessors",
+    "order_index": 10,
+    "level_number": 4,
+    "id": "22dd08de-4fc0-43e1-a71b-0d4629fa4172",
+    "level_id": "54e127f4-11a2-49af-a256-1423b27df0d9",
+    "question_text": "The 8086 is divided into which two functional units?",
+    "option_a": "Arithmetic Unit and Logic Unit",
+    "option_b": "Execution Unit (EU) and Bus Interface Unit (BIU)",
+    "option_c": "Input Unit and Output Unit",
+    "option_d": "Control Unit and Memory Unit",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 30,
+    "explanation": "The BIU fetches instructions and data, while the EU executes them, allowing for a form of parallelism.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:53.651465"
+  },
+  {
+    "subject_name": "Microprocessors",
+    "order_index": 10,
+    "level_number": 4,
+    "id": "2374245b-d846-4ab7-a6c3-d3e1a4c33469",
+    "level_id": "54e127f4-11a2-49af-a256-1423b27df0d9",
+    "question_text": "Which 8086 instruction adjusts the result of subtraction of two ASCII numbers?",
+    "option_a": "AAA",
+    "option_b": "AAS",
+    "option_c": "AAM",
+    "option_d": "AAD",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 40,
+    "explanation": "AAS stands for ASCII Adjust for Subtraction.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:53.783045"
+  },
+  {
+    "subject_name": "Microprocessors",
+    "order_index": 10,
+    "level_number": 4,
+    "id": "30961cef-0a2b-4aa1-b940-455c2e3b41f7",
+    "level_id": "54e127f4-11a2-49af-a256-1423b27df0d9",
+    "question_text": "The 80286 microprocessor can address how much RAM in Protected Mode?",
+    "option_a": "1 MB",
+    "option_b": "16 MB",
+    "option_c": "4 GB",
+    "option_d": "64 KB",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 30,
+    "explanation": "80286 has a 24-bit address bus in protected mode, allowing 2^24 = 16 MB.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:53.813781"
+  },
+  {
+    "subject_name": "Microprocessors",
+    "order_index": 10,
+    "level_number": 4,
+    "id": "32557fc2-311e-49b4-a399-6b24f13d79ff",
+    "level_id": "54e127f4-11a2-49af-a256-1423b27df0d9",
+    "question_text": "What is the data bus width and address bus width of the 8086 microprocessor?",
+    "option_a": "8-bit data, 16-bit address",
+    "option_b": "16-bit data, 20-bit address",
+    "option_c": "16-bit data, 16-bit address",
+    "option_d": "32-bit data, 32-bit address",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 25,
+    "explanation": "8086 is a 16-bit processor (16-bit data) but has a 20-bit address bus to address 1 MB of memory.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:53.635071"
+  },
+  {
+    "subject_name": "Microprocessors",
+    "order_index": 10,
+    "level_number": 4,
+    "id": "32d1c969-ea50-4135-98de-ca5e3774dbca",
+    "level_id": "54e127f4-11a2-49af-a256-1423b27df0d9",
+    "question_text": "Which register is specifically used for I/O port addressing in instructions like IN AL, DX?",
+    "option_a": "AX",
+    "option_b": "DX",
+    "option_c": "BP",
+    "option_d": "SP",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 30,
+    "explanation": "For ports > 255, the port address must be placed in DX.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:53.745837"
+  },
+  {
+    "subject_name": "Microprocessors",
+    "order_index": 10,
+    "level_number": 4,
+    "id": "38087dc4-54d4-49f3-a147-6ab5f17ddd6f",
+    "level_id": "54e127f4-11a2-49af-a256-1423b27df0d9",
+    "question_text": "What does 'CLD' instruction do in 8086?",
+    "option_a": "Clears data",
+    "option_b": "Clears the Direction Flag (sets DF=0)",
+    "option_c": "Clears the screen",
+    "option_d": "Clusters data",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 30,
+    "explanation": "CLD ensures pointers auto-increment during string operations.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:53.734979"
+  },
+  {
+    "subject_name": "Microprocessors",
+    "order_index": 10,
+    "level_number": 4,
+    "id": "456ba244-79ad-42d1-9b6e-dda56e880711",
+    "level_id": "54e127f4-11a2-49af-a256-1423b27df0d9",
+    "question_text": "Which 8086 instruction is used to calculate the 2's complement of a number?",
+    "option_a": "NOT",
+    "option_b": "NEG",
+    "option_c": "SUB",
+    "option_d": "CMP",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 40,
+    "explanation": "NEG (Negate) subtracts the operand from 0, resulting in its 2's complement.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:53.701303"
+  },
+  {
+    "subject_name": "Microprocessors",
+    "order_index": 10,
+    "level_number": 4,
+    "id": "524ae8ed-c4ed-435c-811e-a58198df0d21",
+    "level_id": "54e127f4-11a2-49af-a256-1423b27df0d9",
+    "question_text": "Which segment register is normally paired with the BP register for addressing in 8086?",
+    "option_a": "CS",
+    "option_b": "SS (Stack Segment)",
+    "option_c": "DS",
+    "option_d": "ES",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 40,
+    "explanation": "If BP is used as a base register, the default segment is the Stack Segment (SS).",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:53.680748"
+  },
+  {
+    "subject_name": "Microprocessors",
+    "order_index": 10,
+    "level_number": 4,
+    "id": "586bd80c-477e-4970-a7d2-c51deb3abd68",
+    "level_id": "54e127f4-11a2-49af-a256-1423b27df0d9",
+    "question_text": "What is the function of the 8087 co-processor?",
+    "option_a": "Network management",
+    "option_b": "Mathematical calculations (Floating point)",
+    "option_c": "Video rendering",
+    "option_d": "Disk control",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 30,
+    "explanation": "The 8087 is a Numeric Data Processor (NDP) that handles floating point and trigonometric math.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:53.806789"
+  },
+  {
+    "subject_name": "Microprocessors",
+    "order_index": 10,
+    "level_number": 4,
+    "id": "5b9aa398-827d-40ad-9272-7c1e46f38de6",
+    "level_id": "54e127f4-11a2-49af-a256-1423b27df0d9",
+    "question_text": "In 8086, 'MOV AX, [BX + SI]' is an example of which addressing mode?",
+    "option_a": "Direct Addressing",
+    "option_b": "Based Indexed Addressing",
+    "option_c": "Register Indirect Addressing",
+    "option_d": "Relative Addressing",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 40,
+    "explanation": "It combines a base register (BX) and an index register (SI) to calculate the effective address.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:53.658409"
+  },
+  {
+    "subject_name": "Microprocessors",
+    "order_index": 10,
+    "level_number": 4,
+    "id": "5ea1291b-e872-4f63-be5e-d63e0c39127e",
+    "level_id": "54e127f4-11a2-49af-a256-1423b27df0d9",
+    "question_text": "How is a 20-bit physical address calculated in 8086 using segment and offset registers?",
+    "option_a": "Segment + Offset",
+    "option_b": "(Segment * 10H) + Offset",
+    "option_c": "Segment * Offset",
+    "option_d": "(Segment + Offset) * 16",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 40,
+    "explanation": "The segment register is shifted left by 4 bits (multiplied by 16 or 10H) and then the offset is added to get the final address.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:53.639169"
+  },
+  {
+    "subject_name": "Microprocessors",
+    "order_index": 10,
+    "level_number": 4,
+    "id": "6e91ffa5-046e-4b61-8fd1-a775f34bb404",
+    "level_id": "54e127f4-11a2-49af-a256-1423b27df0d9",
+    "question_text": "The BIU in 8086 handles:",
+    "option_a": "Decoding",
+    "option_b": "Fetching instructions and operand data",
+    "option_c": "Arithmetic logic",
+    "option_d": "Resetting flags",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 30,
+    "explanation": "Bus Interface Unit (BIU) communicates with memory and I/O.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:53.791032"
+  },
+  {
+    "subject_name": "Microprocessors",
+    "order_index": 10,
+    "level_number": 4,
+    "id": "6f33f67d-4c8d-495c-9359-1450fca51605",
+    "level_id": "54e127f4-11a2-49af-a256-1423b27df0d9",
+    "question_text": "How much memory does the entire 256-interrupt vector table occupy?",
+    "option_a": "256 Bytes",
+    "option_b": "1 KB",
+    "option_c": "4 KB",
+    "option_d": "64 KB",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 45,
+    "explanation": "Each vector takes 4 bytes (2 for IP, 2 for CS). 256 * 4 = 1024 bytes = 1 KB.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:53.802872"
+  },
+  {
+    "subject_name": "Microprocessors",
+    "order_index": 10,
+    "level_number": 4,
+    "id": "78244d92-698d-4057-9714-05cadda8dc8e",
+    "level_id": "54e127f4-11a2-49af-a256-1423b27df0d9",
+    "question_text": "What does the 'REP' prefix do in 8086 string instructions?",
+    "option_a": "Reports an error",
+    "option_b": "Repeats the instruction CX number of times",
+    "option_c": "Replaces a character",
+    "option_d": "Restarts the program",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 40,
+    "explanation": "REP (Repeat) is used with string operations like MOVS, STOS, etc., using CX as the counter.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:53.671087"
+  },
+  {
+    "subject_name": "Microprocessors",
+    "order_index": 10,
+    "level_number": 4,
+    "id": "7c3f64fc-2ba8-473b-874d-1bf1d35dcfbc",
+    "level_id": "54e127f4-11a2-49af-a256-1423b27df0d9",
+    "question_text": "The 8086 address bus can access how many different memory bytes?",
+    "option_a": "65,536 (64 KB)",
+    "option_b": "1,048,576 (1 MB)",
+    "option_c": "4,294,967,296 (4 GB)",
+    "option_d": "10,000",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 30,
+    "explanation": "2^20 bytes = 1 MB.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:53.724287"
+  },
+  {
+    "subject_name": "Microprocessors",
+    "order_index": 10,
+    "level_number": 4,
+    "id": "82f4b042-ab75-437c-b9af-de4d10f7486c",
+    "level_id": "54e127f4-11a2-49af-a256-1423b27df0d9",
+    "question_text": "How many flags are there in the 8086 flag register?",
+    "option_a": "5",
+    "option_b": "9",
+    "option_c": "12",
+    "option_d": "16",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 35,
+    "explanation": "The 8086 has 9 active flags: 6 conditional flags (S, Z, AC, P, CY, O) and 3 control flags (I, D, T).",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:53.661649"
+  },
+  {
+    "subject_name": "Microprocessors",
+    "order_index": 10,
+    "level_number": 4,
+    "id": "8d907707-d393-47f7-bc34-9783b4fe9698",
+    "level_id": "54e127f4-11a2-49af-a256-1423b27df0d9",
+    "question_text": "What is the maximum segment size in 8086?",
+    "option_a": "1 MB",
+    "option_b": "64 KB",
+    "option_c": "4 KB",
+    "option_d": "16 bytes",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 30,
+    "explanation": "Since offset registers are 16-bit, a single segment can be up to 2^16 bytes = 64 KB.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:53.759768"
+  },
+  {
+    "subject_name": "Microprocessors",
+    "order_index": 10,
+    "level_number": 4,
+    "id": "97b91234-a829-4ef4-ba3e-9a854a2ff4e6",
+    "level_id": "54e127f4-11a2-49af-a256-1423b27df0d9",
+    "question_text": "Which pin in 8086 alerts the processor that a co-processor has finished its task?",
+    "option_a": "READY",
+    "option_b": "BUSY'",
+    "option_c": "TEST'",
+    "option_d": "HOLD",
+    "correct_options": [
+      "C"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 35,
+    "explanation": "The WAIT instruction causes the CPU to pause until the TEST' pin is pulled low by an external device.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:53.810603"
+  },
+  {
+    "subject_name": "Microprocessors",
+    "order_index": 10,
+    "level_number": 4,
+    "id": "9f787896-b9ec-4438-a8ea-c69c06dbf324",
+    "level_id": "54e127f4-11a2-49af-a256-1423b27df0d9",
+    "question_text": "What is the purpose of the 'LOCK' prefix in 8086?",
+    "option_a": "To lock the keyboard",
+    "option_b": "To prevent other bus masters from taking over the bus during an instruction",
+    "option_c": "To encrypt data",
+    "option_d": "To stop the clock",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 30,
+    "explanation": "LOCK prefix asserts a bus lock signal for atomic memory operations in multi-processor environments.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:53.742037"
+  },
+  {
+    "subject_name": "Microprocessors",
+    "order_index": 10,
+    "level_number": 4,
+    "id": "a46148b6-d173-4d39-871d-754e9f4b7d5b",
+    "level_id": "54e127f4-11a2-49af-a256-1423b27df0d9",
+    "question_text": "What are the four segment registers in the 8086?",
+    "option_a": "AX, BX, CX, DX",
+    "option_b": "CS, DS, SS, ES",
+    "option_c": "BP, SP, SI, DI",
+    "option_d": "IP, FLAGS, AL, BL",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 25,
+    "explanation": "CS (Code Segment), DS (Data Segment), SS (Stack Segment), and ES (Extra Segment) are 16-bit registers that point to the start of memory segments.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:53.654752"
+  },
+  {
+    "subject_name": "Microprocessors",
+    "order_index": 10,
+    "level_number": 4,
+    "id": "a4f10d34-46d4-4b8b-bc37-ce33dcae6f9b",
+    "level_id": "54e127f4-11a2-49af-a256-1423b27df0d9",
+    "question_text": "Which 8086 register is called the 'Base' register?",
+    "option_a": "AX",
+    "option_b": "BX",
+    "option_c": "CX",
+    "option_d": "DX",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "easy",
+    "timer_seconds": 20,
+    "explanation": "BX is the base register, often used as a pointer to data in the data segment.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:53.794762"
+  },
+  {
+    "subject_name": "Microprocessors",
+    "order_index": 10,
+    "level_number": 4,
+    "id": "a87ff4ce-3d49-48f0-b99e-8963f12931b5",
+    "level_id": "54e127f4-11a2-49af-a256-1423b27df0d9",
+    "question_text": "What is the difference between 'DIV' and 'IDIV' in 8086?",
+    "option_a": "DIV is faster",
+    "option_b": "DIV is for unsigned division; IDIV is for signed division",
+    "option_c": "IDIV is for floating point",
+    "option_d": "They are the same",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 40,
+    "explanation": "IDIV handles the sign bit whereas DIV treats all bits as value bits.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:53.718112"
+  },
+  {
+    "subject_name": "Microprocessors",
+    "order_index": 10,
+    "level_number": 4,
+    "id": "babc7a53-acef-4e70-a5c9-5242be9c5b8e",
+    "level_id": "54e127f4-11a2-49af-a256-1423b27df0d9",
+    "question_text": "In 8086 Assembly, 'OFFSET' operator is used to get:",
+    "option_a": "The segment value",
+    "option_b": "The 16-bit effective address of a variable",
+    "option_c": "The size of a variable",
+    "option_d": "The line number",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 30,
+    "explanation": "OFFSET keyword tells the assembler to use the address (offset) of the label rather than its value.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:53.728302"
+  },
+  {
+    "subject_name": "Microprocessors",
+    "order_index": 10,
+    "level_number": 4,
+    "id": "bace2579-3307-4004-a094-5d95d49b5bc3",
+    "level_id": "54e127f4-11a2-49af-a256-1423b27df0d9",
+    "question_text": "Which type of interrupt in 8086 is a non-maskable hardware interrupt?",
+    "option_a": "INTR",
+    "option_b": "NMI",
+    "option_c": "INT 21H",
+    "option_d": "Division by zero",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 35,
+    "explanation": "NMI pin provides the 8086 with a non-maskable hardware interrupt Capability (Type 2).",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:53.690689"
+  },
+  {
+    "subject_name": "Microprocessors",
+    "order_index": 10,
+    "level_number": 4,
+    "id": "be076f0c-5dd3-4f1c-a569-d58216e92c6e",
+    "level_id": "54e127f4-11a2-49af-a256-1423b27df0d9",
+    "question_text": "Is the 8086 Little-Endian or Big-Endian?",
+    "option_a": "Little-Endian",
+    "option_b": "Big-Endian",
+    "option_c": "Bi-Endian",
+    "option_d": "Middle-Endian",
+    "correct_options": [
+      "A"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 25,
+    "explanation": "The low byte of a word is stored at the lowest memory address.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:53.748974"
+  },
+  {
+    "subject_name": "Microprocessors",
+    "order_index": 10,
+    "level_number": 4,
+    "id": "d140ff65-a1e2-4988-862f-4f37a2aa62b3",
+    "level_id": "54e127f4-11a2-49af-a256-1423b27df0d9",
+    "question_text": "A 'Far' jump instruction changes which registers?",
+    "option_a": "Only IP",
+    "option_b": "Both CS and IP",
+    "option_c": "Only AX",
+    "option_d": "CS and DS",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 30,
+    "explanation": "A near jump only changes IP; a far jump changes segments.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:53.786938"
+  },
+  {
+    "subject_name": "Microprocessors",
+    "order_index": 10,
+    "level_number": 4,
+    "id": "d40f54ce-0129-46a7-b4c5-c9b2d2b17d96",
+    "level_id": "54e127f4-11a2-49af-a256-1423b27df0d9",
+    "question_text": "What is the 'Logical Address' in 8086 composed of?",
+    "option_a": "Segment and Offset",
+    "option_b": "Address Bus lines",
+    "option_c": "Direct memory offset",
+    "option_d": "Instruction opcode",
+    "correct_options": [
+      "A"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 40,
+    "explanation": "Logical address is written as Segment:Offset (e.g., CS:IP).",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:53.715078"
+  },
+  {
+    "subject_name": "Microprocessors",
+    "order_index": 10,
+    "level_number": 4,
+    "id": "d441a033-0f41-4106-a364-0d86d7a4c7c6",
+    "level_id": "54e127f4-11a2-49af-a256-1423b27df0d9",
+    "question_text": "In 8086, which segment is used by default for the 'DI' register when executing string instructions?",
+    "option_a": "CS",
+    "option_b": "DS",
+    "option_c": "ES (Extra Segment)",
+    "option_d": "SS",
+    "correct_options": [
+      "C"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 35,
+    "explanation": "For string operations, SI uses DS and DI uses ES (Destination Index -> Extra Segment).",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:53.820833"
+  },
+  {
+    "subject_name": "Microprocessors",
+    "order_index": 10,
+    "level_number": 4,
+    "id": "d487621a-5299-47ae-9242-3d6c44b0fbf7",
+    "level_id": "54e127f4-11a2-49af-a256-1423b27df0d9",
+    "question_text": "What happens to the 8086 instruction queue when a JMP instruction is executed?",
+    "option_a": "It stays the same",
+    "option_b": "It is cleared (flushed)",
+    "option_c": "It is sorted",
+    "option_d": "It is reversed",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 30,
+    "explanation": "A jump changes the program flow, making pre-fetched instructions invalid, so the queue must be flushed.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:53.824696"
+  },
+  {
+    "subject_name": "Microprocessors",
+    "order_index": 10,
+    "level_number": 4,
+    "id": "d5a49b6b-e9c1-49e2-a493-c42e01de9a0f",
+    "level_id": "54e127f4-11a2-49af-a256-1423b27df0d9",
+    "question_text": "Which segment register is used during a subroutine return (RET)?",
+    "option_a": "DS",
+    "option_b": "CS",
+    "option_c": "ES",
+    "option_d": "SS",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 30,
+    "explanation": "RET pops the IP (and CS for far returns) from the stack to resume execution in the Code Segment.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:53.76848"
+  },
+  {
+    "subject_name": "Microprocessors",
+    "order_index": 10,
+    "level_number": 4,
+    "id": "d8c97f4e-d161-4f92-938b-f1d4d165e3b0",
+    "level_id": "54e127f4-11a2-49af-a256-1423b27df0d9",
+    "question_text": "What does the 'Trap Flag' (TF) enable in 8086?",
+    "option_a": "Software error reporting",
+    "option_b": "Single-step mode for debugging",
+    "option_c": "Fast interrupt handling",
+    "option_d": "DRAM refresh",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 25,
+    "explanation": "When TF=1, the processor generates an internal interrupt after every instruction execution, allowing the CPU to step through code.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:53.721216"
+  },
+  {
+    "subject_name": "Microprocessors",
+    "order_index": 10,
+    "level_number": 4,
+    "id": "d94e03d2-85b9-4870-9f05-f45c6d920f1c",
+    "level_id": "54e127f4-11a2-49af-a256-1423b27df0d9",
+    "question_text": "Which register cannot be used as an offset register in many 8086 instructions?",
+    "option_a": "BX",
+    "option_b": "DX",
+    "option_c": "SI",
+    "option_d": "DI",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 40,
+    "explanation": "Only BX and BP are base registers; DX is generally used for I/O port addressing.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:53.731354"
+  },
+  {
+    "subject_name": "Microprocessors",
+    "order_index": 10,
+    "level_number": 4,
+    "id": "dd9bd547-4f61-46c8-8d45-feb762c628ab",
+    "level_id": "54e127f4-11a2-49af-a256-1423b27df0d9",
+    "question_text": "Which interrupt is triggered by a 'Break-point' (INT 3)?",
+    "option_a": "Type 1",
+    "option_b": "Type 3",
+    "option_c": "Type 0",
+    "option_d": "Type 255",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 40,
+    "explanation": "Type 3 is the dedicated breakpoint interrupt for debuggers.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:53.778117"
+  },
+  {
+    "subject_name": "Microprocessors",
+    "order_index": 10,
+    "level_number": 4,
+    "id": "de95a044-9b16-45e8-8722-f0af37bead90",
+    "level_id": "54e127f4-11a2-49af-a256-1423b27df0d9",
+    "question_text": "What is the purpose of the 'Direction Flag' (DF) in 8086?",
+    "option_a": "To indicate if a result is negative",
+    "option_b": "To control the auto-increment/decrement of string pointers (SI, DI)",
+    "option_c": "To point to the next instruction",
+    "option_d": "To handle serial data shift",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 35,
+    "explanation": "If DF=0, pointers increment; if DF=1, pointers decrement after a string operation.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:53.684421"
+  },
+  {
+    "subject_name": "Microprocessors",
+    "order_index": 10,
+    "level_number": 4,
+    "id": "e390dfd2-85fc-48c1-8a21-de9589511357",
+    "level_id": "54e127f4-11a2-49af-a256-1423b27df0d9",
+    "question_text": "In 8086, the 16-bit register AX is composed of which two 8-bit registers?",
+    "option_a": "A1 and A0",
+    "option_b": "AH and AL",
+    "option_c": "AU and AD",
+    "option_d": "AXH and AXL",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 30,
+    "explanation": "AX is the 16-bit accumulator, split into 8-bit AH (High) and AL (Low) halves.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:53.69446"
+  },
+  {
+    "subject_name": "Microprocessors",
+    "order_index": 10,
+    "level_number": 4,
+    "id": "e7a7d0b4-f952-4d3b-adfb-8052c1fe47ef",
+    "level_id": "54e127f4-11a2-49af-a256-1423b27df0d9",
+    "question_text": "Does 8086 have a native 'MUL' (Multiplication) instruction?",
+    "option_a": "No, must use software loops",
+    "option_b": "Yes, for unsigned 8-bit and 16-bit multiplication",
+    "option_c": "Only for 8-bit",
+    "option_d": "Only via FPU",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 30,
+    "explanation": "Unlike 8085, 8086 introduced native hardware multiplication and division instructions.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:53.7116"
+  },
+  {
+    "subject_name": "Microprocessors",
+    "order_index": 10,
+    "level_number": 4,
+    "id": "efe1b42a-49d9-45b1-8ef7-836805816a4f",
+    "level_id": "54e127f4-11a2-49af-a256-1423b27df0d9",
+    "question_text": "What is 'XLAT' used for in 8086?",
+    "option_a": "Extended Latch",
+    "option_b": "Table translation (using BX as base and AL as index)",
+    "option_c": "Cross-linked addressing",
+    "option_d": "XOR Latch",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 25,
+    "explanation": "XLAT translates the byte in AL using a look-up table pointed to by BX.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:53.817307"
+  },
+  {
+    "subject_name": "Microprocessors",
+    "order_index": 10,
+    "level_number": 4,
+    "id": "eff0d9c9-cf85-43b4-8526-3fd63a72ee30",
+    "level_id": "54e127f4-11a2-49af-a256-1423b27df0d9",
+    "question_text": "The 8088 microprocessor is a variant of 8086 with:",
+    "option_a": "8-bit internal data bus",
+    "option_b": "8-bit external data bus",
+    "option_c": "32-bit address bus",
+    "option_d": "More registers",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 30,
+    "explanation": "8088 was designed to be compatible with 8-bit support chips while having 16-bit internal architecture.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:53.677532"
+  },
+  {
+    "subject_name": "Microprocessors",
+    "order_index": 10,
+    "level_number": 4,
+    "id": "eff831b8-5ea0-45c5-bf7c-36b35f4923a2",
+    "level_id": "54e127f4-11a2-49af-a256-1423b27df0d9",
+    "question_text": "What does the 'MN/MX' pin in 8086 determine?",
+    "option_a": "Minimum or Maximum memory size",
+    "option_b": "Minimum or Maximum operating mode (single vs multi-processor)",
+    "option_c": "Frequency multiplier",
+    "option_d": "Pin count",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 30,
+    "explanation": "MN (Minimum) mode is for single-processor systems; MX (Maximum) mode is for multi-processor systems using a bus controller (8288).",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:53.667873"
+  },
+  {
+    "subject_name": "Microprocessors",
+    "order_index": 10,
+    "level_number": 4,
+    "id": "f27f787e-be81-4d4d-b82b-d954711f5b47",
+    "level_id": "54e127f4-11a2-49af-a256-1423b27df0d9",
+    "question_text": "In 8086, the 'BHE' signal is used to:",
+    "option_a": "Enable the whole bus",
+    "option_b": "Enable the high byte (D8-D15) of the data bus",
+    "option_c": "Enable the BIOS",
+    "option_d": "Buffer the high energy",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 30,
+    "explanation": "Bus High Enable (BHE) is used coupled with A0 to access either high, low, or both bytes of 16-bit memory.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:53.687605"
+  },
+  {
+    "subject_name": "Microprocessors",
+    "order_index": 10,
+    "level_number": 4,
+    "id": "f3fc24e8-dfa9-4afa-b981-c93f7447eb99",
+    "level_id": "54e127f4-11a2-49af-a256-1423b27df0d9",
+    "question_text": "Instruction 'LEA AX, [BX + 5]' stands for:",
+    "option_a": "Load Effective Address",
+    "option_b": "Limited Entry Area",
+    "option_c": "Load Easy Address",
+    "option_d": "Level Enable Access",
+    "correct_options": [
+      "A"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 40,
+    "explanation": "It calculates the address [BX+5] and puts the numerical result in AX, rather than fetching data from that address.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:53.753202"
+  },
+  {
+    "subject_name": "Microprocessors",
+    "order_index": 10,
+    "level_number": 4,
+    "id": "f6817210-29c3-4235-80ca-0d0813e7ea36",
+    "level_id": "54e127f4-11a2-49af-a256-1423b27df0d9",
+    "question_text": "Instruction 'MOV AX, [5000H]' uses which addressing mode?",
+    "option_a": "Direct Addressing",
+    "option_b": "Indexed Addressing",
+    "option_c": "Immediate Addressing",
+    "option_d": "Register Addressing",
+    "correct_options": [
+      "A"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 40,
+    "explanation": "The effective address is given directly in the instruction.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:53.697836"
+  },
+  {
+    "subject_name": "Microprocessors",
+    "order_index": 10,
+    "level_number": 4,
+    "id": "f8a7f827-c50e-4f66-8d68-a74260837ff0",
+    "level_id": "54e127f4-11a2-49af-a256-1423b27df0d9",
+    "question_text": "Which chip is the Bus Controller for 8086 in Maximum Mode?",
+    "option_a": "8255",
+    "option_b": "8288",
+    "option_c": "8259",
+    "option_d": "8237",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 35,
+    "explanation": "In Max mode, the 8086 encodes its status; the 8288 decodes it to generate memory and I/O control signals.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:53.738719"
+  },
+  {
+    "subject_name": "Microprocessors",
+    "order_index": 10,
+    "level_number": 4,
+    "id": "ff388893-9d8f-4586-ac4e-71623672df21",
+    "level_id": "54e127f4-11a2-49af-a256-1423b27df0d9",
+    "question_text": "Which register is specifically used as a counter in loop and string operations in 8086?",
+    "option_a": "AX",
+    "option_b": "BX",
+    "option_c": "CX",
+    "option_d": "DX",
+    "correct_options": [
+      "C"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 35,
+    "explanation": "CX stands for 'Count register' and is the default counter for many complex instructions.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:53.64369"
+  }
+]

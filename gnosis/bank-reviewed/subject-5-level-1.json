@@ -1,0 +1,1013 @@
+[
+  {
+    "subject_name": "C Programming",
+    "order_index": 5,
+    "level_number": 1,
+    "id": "00117131-e5d8-4058-ad22-6d18459652cf",
+    "level_id": "a370fd07-8493-4fc2-b4d8-d570ea3a3ead",
+    "question_text": "Which of these is stored in the Data segment specifically for initialized variables?",
+    "option_a": "Static int y = 10;",
+    "option_b": "Int x;",
+    "option_c": "Malloc(10);",
+    "option_d": "Register int z;",
+    "correct_options": [
+      "A"
+    ],
+    "question_type": "tricky",
+    "timer_seconds": 30,
+    "explanation": "Initialized static or global variables are placed in the 'Initialized Data Segment'.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:48.826501"
+  },
+  {
+    "subject_name": "C Programming",
+    "order_index": 5,
+    "level_number": 1,
+    "id": "014625a7-e9de-4a15-8f71-73bd3e5d4b78",
+    "level_id": "a370fd07-8493-4fc2-b4d8-d570ea3a3ead",
+    "question_text": "Is it possible to have a static variable with external linkage?",
+    "option_a": "Yes, by adding extern",
+    "option_b": "No, static implies internal linkage",
+    "option_c": "Only in the main function",
+    "option_d": "Only for arrays",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "tricky",
+    "timer_seconds": 30,
+    "explanation": "The 'static' keyword at file scope explicitly sets internal linkage.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:48.838132"
+  },
+  {
+    "subject_name": "C Programming",
+    "order_index": 5,
+    "level_number": 1,
+    "id": "11171867-b918-4fd1-81e4-e38754ef9dc7",
+    "level_id": "a370fd07-8493-4fc2-b4d8-d570ea3a3ead",
+    "question_text": "What is the result of `!(1 && 0 || 1)`?",
+    "option_a": "1",
+    "option_b": "0",
+    "option_c": "True",
+    "option_d": "Compilation Error",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 30,
+    "explanation": "1 && 0 is 0; 0 || 1 is 1; !1 is 0.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:48.812769"
+  },
+  {
+    "subject_name": "C Programming",
+    "order_index": 5,
+    "level_number": 1,
+    "id": "133196d9-d748-4005-9872-f69f054f6241",
+    "level_id": "a370fd07-8493-4fc2-b4d8-d570ea3a3ead",
+    "question_text": "What is computed first in `a = b == c || d`?",
+    "option_a": "b == c",
+    "option_b": "a = b",
+    "option_c": "c || d",
+    "option_d": "b == c || d",
+    "correct_options": [
+      "A"
+    ],
+    "question_type": "tricky",
+    "timer_seconds": 30,
+    "explanation": "Equality (==) has higher precedence than Logical OR (||) and Assignment (=).",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:48.8551"
+  },
+  {
+    "subject_name": "C Programming",
+    "order_index": 5,
+    "level_number": 1,
+    "id": "2408d152-a051-4066-a0b6-1694c1a63937",
+    "level_id": "a370fd07-8493-4fc2-b4d8-d570ea3a3ead",
+    "question_text": "Which storage class is used for global variables by default?",
+    "option_a": "auto",
+    "option_b": "register",
+    "option_c": "extern",
+    "option_d": "static",
+    "correct_options": [
+      "C"
+    ],
+    "question_type": "easy",
+    "timer_seconds": 20,
+    "explanation": "Global variables have external linkage and are conceptually 'extern' by default.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:48.717763"
+  },
+  {
+    "subject_name": "C Programming",
+    "order_index": 5,
+    "level_number": 1,
+    "id": "27da52d0-4c89-4d3d-bbb2-d082b866c715",
+    "level_id": "a370fd07-8493-4fc2-b4d8-d570ea3a3ead",
+    "question_text": "Which memory region grows toward lower memory addresses in most systems?",
+    "option_a": "Heap",
+    "option_b": "Stack",
+    "option_c": "Code Segment",
+    "option_d": "Data Segment",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 30,
+    "explanation": "On many architectures, the stack grows downwards toward heap or text segments.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:48.799272"
+  },
+  {
+    "subject_name": "C Programming",
+    "order_index": 5,
+    "level_number": 1,
+    "id": "2d54dfaa-a39f-45d0-abb5-e66c8d6da0ce",
+    "level_id": "a370fd07-8493-4fc2-b4d8-d570ea3a3ead",
+    "question_text": "The scope of a global static variable is:",
+    "option_a": "The entire project",
+    "option_b": "Only the function where it is defined",
+    "option_c": "Only the file where it is defined",
+    "option_d": "The current block",
+    "correct_options": [
+      "C"
+    ],
+    "question_type": "tricky",
+    "timer_seconds": 30,
+    "explanation": "File scope static variables are restricted to that translation unit (file).",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:48.849399"
+  },
+  {
+    "subject_name": "C Programming",
+    "order_index": 5,
+    "level_number": 1,
+    "id": "2d99b0fa-9b6e-4a29-be06-eef6cf4a69ca",
+    "level_id": "a370fd07-8493-4fc2-b4d8-d570ea3a3ead",
+    "question_text": "The 'heap' is managed via:",
+    "option_a": "The CPU directly",
+    "option_b": "Programmer-controlled allocation/deallocation",
+    "option_c": "LIFO policy",
+    "option_d": "The OS scheduler",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "core_concept",
+    "timer_seconds": 30,
+    "explanation": "Heap memory is dynamic and must be managed by the programmer (malloc/free).",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:48.884138"
+  },
+  {
+    "subject_name": "C Programming",
+    "order_index": 5,
+    "level_number": 1,
+    "id": "36993a82-0d93-4efd-9faf-075424e491a5",
+    "level_id": "a370fd07-8493-4fc2-b4d8-d570ea3a3ead",
+    "question_text": "Which operator has the lowest precedence in C?",
+    "option_a": "Comma binary operator",
+    "option_b": "Assignment operator",
+    "option_c": "Conditional operator",
+    "option_d": "Bitwise OR",
+    "correct_options": [
+      "A"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 20,
+    "explanation": "The comma operator (,) has the lowest precedence in C.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:48.779275"
+  },
+  {
+    "subject_name": "C Programming",
+    "order_index": 5,
+    "level_number": 1,
+    "id": "41f5e60d-bfdb-4531-b2c1-d140ba69c440",
+    "level_id": "a370fd07-8493-4fc2-b4d8-d570ea3a3ead",
+    "question_text": "What is the size of the 'auto' storage class variable scope?",
+    "option_a": "Program scope",
+    "option_b": "File scope",
+    "option_c": "Block scope",
+    "option_d": "Heap scope",
+    "correct_options": [
+      "C"
+    ],
+    "question_type": "easy",
+    "timer_seconds": 20,
+    "explanation": "Automatic variables are restricted to the block they are defined in.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:48.750968"
+  },
+  {
+    "subject_name": "C Programming",
+    "order_index": 5,
+    "level_number": 1,
+    "id": "42be4689-43e9-4a86-bb40-416b87067955",
+    "level_id": "a370fd07-8493-4fc2-b4d8-d570ea3a3ead",
+    "question_text": "What components make up the Stack Segment?",
+    "option_a": "Return addresses",
+    "option_b": "Dynamic arrays (via malloc)",
+    "option_c": "Function arguments",
+    "option_d": "Local block-scoped variables",
+    "correct_options": [
+      "A",
+      "C",
+      "D"
+    ],
+    "question_type": "multi_correct",
+    "timer_seconds": 30,
+    "explanation": "The stack tracks function state, return pointers, and local data.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:48.898748"
+  },
+  {
+    "subject_name": "C Programming",
+    "order_index": 5,
+    "level_number": 1,
+    "id": "44fa0bb5-748e-4e33-9cc2-001e4567c32e",
+    "level_id": "a370fd07-8493-4fc2-b4d8-d570ea3a3ead",
+    "question_text": "A variable declared with 'static' at file scope has linkage of:",
+    "option_a": "Internal",
+    "option_b": "External",
+    "option_c": "None",
+    "option_d": "Block",
+    "correct_options": [
+      "A"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 30,
+    "explanation": "Static global variables have internal linkage, meaning they are only visible in the defining file.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:48.80624"
+  },
+  {
+    "subject_name": "C Programming",
+    "order_index": 5,
+    "level_number": 1,
+    "id": "497c588b-d3e6-4785-ad00-4c1e9f69be38",
+    "level_id": "a370fd07-8493-4fc2-b4d8-d570ea3a3ead",
+    "question_text": "Which operators have Right-to-Left associativity?",
+    "option_a": "Assignment (=)",
+    "option_b": "Unary Increment (++)",
+    "option_c": "Conditional (?:)",
+    "option_d": "Arithmetic Addition (+)",
+    "correct_options": [
+      "A",
+      "C"
+    ],
+    "question_type": "multi_correct",
+    "timer_seconds": 30,
+    "explanation": "Assignment and Conditional operators process operands from right to left.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:48.894651"
+  },
+  {
+    "subject_name": "C Programming",
+    "order_index": 5,
+    "level_number": 1,
+    "id": "51f216b0-90af-46ae-87a8-e2c0636fa6db",
+    "level_id": "a370fd07-8493-4fc2-b4d8-d570ea3a3ead",
+    "question_text": "What is the primary factor deciding stack frame size?",
+    "option_a": "Number of lines in the function",
+    "option_b": "Number and size of local variables and parameters",
+    "option_c": "The size of the heap",
+    "option_d": "Compiler speed",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "core_concept",
+    "timer_seconds": 30,
+    "explanation": "Stack frames store parameters, return addresses, and local variables.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:48.880545"
+  },
+  {
+    "subject_name": "C Programming",
+    "order_index": 5,
+    "level_number": 1,
+    "id": "526857c5-e7c1-41c9-b7c7-cd6adbb6610d",
+    "level_id": "a370fd07-8493-4fc2-b4d8-d570ea3a3ead",
+    "question_text": "What happens to variables in the BSS segment when a program starts?",
+    "option_a": "They contain garbage values",
+    "option_b": "They are initialized to zero",
+    "option_c": "They are unallocated until first use",
+    "option_d": "They are moved to heap",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 20,
+    "explanation": "The C runtime environment initializes BSS segment data to zero.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:48.758453"
+  },
+  {
+    "subject_name": "C Programming",
+    "order_index": 5,
+    "level_number": 1,
+    "id": "55306ef3-b17c-4903-986f-2cddfd0f8fea",
+    "level_id": "a370fd07-8493-4fc2-b4d8-d570ea3a3ead",
+    "question_text": "Which entities reside in the Data Segment?",
+    "option_a": "Initialized global variables",
+    "option_b": "Initialized static variables",
+    "option_c": "Uninitialized local variables",
+    "option_d": "String literals",
+    "correct_options": [
+      "A",
+      "B",
+      "D"
+    ],
+    "question_type": "multi_correct",
+    "timer_seconds": 30,
+    "explanation": "Global and static initialized data, plus literals, go here. Local variables go on the stack.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:48.891066"
+  },
+  {
+    "subject_name": "C Programming",
+    "order_index": 5,
+    "level_number": 1,
+    "id": "5798fbc8-37ce-45c3-8dce-0aa68454687b",
+    "level_id": "a370fd07-8493-4fc2-b4d8-d570ea3a3ead",
+    "question_text": "Sequence points in C ensure that:",
+    "option_a": "Code runs faster",
+    "option_b": "Side effects of previous evaluations are complete",
+    "option_c": "Memory is freed automatically",
+    "option_d": "Multiplication happens before addition",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "core_concept",
+    "timer_seconds": 30,
+    "explanation": "Sequence points guarantee all previous side effects have occurred before the next step.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:48.873197"
+  },
+  {
+    "subject_name": "C Programming",
+    "order_index": 5,
+    "level_number": 1,
+    "id": "59e3b430-8b56-4c30-a652-7659c65bcfe4",
+    "level_id": "a370fd07-8493-4fc2-b4d8-d570ea3a3ead",
+    "question_text": "Which operator has the highest precedence among these?",
+    "option_a": "+",
+    "option_b": "++",
+    "option_c": "=",
+    "option_d": "==",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "easy",
+    "timer_seconds": 20,
+    "explanation": "Increment/Decrement (++) has higher precedence than arithmetic or assignment operators.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:48.743054"
+  },
+  {
+    "subject_name": "C Programming",
+    "order_index": 5,
+    "level_number": 1,
+    "id": "5bef81c5-6b2f-4cce-a7cd-0bf50ebf3815",
+    "level_id": "a370fd07-8493-4fc2-b4d8-d570ea3a3ead",
+    "question_text": "What does `int *p = &x;` use if `x` is static local?",
+    "option_a": "Stack address",
+    "option_b": "Data segment address",
+    "option_c": "Heap address",
+    "option_d": "Code address",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "tricky",
+    "timer_seconds": 30,
+    "explanation": "Static local variables reside in the data segment, so their addresses point there.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:48.845709"
+  },
+  {
+    "subject_name": "C Programming",
+    "order_index": 5,
+    "level_number": 1,
+    "id": "61f97ed3-1d63-465d-a846-1253cd55c5f1",
+    "level_id": "a370fd07-8493-4fc2-b4d8-d570ea3a3ead",
+    "question_text": "Which of these are characteristics of 'static' local variables?",
+    "option_a": "Scope is limited to the function",
+    "option_b": "Lifetime is the whole program",
+    "option_c": "Visibility is the whole program",
+    "option_d": "Initialized only once",
+    "correct_options": [
+      "A",
+      "B",
+      "D"
+    ],
+    "question_type": "multi_correct",
+    "timer_seconds": 30,
+    "explanation": "They have function scope but program-wide lifetime and single initialization.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:48.902542"
+  },
+  {
+    "subject_name": "C Programming",
+    "order_index": 5,
+    "level_number": 1,
+    "id": "6bef7554-64ed-4610-966e-ba5505fc59b5",
+    "level_id": "a370fd07-8493-4fc2-b4d8-d570ea3a3ead",
+    "question_text": "Which segment is usually marked as read-only?",
+    "option_a": "Stack",
+    "option_b": "Heap",
+    "option_c": "Text",
+    "option_d": "BSS",
+    "correct_options": [
+      "C"
+    ],
+    "question_type": "core_concept",
+    "timer_seconds": 30,
+    "explanation": "The Text segment contains executable instructions and is protected from modification.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:48.859159"
+  },
+  {
+    "subject_name": "C Programming",
+    "order_index": 5,
+    "level_number": 1,
+    "id": "6f159938-718e-41b0-823d-de65bd87b73d",
+    "level_id": "a370fd07-8493-4fc2-b4d8-d570ea3a3ead",
+    "question_text": "What is the output of: `int a=5, b=10, c=15; int res = a + b * c / a;`?",
+    "option_a": "45",
+    "option_b": "35",
+    "option_c": "25",
+    "option_d": "15",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 20,
+    "explanation": "Multiplication and division are evaluated first from left to right: (10*15)/5 = 30, then 5+30=35.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:48.761934"
+  },
+  {
+    "subject_name": "C Programming",
+    "order_index": 5,
+    "level_number": 1,
+    "id": "738c2c09-e2ba-4085-b8fc-092b3b53ed5f",
+    "level_id": "a370fd07-8493-4fc2-b4d8-d570ea3a3ead",
+    "question_text": "Which segments are part of the process memory image?",
+    "option_a": "Data Segment",
+    "option_b": "BSS Segment",
+    "option_c": "Instruction Register",
+    "option_d": "Heap Segment",
+    "correct_options": [
+      "A",
+      "B",
+      "D"
+    ],
+    "question_type": "multi_correct",
+    "timer_seconds": 30,
+    "explanation": "Data, BSS, Stack, and Heap are standard segments. IR is a hardware component.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:48.905841"
+  },
+  {
+    "subject_name": "C Programming",
+    "order_index": 5,
+    "level_number": 1,
+    "id": "80467362-3224-42be-9b34-ec2bb2897d95",
+    "level_id": "a370fd07-8493-4fc2-b4d8-d570ea3a3ead",
+    "question_text": "If stack and heap meet in memory, what basically happened?",
+    "option_a": "Performance boost",
+    "option_b": "Out of memory",
+    "option_c": "Array out of bounds",
+    "option_d": "CPU cooling failure",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "tricky",
+    "timer_seconds": 30,
+    "explanation": "When stack and heap grow to meet, the process has exhausted virtual memory space.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:48.842262"
+  },
+  {
+    "subject_name": "C Programming",
+    "order_index": 5,
+    "level_number": 1,
+    "id": "88a05982-e33e-4486-8db7-958dd5d99425",
+    "level_id": "a370fd07-8493-4fc2-b4d8-d570ea3a3ead",
+    "question_text": "What is the result of '5 + 3 * 2' in C?",
+    "option_a": "16",
+    "option_b": "11",
+    "option_c": "13",
+    "option_d": "10",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "easy",
+    "timer_seconds": 20,
+    "explanation": "Multiplication has higher precedence than addition.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:48.722895"
+  },
+  {
+    "subject_name": "C Programming",
+    "order_index": 5,
+    "level_number": 1,
+    "id": "98222f36-e3b2-423a-a6ac-3e81d25c0c58",
+    "level_id": "a370fd07-8493-4fc2-b4d8-d570ea3a3ead",
+    "question_text": "Which of these storage classes cannot be used for function parameters?",
+    "option_a": "auto",
+    "option_b": "register",
+    "option_c": "static",
+    "option_d": "extern",
+    "correct_options": [
+      "C"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 20,
+    "explanation": "Function parameters cannot be declared as static or extern.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:48.765334"
+  },
+  {
+    "subject_name": "C Programming",
+    "order_index": 5,
+    "level_number": 1,
+    "id": "9a5b7d5a-f821-47c6-bd7a-e68935e98422",
+    "level_id": "a370fd07-8493-4fc2-b4d8-d570ea3a3ead",
+    "question_text": "Which storage class suggests placing a variable in the CPU's high-speed memory?",
+    "option_a": "static",
+    "option_b": "extern",
+    "option_c": "register",
+    "option_d": "auto",
+    "correct_options": [
+      "C"
+    ],
+    "question_type": "easy",
+    "timer_seconds": 20,
+    "explanation": "The register storage class informs the compiler to store the variable in a CPU register.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:48.754353"
+  },
+  {
+    "subject_name": "C Programming",
+    "order_index": 5,
+    "level_number": 1,
+    "id": "9aedc406-92c2-47a9-81d5-516be548b2cc",
+    "level_id": "a370fd07-8493-4fc2-b4d8-d570ea3a3ead",
+    "question_text": "What is the output of `printf(\"%d\", 2 + 3 * 4 / 2);` assuming standard C rules?",
+    "option_a": "10",
+    "option_b": "8",
+    "option_c": "7",
+    "option_d": "12",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 30,
+    "explanation": "3*4 = 12; 12/2 = 6; 2+6 = 8. Multiplicative operators are left-associative.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:48.802799"
+  },
+  {
+    "subject_name": "C Programming",
+    "order_index": 5,
+    "level_number": 1,
+    "id": "ab56edc1-a52b-41c1-a728-260fae87ed48",
+    "level_id": "a370fd07-8493-4fc2-b4d8-d570ea3a3ead",
+    "question_text": "Which segment handles string literals like \"Hello\" in C?",
+    "option_a": "Stack",
+    "option_b": "Initialized Data Segment",
+    "option_c": "Raw register",
+    "option_d": "BSS",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 30,
+    "explanation": "String literals are typically stored in the read-only portion of the Initialized Data Segment.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:48.809654"
+  },
+  {
+    "subject_name": "C Programming",
+    "order_index": 5,
+    "level_number": 1,
+    "id": "b03cb0ef-c20a-476d-a042-9fcf50ddb597",
+    "level_id": "a370fd07-8493-4fc2-b4d8-d570ea3a3ead",
+    "question_text": "Which storage class is explicitly used to share variables across multiple files?",
+    "option_a": "extern",
+    "option_b": "static",
+    "option_c": "auto",
+    "option_d": "register",
+    "correct_options": [
+      "A"
+    ],
+    "question_type": "core_concept",
+    "timer_seconds": 30,
+    "explanation": "Extern is used to declare a global variable that is defined in another source file.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:48.876777"
+  },
+  {
+    "subject_name": "C Programming",
+    "order_index": 5,
+    "level_number": 1,
+    "id": "b12c4213-9ce6-4c6e-8e32-583f27c39417",
+    "level_id": "a370fd07-8493-4fc2-b4d8-d570ea3a3ead",
+    "question_text": "Which part of memory remains even after a function returns if not manually freed?",
+    "option_a": "Stack frame",
+    "option_b": "Heap memory",
+    "option_c": "Register values",
+    "option_d": "Local auto variables",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 30,
+    "explanation": "Heap memory persists until the program ends or it is explicitly freed using 'free'.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:48.819309"
+  },
+  {
+    "subject_name": "C Programming",
+    "order_index": 5,
+    "level_number": 1,
+    "id": "b38eeb4b-f14a-4269-92c6-1f2b0cd6821c",
+    "level_id": "a370fd07-8493-4fc2-b4d8-d570ea3a3ead",
+    "question_text": "When using 'extern', if the variable is not defined in any file, what error occurs?",
+    "option_a": "Syntax Error",
+    "option_b": "Runtime Error",
+    "option_c": "Linker Error",
+    "option_d": "Processor Exception",
+    "correct_options": [
+      "C"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 30,
+    "explanation": "The linker fails if it cannot find the actual definition of an declared 'extern' variable.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:48.815982"
+  },
+  {
+    "subject_name": "C Programming",
+    "order_index": 5,
+    "level_number": 1,
+    "id": "b4ac77b0-bcc3-4c55-86df-c41e82caadc9",
+    "level_id": "a370fd07-8493-4fc2-b4d8-d570ea3a3ead",
+    "question_text": "What is the default initial value of a 'static' global variable?",
+    "option_a": "Zero",
+    "option_b": "Garbage",
+    "option_c": "NULL",
+    "option_d": "Depends on compiler",
+    "correct_options": [
+      "A"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 20,
+    "explanation": "Static and global variables are automatically initialized to zero by the system.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:48.772682"
+  },
+  {
+    "subject_name": "C Programming",
+    "order_index": 5,
+    "level_number": 1,
+    "id": "b6683575-453a-4292-ab7b-aab18be4a85b",
+    "level_id": "a370fd07-8493-4fc2-b4d8-d570ea3a3ead",
+    "question_text": "If a variable is declared as 'extern int x;', where is its memory allocated?",
+    "option_a": "In the current file",
+    "option_b": "Nowhere yet; it's a declaration only",
+    "option_c": "In the stack of the main function",
+    "option_d": "In the read-only section of the text segment",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 30,
+    "explanation": "The 'extern' keyword indicates a declaration, not a definition; memory is allocated elsewhere.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:48.795001"
+  },
+  {
+    "subject_name": "C Programming",
+    "order_index": 5,
+    "level_number": 1,
+    "id": "bbf6aa93-6af7-4a71-adc1-1020ab2720ec",
+    "level_id": "a370fd07-8493-4fc2-b4d8-d570ea3a3ead",
+    "question_text": "Can we take the address of a 'register' storage class variable?",
+    "option_a": "Yes, always",
+    "option_b": "No, it's not allowed",
+    "option_c": "Only if it's declared in main",
+    "option_d": "Only if compiled with optimization",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 20,
+    "explanation": "It is illegal to use the unary '&' operator on a variable with 'register' storage class.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:48.786317"
+  },
+  {
+    "subject_name": "C Programming",
+    "order_index": 5,
+    "level_number": 1,
+    "id": "c404ee6f-d3cf-4423-8bb7-8ec858b8787c",
+    "level_id": "a370fd07-8493-4fc2-b4d8-d570ea3a3ead",
+    "question_text": "What is the size of a storage class 'register' variable?",
+    "option_a": "Depends on the CPU bit width",
+    "option_b": "Always 4 bytes",
+    "option_c": "Depends on the data type",
+    "option_d": "8 bytes",
+    "correct_options": [
+      "C"
+    ],
+    "question_type": "tricky",
+    "timer_seconds": 30,
+    "explanation": "Storage class defines location, not size; size depends on the data type (int, char, etc.).",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:48.833731"
+  },
+  {
+    "subject_name": "C Programming",
+    "order_index": 5,
+    "level_number": 1,
+    "id": "cf134150-7d4b-4342-ba76-fac328c438f1",
+    "level_id": "a370fd07-8493-4fc2-b4d8-d570ea3a3ead",
+    "question_text": "Where does the 'Text' segment reside in the memory layout?",
+    "option_a": "Above the stack",
+    "option_b": "Below the BSS segment",
+    "option_c": "Inside the heap",
+    "option_d": "In the registers",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 20,
+    "explanation": "Text segment is usually at the bottom of memory, followed by Data and BSS.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:48.782812"
+  },
+  {
+    "subject_name": "C Programming",
+    "order_index": 5,
+    "level_number": 1,
+    "id": "d0a67698-b29c-4c4b-a247-0efe59b559d2",
+    "level_id": "a370fd07-8493-4fc2-b4d8-d570ea3a3ead",
+    "question_text": "Where is the dynamically allocated memory from 'malloc' stored?",
+    "option_a": "Stack",
+    "option_b": "Heap",
+    "option_c": "Code Segment",
+    "option_d": "Register",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "easy",
+    "timer_seconds": 20,
+    "explanation": "Memory requested at runtime via malloc/calloc comes from the heap.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:48.747383"
+  },
+  {
+    "subject_name": "C Programming",
+    "order_index": 5,
+    "level_number": 1,
+    "id": "d1bab623-8d47-44db-9f73-8945e0eae629",
+    "level_id": "a370fd07-8493-4fc2-b4d8-d570ea3a3ead",
+    "question_text": "How many times will a static local variable be initialized?",
+    "option_a": "Every time the function is called",
+    "option_b": "Only once, when the program starts",
+    "option_c": "Once per block scope entry",
+    "option_d": "Every time the loop restarts",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 20,
+    "explanation": "Static local variables are initialized only once during the program's lifetime.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:48.776019"
+  },
+  {
+    "subject_name": "C Programming",
+    "order_index": 5,
+    "level_number": 1,
+    "id": "db66cc75-e5ce-4bae-aa5c-56d103e6a26e",
+    "level_id": "a370fd07-8493-4fc2-b4d8-d570ea3a3ead",
+    "question_text": "What is the value of `x` after: `int x = 10; x = x++ + ++x;`?",
+    "option_a": "22",
+    "option_b": "23",
+    "option_c": "Undefined behavior",
+    "option_d": "21",
+    "correct_options": [
+      "C"
+    ],
+    "question_type": "tricky",
+    "timer_seconds": 30,
+    "explanation": "Modifying a variable multiple times within the same sequence point leads to undefined behavior.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:48.82282"
+  },
+  {
+    "subject_name": "C Programming",
+    "order_index": 5,
+    "level_number": 1,
+    "id": "dbdaf913-85ae-4d39-aac5-bd1e095182d4",
+    "level_id": "a370fd07-8493-4fc2-b4d8-d570ea3a3ead",
+    "question_text": "Which segment stores uninitialized global variables?",
+    "option_a": "BSS",
+    "option_b": "Stack",
+    "option_c": "Heap",
+    "option_d": "Text",
+    "correct_options": [
+      "A"
+    ],
+    "question_type": "easy",
+    "timer_seconds": 20,
+    "explanation": "BSS (Block Started by Symbol) stores uninitialized global and static variables.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:48.728304"
+  },
+  {
+    "subject_name": "C Programming",
+    "order_index": 5,
+    "level_number": 1,
+    "id": "dc5d45f9-8a83-4944-8baf-a832ba121f63",
+    "level_id": "a370fd07-8493-4fc2-b4d8-d570ea3a3ead",
+    "question_text": "Which part of the memory layout stores constant variables?",
+    "option_a": "Stack",
+    "option_b": "Heap",
+    "option_c": "Initialized Data Segment",
+    "option_d": "Register",
+    "correct_options": [
+      "C"
+    ],
+    "question_type": "core_concept",
+    "timer_seconds": 30,
+    "explanation": "Global/static constants are stored in the Initialized Data Segment (often read-only).",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:48.869948"
+  },
+  {
+    "subject_name": "C Programming",
+    "order_index": 5,
+    "level_number": 1,
+    "id": "e40601cb-a9f6-4771-bb7c-64422c87a8fe",
+    "level_id": "a370fd07-8493-4fc2-b4d8-d570ea3a3ead",
+    "question_text": "In a recursive function call, what happens if the recursion depth is too high?",
+    "option_a": "Heap overflow",
+    "option_b": "Stack overflow",
+    "option_c": "Segmentation fault",
+    "option_d": "Infinite loop",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 20,
+    "explanation": "Each recursive call adds a frame to the stack; excessive calls exceed stack limits.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:48.769209"
+  },
+  {
+    "subject_name": "C Programming",
+    "order_index": 5,
+    "level_number": 1,
+    "id": "e96d4950-3e66-4942-a779-ca84387e43bf",
+    "level_id": "a370fd07-8493-4fc2-b4d8-d570ea3a3ead",
+    "question_text": "In the C memory layout, where are local variables typically stored?",
+    "option_a": "Heap",
+    "option_b": "Stack",
+    "option_c": "Data Segment",
+    "option_d": "Code Segment",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "easy",
+    "timer_seconds": 20,
+    "explanation": "Local variables are stored in the stack frame of the function.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:48.713173"
+  },
+  {
+    "subject_name": "C Programming",
+    "order_index": 5,
+    "level_number": 1,
+    "id": "ea055112-2755-4da9-8eab-dc4bc200f643",
+    "level_id": "a370fd07-8493-4fc2-b4d8-d570ea3a3ead",
+    "question_text": "Which of these are valid storage classes in C?",
+    "option_a": "auto",
+    "option_b": "static",
+    "option_c": "mutable",
+    "option_d": "register",
+    "correct_options": [
+      "A",
+      "B",
+      "D"
+    ],
+    "question_type": "multi_correct",
+    "timer_seconds": 30,
+    "explanation": "auto, static, and register are C storage classes. 'mutable' is from C++.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:48.887547"
+  },
+  {
+    "subject_name": "C Programming",
+    "order_index": 5,
+    "level_number": 1,
+    "id": "f1226534-0f1e-4db2-8e2d-0c48bf90f203",
+    "level_id": "a370fd07-8493-4fc2-b4d8-d570ea3a3ead",
+    "question_text": "What identifies 'Where' a variable is stored and 'How long' it lives?",
+    "option_a": "Data Types",
+    "option_b": "Storage Classes",
+    "option_c": "Pointers",
+    "option_d": "Precedence Rules",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "core_concept",
+    "timer_seconds": 30,
+    "explanation": "Storage classes determine visibility, linkage, location, and lifetime.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:48.862729"
+  },
+  {
+    "subject_name": "C Programming",
+    "order_index": 5,
+    "level_number": 1,
+    "id": "fc863d8e-05b1-4489-a38a-ad410cd537a0",
+    "level_id": "a370fd07-8493-4fc2-b4d8-d570ea3a3ead",
+    "question_text": "Lifetime of an 'auto' variable is:",
+    "option_a": "Till the end of the program",
+    "option_b": "Till the function returns",
+    "option_c": "Till the block exits",
+    "option_d": "Infinity",
+    "correct_options": [
+      "C"
+    ],
+    "question_type": "core_concept",
+    "timer_seconds": 30,
+    "explanation": "Automatic variables exist only while the block they are defined in is active.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:48.866363"
+  },
+  {
+    "subject_name": "C Programming",
+    "order_index": 5,
+    "level_number": 1,
+    "id": "fdd6d192-8650-4cad-acfe-1f66afb7e418",
+    "level_id": "a370fd07-8493-4fc2-b4d8-d570ea3a3ead",
+    "question_text": "What is the associativity of the assignment operator in C?",
+    "option_a": "Left-to-Right",
+    "option_b": "Right-to-Left",
+    "option_c": "Depends on the data type",
+    "option_d": "No associativity",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 30,
+    "explanation": "Assignment operators are right-to-left associative (e.g., a = b = c).",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:48.790668"
+  },
+  {
+    "subject_name": "C Programming",
+    "order_index": 5,
+    "level_number": 1,
+    "id": "fdf477f2-8b54-455e-9334-5668779abe75",
+    "level_id": "a370fd07-8493-4fc2-b4d8-d570ea3a3ead",
+    "question_text": "Result of `10 > 5 > 2`?",
+    "option_a": "1",
+    "option_b": "0",
+    "option_c": "5",
+    "option_d": "True",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "tricky",
+    "timer_seconds": 30,
+    "explanation": "10>5 is 1 (True). Then 1>2 is 0 (False).",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:48.830076"
+  },
+  {
+    "subject_name": "C Programming",
+    "order_index": 5,
+    "level_number": 1,
+    "id": "ffe8b51b-3a1d-40c2-9cc1-d0417edc99fa",
+    "level_id": "a370fd07-8493-4fc2-b4d8-d570ea3a3ead",
+    "question_text": "What does the 'static' keyword do to a local variable?",
+    "option_a": "Makes it constant",
+    "option_b": "Preserves its value between function calls",
+    "option_c": "Moves it to the heap",
+    "option_d": "Makes it accessible globally",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "easy",
+    "timer_seconds": 20,
+    "explanation": "Static local variables retain their values across multiple calls to the same function.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:48.737435"
+  }
+]

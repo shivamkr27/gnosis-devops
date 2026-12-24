@@ -1,0 +1,1002 @@
+[
+  {
+    "subject_name": "Object Oriented Design (OOAD)",
+    "order_index": 18,
+    "level_number": 1,
+    "id": "0cea5208-2a80-4c5d-847a-6185ab6ebeae",
+    "level_id": "7e5e8b1f-1829-4482-9a4c-7f6da9036426",
+    "question_text": "Which feature of OOPS allows a class to derive properties and characteristics from another class?",
+    "option_a": "Polymorphism",
+    "option_b": "Abstraction",
+    "option_c": "Encapsulation",
+    "option_d": "Inheritance",
+    "correct_options": [
+      "D"
+    ],
+    "question_type": "easy",
+    "timer_seconds": 25,
+    "explanation": "Inheritance promotes code reusability.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:59.962268"
+  },
+  {
+    "subject_name": "Object Oriented Design (OOAD)",
+    "order_index": 18,
+    "level_number": 1,
+    "id": "0cf6d340-5d6a-4ff7-89a7-3a4395fcdc41",
+    "level_id": "7e5e8b1f-1829-4482-9a4c-7f6da9036426",
+    "question_text": "Which OOPS concept is also known as 'Data Hiding'?",
+    "option_a": "Polymorphism",
+    "option_b": "Inheritance",
+    "option_c": "Encapsulation",
+    "option_d": "Abstraction",
+    "correct_options": [
+      "C"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 35,
+    "explanation": "Encapsulation hides the data details and only exposes safe methods.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:00.152498"
+  },
+  {
+    "subject_name": "Object Oriented Design (OOAD)",
+    "order_index": 18,
+    "level_number": 1,
+    "id": "0e792c67-42ce-48d7-92d4-c7ae31254810",
+    "level_id": "7e5e8b1f-1829-4482-9a4c-7f6da9036426",
+    "question_text": "In UML, '#' symbol represents which visibility?",
+    "option_a": "Public",
+    "option_b": "Private",
+    "option_c": "Protected",
+    "option_d": "Package",
+    "correct_options": [
+      "C"
+    ],
+    "question_type": "easy",
+    "timer_seconds": 30,
+    "explanation": "+ is Public, - is Private, # is Protected, ~ is Package.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:00.034115"
+  },
+  {
+    "subject_name": "Object Oriented Design (OOAD)",
+    "order_index": 18,
+    "level_number": 1,
+    "id": "14ded090-e007-41cc-b1cb-4375c04a4f5f",
+    "level_id": "7e5e8b1f-1829-4482-9a4c-7f6da9036426",
+    "question_text": "Which principle is violated if a class is forced to implement methods it does not use?",
+    "option_a": "Single Responsibility Principle",
+    "option_b": "Interface Segregation Principle",
+    "option_c": "Liskov Substitution Principle",
+    "option_d": "Dependency Inversion Principle",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 50,
+    "explanation": "ISP suggests splitting large, 'fat' interfaces into smaller, more specific ones.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:00.011353"
+  },
+  {
+    "subject_name": "Object Oriented Design (OOAD)",
+    "order_index": 18,
+    "level_number": 1,
+    "id": "1bc76cd2-788c-4497-b59e-2e299564deba",
+    "level_id": "7e5e8b1f-1829-4482-9a4c-7f6da9036426",
+    "question_text": "Is 'Dependency Injection' the same as 'Dependency Inversion Principle'?",
+    "option_a": "Yes",
+    "option_b": "No, DI is a technique to implement DIP",
+    "option_c": "DIP is only about database connections",
+    "option_d": "DI is for Java only",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 50,
+    "explanation": "DIP is the goal/rule; DI is one of the methods to achieve that decoupling.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:00.075479"
+  },
+  {
+    "subject_name": "Object Oriented Design (OOAD)",
+    "order_index": 18,
+    "level_number": 1,
+    "id": "1e201690-61e9-4718-b705-150ba7669711",
+    "level_id": "7e5e8b1f-1829-4482-9a4c-7f6da9036426",
+    "question_text": "Which pattern provides a simplified interface to a large body of code, such as a class library?",
+    "option_a": "Proxy Pattern",
+    "option_b": "Facade Pattern",
+    "option_c": "Bridge Pattern",
+    "option_d": "Flyweight Pattern",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 45,
+    "explanation": "Facade masks the complexity of sub-systems.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:59.988609"
+  },
+  {
+    "subject_name": "Object Oriented Design (OOAD)",
+    "order_index": 18,
+    "level_number": 1,
+    "id": "2142e488-19ae-4833-82f8-461f7a9ec3b5",
+    "level_id": "7e5e8b1f-1829-4482-9a4c-7f6da9036426",
+    "question_text": "A 'Proxy' object is used to:",
+    "option_a": "Control access to another object",
+    "option_b": "Sort data",
+    "option_c": "Connect to a printer",
+    "option_d": "Inherit from multiple classes",
+    "correct_options": [
+      "A"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 50,
+    "explanation": "Proxies can handle lazy initialization, logging, security checks, etc.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:00.061715"
+  },
+  {
+    "subject_name": "Object Oriented Design (OOAD)",
+    "order_index": 18,
+    "level_number": 1,
+    "id": "26e47985-6580-4490-9b5f-9ed4efb604f5",
+    "level_id": "7e5e8b1f-1829-4482-9a4c-7f6da9036426",
+    "question_text": "Which pattern is used to encapsulate a request as an object, thereby allowing us to parameterize clients with different requests?",
+    "option_a": "Command Pattern",
+    "option_b": "State Pattern",
+    "option_c": "Template Pattern",
+    "option_d": "Visitor Pattern",
+    "correct_options": [
+      "A"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 50,
+    "explanation": "The Command pattern is often used to implement undo/redo functionality.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:00.023145"
+  },
+  {
+    "subject_name": "Object Oriented Design (OOAD)",
+    "order_index": 18,
+    "level_number": 1,
+    "id": "2833b31f-05a0-47d7-9df6-81c745a27701",
+    "level_id": "7e5e8b1f-1829-4482-9a4c-7f6da9036426",
+    "question_text": "Sequence diagrams are primarily used to model:",
+    "option_a": "Object interactions over time",
+    "option_b": "Parallel activities in a workflow",
+    "option_c": "Physical deployment of hardware",
+    "option_d": "Database schema",
+    "correct_options": [
+      "A"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 35,
+    "explanation": "Sequence diagrams visualize the call flow between objects.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:59.978159"
+  },
+  {
+    "subject_name": "Object Oriented Design (OOAD)",
+    "order_index": 18,
+    "level_number": 1,
+    "id": "2c6fd03f-b446-4a33-9de7-255dbdfdb845",
+    "level_id": "7e5e8b1f-1829-4482-9a4c-7f6da9036426",
+    "question_text": "Which UML diagram describes the timeline and behavior of an object as it changes through different modes?",
+    "option_a": "Deployment Diagram",
+    "option_b": "State Machine Diagram",
+    "option_c": "Component Diagram",
+    "option_d": "Package Diagram",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 50,
+    "explanation": "State machines capture the various conditions an object can be in and how it transitions.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:00.084947"
+  },
+  {
+    "subject_name": "Object Oriented Design (OOAD)",
+    "order_index": 18,
+    "level_number": 1,
+    "id": "34693ddf-94b4-4a7c-b2db-86dbcc587405",
+    "level_id": "7e5e8b1f-1829-4482-9a4c-7f6da9036426",
+    "question_text": "A solid line with a hollow triangle arrowhead in a UML Class diagram signifies:",
+    "option_a": "Composition",
+    "option_b": "Realization",
+    "option_c": "Generalization (Inheritance)",
+    "option_d": "Dependency",
+    "correct_options": [
+      "C"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 35,
+    "explanation": "Standard UML notation for 'is-a' relationship.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:00.090601"
+  },
+  {
+    "subject_name": "Object Oriented Design (OOAD)",
+    "order_index": 18,
+    "level_number": 1,
+    "id": "3b0725e6-d948-4842-a361-5e74251d4c83",
+    "level_id": "7e5e8b1f-1829-4482-9a4c-7f6da9036426",
+    "question_text": "What does 'Dynamic Binding' refer to?",
+    "option_a": "Connecting to a database at runtime",
+    "option_b": "Resolving a method call at execution time based on the actual type of the object",
+    "option_c": "Allocating memory dynamically",
+    "option_d": "Linking libraries",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 35,
+    "explanation": "Dynamic binding is the mechanism that enables method overriding and runtime polymorphism.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:00.015564"
+  },
+  {
+    "subject_name": "Object Oriented Design (OOAD)",
+    "order_index": 18,
+    "level_number": 1,
+    "id": "3b20f10b-2fa7-4115-950c-4d19d0988dae",
+    "level_id": "7e5e8b1f-1829-4482-9a4c-7f6da9036426",
+    "question_text": "What is 'Multiple Inheritance'?",
+    "option_a": "A class inheriting from multiple superclasses",
+    "option_b": "Multiple classes inheriting from one superclass",
+    "option_c": "Inheriting properties from a grandparent",
+    "option_d": "Inheriting from an interface",
+    "correct_options": [
+      "A"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 40,
+    "explanation": "Many languages (like Java) disallow this to avoid the Diamond Problem.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:00.117732"
+  },
+  {
+    "subject_name": "Object Oriented Design (OOAD)",
+    "order_index": 18,
+    "level_number": 1,
+    "id": "42341969-3f2e-4431-92ca-2027c5ceb9c8",
+    "level_id": "7e5e8b1f-1829-4482-9a4c-7f6da9036426",
+    "question_text": "What does a diamond-shaped arrowhead represent in a UML class diagram?",
+    "option_a": "Inheritance",
+    "option_b": "Association",
+    "option_c": "Aggregation/Composition",
+    "option_d": "Dependency",
+    "correct_options": [
+      "C"
+    ],
+    "question_type": "easy",
+    "timer_seconds": 30,
+    "explanation": "Hollow diamond is aggregation, solid diamond is composition.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:00.148486"
+  },
+  {
+    "subject_name": "Object Oriented Design (OOAD)",
+    "order_index": 18,
+    "level_number": 1,
+    "id": "43d82d34-c753-4994-a6ae-759adf2a369d",
+    "level_id": "7e5e8b1f-1829-4482-9a4c-7f6da9036426",
+    "question_text": "The 'Hollywood Principle' (Don't call us, we'll call you) is most closely associated with:",
+    "option_a": "Encapsulation",
+    "option_b": "Inversion of Control (IoC)",
+    "option_c": "Inheritance",
+    "option_d": "Method Overloading",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 50,
+    "explanation": "The framework or a higher-level module defines the flow and calls back to the custom code.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:00.046937"
+  },
+  {
+    "subject_name": "Object Oriented Design (OOAD)",
+    "order_index": 18,
+    "level_number": 1,
+    "id": "44988c61-d3ff-4ced-b627-ac6305e5da57",
+    "level_id": "7e5e8b1f-1829-4482-9a4c-7f6da9036426",
+    "question_text": "In GRASP, which pattern focuses on assigning responsibility to an intermediate object that mediates between other components?",
+    "option_a": "Expert",
+    "option_b": "Controller",
+    "option_c": "Creator",
+    "option_d": "Indirection",
+    "correct_options": [
+      "D"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 35,
+    "explanation": "Indirection supports low coupling by adding an intermediate object between components.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:00.141136"
+  },
+  {
+    "subject_name": "Object Oriented Design (OOAD)",
+    "order_index": 18,
+    "level_number": 1,
+    "id": "44eb1887-b338-41a2-b09d-488f183155b1",
+    "level_id": "7e5e8b1f-1829-4482-9a4c-7f6da9036426",
+    "question_text": "Which design pattern allows a group of objects to be treated the same way as a single instance of the object?",
+    "option_a": "Decorator Pattern",
+    "option_b": "Composite Pattern",
+    "option_c": "Facade Pattern",
+    "option_d": "Adapter Pattern",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 60,
+    "explanation": "Composite pattern builds tree structures to represent part-whole hierarchies.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:00.057396"
+  },
+  {
+    "subject_name": "Object Oriented Design (OOAD)",
+    "order_index": 18,
+    "level_number": 1,
+    "id": "46323df5-ae6e-468b-a747-d5f2e61978f1",
+    "level_id": "7e5e8b1f-1829-4482-9a4c-7f6da9036426",
+    "question_text": "In a Sequence Diagram, a 'Lifeline' represents:",
+    "option_a": "The duration an object is active",
+    "option_b": "A participant in the interaction",
+    "option_c": "A specific method call",
+    "option_d": "A physical machine",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 45,
+    "explanation": "The vertical dashed line (lifeline) represents the existence of an object over time.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:00.04144"
+  },
+  {
+    "subject_name": "Object Oriented Design (OOAD)",
+    "order_index": 18,
+    "level_number": 1,
+    "id": "4770b703-c640-4448-a565-f94e46ebbaab",
+    "level_id": "7e5e8b1f-1829-4482-9a4c-7f6da9036426",
+    "question_text": "In SOLID, what does the 'S' stand for?",
+    "option_a": "Simple Logic",
+    "option_b": "Single Responsibility Principle",
+    "option_c": "Static Structure",
+    "option_d": "System Security",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "easy",
+    "timer_seconds": 30,
+    "explanation": "The Single Responsibility Principle states that a class should have only one reason to change.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:59.945764"
+  },
+  {
+    "subject_name": "Object Oriented Design (OOAD)",
+    "order_index": 18,
+    "level_number": 1,
+    "id": "4a17b68b-a80b-456c-8c7a-63d130917e80",
+    "level_id": "7e5e8b1f-1829-4482-9a4c-7f6da9036426",
+    "question_text": "Which pattern is used to separate the construction of a complex object from its representation?",
+    "option_a": "Builder Pattern",
+    "option_b": "Factory Pattern",
+    "option_c": "Singleton Pattern",
+    "option_d": "Observer Pattern",
+    "correct_options": [
+      "A"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 55,
+    "explanation": "Builder pattern is great for creating objects that require many parameters.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:00.113234"
+  },
+  {
+    "subject_name": "Object Oriented Design (OOAD)",
+    "order_index": 18,
+    "level_number": 1,
+    "id": "5317b22f-7471-44af-aee6-46fd442a595c",
+    "level_id": "7e5e8b1f-1829-4482-9a4c-7f6da9036426",
+    "question_text": "A 'Self-Associative' relationship in UML is represented by:",
+    "option_a": "A line connecting two different classes",
+    "option_b": "A line from a class back to itself",
+    "option_c": "A dashed line",
+    "option_d": "A rectangular box",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 40,
+    "explanation": "Example: An Employee object having a manager who is also an Employee.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:00.030882"
+  },
+  {
+    "subject_name": "Object Oriented Design (OOAD)",
+    "order_index": 18,
+    "level_number": 1,
+    "id": "53ab5349-b7cf-4e6a-b3bd-9ea4239487e9",
+    "level_id": "7e5e8b1f-1829-4482-9a4c-7f6da9036426",
+    "question_text": "The ability of an object to take many forms is:",
+    "option_a": "Polymorphism",
+    "option_b": "Encapsulation",
+    "option_c": "Composition",
+    "option_d": "Inheritance",
+    "correct_options": [
+      "A"
+    ],
+    "question_type": "easy",
+    "timer_seconds": 25,
+    "explanation": "Example: A 'Shape' variable can hold a 'Circle', 'Square', or 'Triangle' object.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:00.052793"
+  },
+  {
+    "subject_name": "Object Oriented Design (OOAD)",
+    "order_index": 18,
+    "level_number": 1,
+    "id": "6173f2dc-7135-494d-96ee-f1234c3c74da",
+    "level_id": "7e5e8b1f-1829-4482-9a4c-7f6da9036426",
+    "question_text": "What does 'Multiplicity' represent in an association?",
+    "option_a": "The color of the line",
+    "option_b": "The number of instances involved in the relationship",
+    "option_c": "The speed of the system",
+    "option_d": "The database index",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 35,
+    "explanation": "Examples include 1..1 (one to one), 0..* (zero to many).",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:00.129244"
+  },
+  {
+    "subject_name": "Object Oriented Design (OOAD)",
+    "order_index": 18,
+    "level_number": 1,
+    "id": "618eb433-0424-44f8-bdbd-5ac3b2aef04d",
+    "level_id": "7e5e8b1f-1829-4482-9a4c-7f6da9036426",
+    "question_text": "What is 'Encapsulation'?",
+    "option_a": "Hiding the internal state and requiring all interaction to be performed through an object's methods",
+    "option_b": "The ability to take many forms",
+    "option_c": "Breaking a problem into smaller functions",
+    "option_d": "Copying code from one class to another",
+    "correct_options": [
+      "A"
+    ],
+    "question_type": "easy",
+    "timer_seconds": 25,
+    "explanation": "Encapsulation protects data integrity and reduces coupling.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:59.958079"
+  },
+  {
+    "subject_name": "Object Oriented Design (OOAD)",
+    "order_index": 18,
+    "level_number": 1,
+    "id": "66517bf1-15d8-4bfa-ad47-e6aceac73a31",
+    "level_id": "7e5e8b1f-1829-4482-9a4c-7f6da9036426",
+    "question_text": "The 'Abstract Factory' pattern differs from 'Factory Method' in that it creates families of related objects.",
+    "option_a": "True",
+    "option_b": "False",
+    "option_c": "Only for C++",
+    "option_d": "Only for web apps",
+    "correct_options": [
+      "A"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 60,
+    "explanation": "Abstract Factory is a factory of factories.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:00.071187"
+  },
+  {
+    "subject_name": "Object Oriented Design (OOAD)",
+    "order_index": 18,
+    "level_number": 1,
+    "id": "68119bf5-3f31-4106-b336-7fb1f8a88e79",
+    "level_id": "7e5e8b1f-1829-4482-9a4c-7f6da9036426",
+    "question_text": "The pattern used to define a one-to-many dependency between objects so that when one object changes state, all its dependents are notified is:",
+    "option_a": "Adapter Pattern",
+    "option_b": "Observer Pattern",
+    "option_c": "Decorator Pattern",
+    "option_d": "Facade Pattern",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 40,
+    "explanation": "Observer pattern is key to event-driven programming and UI frameworks.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:59.970343"
+  },
+  {
+    "subject_name": "Object Oriented Design (OOAD)",
+    "order_index": 18,
+    "level_number": 1,
+    "id": "72e75aed-0dcf-4875-a00d-a93156cd8f08",
+    "level_id": "7e5e8b1f-1829-4482-9a4c-7f6da9036426",
+    "question_text": "Classes serve as a ___ for objects.",
+    "option_a": "Runtime storage",
+    "option_b": "Blueprint or Template",
+    "option_c": "Method call",
+    "option_d": "Data entry",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "easy",
+    "timer_seconds": 30,
+    "explanation": "Classes define the structure; objects are the actual instances.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:00.133071"
+  },
+  {
+    "subject_name": "Object Oriented Design (OOAD)",
+    "order_index": 18,
+    "level_number": 1,
+    "id": "747758cb-5630-499e-af2b-d8bc071273a9",
+    "level_id": "7e5e8b1f-1829-4482-9a4c-7f6da9036426",
+    "question_text": "Polymorphism which is resolved at compile-time is known as:",
+    "option_a": "Dynamic Polymorphism",
+    "option_b": "Static Polymorphism (Method Overloading)",
+    "option_c": "Type Casting",
+    "option_d": "Interface Implementation",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 35,
+    "explanation": "Method overloading is determined by the compiler based on method signatures.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:59.995812"
+  },
+  {
+    "subject_name": "Object Oriented Design (OOAD)",
+    "order_index": 18,
+    "level_number": 1,
+    "id": "77584fe2-b6e9-4195-8e73-6423ec0ff37d",
+    "level_id": "7e5e8b1f-1829-4482-9a4c-7f6da9036426",
+    "question_text": "The 'Bridge' pattern is primarily used to:",
+    "option_a": "Connect to the internet",
+    "option_b": "Decouple an abstraction from its implementation so the two can vary independently",
+    "option_c": "Sort objects in a list",
+    "option_d": "Serialize data",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 60,
+    "explanation": "Bridge is structural pattern that prefers composition over inheritance.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:00.103205"
+  },
+  {
+    "subject_name": "Object Oriented Design (OOAD)",
+    "order_index": 18,
+    "level_number": 1,
+    "id": "81295ba8-5fcb-4f6f-a62c-eb9241e00248",
+    "level_id": "7e5e8b1f-1829-4482-9a4c-7f6da9036426",
+    "question_text": "The pattern used to convert the interface of a class into another interface that clients expect is:",
+    "option_a": "Adapter Pattern",
+    "option_b": "Bridge Pattern",
+    "option_c": "Composite Pattern",
+    "option_d": "Chain of Responsibility",
+    "correct_options": [
+      "A"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 40,
+    "explanation": "Adapter allows incompatible classes to work together.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:00.007038"
+  },
+  {
+    "subject_name": "Object Oriented Design (OOAD)",
+    "order_index": 18,
+    "level_number": 1,
+    "id": "85927948-d38b-49b5-b8e9-9f5649017a64",
+    "level_id": "7e5e8b1f-1829-4482-9a4c-7f6da9036426",
+    "question_text": "An 'Abstract Class' is one that:",
+    "option_a": "Cannot be instantiated and is meant to be subclassed",
+    "option_b": "Has no methods",
+    "option_c": "Is only used for database operations",
+    "option_d": "Is a final class",
+    "correct_options": [
+      "A"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 35,
+    "explanation": "Abstract classes define a template or contract for specialized child classes.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:00.03771"
+  },
+  {
+    "subject_name": "Object Oriented Design (OOAD)",
+    "order_index": 18,
+    "level_number": 1,
+    "id": "8ef8c0f0-6b4f-4eec-819a-e85811c0903f",
+    "level_id": "7e5e8b1f-1829-4482-9a4c-7f6da9036426",
+    "question_text": "What is the difference between 'Composition' and 'Aggregation'?",
+    "option_a": "Aggregation is a 'part-of' relationship while Composition is not",
+    "option_b": "In Composition, the child cannot exist without the parent (strong ownership)",
+    "option_c": "Composition uses interfaces while Aggregation uses classes",
+    "option_d": "There is no difference",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 35,
+    "explanation": "Composition implies a life-cycle dependency (e.g., Room is part of House).",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:59.985163"
+  },
+  {
+    "subject_name": "Object Oriented Design (OOAD)",
+    "order_index": 18,
+    "level_number": 1,
+    "id": "9895a65a-7ee5-401b-91e7-4c66b6cbe1f2",
+    "level_id": "7e5e8b1f-1829-4482-9a4c-7f6da9036426",
+    "question_text": "Which UML diagram shows the static structure of the system, including classes, their attributes and operations?",
+    "option_a": "Sequence Diagram",
+    "option_b": "Class Diagram",
+    "option_c": "State Machine Diagram",
+    "option_d": "Use Case Diagram",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "easy",
+    "timer_seconds": 30,
+    "explanation": "Class diagrams are the backbone of object-oriented modeling.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:59.974198"
+  },
+  {
+    "subject_name": "Object Oriented Design (OOAD)",
+    "order_index": 18,
+    "level_number": 1,
+    "id": "99dba168-f747-4320-bb62-51e0c10ca2e7",
+    "level_id": "7e5e8b1f-1829-4482-9a4c-7f6da9036426",
+    "question_text": "In GRASP, which pattern says you should assign responsibility to a class that has the information necessary to fulfill it?",
+    "option_a": "Creator",
+    "option_b": "Information Expert",
+    "option_c": "Controller",
+    "option_d": "Low Coupling",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 45,
+    "explanation": "The Expert pattern is a basic rule of thumb for assigning responsibilities in OO design.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:00.003402"
+  },
+  {
+    "subject_name": "Object Oriented Design (OOAD)",
+    "order_index": 18,
+    "level_number": 1,
+    "id": "9cddd8b1-91ae-4d02-8720-fc4e5b8e917f",
+    "level_id": "7e5e8b1f-1829-4482-9a4c-7f6da9036426",
+    "question_text": "A 'Use Case Diagram' represents:",
+    "option_a": "How data flows through the system",
+    "option_b": "The relationship between actors and their interactions with the system",
+    "option_c": "The internal state of an object",
+    "option_d": "How to deploy the application",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 35,
+    "explanation": "Use case diagrams define the requirements from a user perspective.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:59.981725"
+  },
+  {
+    "subject_name": "Object Oriented Design (OOAD)",
+    "order_index": 18,
+    "level_number": 1,
+    "id": "9d450922-343c-42d2-96b9-6232079772ab",
+    "level_id": "7e5e8b1f-1829-4482-9a4c-7f6da9036426",
+    "question_text": "The 'O' in SOLID (Open-Closed Principle) suggests that a class should be:",
+    "option_a": "Open for modification, closed for extension",
+    "option_b": "Open for extension, closed for modification",
+    "option_c": "Open for all, closed for none",
+    "option_d": "Open source and closed source",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 35,
+    "explanation": "Software entities should be open for extension (adding new behavior) but closed for modification (changing existing code).",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:59.954348"
+  },
+  {
+    "subject_name": "Object Oriented Design (OOAD)",
+    "order_index": 18,
+    "level_number": 1,
+    "id": "a65439f0-af7b-4395-8563-817179a80be2",
+    "level_id": "7e5e8b1f-1829-4482-9a4c-7f6da9036426",
+    "question_text": "Which SOLID principle states that objects of a superclass should be replaceable with objects of a subclass without affecting the correctness of the program?",
+    "option_a": "Open-Closed Principle",
+    "option_b": "Liskov Substitution Principle",
+    "option_c": "Interface Segregation Principle",
+    "option_d": "Dependency Inversion Principle",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 35,
+    "explanation": "LSP ensures that inheritance hierarchy is logically sound and doesn't break polymorphism.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:59.950208"
+  },
+  {
+    "subject_name": "Object Oriented Design (OOAD)",
+    "order_index": 18,
+    "level_number": 1,
+    "id": "b113f707-881b-4732-8213-643d52f28cf9",
+    "level_id": "7e5e8b1f-1829-4482-9a4c-7f6da9036426",
+    "question_text": "Which design pattern is used to attach new responsibilities to an object dynamically?",
+    "option_a": "Inheritance",
+    "option_b": "Decorator Pattern",
+    "option_c": "Adapter Pattern",
+    "option_d": "Proxy Pattern",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 45,
+    "explanation": "Decorators provide a flexible alternative to subclassing for extending functionality.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:59.999326"
+  },
+  {
+    "subject_name": "Object Oriented Design (OOAD)",
+    "order_index": 18,
+    "level_number": 1,
+    "id": "b73fdc1f-ee64-403e-9a30-c496d541dafc",
+    "level_id": "7e5e8b1f-1829-4482-9a4c-7f6da9036426",
+    "question_text": "Which pattern defines the skeleton of an algorithm in an operation, deferring some steps to subclasses?",
+    "option_a": "Strategy Pattern",
+    "option_b": "Template Method Pattern",
+    "option_c": "Builder Pattern",
+    "option_d": "Prototype Pattern",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 60,
+    "explanation": "Template pattern allows subclasses to redefine certain steps of an algorithm without changing the algorithm's structure.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:00.108485"
+  },
+  {
+    "subject_name": "Object Oriented Design (OOAD)",
+    "order_index": 18,
+    "level_number": 1,
+    "id": "b9041e53-b046-46ec-b6cf-c8091e2af371",
+    "level_id": "7e5e8b1f-1829-4482-9a4c-7f6da9036426",
+    "question_text": "Which design pattern ensures a class has only one instance and provides a global point of access to it?",
+    "option_a": "Factory Pattern",
+    "option_b": "Singleton Pattern",
+    "option_c": "Observer Pattern",
+    "option_d": "Strategy Pattern",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 35,
+    "explanation": "Singleton is a creational pattern used for shared resources like database connections.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:59.966146"
+  },
+  {
+    "subject_name": "Object Oriented Design (OOAD)",
+    "order_index": 18,
+    "level_number": 1,
+    "id": "b93f8551-f79c-4507-9bfd-85c218a45d62",
+    "level_id": "7e5e8b1f-1829-4482-9a4c-7f6da9036426",
+    "question_text": "A dashed line with a hollow triangle arrowhead in a UML Class diagram signifies:",
+    "option_a": "Inheritance",
+    "option_b": "Realization (Interface implementation)",
+    "option_c": "Aggregation",
+    "option_d": "Multiplicity",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 35,
+    "explanation": "Dashed lines in UML often represent weaker or implementation-level connections.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:00.098669"
+  },
+  {
+    "subject_name": "Object Oriented Design (OOAD)",
+    "order_index": 18,
+    "level_number": 1,
+    "id": "c65698e6-f0dc-4c34-bc04-9bfe38469825",
+    "level_id": "7e5e8b1f-1829-4482-9a4c-7f6da9036426",
+    "question_text": "According to the Dependency Inversion Principle, high-level modules should depend on:",
+    "option_a": "Low-level modules",
+    "option_b": "Concrete implementations",
+    "option_c": "Abstractions (Interfaces)",
+    "option_d": "Static methods",
+    "correct_options": [
+      "C"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 45,
+    "explanation": "DIP decouples modules, making them easier to test and replace.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:59.992176"
+  },
+  {
+    "subject_name": "Object Oriented Design (OOAD)",
+    "order_index": 18,
+    "level_number": 1,
+    "id": "ce3e9df3-dbd8-48c7-9d27-c5311c228645",
+    "level_id": "7e5e8b1f-1829-4482-9a4c-7f6da9036426",
+    "question_text": "If you change a class and that change breaks another class, it's often a sign of violation of:",
+    "option_a": "Single Responsibility Principle",
+    "option_b": "Open-Closed Principle",
+    "option_c": "Coupling and Cohesion problems",
+    "option_d": "All of the above",
+    "correct_options": [
+      "D"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 35,
+    "explanation": "Fragile code often stems from a lack of following SOLID principles.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:00.027243"
+  },
+  {
+    "subject_name": "Object Oriented Design (OOAD)",
+    "order_index": 18,
+    "level_number": 1,
+    "id": "d6ef3ab9-4532-470e-af26-03483d630578",
+    "level_id": "7e5e8b1f-1829-4482-9a4c-7f6da9036426",
+    "question_text": "The 'Factory Method' pattern is used for:",
+    "option_a": "Creating objects without specifying the exact class to be created",
+    "option_b": "Optimizing memory usage",
+    "option_c": "Managing database transactions",
+    "option_d": "Implementing complex algorithms",
+    "correct_options": [
+      "A"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 40,
+    "explanation": "Factory pattern encapsulates object creation logic.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:00.019326"
+  },
+  {
+    "subject_name": "Object Oriented Design (OOAD)",
+    "order_index": 18,
+    "level_number": 1,
+    "id": "dca5dcbf-4001-4ed8-be81-af5738f76844",
+    "level_id": "7e5e8b1f-1829-4482-9a4c-7f6da9036426",
+    "question_text": "The Dependency Inversion Principle helps in creating ___ applications.",
+    "option_a": "Loosely-coupled",
+    "option_b": "Tightly-coupled",
+    "option_c": "Monolithic",
+    "option_d": "Web-only",
+    "correct_options": [
+      "A"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 40,
+    "explanation": "Loose coupling makes the system flexible and maintainable.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:00.137338"
+  },
+  {
+    "subject_name": "Object Oriented Design (OOAD)",
+    "order_index": 18,
+    "level_number": 1,
+    "id": "e85eec1e-20a7-45f6-b8c7-d8a83dea18e0",
+    "level_id": "7e5e8b1f-1829-4482-9a4c-7f6da9036426",
+    "question_text": "What is the primary goal of the 'Interface Segregation Principle'?",
+    "option_a": "To have one large interface for all clients",
+    "option_b": "To ensure that non-related methods are not grouped together in one interface",
+    "option_c": "To hide all methods",
+    "option_d": "To use inheritance more often",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "easy",
+    "timer_seconds": 30,
+    "explanation": "ISP states that no client should be forced to depend on methods it does not use.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:00.144621"
+  },
+  {
+    "subject_name": "Object Oriented Design (OOAD)",
+    "order_index": 18,
+    "level_number": 1,
+    "id": "ebdd2e14-0b0d-4582-b4d6-82c6d74ef781",
+    "level_id": "7e5e8b1f-1829-4482-9a4c-7f6da9036426",
+    "question_text": "An 'Activity Diagram' is most similar to which traditional diagram?",
+    "option_a": "Flowchart",
+    "option_b": "Pie Chart",
+    "option_c": "Bar Chart",
+    "option_d": "ER Diagram",
+    "correct_options": [
+      "A"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 40,
+    "explanation": "Activity diagrams model the workflow and logic of a process.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:00.080335"
+  },
+  {
+    "subject_name": "Object Oriented Design (OOAD)",
+    "order_index": 18,
+    "level_number": 1,
+    "id": "f422d945-8db5-427f-a830-fc7772e78284",
+    "level_id": "7e5e8b1f-1829-4482-9a4c-7f6da9036426",
+    "question_text": "Which access modifier allows members to be accessed within the same package and by subclasses in other packages?",
+    "option_a": "Public",
+    "option_b": "Private",
+    "option_c": "Protected",
+    "option_d": "Default",
+    "correct_options": [
+      "C"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 35,
+    "explanation": "This allows fine-grained control in inheritance hierarchies.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:00.125162"
+  },
+  {
+    "subject_name": "Object Oriented Design (OOAD)",
+    "order_index": 18,
+    "level_number": 1,
+    "id": "f5669340-50d8-4df5-9302-2f76c13e6cbb",
+    "level_id": "7e5e8b1f-1829-4482-9a4c-7f6da9036426",
+    "question_text": "The GRASP 'Pure Fabrication' pattern suggests creating a class that doesn't represent a real-world domain concept and to achieve:",
+    "option_a": "Lower performance",
+    "option_b": "High cohesion, low coupling, and reusability",
+    "option_c": "More lines of code",
+    "option_d": "Complexity",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 55,
+    "explanation": "Services like 'Logger' or 'DBConnector' are pure fabrications.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:00.121577"
+  },
+  {
+    "subject_name": "Object Oriented Design (OOAD)",
+    "order_index": 18,
+    "level_number": 1,
+    "id": "f6b79b7e-d215-4350-857d-dca810e65db1",
+    "level_id": "7e5e8b1f-1829-4482-9a4c-7f6da9036426",
+    "question_text": "High cohesion and low coupling aims for:",
+    "option_a": "Rigid code that never changes",
+    "option_b": "Modular, maintainable, and understandable code",
+    "option_c": "Code that runs faster",
+    "option_d": "Code that uses less memory",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 40,
+    "explanation": "Cohesion is how focused a module is; coupling is how much it depends on others.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:22:00.066505"
+  }
+]

@@ -127,13 +127,13 @@ const ChallengeManager = () => {
                     </div>
                     <div className="flex gap-2">
                         <button
-                            onClick={handleDecline}
+                            aria-label="Decline challenge" onClick={handleDecline}
                             className="p-2 bg-[#F5F5F5] text-[#6b6b6b] rounded-xl hover:bg-[#E8E8E8] transition-colors"
                         >
                             <X className="w-5 h-5" />
                         </button>
                         <button
-                            onClick={handleAccept}
+                            aria-label="Accept challenge" onClick={handleAccept}
                             className="p-2 bg-gradient-to-r from-[#D4641A] to-[#8B2500] text-white rounded-xl shadow-md hover:scale-105 transition-transform"
                         >
                             <Check className="w-5 h-5" />

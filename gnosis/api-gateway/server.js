@@ -109,6 +109,8 @@ const generalLimiter = rateLimit({
   }
 });
 app.use(generalLimiter);
+app.use(['/auth/login','/auth/register'],rateLimit({windowMs:60000,limit:45}));
+app.use(['/auth/forgot-password-step1','/auth/forgot-password-step2'],rateLimit({windowMs:900000,limit:5}));
 
 // Health route - BEFORE auth middleware
 app.get('/health', (req, res) => {
@@ -130,6 +132,14 @@ app.get('/metrics', metricsHandler);
 
 // Auth middleware - AFTER health
 app.use(authenticateToken);
+app.use((req,res,next)=>{
+  const actor=req.headers['x-user-id'];
+  if(!actor)return next();
+  if(req.path.startsWith('/xp/award'))return res.sendStatus(403);
+  const owned=req.path.match(/^\/(?:progress\/|xp\/user\/)([a-f0-9-]{36})(?:\/|$)/i);
+  if(owned&&owned[1]!==actor&&(req.path.startsWith('/progress/')||req.path.endsWith('/history')))return res.sendStatus(403);
+  next();
+});
 app.use(answerTimingMiddleware);
 
 const quizAnswerLimiter = rateLimit({

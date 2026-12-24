@@ -1,3 +1,4 @@
+import {avatar} from '../lib/avatar';
 import React, { useEffect, useState, useRef } from "react";
 import { NavLink, useNavigate } from "react-router-dom";
 import { BookOpen, Trophy, Swords, User, Bell, X, Check, ArrowRight, UserPlus } from "lucide-react";
@@ -95,7 +96,7 @@ export default function Layout({ children }) {
           {/* Logo Robot Part */}
           <div className="w-9 h-9 overflow-hidden rounded-lg bg-white border border-[#E8DFD1] flex items-center justify-center shadow-sm hover:scale-105 transition-transform">
             <img 
-              src="https://lh3.googleusercontent.com/aida-public/AB6AXuAM7GOawTVMkkB-wztpXBJP5Rfz5TZHlyX8EFeTMLSniouALaSQ_4B2ayHEq78UEPBhhBLMBipPamETUxoB_Si_jkIi_TR--jjA-go_mB4q3yGLWXrJuezshIm52Uh2qdBknGvIPWqKhhbDE6bQnQBXHv2epya8a-Aag5nPRhG-5tfDfe1efu0s0MAYyy50czFBRz6xwOTxF-8_V2e0oiBuUa8KKGTyj8I9b--zMqdmXqCXZjB3Fr1qj5-81RA_vkiC80dvbrSoe3kO" 
+              src="/assets/img_ae1eb6dd7f.jpg" 
               alt="Mascot" 
               className="w-full h-full object-contain p-1"
             />
@@ -179,7 +180,7 @@ export default function Layout({ children }) {
             className="w-10 h-10 bg-[#FAF7F2] rounded-full flex items-center justify-center text-[#8B2500] font-bold uppercase cursor-pointer shadow-sm ring-2 ring-white hover:ring-[#8B2500]/20 transition-all overflow-hidden border border-[#E8DFD1]"
           >
             <img 
-              src={imageMap?.avatars?.[user?.id] || `https://api.dicebear.com/7.x/avataaars/svg?seed=${user?.username}`} 
+              src={imageMap?.avatars?.[user?.id] || avatar(user?.username)} 
               alt="Avatar" 
               className="w-full h-full object-cover" 
             />

@@ -1,0 +1,1006 @@
+[
+  {
+    "subject_name": "Microprocessors",
+    "order_index": 10,
+    "level_number": 3,
+    "id": "07725708-6b31-4dd9-8582-25349c936f9c",
+    "level_id": "12ba3772-8cdf-4a15-83d4-9ad9941bea0d",
+    "question_text": "A 1K x 8 bit RAM chip has how many address lines?",
+    "option_a": "8",
+    "option_b": "10",
+    "option_c": "12",
+    "option_d": "16",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 30,
+    "explanation": "2^10 = 1024, so 10 address lines are needed.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:53.512591"
+  },
+  {
+    "subject_name": "Microprocessors",
+    "order_index": 10,
+    "level_number": 3,
+    "id": "09d92841-bf1e-4207-a762-a5c2c77150c8",
+    "level_id": "12ba3772-8cdf-4a15-83d4-9ad9941bea0d",
+    "question_text": "Which listed 8085 flags are unchanged by DAD? Select all that apply.",
+    "option_a": "CY",
+    "option_b": "Z",
+    "option_c": "S",
+    "option_d": "P",
+    "correct_options": [
+      "B",
+      "C",
+      "D"
+    ],
+    "question_type": "multi_correct",
+    "timer_seconds": 40,
+    "explanation": "DAD updates carry only. Zero, sign and parity retain their prior values.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:53.484849"
+  },
+  {
+    "subject_name": "Microprocessors",
+    "order_index": 10,
+    "level_number": 3,
+    "id": "0db01f81-1fcd-4917-aa86-29e4f017b7a4",
+    "level_id": "12ba3772-8cdf-4a15-83d4-9ad9941bea0d",
+    "question_text": "Which mode of 8255 is known as 'Strobed I/O Mode'?",
+    "option_a": "Mode 0",
+    "option_b": "Mode 1",
+    "option_c": "Mode 2",
+    "option_d": "BSR Mode",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 30,
+    "explanation": "Mode 1 provides handshaking (strobed) signals for data transfer.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:53.445753"
+  },
+  {
+    "subject_name": "Microprocessors",
+    "order_index": 10,
+    "level_number": 3,
+    "id": "0debad44-c2f5-4d0f-8ed2-171330f9a54f",
+    "level_id": "12ba3772-8cdf-4a15-83d4-9ad9941bea0d",
+    "question_text": "The 8259 PIC operates in which mode to automatically rotate priorities among 8 devices?",
+    "option_a": "Fully Nested Mode",
+    "option_b": "Automatic Rotation Mode",
+    "option_c": "Specific Rotation Mode",
+    "option_d": "Special Mask Mode",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 45,
+    "explanation": "Automatic rotation ensures that once a device is served, it gets the lowest priority, preventing starvation.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:53.608842"
+  },
+  {
+    "subject_name": "Microprocessors",
+    "order_index": 10,
+    "level_number": 3,
+    "id": "107ac862-4029-4331-9789-0085b43dd5f0",
+    "level_id": "12ba3772-8cdf-4a15-83d4-9ad9941bea0d",
+    "question_text": "What is the 8251 chip commonly used for?",
+    "option_a": "Parallel port",
+    "option_b": "USART (Universal Synchronous Asynchronous Receiver Transmitter)",
+    "option_c": "Interrupt management",
+    "option_d": "Video processing",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 30,
+    "explanation": "8251 facilitates serial communication between the microprocessor and peripherals.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:53.411545"
+  },
+  {
+    "subject_name": "Microprocessors",
+    "order_index": 10,
+    "level_number": 3,
+    "id": "1229a8fd-9a21-4bce-9ff7-f9161929fb4b",
+    "level_id": "12ba3772-8cdf-4a15-83d4-9ad9941bea0d",
+    "question_text": "What is 'I/O Mapped I/O' (Isolated I/O)?",
+    "option_a": "Treating I/O as memory",
+    "option_b": "Using separate address space and instructions (IN/OUT) for I/O devices",
+    "option_c": "Mapping I/O to the stack",
+    "option_d": "Using virtual memory for I/O",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 30,
+    "explanation": "Isolated I/O keeps memory and port addresses separate.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:53.474954"
+  },
+  {
+    "subject_name": "Microprocessors",
+    "order_index": 10,
+    "level_number": 3,
+    "id": "143455cb-74db-4458-b675-0737f2249d21",
+    "level_id": "12ba3772-8cdf-4a15-83d4-9ad9941bea0d",
+    "question_text": "After executing 'PUSH PSW', where is the Accumulator stored relative to the Stack Pointer?",
+    "option_a": "At [SP-1]",
+    "option_b": "At [SP-2]",
+    "option_c": "At [SP+1]",
+    "option_d": "At [SP]",
+    "correct_options": [
+      "A"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 40,
+    "explanation": "Accumulator is stored at SP-1, and Flags at SP-2. The SP itself ends up at SP-2.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:53.494657"
+  },
+  {
+    "subject_name": "Microprocessors",
+    "order_index": 10,
+    "level_number": 3,
+    "id": "14b840d5-163a-4612-bfa3-1ab3e958aa0e",
+    "level_id": "12ba3772-8cdf-4a15-83d4-9ad9941bea0d",
+    "question_text": "The Auxiliary Carry flag (AC) is mainly used for which type of arithmetic?",
+    "option_a": "Binary",
+    "option_b": "Signed integer",
+    "option_c": "BCD (Binary Coded Decimal)",
+    "option_d": "Floating point",
+    "correct_options": [
+      "C"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 35,
+    "explanation": "The AC flag is used by the DAA instruction to adjust the result of BCD addition.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:53.432198"
+  },
+  {
+    "subject_name": "Microprocessors",
+    "order_index": 10,
+    "level_number": 3,
+    "id": "1679b7fa-b764-426b-ac8a-20ca0a1e5880",
+    "level_id": "12ba3772-8cdf-4a15-83d4-9ad9941bea0d",
+    "question_text": "What is the vector address for the RST 6.5 interrupt?",
+    "option_a": "0024H",
+    "option_b": "0034H",
+    "option_c": "002CH",
+    "option_d": "003CH",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 40,
+    "explanation": "RST 6.5 address = 6.5 * 8 = 52 (decimal) = 34H (hex).",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:53.425312"
+  },
+  {
+    "subject_name": "Microprocessors",
+    "order_index": 10,
+    "level_number": 3,
+    "id": "1e82bfb8-1fe6-4106-86b2-c3ca27122fb7",
+    "level_id": "12ba3772-8cdf-4a15-83d4-9ad9941bea0d",
+    "question_text": "What is the maximum number of interrupts an 8259 can handle in a single master configuration?",
+    "option_a": "4",
+    "option_b": "8",
+    "option_c": "15",
+    "option_d": "64",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 30,
+    "explanation": "One 8259 chip has 8 priority levels (IR0-IR7).",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:53.468512"
+  },
+  {
+    "subject_name": "Microprocessors",
+    "order_index": 10,
+    "level_number": 3,
+    "id": "2646f0e7-0f23-420f-b373-ab8dd6a0bc78",
+    "level_id": "12ba3772-8cdf-4a15-83d4-9ad9941bea0d",
+    "question_text": "What is the function of the 8259 chip?",
+    "option_a": "DMA Controller",
+    "option_b": "Programmable Interrupt Controller (PIC)",
+    "option_c": "Keyboard Controller",
+    "option_d": "Timer/Counter",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 30,
+    "explanation": "The 8259 manages multiple interrupt requests and provides them to the CPU in a prioritized manner.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:53.405227"
+  },
+  {
+    "subject_name": "Microprocessors",
+    "order_index": 10,
+    "level_number": 3,
+    "id": "309536c2-e75e-4f31-b07d-7561b954c7fb",
+    "level_id": "12ba3772-8cdf-4a15-83d4-9ad9941bea0d",
+    "question_text": "When cascading multiple 8259 chips, how many interrupts can be handled using one master and eight slaves?",
+    "option_a": "16",
+    "option_b": "32",
+    "option_c": "64",
+    "option_d": "128",
+    "correct_options": [
+      "C"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 40,
+    "explanation": "There are 8 slaves, each handling 8 interrupts, total 8x8 = 64.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:53.47182"
+  },
+  {
+    "subject_name": "Microprocessors",
+    "order_index": 10,
+    "level_number": 3,
+    "id": "31902c47-bdaa-4e10-915a-e8a774f4adf1",
+    "level_id": "12ba3772-8cdf-4a15-83d4-9ad9941bea0d",
+    "question_text": "How many states are in the 'Bus Idle' machine cycle?",
+    "option_a": "1",
+    "option_b": "2",
+    "option_c": "3",
+    "option_d": "variable",
+    "correct_options": [
+      "C"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 30,
+    "explanation": "A typical bus idle cycle in 8085 takes 3 T-states.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:53.596301"
+  },
+  {
+    "subject_name": "Microprocessors",
+    "order_index": 10,
+    "level_number": 3,
+    "id": "34e2bd49-dd44-41af-b4d6-50ef17a6f336",
+    "level_id": "12ba3772-8cdf-4a15-83d4-9ad9941bea0d",
+    "question_text": "Which chip integrates 256 bytes of RAM, three I/O ports, and a timer?",
+    "option_a": "8255",
+    "option_b": "8155",
+    "option_c": "8279",
+    "option_d": "8251",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 40,
+    "explanation": "The 8155 is a commonly used multi-function support chip for 8085.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:53.612377"
+  },
+  {
+    "subject_name": "Microprocessors",
+    "order_index": 10,
+    "level_number": 3,
+    "id": "36bc4793-101b-4b77-9917-1c0eaa5200c2",
+    "level_id": "12ba3772-8cdf-4a15-83d4-9ad9941bea0d",
+    "question_text": "Which instruction is used to swap the contents of HL and DE register pairs?",
+    "option_a": "MOV H, D",
+    "option_b": "XCHG",
+    "option_c": "STAX D",
+    "option_d": "SPHL",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 40,
+    "explanation": "XCHG (Exchange) swaps H with D and L with E.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:53.428463"
+  },
+  {
+    "subject_name": "Microprocessors",
+    "order_index": 10,
+    "level_number": 3,
+    "id": "411cf8f6-c686-4bf2-b759-d85a124bad91",
+    "level_id": "12ba3772-8cdf-4a15-83d4-9ad9941bea0d",
+    "question_text": "What makes an 8085 hardware interrupt vectored?",
+    "option_a": "The CPU uses a predefined interrupt vector address",
+    "option_b": "An interrupt that can be masked",
+    "option_c": "An interrupt used for graphics",
+    "option_d": "A non-maskable interrupt only",
+    "correct_options": [
+      "A"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 25,
+    "explanation": "The processor branches to a predefined service address. Maskability is independent of vectoring.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:53.401555"
+  },
+  {
+    "subject_name": "Microprocessors",
+    "order_index": 10,
+    "level_number": 3,
+    "id": "41a74e74-68f9-4f54-a76c-14b6fd8aa487",
+    "level_id": "12ba3772-8cdf-4a15-83d4-9ad9941bea0d",
+    "question_text": "What does a 'Tri-state' buffer allow?",
+    "option_a": "Three different voltages",
+    "option_b": "To disconnect a device output from the bus (High-Impedance state)",
+    "option_c": "Storage of 3 bits",
+    "option_d": "Fast switching",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 30,
+    "explanation": "Tri-state (0, 1, and Hi-Z) allows multiple devices to share the same bus lines without conflict.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:53.586556"
+  },
+  {
+    "subject_name": "Microprocessors",
+    "order_index": 10,
+    "level_number": 3,
+    "id": "45853164-bbce-461e-bcbb-ba928e4a9cc4",
+    "level_id": "12ba3772-8cdf-4a15-83d4-9ad9941bea0d",
+    "question_text": "Which pin of 8255 is used as a strobe signal in Mode 1 input operations?",
+    "option_a": "STB'",
+    "option_b": "IBF",
+    "option_c": "INTR",
+    "option_d": "ACK'",
+    "correct_options": [
+      "A"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 30,
+    "explanation": "STB' (Strobe Input) is used to load data into the port latch.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:53.6293"
+  },
+  {
+    "subject_name": "Microprocessors",
+    "order_index": 10,
+    "level_number": 3,
+    "id": "4a87395a-c35a-4d7e-9e14-787ee73527ea",
+    "level_id": "12ba3772-8cdf-4a15-83d4-9ad9941bea0d",
+    "question_text": "What is an R-2R ladder used for?",
+    "option_a": "Analog-to-Digital Converter",
+    "option_b": "Digital-to-Analog Converter",
+    "option_c": "Voltage Regulation",
+    "option_d": "Serial Communication",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 30,
+    "explanation": "R-2R is a common simple architecture for DACs.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:53.501035"
+  },
+  {
+    "subject_name": "Microprocessors",
+    "order_index": 10,
+    "level_number": 3,
+    "id": "58161e68-f715-4315-b6a3-8b04fb1c7ce3",
+    "level_id": "12ba3772-8cdf-4a15-83d4-9ad9941bea0d",
+    "question_text": "How many T-states are required for the 'LDA 2000H' instruction?",
+    "option_a": "4",
+    "option_b": "10",
+    "option_c": "13",
+    "option_d": "7",
+    "correct_options": [
+      "C"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 40,
+    "explanation": "It involves Opcode Fetch (4), Memory Read (3), Memory Read (3), and another Memory Read (3) to get the data = 13 T-states.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:53.43947"
+  },
+  {
+    "subject_name": "Microprocessors",
+    "order_index": 10,
+    "level_number": 3,
+    "id": "641da242-4828-4e11-8373-fdd2c54ee34f",
+    "level_id": "12ba3772-8cdf-4a15-83d4-9ad9941bea0d",
+    "question_text": "What is the function of the 8251's 'C/D' pin?",
+    "option_a": "Chip Disable",
+    "option_b": "Control/Data selection",
+    "option_c": "Clock Divider",
+    "option_d": "Carry Detection",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 30,
+    "explanation": "C/D pin high selects the Control or Status register; low selects the Data buffer.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:53.616174"
+  },
+  {
+    "subject_name": "Microprocessors",
+    "order_index": 10,
+    "level_number": 3,
+    "id": "7631a378-fb1e-4296-b795-aa1ed53fa7f7",
+    "level_id": "12ba3772-8cdf-4a15-83d4-9ad9941bea0d",
+    "question_text": "What addressing mode is used in 'RST 5'?",
+    "option_a": "Direct",
+    "option_b": "Implied / Registered",
+    "option_c": "Immediate",
+    "option_d": "Indexed",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 35,
+    "explanation": "The target address is pre-defined and implied by the instruction opcode.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:53.455948"
+  },
+  {
+    "subject_name": "Microprocessors",
+    "order_index": 10,
+    "level_number": 3,
+    "id": "80e53fed-053b-4a66-b7ef-91444c22da13",
+    "level_id": "12ba3772-8cdf-4a15-83d4-9ad9941bea0d",
+    "question_text": "The instruction 'MOV M, A' uses which addressing mode?",
+    "option_a": "Register",
+    "option_b": "Register Indirect",
+    "option_c": "Direct",
+    "option_d": "Immediate",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 25,
+    "explanation": "It accesses memory via the address stored in the HL register pair.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:53.491323"
+  },
+  {
+    "subject_name": "Microprocessors",
+    "order_index": 10,
+    "level_number": 3,
+    "id": "854255e8-46e6-46c4-883d-07699b40d9b4",
+    "level_id": "12ba3772-8cdf-4a15-83d4-9ad9941bea0d",
+    "question_text": "What is the status of S1 and S0 for 'Memory Read'?",
+    "option_a": "0, 1",
+    "option_b": "1, 0",
+    "option_c": "1, 1",
+    "option_d": "0, 0",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 30,
+    "explanation": "For Memory Read: S1=1, S0=0.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:53.60455"
+  },
+  {
+    "subject_name": "Microprocessors",
+    "order_index": 10,
+    "level_number": 3,
+    "id": "867b0bb0-d580-4633-a45b-38a180a0a702",
+    "level_id": "12ba3772-8cdf-4a15-83d4-9ad9941bea0d",
+    "question_text": "What is the result in the Accumulator after executing 'XRI FFH'?",
+    "option_a": "Accumulator is cleared",
+    "option_b": "Accumulator contents are inverted (1's complement)",
+    "option_c": "Accumulator is set to all 1s",
+    "option_d": "No change",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 35,
+    "explanation": "XORing with 1s flips every bit.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:53.571358"
+  },
+  {
+    "subject_name": "Microprocessors",
+    "order_index": 10,
+    "level_number": 3,
+    "id": "92bdac09-c719-44ae-83c5-06fb5bcc4b9e",
+    "level_id": "12ba3772-8cdf-4a15-83d4-9ad9941bea0d",
+    "question_text": "What is the control word to set all ports (A, B, C) of 8255 to Output mode (Mode 0)?",
+    "option_a": "80H",
+    "option_b": "9BH",
+    "option_c": "00H",
+    "option_d": "FFH",
+    "correct_options": [
+      "A"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 40,
+    "explanation": "80H = 1000 0000 binary. Bit 7=1 (I/O), others 0 (Output/Mode 0).",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:53.497883"
+  },
+  {
+    "subject_name": "Microprocessors",
+    "order_index": 10,
+    "level_number": 3,
+    "id": "98bdfb44-90ea-4798-a558-2a95bdea54b7",
+    "level_id": "12ba3772-8cdf-4a15-83d4-9ad9941bea0d",
+    "question_text": "In the RIM instruction, which bit indicates the SID pin status?",
+    "option_a": "Bit 0",
+    "option_b": "Bit 4",
+    "option_c": "Bit 7",
+    "option_d": "Bit 6",
+    "correct_options": [
+      "C"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 30,
+    "explanation": "The 7th bit of the result of a RIM instruction contains the logic level of the SID pin.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:53.448985"
+  },
+  {
+    "subject_name": "Microprocessors",
+    "order_index": 10,
+    "level_number": 3,
+    "id": "996ab6ae-e71d-4c7b-a745-de7dcb5105d7",
+    "level_id": "12ba3772-8cdf-4a15-83d4-9ad9941bea0d",
+    "question_text": "In the 8255 control word, if Bit 7 is 0, what does it signify?",
+    "option_a": "I/O mode active",
+    "option_b": "BSR (Bit Set/Reset) mode active",
+    "option_c": "Port A is input",
+    "option_d": "Group A is Mode 2",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 40,
+    "explanation": "Bit 7 = 1 for I/O mode, Bit 7 = 0 for BSR mode.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:53.481573"
+  },
+  {
+    "subject_name": "Microprocessors",
+    "order_index": 10,
+    "level_number": 3,
+    "id": "9abc18eb-5100-467c-9a6e-d526df3579a9",
+    "level_id": "12ba3772-8cdf-4a15-83d4-9ad9941bea0d",
+    "question_text": "What is the purpose of the READY signal in 8085?",
+    "option_a": "To indicate the processor has finished a task",
+    "option_b": "To synchronize the CPU with slow memory or I/O devices",
+    "option_c": "To start the processor",
+    "option_d": "To reset the flags",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 40,
+    "explanation": "If the READY pin is low, the CPU enters a WAIT state until it becomes high.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:53.435849"
+  },
+  {
+    "subject_name": "Microprocessors",
+    "order_index": 10,
+    "level_number": 3,
+    "id": "a21a47c9-a0b2-4ce4-a558-3de99499bdb5",
+    "level_id": "12ba3772-8cdf-4a15-83d4-9ad9941bea0d",
+    "question_text": "Successive Approximation ADC (like ADC0804) uses which signal to indicate end of conversion?",
+    "option_a": "START",
+    "option_b": "INTR or EOC",
+    "option_c": "READY",
+    "option_d": "ALE",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 35,
+    "explanation": "End of Conversion (EOC) signal tells the CPU the digital data is ready.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:53.508407"
+  },
+  {
+    "subject_name": "Microprocessors",
+    "order_index": 10,
+    "level_number": 3,
+    "id": "a7c5b318-b2cb-43c6-ba8d-3947c9eec2d1",
+    "level_id": "12ba3772-8cdf-4a15-83d4-9ad9941bea0d",
+    "question_text": "During which T-state does the CPU start checking the READY pin?",
+    "option_a": "T1",
+    "option_b": "T2",
+    "option_c": "T3",
+    "option_d": "T4",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 45,
+    "explanation": "The CPU samples the READY pin during T2 of each machine cycle.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:53.465343"
+  },
+  {
+    "subject_name": "Microprocessors",
+    "order_index": 10,
+    "level_number": 3,
+    "id": "a7c97ab1-9f88-49e9-a48a-a11f900c53ba",
+    "level_id": "12ba3772-8cdf-4a15-83d4-9ad9941bea0d",
+    "question_text": "The 8251 USART operates in which communication modes?",
+    "option_a": "Only Asynchronous",
+    "option_b": "Only Synchronous",
+    "option_c": "Both Asynchronous and Synchronous",
+    "option_d": "Parallel",
+    "correct_options": [
+      "C"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 30,
+    "explanation": "USART stands for Universal Synchronous Asynchronous Receiver Transmitter.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:53.478261"
+  },
+  {
+    "subject_name": "Microprocessors",
+    "order_index": 10,
+    "level_number": 3,
+    "id": "a97f77da-9088-41e0-9303-2b2737fa6d63",
+    "level_id": "12ba3772-8cdf-4a15-83d4-9ad9941bea0d",
+    "question_text": "In 8255, what is the 'BSR' mode used for?",
+    "option_a": "Binary Status Register",
+    "option_b": "Bit Set/Reset mode for Port C",
+    "option_c": "Byte System Restore",
+    "option_d": "Bus Service Request",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 40,
+    "explanation": "BSR mode allows individual bits of Port C to be set or reset without affecting other bits.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:53.418814"
+  },
+  {
+    "subject_name": "Microprocessors",
+    "order_index": 10,
+    "level_number": 3,
+    "id": "afa75038-02b4-433b-8e7c-7012d46f3682",
+    "level_id": "12ba3772-8cdf-4a15-83d4-9ad9941bea0d",
+    "question_text": "In a DMA data transfer, who controls the address and data buses?",
+    "option_a": "The CPU",
+    "option_b": "The DMA Controller",
+    "option_c": "The Memory",
+    "option_d": "The User",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 40,
+    "explanation": "The DMA controller becomes the 'bus master' while the CPU is in a HOLD state.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:53.530743"
+  },
+  {
+    "subject_name": "Microprocessors",
+    "order_index": 10,
+    "level_number": 3,
+    "id": "b481bc02-9e19-4778-82e2-b7c543f20e93",
+    "level_id": "12ba3772-8cdf-4a15-83d4-9ad9941bea0d",
+    "question_text": "Which chip is a Programmable Keyboard and Display Interface?",
+    "option_a": "8255",
+    "option_b": "8279",
+    "option_c": "8251",
+    "option_d": "8237",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 30,
+    "explanation": "The 8279 handles matrix keyboards and multiplexed 7-segment displays.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:53.422158"
+  },
+  {
+    "subject_name": "Microprocessors",
+    "order_index": 10,
+    "level_number": 3,
+    "id": "bf799d6d-a754-4b2c-991d-08ad59f795b7",
+    "level_id": "12ba3772-8cdf-4a15-83d4-9ad9941bea0d",
+    "question_text": "The 'DAA' instruction works correctly only after which type of operation?",
+    "option_a": "Any logic operation",
+    "option_b": "ADD or ADC operation",
+    "option_c": "SUB or SBB operation",
+    "option_d": "MOV operation",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 35,
+    "explanation": "Intel 8085's DAA is designed only for addition; subtraction adjustment requires a different software logic.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:53.462217"
+  },
+  {
+    "subject_name": "Microprocessors",
+    "order_index": 10,
+    "level_number": 3,
+    "id": "c53760be-c083-49da-901b-cb0739cac171",
+    "level_id": "12ba3772-8cdf-4a15-83d4-9ad9941bea0d",
+    "question_text": "What is the purpose of the 'Instruction Register'?",
+    "option_a": "To store the data being processed",
+    "option_b": "To hold the opcode of the current instruction during decoding",
+    "option_c": "To store memory addresses",
+    "option_d": "To keep track of iterations",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 30,
+    "explanation": "The IR holds the fetched opcode for the instruction decoder.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:53.459129"
+  },
+  {
+    "subject_name": "Microprocessors",
+    "order_index": 10,
+    "level_number": 3,
+    "id": "c573086a-dc94-4ca6-aef1-b1e407a30560",
+    "level_id": "12ba3772-8cdf-4a15-83d4-9ad9941bea0d",
+    "question_text": "The 8253/8254 chip is a:",
+    "option_a": "Programmable Interrupt Controller",
+    "option_b": "Programmable Interval Timer/Counter",
+    "option_c": "DMA Controller",
+    "option_d": "Display Controller",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 30,
+    "explanation": "It contains three independent 16-bit counters for generating delays and measuring frequencies.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:53.414824"
+  },
+  {
+    "subject_name": "Microprocessors",
+    "order_index": 10,
+    "level_number": 3,
+    "id": "c57f1223-e592-44f0-87ae-de2d294632ad",
+    "level_id": "12ba3772-8cdf-4a15-83d4-9ad9941bea0d",
+    "question_text": "Which microprocessor introduced segmented memory addressing to the x86 family?",
+    "option_a": "8085",
+    "option_b": "8086",
+    "option_c": "8088",
+    "option_d": "80286",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 35,
+    "explanation": "The 8086 was the first 16-bit x86 processor and used segments (CS, DS, SS, ES) to address 1 MB of memory.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:53.624306"
+  },
+  {
+    "subject_name": "Microprocessors",
+    "order_index": 10,
+    "level_number": 3,
+    "id": "c6b4d80f-6b64-4ca9-b7bd-125d45e9ce75",
+    "level_id": "12ba3772-8cdf-4a15-83d4-9ad9941bea0d",
+    "question_text": "Which interrupt is both edge and level sensitive in 8085?",
+    "option_a": "INTR",
+    "option_b": "RST 7.5",
+    "option_c": "TRAP",
+    "option_d": "RST 5.5",
+    "correct_options": [
+      "C"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 35,
+    "explanation": "TRAP is edge-triggered to detect the signal and level-triggered to sustain the interrupt request.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:53.442661"
+  },
+  {
+    "subject_name": "Microprocessors",
+    "order_index": 10,
+    "level_number": 3,
+    "id": "cf449314-e4ab-499e-b347-20a5a88a6800",
+    "level_id": "12ba3772-8cdf-4a15-83d4-9ad9941bea0d",
+    "question_text": "In 'Memory Mapped I/O', how is an I/O device accessed?",
+    "option_a": "Using special IN and OUT instructions",
+    "option_b": "As if it were a memory location, using standard data transfer instructions (like MOV, LDA)",
+    "option_c": "By using a special bus",
+    "option_d": "It cannot be accessed directly",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "tricky",
+    "timer_seconds": 40,
+    "explanation": "Memory-mapped I/O treats device registers as memory addresses, which simplifies the instruction set but consumes address space.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:53.393409"
+  },
+  {
+    "subject_name": "Microprocessors",
+    "order_index": 10,
+    "level_number": 3,
+    "id": "d23cfc3e-324a-4f47-8f5b-863533feff22",
+    "level_id": "12ba3772-8cdf-4a15-83d4-9ad9941bea0d",
+    "question_text": "What is the purpose of the 'Stack'?",
+    "option_a": "Permanent storage of data",
+    "option_b": "LIFO (Last-In-First-Out) temporary storage for return addresses and register values",
+    "option_c": "Storing the OS",
+    "option_d": "Directly communicating with the screen",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "easy",
+    "timer_seconds": 25,
+    "explanation": "The stack resides in RAM and is crucial for handling subroutines and interrupts.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:53.600247"
+  },
+  {
+    "subject_name": "Microprocessors",
+    "order_index": 10,
+    "level_number": 3,
+    "id": "d40634b5-a0f3-4b06-8155-ba12a06e10ac",
+    "level_id": "12ba3772-8cdf-4a15-83d4-9ad9941bea0d",
+    "question_text": "What does the 'PCHL' instruction do?",
+    "option_a": "Copies Program Counter to HL",
+    "option_b": "Copies HL contents to Program Counter",
+    "option_c": "Copies Accumulator to HL",
+    "option_d": "Decrements Program Counter",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 40,
+    "explanation": "PCHL performs a jump to the address stored in the HL register pair.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:53.45253"
+  },
+  {
+    "subject_name": "Microprocessors",
+    "order_index": 10,
+    "level_number": 3,
+    "id": "dc3c04aa-ff3a-4c16-89f1-6917c3442eff",
+    "level_id": "12ba3772-8cdf-4a15-83d4-9ad9941bea0d",
+    "question_text": "Which interrupt signal has the lowest priority among hardware interrupts?",
+    "option_a": "RST 5.5",
+    "option_b": "INTR",
+    "option_c": "RST 7.5",
+    "option_d": "TRAP",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 35,
+    "explanation": "INTR is the lowest priority hardware interrupt in 8085.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:53.591587"
+  },
+  {
+    "subject_name": "Microprocessors",
+    "order_index": 10,
+    "level_number": 3,
+    "id": "dcf7478e-0c6c-4230-b18a-d1e00ac368a2",
+    "level_id": "12ba3772-8cdf-4a15-83d4-9ad9941bea0d",
+    "question_text": "Which chip is used for Direct Memory Access (DMA)?",
+    "option_a": "8251",
+    "option_b": "8237",
+    "option_c": "8255",
+    "option_d": "8253",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 30,
+    "explanation": "The 8237 DMA controller allows peripherals to transfer data directly to/from memory without CPU intervention.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:53.408206"
+  },
+  {
+    "subject_name": "Microprocessors",
+    "order_index": 10,
+    "level_number": 3,
+    "id": "e0b648ae-03c8-4351-8a1c-7f14bfeda193",
+    "level_id": "12ba3772-8cdf-4a15-83d4-9ad9941bea0d",
+    "question_text": "Which 8085 interrupt has the highest priority?",
+    "option_a": "RST 7.5",
+    "option_b": "TRAP",
+    "option_c": "INTR",
+    "option_d": "RST 5.5",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 30,
+    "explanation": "TRAP is a non-maskable interrupt and has the highest priority in the 8085 system.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:53.38599"
+  },
+  {
+    "subject_name": "Microprocessors",
+    "order_index": 10,
+    "level_number": 3,
+    "id": "e6ea04b0-6e9e-4d29-b839-18d1670fa4e4",
+    "level_id": "12ba3772-8cdf-4a15-83d4-9ad9941bea0d",
+    "question_text": "Which of the following are the port names in an 8255 PPI?",
+    "option_a": "Port A",
+    "option_b": "Port B",
+    "option_c": "Port C",
+    "option_d": "Port D",
+    "correct_options": [
+      "A",
+      "B",
+      "C"
+    ],
+    "question_type": "multi_correct",
+    "timer_seconds": 35,
+    "explanation": "Internal architecture of 8255 contains three 8-bit ports: A, B, and C (Port C can be split into two 4-bit nibbles).",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:53.39764"
+  },
+  {
+    "subject_name": "Microprocessors",
+    "order_index": 10,
+    "level_number": 3,
+    "id": "e8e5dc1c-8f1a-4b55-ac09-d5a2ccff8ed8",
+    "level_id": "12ba3772-8cdf-4a15-83d4-9ad9941bea0d",
+    "question_text": "Which ADC type is generally the fastest?",
+    "option_a": "Successive Approximation",
+    "option_b": "Flash (Parallel) ADC",
+    "option_c": "Dual Slope ADC",
+    "option_d": "Counter type ADC",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 30,
+    "explanation": "Flash ADCs use a bank of comparators to convert in one step.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:53.504167"
+  },
+  {
+    "subject_name": "Microprocessors",
+    "order_index": 10,
+    "level_number": 3,
+    "id": "f6d3088d-5e73-4824-a5da-14ae3aa4114d",
+    "level_id": "12ba3772-8cdf-4a15-83d4-9ad9941bea0d",
+    "question_text": "Which chip is commonly used to produce a baud rate for serial communication?",
+    "option_a": "8255",
+    "option_b": "8253/8254",
+    "option_c": "8259",
+    "option_d": "8279",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "medium",
+    "timer_seconds": 30,
+    "explanation": "Its counters can be used to generate the high-frequency clock needed for baud rate generators.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:53.487894"
+  },
+  {
+    "subject_name": "Microprocessors",
+    "order_index": 10,
+    "level_number": 3,
+    "id": "fdac9781-a2e3-44bc-af1c-8968bc1fca38",
+    "level_id": "12ba3772-8cdf-4a15-83d4-9ad9941bea0d",
+    "question_text": "What is the function of the 8255 chip in a microprocessor system?",
+    "option_a": "DMA Controller",
+    "option_b": "Programmable Peripheral Interface (PPI)",
+    "option_c": "Interrupt Controller",
+    "option_d": "RAM expansion",
+    "correct_options": [
+      "B"
+    ],
+    "question_type": "hard",
+    "timer_seconds": 35,
+    "explanation": "The 8255 provides programmable I/O ports for connecting various peripherals to the processor.",
+    "source": "pregenerated",
+    "created_at": "2026-05-27T10:21:53.389601"
+  }
+]

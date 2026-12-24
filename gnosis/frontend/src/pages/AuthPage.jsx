@@ -15,7 +15,6 @@ export default function AuthPage() {
     securityAnswer: "",
     newPassword: "",
   });
-  const [fetchedQuestion, setFetchedQuestion] = useState("");
   const [error, setError] = useState("");
   const [successMsg, setSuccessMsg] = useState("");
   const [loading, setLoading] = useState(false);
@@ -57,7 +56,7 @@ export default function AuthPage() {
         navigate("/home");
       } else if (view === "signup") {
         await api.post("/auth/register", {
-          username: formData.username,
+          username: formData.username.trim(),
           email: formData.email,
           password: formData.password,
           securityQuestion: formData.securityQuestion,
@@ -70,10 +69,9 @@ export default function AuthPage() {
         login(res.data.user, res.data.token);
         navigate("/home");
       } else if (view === "forgot-step1") {
-        const res = await api.post("/auth/forgot-password-step1", {
+        await api.post("/auth/forgot-password-step1", {
           email: formData.email,
         });
-        setFetchedQuestion(res.data.securityQuestion);
         submittingRef.current = false;
         setView("forgot-step2");
       } else if (view === "forgot-step2") {
@@ -94,7 +92,7 @@ export default function AuthPage() {
       );
       submittingRef.current = false;
     } finally {
-      setLoading(false);
+      submittingRef.current=false;setLoading(false);
     }
   };
 
@@ -120,7 +118,7 @@ export default function AuthPage() {
 
       <div className="w-[300px] h-[300px] bg-black rounded-xl overflow-hidden shadow-2xl mt-4">
         <img
-          src="https://lh3.googleusercontent.com/aida-public/AB6AXuBxU3mYfGuaq9yMjCHXFKy64CvBrhtVAh4aCrF6euu8Zr8lmPAzBMIyA44F43x1Jtvvj-vTBMJ3bE_X-l64EpLOe9SzE17rjsMnsn0LAMIhR04R4JGVMEVeEpaTO7uURPOmLnJSSyeiPNdX4J7qF_q1jnoTJPLMIPc1qkH6mnQ81Ar5s06BmSJk4gf3nd5MhGdovFvIEyl718AQCybQ4thtUeIej9Tg61_sXX6srG_J_sZs6IlBsMD0z7tW6GXd-6M_zqPRxHedJalA"
+          src="/assets/img_ae1eb6dd7f.jpg"
           alt="Gnosis Robot Mascot"
           className="w-full h-full object-cover"
         />
@@ -197,13 +195,19 @@ export default function AuthPage() {
                   {view === "forgot-step1" && (
                     <div className="mb-8">
                       <h2 className="text-3xl font-extrabold text-[#1a1a1a] mb-2">Recover Access</h2>
-                      <p className="text-[#6b6b6b] text-base">Enter your email to retrieve your security question.</p>
+                      <p className="text-[#6b6b6b] text-base">Enter the email you used at registration.</p>
                     </div>
                   )}
                   {view === "forgot-step2" && (
                     <div className="mb-8">
                       <h2 className="text-3xl font-extrabold text-[#1a1a1a] mb-2">Security Check</h2>
-                      <p className="text-[#6b6b6b] text-base">Answer your security question to reset your password.</p>
+                      <p className="text-[#6b6b6b] text-base">Enter the answer you chose at registration.</p>
+                      <details className="mt-2 text-sm text-[#6b6b6b]">
+                        <summary className="cursor-pointer">Show all registration questions</summary>
+                        <ul className="list-disc pl-5 text-left">
+                          {predefinedQuestions.map(q => <li key={q}>{q}</li>)}
+                        </ul>
+                      </details>
                     </div>
                   )}
 
@@ -221,7 +225,7 @@ export default function AuthPage() {
                     </div>
                   )}
 
-                  <form onSubmit={handleSubmit} className="space-y-5">
+                  <form onSubmit={handleSubmit} className="space-y-5"><p className="text-sm text-[#6b6b6b]">Use a unique password and keep your recovery answer private. No email is sent.</p>
                     {/* SIGNUP FIELDS */}
                     {view === "signup" && (
                       <div>
@@ -232,7 +236,7 @@ export default function AuthPage() {
                           <input
                             type="text"
                             required
-                            value={formData.username}
+                            name="username" autoComplete="username" value={formData.username}
                             onChange={(e) => setFormData({ ...formData, username: e.target.value })}
                             className="w-full pl-4 pr-4 py-3.5 bg-[#FAF7F2] border border-[#E8DFD1] rounded-xl focus:outline-none focus:border-[#D4641A] focus:bg-white transition-colors text-[#1a1a1a] font-medium"
                             placeholder="CodeNinja"
@@ -254,10 +258,10 @@ export default function AuthPage() {
                           <input
                             type="email"
                             required
-                            value={formData.email}
+                            name="email" value={formData.email}
                             onChange={(e) => setFormData({ ...formData, email: e.target.value })}
                             className="w-full pl-11 pr-4 py-3.5 bg-[#FAF7F2] border border-[#E8DFD1] rounded-xl focus:outline-none focus:border-[#D4641A] focus:bg-white transition-colors text-[#1a1a1a] font-medium placeholder:font-normal"
-                            placeholder="arjun@sage.edu"
+                            placeholder="learner@example.invalid" autoComplete="email"
                           />
                         </div>
                       </div>
@@ -272,7 +276,7 @@ export default function AuthPage() {
                         <div className="relative">
                           <select
                             required
-                            value={formData.securityQuestion}
+                            name="securityQuestion" value={formData.securityQuestion}
                             onChange={(e) => setFormData({ ...formData, securityQuestion: e.target.value })}
                             className="w-full px-4 py-3.5 bg-[#FAF7F2] border border-[#E8DFD1] rounded-xl focus:outline-none focus:border-[#D4641A] focus:bg-white transition-colors text-[#1a1a1a] font-medium appearance-none"
                           >
@@ -292,12 +296,12 @@ export default function AuthPage() {
                     {(view === "signup" || view === "forgot-step2") && (
                       <div>
                         <label className="block text-sm font-bold text-[#1a1a1a] mb-2">
-                          {view === "signup" ? "Security Answer" : `Q: ${fetchedQuestion}`}
+                          Security Answer
                         </label>
                         <input
-                          type="text"
+                          type="password"
                           required
-                          value={formData.securityAnswer}
+                          autoComplete="off" name="securityAnswer" value={formData.securityAnswer}
                           onChange={(e) => setFormData({ ...formData, securityAnswer: e.target.value })}
                           className="w-full px-4 py-3.5 bg-[#FAF7F2] border border-[#E8DFD1] rounded-xl focus:outline-none focus:border-[#D4641A] focus:bg-white transition-colors text-[#1a1a1a] font-medium"
                           placeholder="Your answer..."
@@ -318,7 +322,7 @@ export default function AuthPage() {
                           <input
                             type="password"
                             required
-                            value={formData.newPassword}
+                            name="newPassword" autoComplete="new-password" value={formData.newPassword}
                             onChange={(e) => setFormData({ ...formData, newPassword: e.target.value })}
                             className="w-full pl-11 pr-4 py-3.5 bg-[#FAF7F2] border border-[#E8DFD1] rounded-xl focus:outline-none focus:border-[#D4641A] focus:bg-white transition-colors text-[#1a1a1a] font-medium tracking-widest placeholder:tracking-normal placeholder:font-normal"
                             placeholder="••••••••"
@@ -354,7 +358,7 @@ export default function AuthPage() {
                           <input
                             type="password"
                             required
-                            value={formData.password}
+                            name="password" autoComplete={view==="signup"?"new-password":"current-password"} value={formData.password}
                             onChange={(e) => setFormData({ ...formData, password: e.target.value })}
                             className="w-full pl-11 pr-4 py-3.5 bg-[#FAF7F2] border border-[#E8DFD1] rounded-xl focus:outline-none focus:border-[#D4641A] focus:bg-white transition-colors text-[#1a1a1a] font-medium tracking-widest placeholder:tracking-normal placeholder:font-normal"
                             placeholder="••••••••"
@@ -374,7 +378,7 @@ export default function AuthPage() {
                         <div className="flex items-center gap-2">
                           {view === "login" ? "Continue to Gnosis" :
                            view === "signup" ? "Create Account" :
-                           view === "forgot-step1" ? "Fetch Security Question" :
+                           view === "forgot-step1" ? "Continue" :
                            "Reset Password"}
                           <ArrowRight size={20} className="group-hover:translate-x-1 transition-transform" />
                         </div>
@@ -405,7 +409,7 @@ export default function AuthPage() {
             {/* Terms Footer */}
             <div className="mt-8 text-center relative z-10">
               <p className="text-sm font-medium text-[#6b6b6b]">
-                By continuing, you agree to our <a href="#" className="text-[#8B2500] font-bold underline decoration-[#8B2500]/30 underline-offset-2 hover:decoration-[#8B2500]">Terms of Service</a>
+                {view==="signup"?"Username: 3–20 letters or digits. Password: at least 8 characters, maximum 72 bytes.":"Use the email you registered with."}
               </p>
             </div>
           </motion.div>

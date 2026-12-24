@@ -1,3 +1,4 @@
+import {avatar} from '../lib/avatar';
 import React, { useEffect, useState, useRef } from "react";
 import { useParams, useNavigate, useLocation } from "react-router-dom";
 import Layout from "../components/Layout";
@@ -180,7 +181,7 @@ export default function ChallengeSent() {
                         {/* Profile Image with Ring */}
                         <div className="w-40 h-40 md:w-48 md:h-48 rounded-[3rem] bg-white p-3 shadow-2xl border-2 border-[#E6D8C4] relative z-10 overflow-hidden transform rotate-3">
                             <img 
-                                src={imageMap?.avatars?.[friendId] || "https://api.dicebear.com/7.x/avataaars/svg?seed=" + toUsername} 
+                                src={imageMap?.avatars?.[friendId] || avatar(toUsername)} 
                                 alt={toUsername}
                                 className="w-full h-full object-cover rounded-[2.5rem]"
                             />
