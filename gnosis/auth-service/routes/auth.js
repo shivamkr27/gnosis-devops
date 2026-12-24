@@ -111,33 +111,13 @@ router.post('/login', async (req, res) => {
   }
 });
 
-// ── Forgot Password Step 1 — return security question for email ───────
-router.post('/forgot-password-step1', async (req, res) => {
-  const { email } = req.body;
-  if (!email) {
-    return res.status(400).json({ error: 'email is required' });
-  }
-
-  try {
-    const result = await pool.query(
-      `SELECT u.id, sq.question
-       FROM users u
-       JOIN security_questions sq ON sq.user_id = u.id
-       WHERE u.email = $1`,
-      [email]
-    );
-
-    if (result.rows.length === 0) {
-      return res.status(404).json({ error: 'no account found with that email, or no security question set' });
-    }
-
-    // frontend reads res.data.securityQuestion
-    return res.json({ securityQuestion: result.rows[0].question });
-  } catch (error) {
-    console.error('Forgot step1 error:', error);
-    return res.status(500).json({ error: 'internal server error' });
-  }
+// Never disclose whether the address exists or which question it uses.
+router.post('/forgot-password-step1', (_req, res) => {
+  return res.json({ securityQuestion: 'Enter the answer you chose at registration.' });
 });
+
+// Match the registration work factor even when there is no stored answer.
+const missingAnswerHash = bcrypt.hashSync(require('node:crypto').randomBytes(32).toString('hex'), 10);
 
 // ── Forgot Password Step 2 — verify answer and reset password ─────────
 router.post('/forgot-password-step2', async (req, res) => {
@@ -159,20 +139,17 @@ router.post('/forgot-password-step2', async (req, res) => {
       [email]
     );
 
-    if (result.rows.length === 0) {
-      return res.status(404).json({ error: 'no account found with that email' });
-    }
-
-    const { id: userId, answer_hash } = result.rows[0];
+    const account = result.rows[0];
     const answerMatch = await bcrypt.compare(
       securityAnswer.toLowerCase().trim(),
-      answer_hash
+      account?.answer_hash || missingAnswerHash
     );
 
-    if (!answerMatch) {
-      return res.status(401).json({ error: 'incorrect security answer' });
+    if (!account?.answer_hash || !answerMatch) {
+      return res.status(401).json({ error: 'Unable to verify these recovery details.' });
     }
 
+    const userId = account.id;
     const newHash = await bcrypt.hash(newPassword, 12);
     await pool.query('UPDATE users SET password_hash = $1 WHERE id = $2', [newHash, userId]);
 

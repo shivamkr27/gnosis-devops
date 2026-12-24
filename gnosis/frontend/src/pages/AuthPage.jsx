@@ -15,7 +15,6 @@ export default function AuthPage() {
     securityAnswer: "",
     newPassword: "",
   });
-  const [fetchedQuestion, setFetchedQuestion] = useState("");
   const [error, setError] = useState("");
   const [successMsg, setSuccessMsg] = useState("");
   const [loading, setLoading] = useState(false);
@@ -70,10 +69,9 @@ export default function AuthPage() {
         login(res.data.user, res.data.token);
         navigate("/home");
       } else if (view === "forgot-step1") {
-        const res = await api.post("/auth/forgot-password-step1", {
+        await api.post("/auth/forgot-password-step1", {
           email: formData.email,
         });
-        setFetchedQuestion(res.data.securityQuestion);
         submittingRef.current = false;
         setView("forgot-step2");
       } else if (view === "forgot-step2") {
@@ -197,13 +195,19 @@ export default function AuthPage() {
                   {view === "forgot-step1" && (
                     <div className="mb-8">
                       <h2 className="text-3xl font-extrabold text-[#1a1a1a] mb-2">Recover Access</h2>
-                      <p className="text-[#6b6b6b] text-base">Enter your email to retrieve your security question.</p>
+                      <p className="text-[#6b6b6b] text-base">Enter the email you used at registration.</p>
                     </div>
                   )}
                   {view === "forgot-step2" && (
                     <div className="mb-8">
                       <h2 className="text-3xl font-extrabold text-[#1a1a1a] mb-2">Security Check</h2>
-                      <p className="text-[#6b6b6b] text-base">Answer your security question to reset your password.</p>
+                      <p className="text-[#6b6b6b] text-base">Enter the answer you chose at registration.</p>
+                      <details className="mt-2 text-sm text-[#6b6b6b]">
+                        <summary className="cursor-pointer">Show all registration questions</summary>
+                        <ul className="list-disc pl-5 text-left">
+                          {predefinedQuestions.map(q => <li key={q}>{q}</li>)}
+                        </ul>
+                      </details>
                     </div>
                   )}
 
@@ -292,7 +296,7 @@ export default function AuthPage() {
                     {(view === "signup" || view === "forgot-step2") && (
                       <div>
                         <label className="block text-sm font-bold text-[#1a1a1a] mb-2">
-                          {view === "signup" ? "Security Answer" : `Q: ${fetchedQuestion}`}
+                          Security Answer
                         </label>
                         <input
                           type="password"
@@ -374,7 +378,7 @@ export default function AuthPage() {
                         <div className="flex items-center gap-2">
                           {view === "login" ? "Continue to Gnosis" :
                            view === "signup" ? "Create Account" :
-                           view === "forgot-step1" ? "Fetch Security Question" :
+                           view === "forgot-step1" ? "Continue" :
                            "Reset Password"}
                           <ArrowRight size={20} className="group-hover:translate-x-1 transition-transform" />
                         </div>
