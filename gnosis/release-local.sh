@@ -22,8 +22,16 @@ for arch in "${arches[@]}"; do
     opts=(--file gnosis/Dockerfile.service --build-arg "SERVICE=$service")
     if [[ "$service" == frontend ]]; then opts=(--file gnosis/Dockerfile.web); fi
     target="$out/$service-$arch"
-    docker buildx build --platform "linux/$arch" "${opts[@]}" --provenance=false \
-      --tag "gnosis5clean-$service:$GITHUB_SHA" --output "type=docker,dest=$target.tar" gnosis
+    image="gnosis5clean-$service:$GITHUB_SHA"
+    if (( $# )); then
+      # Native hosted builders use the Docker driver, which cannot export to dest.
+      docker buildx build --platform "linux/$arch" "${opts[@]}" --provenance=false --tag "$image" --load gnosis
+      [[ "$(docker image inspect "$image" --format '{{.Architecture}}')" == "$arch" ]]
+      docker image save --output "$target.tar" "$image"
+    else
+      docker buildx build --platform "linux/$arch" "${opts[@]}" --provenance=false \
+        --tag "$image" --output "type=docker,dest=$target.tar" gnosis
+    fi
     syft "docker-archive:$target.tar" -o "spdx-json=$target.spdx.json"
     jq -e '.spdxVersion and (.packages | length > 0)' "$target.spdx.json" >/dev/null
     trivy image --input "$target.tar" --scanners vuln,secret --severity HIGH,CRITICAL \
